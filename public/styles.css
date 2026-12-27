@@ -909,3 +909,271 @@ button, input, select {
     grid-template-columns: 1fr;
   }
 }
+
+/* ========================================================================
+   Animated TV Game-Show Podiums (Full Show mode)
+   ======================================================================== */
+.podium-grid.tv-stage {
+  grid-template-columns: repeat(auto-fill, minmax(168px, 1fr));
+  gap: 18px 14px;
+  align-items: end;
+  padding-top: 30px;
+}
+
+.podium-unit {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  user-select: none;
+  transition: opacity 0.2s ease;
+}
+
+.podium-unit.offline {
+  opacity: 0.42;
+}
+
+.tv-bubble {
+  position: absolute;
+  top: -30px;
+  left: 50%;
+  transform: translateX(-50%);
+  background: #ffffff;
+  color: #0b2413;
+  border-radius: 999px;
+  padding: 4px 11px;
+  font-size: 0.78rem;
+  font-weight: 900;
+  white-space: nowrap;
+  box-shadow: 0 6px 14px rgba(0, 0, 0, 0.36);
+  z-index: 6;
+  pointer-events: none;
+  opacity: 0;
+  transition: opacity 0.18s ease, transform 0.18s ease;
+}
+
+.tv-bubble.visible {
+  opacity: 1;
+}
+
+.tv-bubble::after {
+  content: "";
+  position: absolute;
+  bottom: -5px;
+  left: 50%;
+  transform: translateX(-50%);
+  border-left: 5px solid transparent;
+  border-right: 5px solid transparent;
+  border-top: 6px solid #ffffff;
+}
+
+.tv-bubble.panic {
+  background: #fee2e2;
+  color: #991b1b;
+  animation: wtPopBounce 0.45s ease infinite alternate;
+}
+.tv-bubble.panic::after { border-top-color: #fee2e2; }
+
+.tv-bubble.locked {
+  background: #dcfce7;
+  color: #14532d;
+}
+.tv-bubble.locked::after { border-top-color: #dcfce7; }
+
+.tv-bubble.correct {
+  background: #facc15;
+  color: #1f2937;
+  animation: wtWinPop 0.55s ease;
+}
+.tv-bubble.correct::after { border-top-color: #facc15; }
+
+.tv-bubble.wrong {
+  background: #fecdd3;
+  color: #881337;
+}
+.tv-bubble.wrong::after { border-top-color: #fecdd3; }
+
+.tv-bubble.react {
+  background: #fef9c3;
+  color: #0b2413;
+  font-size: 0.92rem;
+  animation: wtWinPop 0.35s ease;
+}
+.tv-bubble.react::after { border-top-color: #fef9c3; }
+
+.tv-avatar-wrap {
+  position: relative;
+  margin-bottom: -14px;
+  z-index: 2;
+  transform-origin: center bottom;
+}
+
+.tv-avatar-wrap .avatar-img {
+  border-width: 4px;
+  box-shadow: 0 0 20px color-mix(in srgb, var(--podium-color, var(--lime)) 45%, transparent), 0 8px 18px rgba(0, 0, 0, 0.4);
+  transition: filter 0.25s ease, border-color 0.25s ease, box-shadow 0.25s ease;
+}
+
+.tv-avatar-wrap .avatar-emoji {
+  display: inline-grid;
+  place-items: center;
+  width: 72px;
+  height: 72px;
+  border-radius: 50%;
+  background: #0d3a21;
+  border: 4px solid var(--podium-color, var(--lime));
+  box-shadow: 0 0 18px color-mix(in srgb, var(--podium-color, var(--lime)) 38%, transparent);
+}
+
+.tv-desk {
+  position: relative;
+  width: 100%;
+  background: linear-gradient(180deg, #1b4330 0%, #0b2317 100%);
+  border: 2px solid var(--podium-color, var(--lime));
+  border-radius: 16px 16px 10px 10px;
+  padding: 20px 10px 12px;
+  text-align: center;
+  box-shadow: 0 0 22px color-mix(in srgb, var(--podium-color, var(--lime)) 28%, transparent), inset 0 2px 0 rgba(255, 255, 255, 0.16);
+}
+
+.tv-buzzer {
+  width: 42px;
+  height: 16px;
+  margin: 0 auto 8px;
+  border-radius: 999px 999px 6px 6px;
+  background: radial-gradient(circle at 50% 30%, #ff7b7b, #d92638 68%);
+  border: 2px solid #cbd5e1;
+  box-shadow: 0 0 12px rgba(225, 29, 72, 0.5), 0 3px 0 #475569;
+  transition: all 0.18s ease;
+}
+
+.tv-led {
+  font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+  font-size: 1.2rem;
+  font-weight: 900;
+  color: var(--gold);
+  background: #041008;
+  border: 1.5px solid rgba(250, 204, 21, 0.36);
+  border-radius: 8px;
+  padding: 4px 10px;
+  letter-spacing: 0.08em;
+  display: inline-block;
+  min-width: 70px;
+  text-shadow: 0 0 10px rgba(250, 204, 21, 0.5);
+  margin-top: 6px;
+}
+
+/* Character states */
+.podium-unit.state-thinking .tv-avatar-wrap {
+  animation: wtThinkSway 2.4s ease-in-out infinite;
+}
+
+.podium-unit.state-panic .tv-avatar-wrap {
+  animation: wtPanicShake 0.22s linear infinite;
+}
+.podium-unit.state-panic .tv-avatar-wrap .avatar-img,
+.podium-unit.state-panic .tv-avatar-wrap .avatar-emoji {
+  border-color: #fb7185 !important;
+  box-shadow: 0 0 26px rgba(225, 29, 72, 0.78);
+}
+
+.podium-unit.state-locked .tv-avatar-wrap {
+  animation: wtLockNod 0.45s cubic-bezier(0.2, 1.3, 0.4, 1) both;
+}
+.podium-unit.state-locked .tv-buzzer {
+  background: radial-gradient(circle at 50% 30%, #d9f99d, #65a30d 72%);
+  box-shadow: 0 0 18px rgba(140, 230, 46, 0.9), 0 1px 0 #334155;
+  transform: translateY(2px);
+}
+
+.podium-unit.state-correct .tv-avatar-wrap {
+  animation: wtVictoryJump 0.7s ease-in-out infinite alternate;
+}
+.podium-unit.state-correct .tv-avatar-wrap .avatar-img,
+.podium-unit.state-correct .tv-avatar-wrap .avatar-emoji {
+  border-color: var(--gold) !important;
+  box-shadow: 0 0 30px rgba(250, 204, 21, 0.85);
+}
+.podium-unit.state-correct .tv-buzzer {
+  background: radial-gradient(circle at 50% 30%, #fef08a, #eab308 72%);
+  box-shadow: 0 0 20px rgba(250, 204, 21, 0.95), 0 1px 0 #334155;
+}
+
+.podium-unit.state-wrong .tv-avatar-wrap {
+  animation: wtWrongShake 0.45s ease both;
+}
+.podium-unit.state-wrong .tv-avatar-wrap .avatar-img {
+  filter: grayscale(0.55) brightness(0.82);
+  border-color: #e11d48 !important;
+}
+
+/* Mobile quick reaction bar */
+.react-bar {
+  display: flex;
+  justify-content: center;
+  gap: 8px;
+  margin-top: 16px;
+  padding-top: 12px;
+  border-top: 1px solid rgba(255, 255, 255, 0.12);
+}
+
+.react-btn {
+  flex: 1;
+  min-height: 46px;
+  border-radius: 14px;
+  border: 1.5px solid rgba(255, 255, 255, 0.16);
+  background: #0a2a18;
+  font-size: 1.35rem;
+  cursor: pointer;
+  touch-action: manipulation;
+  transition: transform 0.1s ease, border-color 0.15s ease, background 0.15s ease;
+}
+
+.react-btn:active {
+  transform: scale(0.9);
+  background: rgba(126, 211, 33, 0.25);
+  border-color: var(--lime-bright);
+}
+
+@keyframes wtThinkSway {
+  0%, 100% { transform: rotate(-3deg) translateY(0); }
+  50% { transform: rotate(3deg) translateY(-4px); }
+}
+@keyframes wtPanicShake {
+  0% { transform: translate(-2px, 0) rotate(-2deg); }
+  50% { transform: translate(2px, -1px) rotate(2deg); }
+  100% { transform: translate(-2px, 0) rotate(-2deg); }
+}
+@keyframes wtLockNod {
+  0% { transform: scale(1) translateY(0); }
+  45% { transform: scale(1.08) translateY(-8px); }
+  100% { transform: scale(1) translateY(0); }
+}
+@keyframes wtVictoryJump {
+  from { transform: translateY(0) scale(1); }
+  to { transform: translateY(-12px) scale(1.05); }
+}
+@keyframes wtWrongShake {
+  0%, 100% { transform: translateX(0); }
+  20% { transform: translateX(-6px); }
+  40% { transform: translateX(6px); }
+  60% { transform: translateX(-4px); }
+  80% { transform: translateX(4px); }
+}
+@keyframes wtPopBounce {
+  from { transform: translateX(-50%) scale(0.95); }
+  to { transform: translateX(-50%) scale(1.08); }
+}
+@keyframes wtWinPop {
+  0% { transform: translateX(-50%) scale(0.6); }
+  70% { transform: translateX(-50%) scale(1.14); }
+  100% { transform: translateX(-50%) scale(1); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .podium-unit .tv-avatar-wrap,
+  .tv-bubble {
+    animation: none !important;
+    transition: none !important;
+  }
+}

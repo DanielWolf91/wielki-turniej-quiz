@@ -293,22 +293,67 @@ function spinWheelTo(index, segments) {
   window.WT_SFX.wheelSpin();
 }
 
+const ALLOWED_REACTIONS = new Set(['🤔', '🔥', '😅', '😎']);
+const THINK_PHRASES = ['Hmm… 🤔', 'Chwila… •••', 'Myślę…', 'Wiedziałem!', 'Zaraz…'];
+const reactionBubbles = new Map(); // playerId -> { emoji, expiresAt }
+let lastPanicState = false;
+
+function getPlayerBubble(p, revealMode, isPanic) {
+  const react = reactionBubbles.get(p.id);
+  if (react && react.expiresAt > Date.now()) {
+    return { text: react.emoji, cls: 'tv-bubble react visible' };
+  }
+  if (revealMode) {
+    if (p.lastCorrect === true) return { text: `🎉 +${p.lastDelta}!`, cls: 'tv-bubble correct visible' };
+    if (p.lastCorrect === false) return { text: '😅 Pudło', cls: 'tv-bubble wrong visible' };
+    return { text: '⏰ Brak odp.', cls: 'tv-bubble wrong visible' };
+  }
+  if (room?.phase === 'QUESTION' || room?.phase === 'LOCKED') {
+    if (p.answered) return { text: '🔒 Gotowy!', cls: 'tv-bubble locked visible' };
+    if (isPanic) return { text: '💦 Szybko!', cls: 'tv-bubble panic visible' };
+    const idx = p.name.length % THINK_PHRASES.length;
+    return { text: THINK_PHRASES[idx], cls: 'tv-bubble visible' };
+  }
+  return { text: '', cls: 'tv-bubble' };
+}
+
+function getPlayerAnimState(p, revealMode, isPanic) {
+  if (revealMode) {
+    return p.lastCorrect === true ? 'state-correct' : 'state-wrong';
+  }
+  if (room?.phase === 'QUESTION' || room?.phase === 'LOCKED') {
+    if (p.answered) return 'state-locked';
+    return isPanic ? 'state-panic' : 'state-thinking';
+  }
+  return '';
+}
+
 function renderPlayerPodiums(containerId, players, allowKick = false, revealMode = false) {
   const el = document.getElementById(containerId);
+  el.classList.add('tv-stage');
+  const isPanic = room?.phase === 'QUESTION' && room?.endsAt && (room.endsAt - Date.now()) <= 5000;
+  lastPanicState = Boolean(isPanic);
+
   el.innerHTML = players.map((p) => {
-    const status = revealMode
-      ? (p.lastCorrect === true ? `✅ +${p.lastDelta}` : p.lastCorrect === false ? '❌ 0' : '—')
-      : (p.answered ? '🔒 Gotowy' : '');
-    const cls = ['player-podium', p.answered ? 'answered' : '', !p.connected ? 'offline' : ''].join(' ');
+    const bubble = getPlayerBubble(p, revealMode, isPanic);
+    const animState = getPlayerAnimState(p, revealMode, isPanic);
+    const cls = ['podium-unit', animState, !p.connected ? 'offline' : ''].filter(Boolean).join(' ');
+    const deltaHtml = revealMode
+      ? `<div style="margin-top:5px;font-size:0.8rem;font-weight:900;color:${p.lastCorrect ? '#98f033' : '#fb7185'};">${p.lastCorrect === true ? `+${p.lastDelta} pkt` : '0 pkt'}</div>`
+      : '';
     return `
-      <div class="${cls}" style="--podium-color:${escapeHtml(p.color)}">
+      <div class="${cls}" data-pid="${escapeHtml(p.id)}" style="--podium-color:${escapeHtml(p.color)}">
         ${allowKick ? `<button class="kick-btn" data-kick="${escapeHtml(p.id)}" title="Usuń gracza">×</button>` : ''}
-        <div class="player-avatar">${renderAvatarHtml(p.avatar, 62)}</div>
-        <div class="player-name">${escapeHtml(p.name)}</div>
-        <div class="player-score">${p.score}</div>
-        ${typeof p.lives === 'number' && room?.settings?.modeId === 'survival' ? `<div class="lives-row">${p.lives > 0 ? '❤️'.repeat(p.lives) : '💔'}</div>` : ''}
-        ${status ? `<div style="margin-top:6px;font-size:0.82rem;font-weight:800;color:${p.lastCorrect ? '#98f033' : '#a7c9b3'};">${status}</div>` : ''}
-        ${p.streak >= 2 ? `<div style="margin-top:4px;font-size:0.78rem;color:#fde047;font-weight:800;">🔥 seria ${p.streak}</div>` : ''}
+        <div class="${bubble.cls}">${escapeHtml(bubble.text)}</div>
+        <div class="tv-avatar-wrap">${renderAvatarHtml(p.avatar, 74)}</div>
+        <div class="tv-desk">
+          <div class="tv-buzzer"></div>
+          <div class="player-name" style="margin-top:0;">${escapeHtml(p.name)}</div>
+          <div class="tv-led">${p.score}</div>
+          ${typeof p.lives === 'number' && room?.settings?.modeId === 'survival' ? `<div class="lives-row">${p.lives > 0 ? '❤️'.repeat(p.lives) : '💔'}</div>` : ''}
+          ${deltaHtml}
+          ${p.streak >= 2 ? `<div style="margin-top:4px;font-size:0.78rem;color:#fde047;font-weight:800;">🔥 seria ${p.streak}</div>` : ''}
+        </div>
       </div>
     `;
   }).join('');
@@ -327,6 +372,26 @@ function renderPlayerPodiums(containerId, players, allowKick = false, revealMode
   }
 }
 
+function showReactionBubbleOnTv(playerId, emoji) {
+  if (!ALLOWED_REACTIONS.has(emoji)) return;
+  reactionBubbles.set(playerId, { emoji, expiresAt: Date.now() + 1800 });
+  document.querySelectorAll(`.podium-unit[data-pid="${CSS.escape(playerId)}"] .tv-bubble`).forEach((b) => {
+    b.textContent = emoji;
+    b.className = 'tv-bubble react visible';
+  });
+  setTimeout(() => {
+    const entry = reactionBubbles.get(playerId);
+    if (entry && entry.expiresAt <= Date.now()) {
+      reactionBubbles.delete(playerId);
+      if (room?.phase === 'LOBBY') {
+        renderPlayerPodiums('lobby-players', makePublicSnapshot().players, true, false);
+      } else if (['QUESTION', 'LOCKED', 'REVEAL'].includes(room?.phase)) {
+        renderPlayerPodiums('q-players', makePublicSnapshot().players, false, room.phase === 'REVEAL');
+      }
+    }
+  }, 1900);
+}
+
 function updateTimerLoop(state) {
   if (timerInterval) clearInterval(timerInterval);
   timerInterval = setInterval(() => {
@@ -342,10 +407,15 @@ function updateTimerLoop(state) {
     const totalMs = (room.currentWheel?.timeLimitOverride || state.question?.timeLimitSec || 20) * 1000;
     const remMs = Math.max(0, room.endsAt - Date.now());
     const remSec = Math.ceil(remMs / 1000);
+    const isPanic = remSec <= 5 && remSec > 0;
     textEl.textContent = `${remSec}s`;
     barEl.style.width = `${Math.max(0, Math.min(100, (remMs / totalMs) * 100))}%`;
-    barEl.classList.toggle('urgent', remSec <= 5);
-    if (remSec <= 5 && remSec > 0 && remSec !== lastTickSecond) {
+    barEl.classList.toggle('urgent', isPanic);
+    if (isPanic !== lastPanicState) {
+      lastPanicState = isPanic;
+      renderPlayerPodiums('q-players', makePublicSnapshot().players, false, false);
+    }
+    if (isPanic && remSec !== lastTickSecond) {
       lastTickSecond = remSec;
       window.WT_SFX.tick();
     }
@@ -596,6 +666,8 @@ function handlePlayerConnection(conn) {
       if (online.length > 0 && online.every((p) => room.answers.has(p.id))) {
         setTimeout(() => lockAndRevealRoom(), 300);
       }
+    } else if (msg.type === 'player:react' && boundPlayerId) {
+      showReactionBubbleOnTv(boundPlayerId, String(msg.emoji || ''));
     }
   });
 

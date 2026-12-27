@@ -316,6 +316,17 @@ document.getElementById('btn-leave').addEventListener('click', () => {
   showView('join');
 });
 
+let lastReactAt = 0;
+document.querySelectorAll('[data-react]').forEach((btn) => {
+  btn.addEventListener('click', () => {
+    const now = Date.now();
+    if (!hostConn?.open || now - lastReactAt < 850) return;
+    lastReactAt = now;
+    vibrate(20);
+    hostConn.send({ type: 'player:react', emoji: btn.dataset.react });
+  });
+});
+
 const savedCode = localStorage.getItem('wt_player_code');
 const savedToken = localStorage.getItem('wt_player_token');
 if (savedCode && savedToken && (!urlCode || urlCode.toUpperCase() === savedCode)) {
