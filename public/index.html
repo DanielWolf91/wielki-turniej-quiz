@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="pl">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <title>Wielki Turniej — Quiz Towarzyski</title>
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <main class="page-shell">
+    <header class="topbar">
+      <div class="brand-mark">
+        <span>🐸</span>
+        <span>Wielki Turniej</span>
+        <span class="brand-pill">Quiz na żywo</span>
+      </div>
+      <div class="badge-row">
+        <span class="badge badge-lime" id="meta-count">120 pytań</span>
+        <span class="badge">6 kategorii</span>
+      </div>
+    </header>
+
+    <section class="hero-card">
+      <div class="hero-media">
+        <img src="./assets/hero.png" alt="Wielki Turniej przed sklepem — teleturniej z kołem fortuny i pulpitami graczy" />
+      </div>
+      <div class="hero-content">
+        <span class="badge badge-gold" style="align-self:flex-start;">🎡 Solo • Impreza • Telefony na żywo</span>
+        <h1 class="hero-title">WIELKI <span>TURNIEJ</span></h1>
+        <p class="hero-subtitle">
+          Postaw telewizor lub laptop jako ekran główny, zeskanuj kod QR telefonem i odpowiadajcie razem na żywo!
+          Kręć kołem fortuny przed rundą, zdobywaj serie i walcz o miejsce na podium.
+        </p>
+
+        <div class="cta-stack">
+          <a href="./host.html" class="btn btn-primary">📺 Prowadź grę (Ekran TV)</a>
+          <a href="./join.html" class="btn btn-gold">📱 Dołącz telefonem (Kod / QR)</a>
+          <a href="./solo.html" class="btn btn-secondary">🎯 Graj solo (Trening / Wyzwanie dnia)</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="feature-grid">
+      <article class="card feature-card">
+        <h3>📱 Zero instalacji dla graczy</h3>
+        <p>Znajomi skanują kod QR z ekranu głównego, wpisują nick i od razu odpowiadają w przeglądarce telefonu.</p>
+      </article>
+      <article class="card feature-card">
+        <h3>🎡 Koło Fortuny przed rundą</h3>
+        <p>Podwójne punkty, szybka runda 12s, koszyk bonusowy +150 pkt albo wielki finał ×3 — każda gra jest inna.</p>
+      </article>
+      <article class="card feature-card">
+        <h3>🧠 5 typów pytań + anty-powtarzanie</h3>
+        <p>Wybór A–D, Prawda/Fałsz, wpisywanie odpowiedzi z tolerancją literówek, szacowanie liczbowe i układanie kolejności.</p>
+      </article>
+    </section>
+  </main>
+
+  <script type="module">
+    import { loadQuestionBank } from './js/dataLoader.js';
+    loadQuestionBank()
+      .then((bank) => {
+        document.getElementById('meta-count').textContent = `${bank.totalQuestions} pytań`;
+      })
+      .catch(() => {});
+  </script>
+</body>
+</html>

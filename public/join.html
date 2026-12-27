@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="pl">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, viewport-fit=cover" />
+  <title>Kontroler Gracza — Wielki Turniej</title>
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <main class="page-shell narrow">
+    <header class="topbar">
+      <a href="./index.html" class="brand-mark">
+        <span>🐸</span>
+        <span>Wielki Turniej</span>
+      </a>
+      <span class="badge badge-lime hidden" id="p-score-badge">0 pkt</span>
+    </header>
+
+    <div id="join-error" class="alert hidden" style="margin-bottom:14px;"></div>
+
+    <!-- JOIN FORM -->
+    <section id="view-join" class="card">
+      <h1 style="margin:0 0 6px;font-size:1.7rem;">Dołącz do gry!</h1>
+      <p class="muted" style="margin:0 0 18px;">Wpisz kod z ekranu głównego, wybierz nick i graj prosto z telefonu.</p>
+
+      <form id="join-form" style="display:flex;flex-direction:column;gap:14px;">
+        <div class="field">
+          <label for="in-code">Kod pokoju</label>
+          <input id="in-code" class="input code-input" maxlength="6" autocomplete="off" placeholder="NP. K7M4P" required />
+        </div>
+        <div class="field">
+          <label for="in-name">Twój nick</label>
+          <input id="in-name" class="input" maxlength="18" autocomplete="nickname" placeholder="Twoje imię / ksywa" required />
+        </div>
+        <div class="field">
+          <label>Wybierz avatar</label>
+          <div id="avatar-picker" class="avatar-grid"></div>
+        </div>
+        <button type="submit" id="btn-join-submit" class="btn btn-primary" style="margin-top:4px;">🚀 Dołącz do turnieju</button>
+      </form>
+    </section>
+
+    <!-- LOBBY / WAITING -->
+    <section id="view-wait" class="card hidden" style="text-align:center;padding:34px 22px;">
+      <div id="wait-avatar" style="font-size:3.5rem;">🐸</div>
+      <h2 id="wait-title" style="margin:10px 0 6px;">Jesteś w grze!</h2>
+      <p id="wait-subtitle" class="muted" style="margin:0 0 18px;">Patrz na ekran główny — czekamy na start rundy.</p>
+      <div class="badge badge-lime" id="wait-room-badge">Pokój: —</div>
+    </section>
+
+    <!-- ACTIVE QUESTION -->
+    <section id="view-play" class="card hidden">
+      <div style="display:flex;justify-content:space-between;align-items:center;gap:8px;margin-bottom:10px;">
+        <span class="badge badge-gold" id="play-mod">×1</span>
+        <span class="badge badge-coral" id="play-timer">20s</span>
+      </div>
+      <div class="timer-track" style="margin-bottom:14px;"><div class="timer-fill" id="play-timer-bar"></div></div>
+      <h2 id="play-prompt" style="margin:0 0 16px;font-size:1.25rem;line-height:1.3;"></h2>
+
+      <div id="play-input-area"></div>
+    </section>
+
+    <!-- REVEAL RESULT -->
+    <section id="view-result" class="card hidden" style="text-align:center;padding:32px 20px;">
+      <div id="res-icon" style="font-size:3.6rem;">🎉</div>
+      <h2 id="res-title" style="margin:8px 0 6px;font-size:1.8rem;">Świetnie!</h2>
+      <div id="res-delta" class="badge badge-lime" style="font-size:1.15rem;padding:8px 18px;margin:8px 0 14px;">+0 pkt</div>
+      <p id="res-expl" class="muted" style="margin:0;line-height:1.45;"></p>
+    </section>
+
+    <!-- FINAL -->
+    <section id="view-final" class="card hidden" style="text-align:center;padding:32px 20px;">
+      <div style="font-size:3.6rem;">🏆</div>
+      <h2 style="margin:8px 0 6px;font-size:1.8rem;">Koniec Turnieju!</h2>
+      <div id="fin-rank" class="badge badge-gold" style="font-size:1.1rem;padding:8px 18px;margin:10px 0;">Miejsce: —</div>
+      <div id="fin-score" style="font-size:2rem;font-weight:900;color:var(--lime-bright);margin:8px 0 18px;">0 pkt</div>
+      <button id="btn-leave" class="btn btn-secondary" style="width:100%;">Zmień pokój / wyjdź</button>
+    </section>
+  </main>
+
+  <script src="https://unpkg.com/peerjs@1.5.4/dist/peerjs.min.js"></script>
+  <script src="./sfx.js"></script>
+  <script type="module" src="./join.js"></script>
+</body>
+</html>

@@ -1,0 +1,142 @@
+[
+  {
+    "id": "st_001", "category": "sport_tech", "difficulty": 1, "type": "mcq",
+    "prompt": "Ile zawodników jednej drużyny przebywa jednocześnie na boisku w piłce nożnej?",
+    "options": ["11", "9", "10", "12"],
+    "answer": 0, "timeLimitSec": 12,
+    "explanation": "To dziesięciu graczy z pola oraz bramkarz."
+  },
+  {
+    "id": "st_002", "category": "sport_tech", "difficulty": 1, "type": "mcq",
+    "prompt": "W której dyscyplinie sportu odnosi największe sukcesy Iga Świątek?",
+    "options": ["Tenis ziemny", "Siatkówka", "Lekkoatletyka", "Badminton"],
+    "answer": 0, "timeLimitSec": 12,
+    "explanation": "Iga Świątek wielokrotnie triumfowała w turniejach wielkoszlemowych, w tym w Roland Garros."
+  },
+  {
+    "id": "st_003", "category": "sport_tech", "difficulty": 2, "type": "mcq",
+    "prompt": "Co oznacza skrót HTTP w adresach stron internetowych?",
+    "options": ["Hypertext Transfer Protocol", "High Tech Text Process", "Host Terminal Transfer Port", "Home Tool Text Protocol"],
+    "answer": 0, "timeLimitSec": 20,
+    "explanation": "Wersja HTTPS dodaje szyfrowanie połączenia za pomocą protokołu TLS."
+  },
+  {
+    "id": "st_004", "category": "sport_tech", "difficulty": 2, "type": "mcq",
+    "prompt": "Ile minut trwa jedna połowa regulaminowego meczu piłki nożnej?",
+    "options": ["45 minut", "30 minut", "40 minut", "60 minut"],
+    "answer": 0, "timeLimitSec": 12,
+    "explanation": "Cały mecz trwa 90 minut plus doliczony czas gry."
+  },
+  {
+    "id": "st_005", "category": "sport_tech", "difficulty": 2, "type": "mcq",
+    "prompt": "Jaki kolor mają koła na fladze olimpijskiej (poza czarnym, żółtym, zielonym i czerwonym)?",
+    "options": ["Niebieski", "Fioletowy", "Pomarańczowy", "Brązowy"],
+    "answer": 0, "timeLimitSec": 15,
+    "explanation": "Pięć kół symbolizuje jedność pięciu kontynentów."
+  },
+  {
+    "id": "st_006", "category": "sport_tech", "difficulty": 3, "type": "mcq",
+    "prompt": "Która firma stworzyła pierwszy komercyjny system operacyjny Windows?",
+    "options": ["Microsoft", "Apple", "IBM", "Google"],
+    "answer": 0, "timeLimitSec": 15,
+    "explanation": "Pierwsza wersja Windows 1.0 zadebiutowała w listopadzie 1985 roku."
+  },
+  {
+    "id": "st_007", "category": "sport_tech", "difficulty": 3, "type": "mcq",
+    "prompt": "Ile punktów otrzymuje drużyna siatkarska za wygranego zwykłego seta (bez tie-breaka)?",
+    "options": ["25 punktów", "21 punktów", "15 punktów", "30 punktów"],
+    "answer": 0, "timeLimitSec": 18,
+    "explanation": "Do wygrania seta trzeba mieć co najmniej dwa punkty przewagi; tie-break gra się do 15."
+  },
+  {
+    "id": "st_008", "category": "sport_tech", "difficulty": 3, "type": "mcq",
+    "prompt": "Co oznacza skrót USB używany przy złączach komputerowych?",
+    "options": ["Universal Serial Bus", "Unified System Bridge", "Ultra Speed Cable", "Universal Storage Box"],
+    "answer": 0, "timeLimitSec": 20,
+    "explanation": "Standard USB zastąpił w latach 90. wiele starszych, niekompatybilnych wtyczek."
+  },
+  {
+    "id": "st_009", "category": "sport_tech", "difficulty": 4, "type": "mcq",
+    "prompt": "Kto jest twórcą jądra systemu operacyjnego Linux?",
+    "options": ["Linus Torvalds", "Bill Gates", "Steve Wozniak", "Tim Berners-Lee"],
+    "answer": 0, "timeLimitSec": 18,
+    "explanation": "Linus Torvalds opublikował pierwszą wersję jądra Linux w 1991 roku."
+  },
+  {
+    "id": "st_010", "category": "sport_tech", "difficulty": 2, "type": "mcq",
+    "prompt": "W której dyscyplinie Adam Małysz zdobył cztery Kryształowe Kule?",
+    "options": ["Skoki narciarskie", "Biegi narciarskie", "Biathlon", "Łyżwiarstwo szybkie"],
+    "answer": 0, "timeLimitSec": 12,
+    "explanation": "Adam Małysz trzykrotnie wygrywał klasyfikację generalną Pucharu Świata z rzędu (2001–2003) oraz w 2007 roku."
+  },
+  {
+    "id": "st_011", "category": "sport_tech", "difficulty": 3, "type": "mcq",
+    "prompt": "Ile bitów składa się na jeden bajt?",
+    "options": ["8", "4", "16", "10"],
+    "answer": 0, "timeLimitSec": 15,
+    "explanation": "Jeden bajt może zapisać 256 różnych wartości (od 0 do 255)."
+  },
+  {
+    "id": "st_012", "category": "sport_tech", "difficulty": 4, "type": "mcq",
+    "prompt": "W jakim mieście odbyły się letnie igrzyska olimpijskie w 2024 roku?",
+    "options": ["Paryż", "Londyn", "Rzym", "Barcelona"],
+    "answer": 0, "timeLimitSec": 15,
+    "explanation": "Były to trzecie letnie igrzyska zorganizowane przez Paryż (po 1900 i 1924 roku)."
+  },
+  {
+    "id": "st_013", "category": "sport_tech", "difficulty": 2, "type": "mcq",
+    "prompt": "Który skrót oznacza pamięć operacyjną komputera?",
+    "options": ["RAM", "SSD", "CPU", "GPU"],
+    "answer": 0, "timeLimitSec": 15,
+    "explanation": "RAM (Random Access Memory) przechowuje dane aktywnych programów i czyści się po wyłączeniu."
+  },
+  {
+    "id": "st_014", "category": "sport_tech", "difficulty": 3, "type": "mcq",
+    "prompt": "Ile wynosi oficjalny dystans biegu maratońskiego?",
+    "options": ["42,195 km", "40,000 km", "45,500 km", "38,200 km"],
+    "answer": 0, "timeLimitSec": 18,
+    "explanation": "Ten nietypowy dystans ustalono na pamiątkę trasy igrzysk w Londynie w 1908 roku."
+  },
+  {
+    "id": "st_015", "category": "sport_tech", "difficulty": 4, "type": "mcq",
+    "prompt": "Co oznacza skrót GPS używany w nawigacji satelitarnej?",
+    "options": ["Global Positioning System", "General Path Satellite", "Geo Pinpoint Service", "Global Packet Signal"],
+    "answer": 0, "timeLimitSec": 18,
+    "explanation": "Nawigacja wylicza pozycję na podstawie sygnałów z co najmniej czterech satelitów."
+  },
+  {
+    "id": "st_016", "category": "sport_tech", "difficulty": 1, "type": "mcq",
+    "prompt": "Ile wynosi maksymalna liczba kręgli do zbicia w jednym rzucie w klasycznym bowlingu?",
+    "options": ["10", "8", "12", "9"],
+    "answer": 0, "timeLimitSec": 12,
+    "explanation": "Zbicie wszystkich 10 kręgli w pierwszym rzucie to tzw. strike."
+  },
+  {
+    "id": "st_017", "category": "sport_tech", "difficulty": 3, "type": "open_text",
+    "prompt": "Podaj nazwisko brytyjskiego naukowca uważanego za twórcę sieci WWW.",
+    "acceptedAnswers": ["Tim Berners-Lee", "Berners-Lee", "Berners Lee"],
+    "timeLimitSec": 22,
+    "explanation": "Tim Berners-Lee wymyślił World Wide Web w 1989 roku podczas pracy w ośrodku CERN."
+  },
+  {
+    "id": "st_018", "category": "sport_tech", "difficulty": 2, "type": "mcq",
+    "prompt": "W którym sporcie używa się terminów „birdie”, „eagle” i „par”?",
+    "options": ["Golf", "Tenis", "Krykiet", "Łucznictwo"],
+    "answer": 0, "timeLimitSec": 18,
+    "explanation": "Określają one liczbę uderzeń w stosunku do normy wyznaczonej dla danego dołka."
+  },
+  {
+    "id": "st_019", "category": "sport_tech", "difficulty": 3, "type": "order",
+    "prompt": "Ułóż jednostki danych od najmniejszej do największej.",
+    "options": ["Kilobajt", "Megabajt", "Gigabajt", "Terabajt"],
+    "timeLimitSec": 18,
+    "explanation": "Każda kolejna jednostka jest 1000× (lub 1024× binarnie) większa od poprzedniej."
+  },
+  {
+    "id": "st_020", "category": "sport_tech", "difficulty": 5, "type": "mcq",
+    "prompt": "Który polski piłkarz jako pierwszy strzelił 5 goli w jednym meczu Bundesligi w 9 minut?",
+    "options": ["Robert Lewandowski", "Zbigniew Boniek", "Grzegorz Lato", "Jakub Błaszczykowski"],
+    "answer": 0, "timeLimitSec": 15,
+    "explanation": "Ten historyczny wyczyn miał miejsce 22 września 2015 roku w meczu przeciwko VfL Wolfsburg."
+  }
+]

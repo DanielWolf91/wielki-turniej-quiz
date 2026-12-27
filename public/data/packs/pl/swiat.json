@@ -1,0 +1,142 @@
+[
+  {
+    "id": "sw_001", "category": "swiat", "difficulty": 1, "type": "mcq",
+    "prompt": "Która planeta Układu Słonecznego jest nazywana Czerwoną Planetą?",
+    "options": ["Mars", "Wenus", "Jowisz", "Merkury"],
+    "answer": 0, "timeLimitSec": 15,
+    "explanation": "Czerwonawy kolor Marsa pochodzi od tlenków żelaza pokrywających jego powierzchnię."
+  },
+  {
+    "id": "sw_002", "category": "swiat", "difficulty": 1, "type": "mcq",
+    "prompt": "Jaki ocean jest największym oceanem na Ziemi?",
+    "options": ["Spokojny", "Atlantycki", "Indyjski", "Arktyczny"],
+    "answer": 0, "timeLimitSec": 15,
+    "explanation": "Ocean Spokojny (Pacyfik) zajmuje około jednej trzeciej powierzchni całej Ziemi."
+  },
+  {
+    "id": "sw_003", "category": "swiat", "difficulty": 2, "type": "mcq",
+    "prompt": "Które miasto jest stolicą Słowenii?",
+    "options": ["Lublana", "Zagrzeb", "Bratysława", "Sarajewo"],
+    "answer": 0, "timeLimitSec": 18,
+    "explanation": "Lublana (Ljubljana) leży nad rzeką Lublanicą i słynie z zielonego centrum miasta."
+  },
+  {
+    "id": "sw_004", "category": "swiat", "difficulty": 2, "type": "mcq",
+    "prompt": "Jaki pierwiastek chemiczny ma symbol Au?",
+    "options": ["Złoto", "Srebro", "Glin", "Argon"],
+    "answer": 0, "timeLimitSec": 18,
+    "explanation": "Symbol Au pochodzi od łacińskiego słowa „aurum”, oznaczającego złoto."
+  },
+  {
+    "id": "sw_005", "category": "swiat", "difficulty": 2, "type": "mcq",
+    "prompt": "W którym kraju znajduje się miasto Machu Picchu?",
+    "options": ["Peru", "Meksyk", "Boliwia", "Chile"],
+    "answer": 0, "timeLimitSec": 18,
+    "explanation": "Machu Picchu to inkaskie miasto położone w Andach na wysokości ponad 2400 m n.p.m."
+  },
+  {
+    "id": "sw_006", "category": "swiat", "difficulty": 3, "type": "mcq",
+    "prompt": "Który kontynent nie ma żadnej stałej ludności poza pracownikami stacji badawczych?",
+    "options": ["Antarktyda", "Australia", "Ameryka Południowa", "Europa"],
+    "answer": 0, "timeLimitSec": 15,
+    "explanation": "Na Antarktydzie obowiązują międzynarodowe traktaty chroniące ją wyłącznie dla celów naukowych."
+  },
+  {
+    "id": "sw_007", "category": "swiat", "difficulty": 3, "type": "mcq",
+    "prompt": "Ile kości ma przeciętny dorosły człowiek?",
+    "options": ["206", "186", "256", "306"],
+    "answer": 0, "timeLimitSec": 20,
+    "explanation": "Noworodek ma ich około 270–300, ale wiele z nich zrasta się podczas dorastania."
+  },
+  {
+    "id": "sw_008", "category": "swiat", "difficulty": 3, "type": "mcq",
+    "prompt": "Jaki gaz stanowi około 78% ziemskiej atmosfery?",
+    "options": ["Azot", "Tlen", "Argon", "Dwutlenek węgla"],
+    "answer": 0, "timeLimitSec": 18,
+    "explanation": "Tlen to tylko około 21% powietrza, a resztę stanowi głównie argon i śladowe gazy."
+  },
+  {
+    "id": "sw_009", "category": "swiat", "difficulty": 4, "type": "mcq",
+    "prompt": "Które państwo ma największą liczbę wysp na świecie?",
+    "options": ["Szwecja", "Indonezja", "Japonia", "Filipiny"],
+    "answer": 0, "timeLimitSec": 22,
+    "explanation": "Szwecja ma ponad 267 tysięcy wysp — choć większość z nich jest niezamieszkana."
+  },
+  {
+    "id": "sw_010", "category": "swiat", "difficulty": 2, "type": "mcq",
+    "prompt": "Jaka jest stolica Kanady?",
+    "options": ["Ottawa", "Toronto", "Vancouver", "Montreal"],
+    "answer": 0, "timeLimitSec": 18,
+    "explanation": "Choć Toronto jest największym miastem, to Ottawa pełni funkcję stolicy od 1857 roku."
+  },
+  {
+    "id": "sw_011", "category": "swiat", "difficulty": 1, "type": "mcq",
+    "prompt": "Które zwierzę jest największym ssakiem na Ziemi?",
+    "options": ["Płetwal błękitny", "Słoń afrykański", "Kaszałot", "Orka"],
+    "answer": 0, "timeLimitSec": 15,
+    "explanation": "Płetwal błękitny może osiągać ponad 30 metrów długości i ważyć ponad 150 ton."
+  },
+  {
+    "id": "sw_012", "category": "swiat", "difficulty": 3, "type": "mcq",
+    "prompt": "Które miasto leży na dwóch kontynentach — w Europie i w Azji?",
+    "options": ["Stambuł", "Ateny", "Kair", "Baku"],
+    "answer": 0, "timeLimitSec": 18,
+    "explanation": "Europejską i azjatycką część Stambułu oddziela cieśnina Bosfor."
+  },
+  {
+    "id": "sw_013", "category": "swiat", "difficulty": 4, "type": "mcq",
+    "prompt": "Który metal jest ciekły w temperaturze pokojowej?",
+    "options": ["Rtęć", "Ołów", "Cyna", "Kadm"],
+    "answer": 0, "timeLimitSec": 18,
+    "explanation": "Rtęć topnieje w temperaturze -38,8 °C, dlatego w temperaturze pokojowej jest cieczą."
+  },
+  {
+    "id": "sw_014", "category": "swiat", "difficulty": 2, "type": "mcq",
+    "prompt": "Ile minut trwa droga światła ze Słońca na Ziemię?",
+    "options": ["Około 8 minut", "Około 2 minuty", "Około 30 minut", "Około 1 sekundy"],
+    "answer": 0, "timeLimitSec": 18,
+    "explanation": "Światło pokonuje około 150 milionów kilometrów w mniej więcej 8 minut i 20 sekund."
+  },
+  {
+    "id": "sw_015", "category": "swiat", "difficulty": 4, "type": "mcq",
+    "prompt": "Jak nazywa się najgłębsze miejsce na Ziemi w Oceanie Spokojnym?",
+    "options": ["Rów Mariański", "Rów Tonga", "Rów Filipiński", "Rów Japoński"],
+    "answer": 0, "timeLimitSec": 18,
+    "explanation": "Głębia Challengera w Rowie Mariańskim schodzi na głębokość prawie 11 km."
+  },
+  {
+    "id": "sw_016", "category": "swiat", "difficulty": 2, "type": "open_text",
+    "prompt": "Wpisz stolicę Japonii.",
+    "acceptedAnswers": ["Tokio", "Tokyo"],
+    "timeLimitSec": 15,
+    "explanation": "Aglomeracja Tokio jest jednym z najludniejszych obszarów metropolitalnych na świecie."
+  },
+  {
+    "id": "sw_017", "category": "swiat", "difficulty": 3, "type": "order",
+    "prompt": "Ułóż planety od najbliższej Słońcu.",
+    "options": ["Merkury", "Wenus", "Ziemia", "Mars"],
+    "timeLimitSec": 22,
+    "explanation": "To cztery wewnętrzne planety skaliste Układu Słonecznego."
+  },
+  {
+    "id": "sw_018", "category": "swiat", "difficulty": 5, "type": "mcq",
+    "prompt": "Która waluta jest oficjalnym środkiem płatniczym w Islandii?",
+    "options": ["Korona islandzka", "Euro", "Frank islandzki", "Funt północny"],
+    "answer": 0, "timeLimitSec": 18,
+    "explanation": "Islandia nie należy do Unii Europejskiej i posługuje się koroną islandzką (ISK)."
+  },
+  {
+    "id": "sw_019", "category": "swiat", "difficulty": 1, "type": "mcq",
+    "prompt": "Ile kolorów ma klasyczna tęcza?",
+    "options": ["7", "5", "9", "10"],
+    "answer": 0, "timeLimitSec": 12,
+    "explanation": "Tradycyjnie wymienia się 7 barw: czerwony, pomarańczowy, żółty, zielony, niebieski, indygo i fioletowy."
+  },
+  {
+    "id": "sw_020", "category": "swiat", "difficulty": 4, "type": "mcq",
+    "prompt": "Które państwo słynie z fiordów i leży na zachodzie Półwyspu Skandynawskiego?",
+    "options": ["Norwegia", "Finlandia", "Dania", "Estonia"],
+    "answer": 0, "timeLimitSec": 15,
+    "explanation": "Norweskie fiordy powstały dzięki działalności lodowców w epoce lodowcowej."
+  }
+]

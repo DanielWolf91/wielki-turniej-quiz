@@ -1,0 +1,167 @@
+<!doctype html>
+<html lang="pl">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <title>Ekran TV — Wielki Turniej</title>
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <main class="page-shell">
+    <header class="topbar">
+      <a href="./index.html" class="brand-mark">
+        <span>🐸</span>
+        <span>Wielki Turniej</span>
+        <span class="brand-pill">Ekran TV</span>
+      </a>
+      <div class="badge-row">
+        <span class="badge badge-lime hidden" id="hdr-room">Kod: —</span>
+        <span class="badge hidden" id="hdr-round">Runda 1/10</span>
+        <button class="btn btn-secondary btn-sm" id="btn-mute">🔊 Dźwięk</button>
+      </div>
+    </header>
+
+    <div id="host-error" class="alert hidden" style="margin-bottom:16px;"></div>
+
+    <!-- LOBBY -->
+    <section id="view-lobby" class="lobby-grid">
+      <aside class="card" style="text-align:center;">
+        <div class="muted" style="font-weight:800;font-size:0.9rem;text-transform:uppercase;">Zeskanuj telefonem lub wpisz kod</div>
+        <div class="room-code-display" id="lobby-code">...</div>
+        <div class="qr-box" style="margin:10px auto 14px;">
+          <img id="lobby-qr" alt="Kod QR do dołączenia" />
+        </div>
+        <div class="muted" id="lobby-url" style="font-size:0.84rem;word-break:break-all;margin-bottom:10px;"></div>
+        <div class="badge badge-lime" id="lobby-conn-status" style="margin-bottom:14px;">Łączenie pokoju…</div>
+        <button class="btn btn-primary" style="width:100%;" id="btn-start" disabled>🎬 Start Turnieju</button>
+        <div class="muted" style="font-size:0.82rem;margin-top:10px;">Gracze łączą się prosto z przeglądarki telefonu — bez instalacji!</div>
+      </aside>
+
+      <div style="display:flex;flex-direction:column;gap:18px;">
+        <div class="card">
+          <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:12px;">
+            <h2 style="margin:0;font-size:1.25rem;">Pulpity graczy (<span id="lobby-count">0</span>)</h2>
+            <span class="badge badge-gold">Gotowi do gry</span>
+          </div>
+          <div id="lobby-players" class="podium-grid"></div>
+          <div id="lobby-empty" class="muted" style="padding:26px 0;text-align:center;">
+            Czekamy na pierwszych graczy! Zeskanuj kod QR telefonem albo otwórz link powyżej.
+          </div>
+        </div>
+
+        <div class="card">
+          <h3 style="margin:0 0 12px;">Ustawienia turnieju</h3>
+          <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:12px;margin-bottom:14px;">
+            <div class="field">
+              <label for="cfg-count">Liczba pytań</label>
+              <select id="cfg-count" class="select">
+                <option value="5">5 (szybka)</option>
+                <option value="10" selected>10 (standard)</option>
+                <option value="15">15 (dłuższa)</option>
+                <option value="20">20 (maraton)</option>
+              </select>
+            </div>
+            <div class="field">
+              <label for="cfg-diff">Poziom trudności</label>
+              <select id="cfg-diff" class="select">
+                <option value="all" selected>Mieszany (rosnący)</option>
+                <option value="easy">Łatwy</option>
+                <option value="medium">Średni</option>
+                <option value="hard">Trudny</option>
+              </select>
+            </div>
+          </div>
+          <div class="field" style="margin-bottom:14px;">
+            <label>Kategorie (domyślnie wszystkie)</label>
+            <div id="cfg-cats" class="chip-grid"></div>
+          </div>
+          <div class="badge-row">
+            <label class="badge" style="cursor:pointer;">
+              <input type="checkbox" id="cfg-wheel" checked /> 🎡 Koło Fortuny przed rundą
+            </label>
+            <label class="badge" style="cursor:pointer;">
+              <input type="checkbox" id="cfg-notimer" /> ⏸ Bez limitu czasu
+            </label>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- WHEEL -->
+    <section id="view-wheel" class="card wheel-stage hidden">
+      <div class="badge badge-gold" style="font-size:1rem;">Runda <span id="wheel-round-num">1</span></div>
+      <h2 style="margin:0;font-size:2rem;font-weight:900;">Koło Fortuny „WIELKI TURNIEJ”</h2>
+      <div class="wheel-wrapper">
+        <div class="wheel-pointer"></div>
+        <svg id="wheel-svg" class="wheel-svg" viewBox="0 0 300 300"></svg>
+      </div>
+      <div id="wheel-result" style="min-height:66px;">
+        <div class="badge badge-lime" id="wheel-badge" style="font-size:1.1rem;padding:8px 18px;">Losujemy…</div>
+        <p class="muted" id="wheel-desc" style="margin:10px 0 0;font-size:1.05rem;"></p>
+      </div>
+      <button class="btn btn-primary" id="btn-begin-round" style="min-width:240px;">▶ Pokaż pytanie</button>
+    </section>
+
+    <!-- QUESTION / LOCKED / REVEAL -->
+    <section id="view-question" class="hidden" style="display:flex;flex-direction:column;gap:18px;">
+      <div class="card">
+        <div style="display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;margin-bottom:12px;">
+          <div class="badge-row">
+            <span class="badge badge-lime" id="q-category">Kategoria</span>
+            <span class="badge badge-gold" id="q-modifier">×1</span>
+            <span class="badge" id="q-type-badge">A–D</span>
+          </div>
+          <div class="badge-row">
+            <span class="badge badge-coral" id="q-timer-text">20s</span>
+            <span class="badge" id="q-progress">0 / 0 odpowiedziało</span>
+          </div>
+        </div>
+
+        <div class="timer-track"><div class="timer-fill" id="q-timer-bar"></div></div>
+
+        <h2 class="question-text" id="q-prompt">Treść pytania</h2>
+
+        <div id="q-options" class="options-grid"></div>
+        <div id="q-special-hint" class="explanation-box hidden" style="background:rgba(59,130,246,0.14);border-color:rgba(59,130,246,0.45);"></div>
+        <div id="q-explanation" class="explanation-box hidden"></div>
+
+        <div style="display:flex;justify-content:flex-end;gap:10px;margin-top:20px;flex-wrap:wrap;">
+          <button class="btn btn-danger btn-sm" id="btn-skip">⏭ Zakończ pytanie</button>
+          <button class="btn btn-secondary hidden" id="btn-leaderboard">📊 Pokaż ranking</button>
+          <button class="btn btn-primary hidden" id="btn-next-round">➡ Następna runda</button>
+        </div>
+      </div>
+
+      <div class="card">
+        <div id="q-players" class="podium-grid"></div>
+      </div>
+    </section>
+
+    <!-- LEADERBOARD -->
+    <section id="view-leaderboard" class="card hidden">
+      <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:16px;flex-wrap:wrap;gap:12px;">
+        <h2 style="margin:0;font-size:1.8rem;">🏆 Tabela wyników</h2>
+        <button class="btn btn-primary" id="btn-lb-next">➡ Następna runda</button>
+      </div>
+      <div id="lb-list" class="leader-list"></div>
+    </section>
+
+    <!-- FINAL PODIUM -->
+    <section id="view-podium" class="card hidden" style="text-align:center;">
+      <span class="badge badge-gold" style="font-size:1rem;">🎉 Koniec Turnieju</span>
+      <h2 style="margin:12px 0 4px;font-size:2.4rem;font-weight:900;">Wielkie Podium!</h2>
+      <div id="podium-top3" class="podium-final"></div>
+      <div id="podium-rest" class="leader-list" style="text-align:left;margin-bottom:24px;"></div>
+      <div style="display:flex;justify-content:center;gap:12px;flex-wrap:wrap;">
+        <button class="btn btn-primary" id="btn-play-again">🔄 Zagraj ponownie (nowe pytania)</button>
+        <a href="./index.html" class="btn btn-secondary">🏠 Strona główna</a>
+      </div>
+    </section>
+  </main>
+
+  <script src="https://unpkg.com/peerjs@1.5.4/dist/peerjs.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/qrcode@1.5.4/build/qrcode.min.js"></script>
+  <script src="./sfx.js"></script>
+  <script type="module" src="./host.js"></script>
+</body>
+</html>

@@ -1,0 +1,142 @@
+[
+  {
+    "id": "pl_001", "category": "polska", "difficulty": 1, "type": "mcq",
+    "prompt": "Która rzeka jest najdłuższą rzeką w Polsce?",
+    "options": ["Wisła", "Odra", "Warta", "Bug"],
+    "answer": 0, "timeLimitSec": 18,
+    "explanation": "Wisła ma długość 1047 km i przepływa m.in. przez Kraków, Warszawę i Toruń."
+  },
+  {
+    "id": "pl_002", "category": "polska", "difficulty": 1, "type": "mcq",
+    "prompt": "Jakie miasto jest stolicą województwa małopolskiego?",
+    "options": ["Kraków", "Tarnów", "Katowice", "Kielce"],
+    "answer": 0, "timeLimitSec": 15,
+    "explanation": "Kraków był także historyczną stolicą Polski do końca XVI wieku."
+  },
+  {
+    "id": "pl_003", "category": "polska", "difficulty": 2, "type": "mcq",
+    "prompt": "W którym roku odbył się chrzest Polski?",
+    "options": ["966", "1000", "1025", "1410"],
+    "answer": 0, "timeLimitSec": 18,
+    "explanation": "Chrzest Mieszka I w 966 roku uznaje się za symboliczny początek państwa polskiego."
+  },
+  {
+    "id": "pl_004", "category": "polska", "difficulty": 2, "type": "mcq",
+    "prompt": "Które polskie pasmo górskie obejmuje najwyższy szczyt Rysy?",
+    "options": ["Tatry", "Bieszczady", "Karkonosze", "Beskidy"],
+    "answer": 0, "timeLimitSec": 18,
+    "explanation": "Polski wierzchołek Rysów w Tatrach Wysokich wznosi się na wysokość 2499 m n.p.m."
+  },
+  {
+    "id": "pl_005", "category": "polska", "difficulty": 2, "type": "mcq",
+    "prompt": "Kto napisał epopeję narodową „Pan Tadeusz”?",
+    "options": ["Adam Mickiewicz", "Juliusz Słowacki", "Henryk Sienkiewicz", "Cyprian Norwid"],
+    "answer": 0, "timeLimitSec": 18,
+    "explanation": "„Pan Tadeusz” ukazał się drukiem w Paryżu w 1834 roku."
+  },
+  {
+    "id": "pl_006", "category": "polska", "difficulty": 2, "type": "mcq",
+    "prompt": "Jakie miasto słynie z pierników i krzywej wieży?",
+    "options": ["Toruń", "Bydgoszcz", "Gdańsk", "Poznań"],
+    "answer": 0, "timeLimitSec": 15,
+    "explanation": "W Toruniu urodził się także astronom Mikołaj Kopernik."
+  },
+  {
+    "id": "pl_007", "category": "polska", "difficulty": 3, "type": "mcq",
+    "prompt": "Które jezioro jest największe pod względem powierzchni w Polsce?",
+    "options": ["Śniardwy", "Mamry", "Łebsko", "Hańcza"],
+    "answer": 0, "timeLimitSec": 20,
+    "explanation": "Śniardwy na Mazurach mają powierzchnię około 113,4 km², a najgłębsze jest jezioro Hańcza."
+  },
+  {
+    "id": "pl_008", "category": "polska", "difficulty": 3, "type": "mcq",
+    "prompt": "W którym mieście znajduje się słynny Zamek Krzyżacki nad Nogatem?",
+    "options": ["Malbork", "Elbląg", "Grudziądz", "Olsztyn"],
+    "answer": 0, "timeLimitSec": 18,
+    "explanation": "Zamek w Malborku jest największym ceglanym zamkiem gotyckim na świecie."
+  },
+  {
+    "id": "pl_009", "category": "polska", "difficulty": 3, "type": "mcq",
+    "prompt": "Który polski naukowiec otrzymał dwie Nagrody Nobla?",
+    "options": ["Maria Skłodowska-Curie", "Mikołaj Kopernik", "Ignacy Łukasiewicz", "Stefan Banach"],
+    "answer": 0, "timeLimitSec": 18,
+    "explanation": "Otrzymała Nobla z fizyki (1903) i z chemii (1911) jako pierwsza osoba w historii w dwóch różnych dziedzinach."
+  },
+  {
+    "id": "pl_010", "category": "polska", "difficulty": 4, "type": "mcq",
+    "prompt": "Ile województw znajduje się w Polsce?",
+    "options": ["16", "14", "18", "12"],
+    "answer": 0, "timeLimitSec": 15,
+    "explanation": "Obecny podział administracyjny na 16 województw obowiązuje od 1 stycznia 1999 roku."
+  },
+  {
+    "id": "pl_011", "category": "polska", "difficulty": 4, "type": "mcq",
+    "prompt": "Która polska rzeka ma swoje źródło na Śnieżniku?",
+    "options": ["Nysa Kłodzka", "Wisłoka Górna", "Noteć Zachodnia", "Warta Środkowa"],
+    "answer": 0, "timeLimitSec": 22,
+    "explanation": "Nysa Kłodzka jest lewym dopływem Odry i przepływa m.in. przez Kłodzko i Nysę."
+  },
+  {
+    "id": "pl_012", "category": "polska", "difficulty": 1, "type": "mcq",
+    "prompt": "Jakie dwa kolory widnieją na fladze Polski?",
+    "options": ["Biały i czerwony", "Niebieski i biały", "Zielony i żółty", "Czerwony i żółty"],
+    "answer": 0, "timeLimitSec": 12,
+    "explanation": "Biel znajduje się u góry, a czerwień u dołu — zgodnie z zasadami heraldyki."
+  },
+  {
+    "id": "pl_013", "category": "polska", "difficulty": 2, "type": "mcq",
+    "prompt": "Które polskie miasto jest siedzibą słynnych koziołków na wieży ratusza?",
+    "options": ["Poznań", "Wrocław", "Lublin", "Szczecin"],
+    "answer": 0, "timeLimitSec": 15,
+    "explanation": "Poznańskie koziołki trykają się codziennie dokładnie w samo południe."
+  },
+  {
+    "id": "pl_014", "category": "polska", "difficulty": 3, "type": "mcq",
+    "prompt": "Z ilu małych figurek słynie Wrocław jako jego rozpoznawalny symbol turystyczny?",
+    "options": ["Krasnali", "Smoków", "Bocianów", "Gołębi"],
+    "answer": 0, "timeLimitSec": 15,
+    "explanation": "Wrocławskich krasnali są już setki i każdego roku przybywają kolejne."
+  },
+  {
+    "id": "pl_015", "category": "polska", "difficulty": 3, "type": "mcq",
+    "prompt": "W którym roku Polska przystąpiła do Unii Europejskiej?",
+    "options": ["2004", "1999", "2007", "2001"],
+    "answer": 0, "timeLimitSec": 18,
+    "explanation": "Polska dołączyła do UE 1 maja 2004 roku razem z dziewięcioma innymi państwami."
+  },
+  {
+    "id": "pl_016", "category": "polska", "difficulty": 4, "type": "mcq",
+    "prompt": "Kto skomponował muzykę do hymnu Polski „Mazurek Dąbrowskiego”?",
+    "options": ["Autor pozostaje nieznany", "Fryderyk Chopin", "Stanisław Moniuszko", "Karol Kurpiński"],
+    "answer": 0, "timeLimitSec": 22,
+    "explanation": "Tekst napisał Józef Wybicki w 1797 roku, ale dokładny autor melodii ludowej nie jest znany."
+  },
+  {
+    "id": "pl_017", "category": "polska", "difficulty": 2, "type": "open_text",
+    "prompt": "Wpisz nazwę polskiego miasta, w którym stoi smok wawelski.",
+    "acceptedAnswers": ["Kraków", "Krakow", "w Krakowie"],
+    "timeLimitSec": 18,
+    "explanation": "Smok Wawelski stoi u stóp Wzgórza Wawelskiego w Krakowie i potrafi ziać ogniem."
+  },
+  {
+    "id": "pl_018", "category": "polska", "difficulty": 3, "type": "order",
+    "prompt": "Ułóż wydarzenia z historii Polski chronologicznie (od najstarszego).",
+    "options": ["Chrzest Polski", "Bitwa pod Grunwaldem", "Konstytucja 3 maja", "Wejście Polski do UE"],
+    "timeLimitSec": 25,
+    "explanation": "966 → 1410 → 1791 → 2004."
+  },
+  {
+    "id": "pl_019", "category": "polska", "difficulty": 2, "type": "mcq",
+    "prompt": "Z jakiego regionu Polski pochodzą oscypki?",
+    "options": ["Podhale", "Kaszuby", "Mazowsze", "Suwalszczyzna"],
+    "answer": 0, "timeLimitSec": 15,
+    "explanation": "Oscypek to tradycyjny wędzony ser owczy wytwarzany na Podhalu i objęty ochroną UE."
+  },
+  {
+    "id": "pl_020", "category": "polska", "difficulty": 5, "type": "mcq",
+    "prompt": "Która z polskich kopalń soli została wpisana na pierwszą listę UNESCO w 1978 roku?",
+    "options": ["Wieliczka", "Bochnia", "Kłodawa", "Sieroszowice"],
+    "answer": 0, "timeLimitSec": 20,
+    "explanation": "Kopalnia soli w Wieliczce znalazła się wśród pierwszych 12 obiektów wpisanych na listę UNESCO."
+  }
+]

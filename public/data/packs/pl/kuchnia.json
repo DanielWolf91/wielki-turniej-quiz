@@ -1,0 +1,142 @@
+[
+  {
+    "id": "ku_001", "category": "kuchnia", "difficulty": 1, "type": "mcq",
+    "prompt": "Z jakiego kraju wywodzi się pizza margherita?",
+    "options": ["Włochy", "Francja", "Hiszpania", "Grecja"],
+    "answer": 0, "timeLimitSec": 12,
+    "explanation": "Powstała w Neapolu i ma kolory włoskiej flagi: bazylię, mozzarellę i sos pomidorowy."
+  },
+  {
+    "id": "ku_002", "category": "kuchnia", "difficulty": 1, "type": "mcq",
+    "prompt": "Który składnik jest bazą tradycyjnego sosu guacamole?",
+    "options": ["Awokado", "Cukinia", "Ogórek", "Groszek"],
+    "answer": 0, "timeLimitSec": 15,
+    "explanation": "Guacamole pochodzi z Meksyku i zwykle łączy awokado z limonką, kolendrą i solą."
+  },
+  {
+    "id": "ku_003", "category": "kuchnia", "difficulty": 2, "type": "mcq",
+    "prompt": "Jak nazywa się włoski deser kawowy na bazie biszkoptów i serka mascarpone?",
+    "options": ["Tiramisu", "Panna cotta", "Cannoli", "Gelato"],
+    "answer": 0, "timeLimitSec": 15,
+    "explanation": "Dosłowne tłumaczenie „tirami sù” oznacza „podnieś mnie na duchu”."
+  },
+  {
+    "id": "ku_004", "category": "kuchnia", "difficulty": 1, "type": "mcq",
+    "prompt": "Który dodatek tradycyjnie podaje się na gorąco w słynnej przekąsce z bułką i parówką?",
+    "options": ["Hot dog", "Bajgiel", "Tacos", "Croissant"],
+    "answer": 0, "timeLimitSec": 12,
+    "explanation": "Dobry hot dog z chrupiącej bułki i sosu to klasyk szybkich zakupów po drodze."
+  },
+  {
+    "id": "ku_005", "category": "kuchnia", "difficulty": 2, "type": "mcq",
+    "prompt": "Z jakich nasion powstaje czekolada?",
+    "options": ["Kakaowca", "Kawowca", "Sezamu", "Migdałowca"],
+    "answer": 0, "timeLimitSec": 15,
+    "explanation": "Ziarna kakaowca najpierw się fermentuje i suszy, a dopiero potem praży."
+  },
+  {
+    "id": "ku_006", "category": "kuchnia", "difficulty": 2, "type": "mcq",
+    "prompt": "Która przyprawa jest najdroższą przyprawą świata na wagę?",
+    "options": ["Szafran", "Wanilia", "Kardamon", "Cynamon"],
+    "answer": 0, "timeLimitSec": 18,
+    "explanation": "Szafran zbiera się ręcznie z pręcików kwiatów krokusa — do kilograma potrzeba ich ponad 100 tysięcy."
+  },
+  {
+    "id": "ku_007", "category": "kuchnia", "difficulty": 2, "type": "mcq",
+    "prompt": "Co jest głównym składnikiem japońskiego sosu wasabi w jego oryginalnej postaci?",
+    "options": ["Korzeń chrzanu japońskiego", "Zielona papryczka", "Awokado i limonka", "Morskie wodorosty"],
+    "answer": 0, "timeLimitSec": 20,
+    "explanation": "Prawdziwe wasabi jest drogie i rzadkie — w restauracjach często zastępuje je barwiony chrzan."
+  },
+  {
+    "id": "ku_008", "category": "kuchnia", "difficulty": 1, "type": "mcq",
+    "prompt": "Jakie warzywo jest podstawą tradycyjnego polskiego żurku?",
+    "options": ["Zakwas żytni", "Burak ćwikłowy", "Kapusta kiszona", "Biała fasola"],
+    "answer": 0, "timeLimitSec": 15,
+    "explanation": "Charakterystyczny kwaskowaty smak żurek zawdzięcza fermentowanemu zakwasowi z mąki żytniej."
+  },
+  {
+    "id": "ku_009", "category": "kuchnia", "difficulty": 3, "type": "mcq",
+    "prompt": "Które z poniższych jest z botanicznego punktu widzenia jagodą?",
+    "options": ["Banan", "Truskawka", "Malina", "Jeżyna"],
+    "answer": 0, "timeLimitSec": 22,
+    "explanation": "Botanicznie banan (i pomidor!) to jagoda, a truskawka jest owocem zbiorowym."
+  },
+  {
+    "id": "ku_010", "category": "kuchnia", "difficulty": 2, "type": "mcq",
+    "prompt": "Który rodzaj kawy składa się z espresso i dużej ilości spienionego mleka?",
+    "options": ["Caffè latte", "Ristretto", "Americano", "Doppio"],
+    "answer": 0, "timeLimitSec": 15,
+    "explanation": "Americano to espresso rozcieńczone gorącą wodą, a doppio to podwójne espresso."
+  },
+  {
+    "id": "ku_011", "category": "kuchnia", "difficulty": 3, "type": "mcq",
+    "prompt": "Ile wynosi standardowy stosunek wody do ryżu podczas gotowania ryżu białego w garnku?",
+    "options": ["2:1", "1:2", "4:1", "5:1"],
+    "answer": 0, "timeLimitSec": 18,
+    "explanation": "Zazwyczaj dwie szklanki wody na jedną szklankę suchego ryżu pozwalają ugotować go na sypko."
+  },
+  {
+    "id": "ku_012", "category": "kuchnia", "difficulty": 3, "type": "mcq",
+    "prompt": "Z którego kraju pochodzi zupa ramen?",
+    "options": ["Japonia", "Tajlandia", "Wietnam", "Indie"],
+    "answer": 0, "timeLimitSec": 15,
+    "explanation": "Ramen wywodzi się z chińskich zup z makaronem, ale w Japonii stał się ikoną kuchni narodowej."
+  },
+  {
+    "id": "ku_013", "category": "kuchnia", "difficulty": 2, "type": "mcq",
+    "prompt": "Jaki owoc suszy się, aby powstały rodzynki?",
+    "options": ["Winogrona", "Śliwki", "Morele", "Daktyle"],
+    "answer": 0, "timeLimitSec": 12,
+    "explanation": "Suszone śliwki to po prostu śliwki suszone, a rodzynki powstają wyłącznie z winogron."
+  },
+  {
+    "id": "ku_014", "category": "kuchnia", "difficulty": 3, "type": "mcq",
+    "prompt": "Jak nazywa się polski placek drożdżowy z kruszonką, popularny zwłaszcza na Śląsku?",
+    "options": ["Kołocz", "Sękacz", "Mazurek", "Pączek"],
+    "answer": 0, "timeLimitSec": 20,
+    "explanation": "Kołocz śląski to wypiek wpisany na listę produktów tradycyjnych, często z makiem, serem lub jabłkami."
+  },
+  {
+    "id": "ku_015", "category": "kuchnia", "difficulty": 1, "type": "mcq",
+    "prompt": "Który napój gazowany historycznie reklamował się jako orzeźwiająca cola z Atlanty?",
+    "options": ["Coca-Cola", "Sprite", "Fanta", "Tonic"],
+    "answer": 0, "timeLimitSec": 12,
+    "explanation": "Receptura Coca-Coli powstała w Atlancie w 1886 roku."
+  },
+  {
+    "id": "ku_016", "category": "kuchnia", "difficulty": 4, "type": "mcq",
+    "prompt": "Który z wymienionych serów ma charakterystyczną niebieską pleśń?",
+    "options": ["Gorgonzola", "Mozzarella", "Feta", "Ricotta"],
+    "answer": 0, "timeLimitSec": 18,
+    "explanation": "Gorgonzola to włoski ser pleśniowy o wyrazistym, lekko pikantnym smaku."
+  },
+  {
+    "id": "ku_017", "category": "kuchnia", "difficulty": 2, "type": "open_text",
+    "prompt": "Wpisz nazwę tradycyjnego polskiego ciasta warstwowego pieczonego na rożnie nad ogniem.",
+    "acceptedAnswers": ["Sękacz", "Sekacz"],
+    "timeLimitSec": 20,
+    "explanation": "Sękacz jest symbolem Podlasia i Suwalszczyzny; jego przekrój przypomina słoje drzewa."
+  },
+  {
+    "id": "ku_018", "category": "kuchnia", "difficulty": 3, "type": "mcq",
+    "prompt": "Co oznacza włoskie określenie „al dente” w odniesieniu do makaronu?",
+    "options": ["Lekko twardawy przy gryzieniu", "Mocno rozgotowany", "Bardzo pikantny", "Podany na zimno"],
+    "answer": 0, "timeLimitSec": 15,
+    "explanation": "Dosłownie „na ząb” — makaron stawia delikatny opór podczas gryzienia."
+  },
+  {
+    "id": "ku_019", "category": "kuchnia", "difficulty": 1, "type": "mcq",
+    "prompt": "W jaki dzień w Polsce tradycyjnie jada się najwięcej pączków?",
+    "options": ["Tłusty Czwartek", "Środa Popielcowa", "Andrzejki", "Mikołajki"],
+    "answer": 0, "timeLimitSec": 12,
+    "explanation": "W Tłusty Czwartek statystyczny Polak zjada około 2–3 pączki."
+  },
+  {
+    "id": "ku_020", "category": "kuchnia", "difficulty": 4, "type": "mcq",
+    "prompt": "Która potrawa z ciecierzycy i pasty sezamowej tahini jest popularna na Bliskim Wschodzie?",
+    "options": ["Hummus", "Tzatziki", "Pesto", "Kimchi"],
+    "answer": 0, "timeLimitSec": 15,
+    "explanation": "Hummus świetnie smakuje z chlebkiem pita, warzywami albo jako pasta kanapkowa."
+  }
+]
