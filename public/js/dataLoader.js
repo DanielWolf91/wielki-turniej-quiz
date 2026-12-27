@@ -44,6 +44,9 @@ export const CHARACTER_AVATARS = [
   { id: 'char:bartosz', name: 'Bartosz', img: './assets/avatars/bartosz.png', color: '#22C55E' },
   { id: 'char:jakub', name: 'Jakub', img: './assets/avatars/jakub.png', color: '#F59E0B' },
   { id: 'char:czarek', name: 'Czarek', img: './assets/avatars/czarek.png', color: '#0EA5E9' },
+  { id: 'char:rafal', name: 'Rafał', img: './assets/avatars/rafal.png', color: '#84CC16' },
+  { id: 'char:agnieszka', name: 'Agnieszka', img: './assets/avatars/agnieszka.png', color: '#D946EF' },
+  { id: 'char:wojtek', name: 'Wojtek', img: './assets/avatars/wojtek.png', color: '#06B6D4' },
 ];
 
 export const AVATARS = ['🐸', '🌭', '☕', '🎉', '🔥', '😎', '🦊', '🚀', '🎸', '🍕', '⭐', '🏆'];

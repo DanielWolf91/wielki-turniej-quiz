@@ -39,6 +39,9 @@ const CHARACTER_AVATAR_COLORS = {
   'char:bartosz': '#22C55E',
   'char:jakub': '#F59E0B',
   'char:czarek': '#0EA5E9',
+  'char:rafal': '#84CC16',
+  'char:agnieszka': '#D946EF',
+  'char:wojtek': '#06B6D4',
 };
 const PODIUM_COLORS = ['#3B82F6', '#F06449', '#FACC15', '#7ED321', '#A855F7', '#EC4899', '#14B8A6', '#F97316'];
 
