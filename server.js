@@ -36,6 +36,9 @@ const CHARACTER_AVATAR_COLORS = {
   'char:janusz': '#7ED321',
   'char:grazyna': '#EC4899',
   'char:sebek': '#3B82F6',
+  'char:bartosz': '#22C55E',
+  'char:jakub': '#F59E0B',
+  'char:czarek': '#0EA5E9',
 };
 const PODIUM_COLORS = ['#3B82F6', '#F06449', '#FACC15', '#7ED321', '#A855F7', '#EC4899', '#14B8A6', '#F97316'];
 
