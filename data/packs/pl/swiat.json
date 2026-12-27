@@ -284,22 +284,6 @@
     "explanation": "Islandia nie należy do Unii Europejskiej i posługuje się koroną islandzką (ISK)."
   },
   {
-    "id": "sw_019",
-    "category": "swiat",
-    "difficulty": 1,
-    "type": "mcq",
-    "prompt": "Ile kolorów ma klasyczna tęcza?",
-    "options": [
-      "7",
-      "5",
-      "9",
-      "10"
-    ],
-    "answer": 0,
-    "timeLimitSec": 12,
-    "explanation": "Tradycyjnie wymienia się 7 barw: czerwony, pomarańczowy, żółty, zielony, niebieski, indygo i fioletowy."
-  },
-  {
     "id": "sw_020",
     "category": "swiat",
     "difficulty": 4,

@@ -176,22 +176,6 @@
     "explanation": "Nysa Kłodzka jest lewym dopływem Odry i przepływa m.in. przez Kłodzko i Nysę."
   },
   {
-    "id": "pl_012",
-    "category": "polska",
-    "difficulty": 1,
-    "type": "mcq",
-    "prompt": "Jakie dwa kolory widnieją na fladze Polski?",
-    "options": [
-      "Biały i czerwony",
-      "Niebieski i biały",
-      "Zielony i żółty",
-      "Czerwony i żółty"
-    ],
-    "answer": 0,
-    "timeLimitSec": 12,
-    "explanation": "Biel znajduje się u góry, a czerwień u dołu — zgodnie z zasadami heraldyki."
-  },
-  {
     "id": "pl_013",
     "category": "polska",
     "difficulty": 2,

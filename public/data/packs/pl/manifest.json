@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
   "lang": "pl",
-  "title": "Wielki Turniej — Baza 1000+ Pytań PL",
+  "title": "Wielki Turniej — Baza Pytań PL",
   "packs": [
     {
       "id": "obrazkowe",
-      "name": "Obrazkowe i Rebusy",
+      "name": "Flagi, Znaki i Rebusy",
       "icon": "🖼️",
       "file": "obrazkowe.json",
       "color": "#EC4899"
@@ -33,7 +33,7 @@
     },
     {
       "id": "nauka_matma",
-      "name": "Nauka i Matematyka",
+      "name": "Nauka i Chemia",
       "icon": "🧪",
       "file": "nauka_matma.json",
       "color": "#14B8A6"

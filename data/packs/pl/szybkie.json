@@ -112,18 +112,6 @@
     "explanation": "Wraz z najnowszą anteną radiową Wieża Eiffla mierzy dokładnie 330 metrów."
   },
   {
-    "id": "sz_012",
-    "category": "szybkie",
-    "difficulty": 2,
-    "type": "numeric",
-    "prompt": "Ile minut ma jedna doba? (wpisz liczbę)",
-    "answer": 1440,
-    "tolerance": 0,
-    "unit": "min",
-    "timeLimitSec": 20,
-    "explanation": "24 godziny × 60 minut daje dokładnie 1440 minut."
-  },
-  {
     "id": "sz_013",
     "category": "szybkie",
     "difficulty": 3,
@@ -134,30 +122,6 @@
     "unit": "r.",
     "timeLimitSec": 18,
     "explanation": "Neil Armstrong z misji Apollo 11 postawił stopę na Księżycu 20 lipca 1969 roku."
-  },
-  {
-    "id": "sz_014",
-    "category": "szybkie",
-    "difficulty": 3,
-    "type": "numeric",
-    "prompt": "Ile stopni ma suma kątów wewnętrznych w kwadracie?",
-    "answer": 360,
-    "tolerance": 0,
-    "unit": "°",
-    "timeLimitSec": 15,
-    "explanation": "Cztery kąty proste po 90° dają 360°."
-  },
-  {
-    "id": "sz_015",
-    "category": "szybkie",
-    "difficulty": 3,
-    "type": "numeric",
-    "prompt": "Ile tygodni ma zwykły rok (zaokrąglij do pełnej liczby)?",
-    "answer": 52,
-    "tolerance": 0,
-    "unit": "tyg.",
-    "timeLimitSec": 15,
-    "explanation": "365 dni to 52 pełne tygodnie plus 1 dzień."
   },
   {
     "id": "sz_016",
@@ -180,18 +144,6 @@
     "explanation": "Prawda! Polatuchy czy lotokoty potrafią jedynie szybować."
   },
   {
-    "id": "sz_018",
-    "category": "szybkie",
-    "difficulty": 3,
-    "type": "numeric",
-    "prompt": "Ile wynosi temperatura wrzenia wody na poziomie morza w °C?",
-    "answer": 100,
-    "tolerance": 0,
-    "unit": "°C",
-    "timeLimitSec": 12,
-    "explanation": "Wysoko w górach, gdzie ciśnienie jest niższe, woda wrze w niższej temperaturze."
-  },
-  {
     "id": "sz_019",
     "category": "szybkie",
     "difficulty": 3,
@@ -202,18 +154,6 @@
     "explanation": "Prawda! Dłonie i stopy mają łącznie 106 kości — to ponad połowa całego szkieletu (206)."
   },
   {
-    "id": "sz_020",
-    "category": "szybkie",
-    "difficulty": 4,
-    "type": "numeric",
-    "prompt": "Ile dni ma rok przestępny?",
-    "answer": 366,
-    "tolerance": 0,
-    "unit": "dni",
-    "timeLimitSec": 12,
-    "explanation": "Dodatkowy dzień przypada 29 lutego."
-  },
-  {
     "difficulty": 2,
     "type": "true_false",
     "prompt": "Woda wrze w niższej temperaturze wysoko w górach niż nad morzem.",
@@ -221,26 +161,6 @@
     "timeLimitSec": 12,
     "explanation": "Niższe ciśnienie atmosferyczne obniża temperaturę wrzenia wody.",
     "id": "sz_tf_0001",
-    "category": "szybkie"
-  },
-  {
-    "difficulty": 1,
-    "type": "true_false",
-    "prompt": "Słońce jest gwiazdą.",
-    "answer": true,
-    "timeLimitSec": 12,
-    "explanation": "Słońce to żółty karzeł w centrum Układu Słonecznego.",
-    "id": "sz_tf_0002",
-    "category": "szybkie"
-  },
-  {
-    "difficulty": 1,
-    "type": "true_false",
-    "prompt": "Jowisz jest najmniejszą planetą Układu Słonecznego.",
-    "answer": false,
-    "timeLimitSec": 12,
-    "explanation": "Jowisz jest największą planetą, a najmniejszy jest Merkury.",
-    "id": "sz_tf_0003",
     "category": "szybkie"
   },
   {
@@ -261,16 +181,6 @@
     "timeLimitSec": 12,
     "explanation": "Zawiera nasiona i powstaje z zalążni kwiatu.",
     "id": "sz_tf_0005",
-    "category": "szybkie"
-  },
-  {
-    "difficulty": 1,
-    "type": "true_false",
-    "prompt": "Delfiny to ryby.",
-    "answer": false,
-    "timeLimitSec": 12,
-    "explanation": "Delfiny są ssakami i oddychają powietrzem atmosferycznym.",
-    "id": "sz_tf_0006",
     "category": "szybkie"
   },
   {
@@ -416,16 +326,6 @@
   {
     "difficulty": 1,
     "type": "true_false",
-    "prompt": "Człowiek ma pięć zmysłów podstawowych.",
-    "answer": true,
-    "timeLimitSec": 12,
-    "explanation": "Wzrok, słuch, węch, smak i dotyk.",
-    "id": "sz_tf_0021",
-    "category": "szybkie"
-  },
-  {
-    "difficulty": 1,
-    "type": "true_false",
     "prompt": "DNA ma kształt podwójnej helisy.",
     "answer": true,
     "timeLimitSec": 12,
@@ -531,16 +431,6 @@
     "timeLimitSec": 12,
     "explanation": "Do wygrania gema potrzeba dwóch punktów przewagi.",
     "id": "sz_tf_0032",
-    "category": "szybkie"
-  },
-  {
-    "difficulty": 1,
-    "type": "true_false",
-    "prompt": "Polska ma dostęp do Morza Czarnego.",
-    "answer": false,
-    "timeLimitSec": 12,
-    "explanation": "Polska leży nad Morzem Bałtyckim.",
-    "id": "sz_tf_0033",
     "category": "szybkie"
   },
   {
@@ -704,16 +594,6 @@
     "category": "szybkie"
   },
   {
-    "difficulty": 1,
-    "type": "true_false",
-    "prompt": "System binarny wykorzystuje tylko cyfry 0 i 1.",
-    "answer": true,
-    "timeLimitSec": 12,
-    "explanation": "To podstawa działania cyfrowych komputerów.",
-    "id": "sz_tf_0050",
-    "category": "szybkie"
-  },
-  {
     "difficulty": 2,
     "type": "true_false",
     "prompt": "Wi-Fi służy wyłącznie do przesyłania dźwięku bez obrazu.",
@@ -754,16 +634,6 @@
     "category": "szybkie"
   },
   {
-    "difficulty": 1,
-    "type": "true_false",
-    "prompt": "Chleb zawiera zwykle mąkę, wodę i zakwas lub drożdże.",
-    "answer": true,
-    "timeLimitSec": 12,
-    "explanation": "To podstawowe składniki tradycyjnego pieczywa.",
-    "id": "sz_tf_0055",
-    "category": "szybkie"
-  },
-  {
     "difficulty": 2,
     "type": "true_false",
     "prompt": "Czosnek należy do tej samej rodziny botanicznej co cebula.",
@@ -791,16 +661,6 @@
     "timeLimitSec": 12,
     "explanation": "Bywa tam tradycyjnie nazywana teiną.",
     "id": "sz_tf_0058",
-    "category": "szybkie"
-  },
-  {
-    "difficulty": 1,
-    "type": "true_false",
-    "prompt": "Mleko krowie jest w 100% bez wody.",
-    "answer": false,
-    "timeLimitSec": 12,
-    "explanation": "Mleko składa się w około 87% z wody.",
-    "id": "sz_tf_0059",
     "category": "szybkie"
   },
   {
@@ -986,16 +846,6 @@
   {
     "difficulty": 2,
     "type": "true_false",
-    "prompt": "Ziemia potrzebuje około 365,25 dnia na pełny obieg wokół Słońca.",
-    "answer": true,
-    "timeLimitSec": 12,
-    "explanation": "Dlatego co 4 lata mamy rok przestępny.",
-    "id": "sz_tf_0078",
-    "category": "szybkie"
-  },
-  {
-    "difficulty": 2,
-    "type": "true_false",
     "prompt": "Zaćmienie Słońca zdarza się, gdy Księżyc znajduje się między Ziemią a Słońcem.",
     "answer": true,
     "timeLimitSec": 12,
@@ -1014,18 +864,6 @@
     "category": "szybkie"
   },
   {
-    "difficulty": 1,
-    "type": "numeric",
-    "prompt": "Ile wynosi liczba miesięcy w roku?",
-    "answer": 12,
-    "tolerance": 0,
-    "unit": "mies.",
-    "timeLimitSec": 15,
-    "explanation": "Poprawna wartość to 12 mies..",
-    "id": "sz_num_0001",
-    "category": "szybkie"
-  },
-  {
     "difficulty": 2,
     "type": "numeric",
     "prompt": "Ile godzin ma tydzień?",
@@ -1035,54 +873,6 @@
     "timeLimitSec": 15,
     "explanation": "Poprawna wartość to 168 godz..",
     "id": "sz_num_0002",
-    "category": "szybkie"
-  },
-  {
-    "difficulty": 1,
-    "type": "numeric",
-    "prompt": "Ile dni ma luty w roku przestępnym?",
-    "answer": 29,
-    "tolerance": 0,
-    "unit": "dni",
-    "timeLimitSec": 15,
-    "explanation": "Poprawna wartość to 29 dni.",
-    "id": "sz_num_0003",
-    "category": "szybkie"
-  },
-  {
-    "difficulty": 1,
-    "type": "numeric",
-    "prompt": "Ile stopni ma kąt prosty?",
-    "answer": 90,
-    "tolerance": 0,
-    "unit": "°",
-    "timeLimitSec": 15,
-    "explanation": "Poprawna wartość to 90 °.",
-    "id": "sz_num_0004",
-    "category": "szybkie"
-  },
-  {
-    "difficulty": 1,
-    "type": "numeric",
-    "prompt": "Ile stopni ma kąt półpełny?",
-    "answer": 180,
-    "tolerance": 0,
-    "unit": "°",
-    "timeLimitSec": 15,
-    "explanation": "Poprawna wartość to 180 °.",
-    "id": "sz_num_0005",
-    "category": "szybkie"
-  },
-  {
-    "difficulty": 1,
-    "type": "numeric",
-    "prompt": "Ile sekund ma 5 minut?",
-    "answer": 300,
-    "tolerance": 0,
-    "unit": "s",
-    "timeLimitSec": 15,
-    "explanation": "Poprawna wartość to 300 s.",
-    "id": "sz_num_0006",
     "category": "szybkie"
   },
   {
@@ -1110,42 +900,6 @@
     "category": "szybkie"
   },
   {
-    "difficulty": 1,
-    "type": "numeric",
-    "prompt": "Ile gramów ma 1 kilogram?",
-    "answer": 1000,
-    "tolerance": 0,
-    "unit": "g",
-    "timeLimitSec": 15,
-    "explanation": "Poprawna wartość to 1000 g.",
-    "id": "sz_num_0009",
-    "category": "szybkie"
-  },
-  {
-    "difficulty": 1,
-    "type": "numeric",
-    "prompt": "Ile centymetrów ma 1 metr?",
-    "answer": 100,
-    "tolerance": 0,
-    "unit": "cm",
-    "timeLimitSec": 15,
-    "explanation": "Poprawna wartość to 100 cm.",
-    "id": "sz_num_0010",
-    "category": "szybkie"
-  },
-  {
-    "difficulty": 1,
-    "type": "numeric",
-    "prompt": "Ile metrów ma 1 kilometr?",
-    "answer": 1000,
-    "tolerance": 0,
-    "unit": "m",
-    "timeLimitSec": 15,
-    "explanation": "Poprawna wartość to 1000 m.",
-    "id": "sz_num_0011",
-    "category": "szybkie"
-  },
-  {
     "difficulty": 2,
     "type": "numeric",
     "prompt": "Ile wynosi średnia wysokość Rysów w Polsce (w m n.p.m., ±50 m)?",
@@ -1155,18 +909,6 @@
     "timeLimitSec": 15,
     "explanation": "Poprawna wartość to 2499 m.",
     "id": "sz_num_0012",
-    "category": "szybkie"
-  },
-  {
-    "difficulty": 1,
-    "type": "numeric",
-    "prompt": "Ile planet krąży obecnie w Układzie Słonecznym?",
-    "answer": 8,
-    "tolerance": 0,
-    "unit": "planet",
-    "timeLimitSec": 15,
-    "explanation": "Poprawna wartość to 8 planet.",
-    "id": "sz_num_0013",
     "category": "szybkie"
   },
   {

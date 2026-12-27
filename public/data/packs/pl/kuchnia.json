@@ -48,22 +48,6 @@
     "explanation": "Dosłowne tłumaczenie „tirami sù” oznacza „podnieś mnie na duchu”."
   },
   {
-    "id": "ku_004",
-    "category": "kuchnia",
-    "difficulty": 1,
-    "type": "mcq",
-    "prompt": "Który dodatek tradycyjnie podaje się na gorąco w słynnej przekąsce z bułką i parówką?",
-    "options": [
-      "Hot dog",
-      "Bajgiel",
-      "Tacos",
-      "Croissant"
-    ],
-    "answer": 0,
-    "timeLimitSec": 12,
-    "explanation": "Dobry hot dog z chrupiącej bułki i sosu to klasyk szybkich zakupów po drodze."
-  },
-  {
     "id": "ku_005",
     "category": "kuchnia",
     "difficulty": 2,
@@ -192,22 +176,6 @@
     "explanation": "Ramen wywodzi się z chińskich zup z makaronem, ale w Japonii stał się ikoną kuchni narodowej."
   },
   {
-    "id": "ku_013",
-    "category": "kuchnia",
-    "difficulty": 2,
-    "type": "mcq",
-    "prompt": "Jaki owoc suszy się, aby powstały rodzynki?",
-    "options": [
-      "Winogrona",
-      "Śliwki",
-      "Morele",
-      "Daktyle"
-    ],
-    "answer": 0,
-    "timeLimitSec": 12,
-    "explanation": "Suszone śliwki to po prostu śliwki suszone, a rodzynki powstają wyłącznie z winogron."
-  },
-  {
     "id": "ku_014",
     "category": "kuchnia",
     "difficulty": 3,
@@ -222,22 +190,6 @@
     "answer": 0,
     "timeLimitSec": 20,
     "explanation": "Kołocz śląski to wypiek wpisany na listę produktów tradycyjnych, często z makiem, serem lub jabłkami."
-  },
-  {
-    "id": "ku_015",
-    "category": "kuchnia",
-    "difficulty": 1,
-    "type": "mcq",
-    "prompt": "Który napój gazowany historycznie reklamował się jako orzeźwiająca cola z Atlanty?",
-    "options": [
-      "Coca-Cola",
-      "Sprite",
-      "Fanta",
-      "Tonic"
-    ],
-    "answer": 0,
-    "timeLimitSec": 12,
-    "explanation": "Receptura Coca-Coli powstała w Atlancie w 1886 roku."
   },
   {
     "id": "ku_016",
