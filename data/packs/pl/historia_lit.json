@@ -1,0 +1,2048 @@
+[
+  {
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "W którym roku miało miejsce wydarzenie: Bitwa pod Grunwaldem?",
+    "options": [
+      "1410",
+      "1385",
+      "1400",
+      "1408"
+    ],
+    "answer": 0,
+    "timeLimitSec": 18,
+    "explanation": "Bitwa pod Grunwaldem — rok 1410.",
+    "id": "hi_yr_0001",
+    "category": "historia_lit"
+  },
+  {
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "W którym roku miało miejsce wydarzenie: Unia lubelska?",
+    "options": [
+      "1569",
+      "1554",
+      "1584",
+      "1559"
+    ],
+    "answer": 0,
+    "timeLimitSec": 18,
+    "explanation": "Unia lubelska — rok 1569.",
+    "id": "hi_yr_0002",
+    "category": "historia_lit"
+  },
+  {
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "W którym roku miało miejsce wydarzenie: Odsiecz wiedeńska?",
+    "options": [
+      "1683",
+      "1658",
+      "1688",
+      "1678"
+    ],
+    "answer": 0,
+    "timeLimitSec": 18,
+    "explanation": "Odsiecz wiedeńska — rok 1683.",
+    "id": "hi_yr_0003",
+    "category": "historia_lit"
+  },
+  {
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "W którym roku miało miejsce wydarzenie: Konstytucja 3 maja?",
+    "options": [
+      "1791",
+      "1786",
+      "1781",
+      "1789"
+    ],
+    "answer": 0,
+    "timeLimitSec": 18,
+    "explanation": "Konstytucja 3 maja — rok 1791.",
+    "id": "hi_yr_0004",
+    "category": "historia_lit"
+  },
+  {
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "W którym roku miało miejsce wydarzenie: Powstanie listopadowe (wybuch)?",
+    "options": [
+      "1830",
+      "1840",
+      "1815",
+      "1825"
+    ],
+    "answer": 0,
+    "timeLimitSec": 18,
+    "explanation": "Powstanie listopadowe (wybuch) — rok 1830.",
+    "id": "hi_yr_0005",
+    "category": "historia_lit"
+  },
+  {
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "W którym roku miało miejsce wydarzenie: Powstanie styczniowe (wybuch)?",
+    "options": [
+      "1863",
+      "1838",
+      "1861",
+      "1858"
+    ],
+    "answer": 0,
+    "timeLimitSec": 18,
+    "explanation": "Powstanie styczniowe (wybuch) — rok 1863.",
+    "id": "hi_yr_0006",
+    "category": "historia_lit"
+  },
+  {
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "W którym roku miało miejsce wydarzenie: Odzyskanie niepodległości przez Polskę?",
+    "options": [
+      "1918",
+      "1908",
+      "1916",
+      "1903"
+    ],
+    "answer": 0,
+    "timeLimitSec": 18,
+    "explanation": "Odzyskanie niepodległości przez Polskę — rok 1918.",
+    "id": "hi_yr_0007",
+    "category": "historia_lit"
+  },
+  {
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "W którym roku miało miejsce wydarzenie: Bitwa Warszawska?",
+    "options": [
+      "1920",
+      "1905",
+      "1915",
+      "1930"
+    ],
+    "answer": 0,
+    "timeLimitSec": 18,
+    "explanation": "Bitwa Warszawska — rok 1920.",
+    "id": "hi_yr_0008",
+    "category": "historia_lit"
+  },
+  {
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "W którym roku miało miejsce wydarzenie: Wybuch II wojny światowej?",
+    "options": [
+      "1939",
+      "1924",
+      "1949",
+      "1964"
+    ],
+    "answer": 0,
+    "timeLimitSec": 18,
+    "explanation": "Wybuch II wojny światowej — rok 1939.",
+    "id": "hi_yr_0009",
+    "category": "historia_lit"
+  },
+  {
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "W którym roku miało miejsce wydarzenie: Powstanie warszawskie (wybuch)?",
+    "options": [
+      "1944",
+      "1954",
+      "1942",
+      "1949"
+    ],
+    "answer": 0,
+    "timeLimitSec": 18,
+    "explanation": "Powstanie warszawskie (wybuch) — rok 1944.",
+    "id": "hi_yr_0010",
+    "category": "historia_lit"
+  },
+  {
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "W którym roku miało miejsce wydarzenie: Wejście Polski do NATO?",
+    "options": [
+      "1999",
+      "1994",
+      "2001",
+      "2024"
+    ],
+    "answer": 0,
+    "timeLimitSec": 18,
+    "explanation": "Wejście Polski do NATO — rok 1999.",
+    "id": "hi_yr_0011",
+    "category": "historia_lit"
+  },
+  {
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "W którym roku miało miejsce wydarzenie: Wejście Polski do Unii Europejskiej?",
+    "options": [
+      "2004",
+      "1989",
+      "2009",
+      "2019"
+    ],
+    "answer": 0,
+    "timeLimitSec": 18,
+    "explanation": "Wejście Polski do Unii Europejskiej — rok 2004.",
+    "id": "hi_yr_0012",
+    "category": "historia_lit"
+  },
+  {
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "W którym roku miało miejsce wydarzenie: Upadek muru berlińskiego?",
+    "options": [
+      "1989",
+      "1979",
+      "2014",
+      "1991"
+    ],
+    "answer": 0,
+    "timeLimitSec": 18,
+    "explanation": "Upadek muru berlińskiego — rok 1989.",
+    "id": "hi_yr_0013",
+    "category": "historia_lit"
+  },
+  {
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "W którym roku miało miejsce wydarzenie: Wybuch I wojny światowej?",
+    "options": [
+      "1914",
+      "1912",
+      "1924",
+      "1904"
+    ],
+    "answer": 0,
+    "timeLimitSec": 18,
+    "explanation": "Wybuch I wojny światowej — rok 1914.",
+    "id": "hi_yr_0014",
+    "category": "historia_lit"
+  },
+  {
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "W którym roku miało miejsce wydarzenie: Odkrycie Ameryki przez Kolumba?",
+    "options": [
+      "1492",
+      "1487",
+      "1477",
+      "1494"
+    ],
+    "answer": 0,
+    "timeLimitSec": 18,
+    "explanation": "Odkrycie Ameryki przez Kolumba — rok 1492.",
+    "id": "hi_yr_0015",
+    "category": "historia_lit"
+  },
+  {
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "W którym roku miało miejsce wydarzenie: Wielka Rewolucja Francuska (wybuch)?",
+    "options": [
+      "1789",
+      "1787",
+      "1791",
+      "1764"
+    ],
+    "answer": 0,
+    "timeLimitSec": 18,
+    "explanation": "Wielka Rewolucja Francuska (wybuch) — rok 1789.",
+    "id": "hi_yr_0016",
+    "category": "historia_lit"
+  },
+  {
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "W którym roku miało miejsce wydarzenie: Pierwsze lądowanie na Księżycu?",
+    "options": [
+      "1969",
+      "1944",
+      "1974",
+      "1964"
+    ],
+    "answer": 0,
+    "timeLimitSec": 18,
+    "explanation": "Pierwsze lądowanie na Księżycu — rok 1969.",
+    "id": "hi_yr_0017",
+    "category": "historia_lit"
+  },
+  {
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "W którym roku miało miejsce wydarzenie: Katastrofa Titanica?",
+    "options": [
+      "1912",
+      "1922",
+      "1927",
+      "1937"
+    ],
+    "answer": 0,
+    "timeLimitSec": 18,
+    "explanation": "Katastrofa Titanica — rok 1912.",
+    "id": "hi_yr_0018",
+    "category": "historia_lit"
+  },
+  {
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "W którym roku miało miejsce wydarzenie: Pierwszy lot braci Wright?",
+    "options": [
+      "1903",
+      "1901",
+      "1898",
+      "1928"
+    ],
+    "answer": 0,
+    "timeLimitSec": 18,
+    "explanation": "Pierwszy lot braci Wright — rok 1903.",
+    "id": "hi_yr_0019",
+    "category": "historia_lit"
+  },
+  {
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "W którym roku miało miejsce wydarzenie: Rewolucja październikowa?",
+    "options": [
+      "1917",
+      "1915",
+      "1912",
+      "1932"
+    ],
+    "answer": 0,
+    "timeLimitSec": 18,
+    "explanation": "Rewolucja październikowa — rok 1917.",
+    "id": "hi_yr_0020",
+    "category": "historia_lit"
+  },
+  {
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "W którym roku miało miejsce wydarzenie: Zakończenie II wojny światowej w Europie?",
+    "options": [
+      "1945",
+      "1940",
+      "1935",
+      "1955"
+    ],
+    "answer": 0,
+    "timeLimitSec": 18,
+    "explanation": "Zakończenie II wojny światowej w Europie — rok 1945.",
+    "id": "hi_yr_0021",
+    "category": "historia_lit"
+  },
+  {
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "W którym roku miało miejsce wydarzenie: Uchwalenie Powszechnej Deklaracji Praw Człowieka?",
+    "options": [
+      "1948",
+      "1958",
+      "1953",
+      "1946"
+    ],
+    "answer": 0,
+    "timeLimitSec": 18,
+    "explanation": "Uchwalenie Powszechnej Deklaracji Praw Człowieka — rok 1948.",
+    "id": "hi_yr_0022",
+    "category": "historia_lit"
+  },
+  {
+    "difficulty": 4,
+    "type": "mcq",
+    "prompt": "W którym roku miało miejsce wydarzenie: Urodziny Mikołaja Kopernika?",
+    "options": [
+      "1473",
+      "1483",
+      "1471",
+      "1463"
+    ],
+    "answer": 0,
+    "timeLimitSec": 18,
+    "explanation": "Urodziny Mikołaja Kopernika — rok 1473.",
+    "id": "hi_yr_0023",
+    "category": "historia_lit"
+  },
+  {
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "W którym roku miało miejsce wydarzenie: Hołd pruski?",
+    "options": [
+      "1525",
+      "1527",
+      "1535",
+      "1500"
+    ],
+    "answer": 0,
+    "timeLimitSec": 18,
+    "explanation": "Hołd pruski — rok 1525.",
+    "id": "hi_yr_0024",
+    "category": "historia_lit"
+  },
+  {
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "W którym roku miało miejsce wydarzenie: Potop szwedzki (początek)?",
+    "options": [
+      "1655",
+      "1660",
+      "1630",
+      "1653"
+    ],
+    "answer": 0,
+    "timeLimitSec": 18,
+    "explanation": "Potop szwedzki (początek) — rok 1655.",
+    "id": "hi_yr_0025",
+    "category": "historia_lit"
+  },
+  {
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "W którym roku miało miejsce wydarzenie: III rozbiór Polski?",
+    "options": [
+      "1795",
+      "1805",
+      "1793",
+      "1800"
+    ],
+    "answer": 0,
+    "timeLimitSec": 18,
+    "explanation": "III rozbiór Polski — rok 1795.",
+    "id": "hi_yr_0026",
+    "category": "historia_lit"
+  },
+  {
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "W którym roku miało miejsce wydarzenie: I rozbiór Polski?",
+    "options": [
+      "1772",
+      "1762",
+      "1774",
+      "1782"
+    ],
+    "answer": 0,
+    "timeLimitSec": 18,
+    "explanation": "I rozbiór Polski — rok 1772.",
+    "id": "hi_yr_0027",
+    "category": "historia_lit"
+  },
+  {
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "W którym roku miało miejsce wydarzenie: Bitwa pod Waterloo?",
+    "options": [
+      "1815",
+      "1810",
+      "1820",
+      "1800"
+    ],
+    "answer": 0,
+    "timeLimitSec": 18,
+    "explanation": "Bitwa pod Waterloo — rok 1815.",
+    "id": "hi_yr_0028",
+    "category": "historia_lit"
+  },
+  {
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "W którym roku miało miejsce wydarzenie: Powstanie pierwszego iPhone'a?",
+    "options": [
+      "2007",
+      "1982",
+      "1997",
+      "2017"
+    ],
+    "answer": 0,
+    "timeLimitSec": 18,
+    "explanation": "Powstanie pierwszego iPhone'a — rok 2007.",
+    "id": "hi_yr_0029",
+    "category": "historia_lit"
+  },
+  {
+    "difficulty": 4,
+    "type": "mcq",
+    "prompt": "W którym roku miało miejsce wydarzenie: Premiera pierwszego filmu z dźwiękiem?",
+    "options": [
+      "1927",
+      "1902",
+      "1937",
+      "1925"
+    ],
+    "answer": 0,
+    "timeLimitSec": 18,
+    "explanation": "Premiera pierwszego filmu z dźwiękiem — rok 1927.",
+    "id": "hi_yr_0030",
+    "category": "historia_lit"
+  },
+  {
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "W którym roku miało miejsce wydarzenie: Wynalezienie druku przez Gutenberga (ok.)?",
+    "options": [
+      "1450",
+      "1440",
+      "1448",
+      "1425"
+    ],
+    "answer": 0,
+    "timeLimitSec": 18,
+    "explanation": "Wynalezienie druku przez Gutenberga (ok.) — rok 1450.",
+    "id": "hi_yr_0031",
+    "category": "historia_lit"
+  },
+  {
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "W którym roku miało miejsce wydarzenie: Wybór Karola Wojtyły na papieża?",
+    "options": [
+      "1978",
+      "1988",
+      "1993",
+      "1973"
+    ],
+    "answer": 0,
+    "timeLimitSec": 18,
+    "explanation": "Wybór Karola Wojtyły na papieża — rok 1978.",
+    "id": "hi_yr_0032",
+    "category": "historia_lit"
+  },
+  {
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "W którym roku miało miejsce wydarzenie: Pierwsze nowożytne igrzyska olimpijskie?",
+    "options": [
+      "1896",
+      "1898",
+      "1911",
+      "1894"
+    ],
+    "answer": 0,
+    "timeLimitSec": 18,
+    "explanation": "Pierwsze nowożytne igrzyska olimpijskie — rok 1896.",
+    "id": "hi_yr_0033",
+    "category": "historia_lit"
+  },
+  {
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "W którym roku miało miejsce wydarzenie: Katastrofa w Czarnobylu?",
+    "options": [
+      "1986",
+      "1976",
+      "2011",
+      "1981"
+    ],
+    "answer": 0,
+    "timeLimitSec": 18,
+    "explanation": "Katastrofa w Czarnobylu — rok 1986.",
+    "id": "hi_yr_0034",
+    "category": "historia_lit"
+  },
+  {
+    "difficulty": 4,
+    "type": "mcq",
+    "prompt": "W którym roku miało miejsce wydarzenie: Abolition/Koniec apartheidu — Nelson Mandela prezydentem?",
+    "options": [
+      "1994",
+      "1969",
+      "1996",
+      "1989"
+    ],
+    "answer": 0,
+    "timeLimitSec": 18,
+    "explanation": "Abolition/Koniec apartheidu — Nelson Mandela prezydentem — rok 1994.",
+    "id": "hi_yr_0035",
+    "category": "historia_lit"
+  },
+  {
+    "difficulty": 4,
+    "type": "mcq",
+    "prompt": "W którym roku miało miejsce wydarzenie: Otwarcie Kanału Sueskiego?",
+    "options": [
+      "1869",
+      "1859",
+      "1854",
+      "1874"
+    ],
+    "answer": 0,
+    "timeLimitSec": 18,
+    "explanation": "Otwarcie Kanału Sueskiego — rok 1869.",
+    "id": "hi_yr_0036",
+    "category": "historia_lit"
+  },
+  {
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "W którym roku miało miejsce wydarzenie: Odkrycie penicyliny przez Fleminga?",
+    "options": [
+      "1928",
+      "1943",
+      "1938",
+      "1953"
+    ],
+    "answer": 0,
+    "timeLimitSec": 18,
+    "explanation": "Odkrycie penicyliny przez Fleminga — rok 1928.",
+    "id": "hi_yr_0037",
+    "category": "historia_lit"
+  },
+  {
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "W którym roku miało miejsce wydarzenie: Rozpoczęcie reformacji przez Lutra?",
+    "options": [
+      "1517",
+      "1502",
+      "1532",
+      "1519"
+    ],
+    "answer": 0,
+    "timeLimitSec": 18,
+    "explanation": "Rozpoczęcie reformacji przez Lutra — rok 1517.",
+    "id": "hi_yr_0038",
+    "category": "historia_lit"
+  },
+  {
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "W którym roku miało miejsce wydarzenie: Koronacja Bolesława Chrobrego?",
+    "options": [
+      "1025",
+      "1023",
+      "1020",
+      "1015"
+    ],
+    "answer": 0,
+    "timeLimitSec": 18,
+    "explanation": "Koronacja Bolesława Chrobrego — rok 1025.",
+    "id": "hi_yr_0039",
+    "category": "historia_lit"
+  },
+  {
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "W którym roku miało miejsce wydarzenie: Zjazd gnieźnieński?",
+    "options": [
+      "1000",
+      "998",
+      "990",
+      "1002"
+    ],
+    "answer": 0,
+    "timeLimitSec": 18,
+    "explanation": "Zjazd gnieźnieński — rok 1000.",
+    "id": "hi_yr_0040",
+    "category": "historia_lit"
+  },
+  {
+    "difficulty": 4,
+    "type": "mcq",
+    "prompt": "W którym roku miało miejsce wydarzenie: Śmierć Fryderyka Chopina?",
+    "options": [
+      "1849",
+      "1844",
+      "1834",
+      "1839"
+    ],
+    "answer": 0,
+    "timeLimitSec": 18,
+    "explanation": "Śmierć Fryderyka Chopina — rok 1849.",
+    "id": "hi_yr_0041",
+    "category": "historia_lit"
+  },
+  {
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "Kto jest autorem utworu „Lalka”?",
+    "options": [
+      "Bolesław Prus",
+      "Paulo Coelho",
+      "Jan Brzechwa",
+      "Frank Herbert"
+    ],
+    "answer": 0,
+    "timeLimitSec": 16,
+    "explanation": "Utwór „Lalka” napisał(a) Bolesław Prus.",
+    "id": "lit_au_0001",
+    "category": "historia_lit"
+  },
+  {
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Które z poniższych dzieł napisał(a) Bolesław Prus?",
+    "options": [
+      "Lalka",
+      "Zemsta",
+      "Dziady",
+      "Faust"
+    ],
+    "answer": 0,
+    "timeLimitSec": 16,
+    "explanation": "Jednym ze znanych dzieł autora (Bolesław Prus) jest „Lalka”.",
+    "id": "lit_ti_0001",
+    "category": "historia_lit"
+  },
+  {
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "Kto jest autorem utworu „Krzyżacy”?",
+    "options": [
+      "Henryk Sienkiewicz",
+      "Aleksander Kamiński",
+      "Aleksander Fredro",
+      "Witold Gombrowicz"
+    ],
+    "answer": 0,
+    "timeLimitSec": 16,
+    "explanation": "Utwór „Krzyżacy” napisał(a) Henryk Sienkiewicz.",
+    "id": "lit_au_0002",
+    "category": "historia_lit"
+  },
+  {
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Które z poniższych dzieł napisał(a) Henryk Sienkiewicz?",
+    "options": [
+      "Krzyżacy",
+      "Latarnik",
+      "Rok 1984",
+      "Solaris"
+    ],
+    "answer": 0,
+    "timeLimitSec": 16,
+    "explanation": "Jednym ze znanych dzieł autora (Henryk Sienkiewicz) jest „Krzyżacy”.",
+    "id": "lit_ti_0002",
+    "category": "historia_lit"
+  },
+  {
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "Kto jest autorem utworu „Quo vadis”?",
+    "options": [
+      "Henryk Sienkiewicz",
+      "Aleksander Kamiński",
+      "William Shakespeare",
+      "Fiodor Dostojewski"
+    ],
+    "answer": 0,
+    "timeLimitSec": 16,
+    "explanation": "Utwór „Quo vadis” napisał(a) Henryk Sienkiewicz.",
+    "id": "lit_au_0003",
+    "category": "historia_lit"
+  },
+  {
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "Kto jest autorem utworu „Potop”?",
+    "options": [
+      "Henryk Sienkiewicz",
+      "Aleksander Kamiński",
+      "F. Scott Fitzgerald",
+      "Aleksander Fredro"
+    ],
+    "answer": 0,
+    "timeLimitSec": 16,
+    "explanation": "Utwór „Potop” napisał(a) Henryk Sienkiewicz.",
+    "id": "lit_au_0004",
+    "category": "historia_lit"
+  },
+  {
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "Kto jest autorem utworu „Dziady”?",
+    "options": [
+      "Adam Mickiewicz",
+      "Bolesław Prus",
+      "J.R.R. Tolkien",
+      "Agatha Christie"
+    ],
+    "answer": 0,
+    "timeLimitSec": 16,
+    "explanation": "Utwór „Dziady” napisał(a) Adam Mickiewicz.",
+    "id": "lit_au_0005",
+    "category": "historia_lit"
+  },
+  {
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Które z poniższych dzieł napisał(a) Adam Mickiewicz?",
+    "options": [
+      "Dziady",
+      "Solaris",
+      "Chłopi",
+      "Hamlet"
+    ],
+    "answer": 0,
+    "timeLimitSec": 16,
+    "explanation": "Jednym ze znanych dzieł autora (Adam Mickiewicz) jest „Dziady”.",
+    "id": "lit_ti_0003",
+    "category": "historia_lit"
+  },
+  {
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Kto jest autorem utworu „Balladyna”?",
+    "options": [
+      "Juliusz Słowacki",
+      "Andrzej Sapkowski",
+      "Stefan Żeromski",
+      "Adam Mickiewicz"
+    ],
+    "answer": 0,
+    "timeLimitSec": 16,
+    "explanation": "Utwór „Balladyna” napisał(a) Juliusz Słowacki.",
+    "id": "lit_au_0006",
+    "category": "historia_lit"
+  },
+  {
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "Które z poniższych dzieł napisał(a) Juliusz Słowacki?",
+    "options": [
+      "Balladyna",
+      "Krzyżacy",
+      "Latarnik",
+      "Ferdydurke"
+    ],
+    "answer": 0,
+    "timeLimitSec": 16,
+    "explanation": "Jednym ze znanych dzieł autora (Juliusz Słowacki) jest „Balladyna”.",
+    "id": "lit_ti_0004",
+    "category": "historia_lit"
+  },
+  {
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Kto jest autorem utworu „Kordian”?",
+    "options": [
+      "Juliusz Słowacki",
+      "Aleksander Fredro",
+      "Carlos Ruiz Zafón",
+      "Michaił Bułhakow"
+    ],
+    "answer": 0,
+    "timeLimitSec": 16,
+    "explanation": "Utwór „Kordian” napisał(a) Juliusz Słowacki.",
+    "id": "lit_au_0007",
+    "category": "historia_lit"
+  },
+  {
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "Kto jest autorem utworu „Zemsta”?",
+    "options": [
+      "Aleksander Fredro",
+      "Andrzej Sapkowski",
+      "Agatha Christie",
+      "Arthur Conan Doyle"
+    ],
+    "answer": 0,
+    "timeLimitSec": 16,
+    "explanation": "Utwór „Zemsta” napisał(a) Aleksander Fredro.",
+    "id": "lit_au_0008",
+    "category": "historia_lit"
+  },
+  {
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Które z poniższych dzieł napisał(a) Aleksander Fredro?",
+    "options": [
+      "Zemsta",
+      "Wesele",
+      "Hobbit",
+      "Kordian"
+    ],
+    "answer": 0,
+    "timeLimitSec": 16,
+    "explanation": "Jednym ze znanych dzieł autora (Aleksander Fredro) jest „Zemsta”.",
+    "id": "lit_ti_0005",
+    "category": "historia_lit"
+  },
+  {
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Kto jest autorem utworu „Wesele”?",
+    "options": [
+      "Stanisław Wyspiański",
+      "Miguel de Cervantes",
+      "Aleksander Kamiński",
+      "Arthur Conan Doyle"
+    ],
+    "answer": 0,
+    "timeLimitSec": 16,
+    "explanation": "Utwór „Wesele” napisał(a) Stanisław Wyspiański.",
+    "id": "lit_au_0009",
+    "category": "historia_lit"
+  },
+  {
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "Które z poniższych dzieł napisał(a) Stanisław Wyspiański?",
+    "options": [
+      "Wesele",
+      "Makbet",
+      "Hamlet",
+      "Potop"
+    ],
+    "answer": 0,
+    "timeLimitSec": 16,
+    "explanation": "Jednym ze znanych dzieł autora (Stanisław Wyspiański) jest „Wesele”.",
+    "id": "lit_ti_0006",
+    "category": "historia_lit"
+  },
+  {
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Kto jest autorem utworu „Chłopi”?",
+    "options": [
+      "Władysław Reymont",
+      "Carlos Ruiz Zafón",
+      "Henryk Sienkiewicz",
+      "Michaił Bułhakow"
+    ],
+    "answer": 0,
+    "timeLimitSec": 16,
+    "explanation": "Utwór „Chłopi” napisał(a) Władysław Reymont.",
+    "id": "lit_au_0010",
+    "category": "historia_lit"
+  },
+  {
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "Które z poniższych dzieł napisał(a) Władysław Reymont?",
+    "options": [
+      "Chłopi",
+      "Hamlet",
+      "Hobbit",
+      "Zemsta"
+    ],
+    "answer": 0,
+    "timeLimitSec": 16,
+    "explanation": "Jednym ze znanych dzieł autora (Władysław Reymont) jest „Chłopi”.",
+    "id": "lit_ti_0007",
+    "category": "historia_lit"
+  },
+  {
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "Kto jest autorem utworu „Ferdydurke”?",
+    "options": [
+      "Witold Gombrowicz",
+      "Michaił Bułhakow",
+      "Arthur Conan Doyle",
+      "Carlos Ruiz Zafón"
+    ],
+    "answer": 0,
+    "timeLimitSec": 16,
+    "explanation": "Utwór „Ferdydurke” napisał(a) Witold Gombrowicz.",
+    "id": "lit_au_0011",
+    "category": "historia_lit"
+  },
+  {
+    "difficulty": 4,
+    "type": "mcq",
+    "prompt": "Które z poniższych dzieł napisał(a) Witold Gombrowicz?",
+    "options": [
+      "Ferdydurke",
+      "Alchemik",
+      "Balladyna",
+      "Rok 1984"
+    ],
+    "answer": 0,
+    "timeLimitSec": 16,
+    "explanation": "Jednym ze znanych dzieł autora (Witold Gombrowicz) jest „Ferdydurke”.",
+    "id": "lit_ti_0008",
+    "category": "historia_lit"
+  },
+  {
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Kto jest autorem utworu „Przedwiośnie”?",
+    "options": [
+      "Stefan Żeromski",
+      "Frank Herbert",
+      "J.R.R. Tolkien",
+      "Agatha Christie"
+    ],
+    "answer": 0,
+    "timeLimitSec": 16,
+    "explanation": "Utwór „Przedwiośnie” napisał(a) Stefan Żeromski.",
+    "id": "lit_au_0012",
+    "category": "historia_lit"
+  },
+  {
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "Które z poniższych dzieł napisał(a) Stefan Żeromski?",
+    "options": [
+      "Przedwiośnie",
+      "Kubuś Puchatek",
+      "Ferdydurke",
+      "Mały Książę"
+    ],
+    "answer": 0,
+    "timeLimitSec": 16,
+    "explanation": "Jednym ze znanych dzieł autora (Stefan Żeromski) jest „Przedwiośnie”.",
+    "id": "lit_ti_0009",
+    "category": "historia_lit"
+  },
+  {
+    "difficulty": 4,
+    "type": "mcq",
+    "prompt": "Kto jest autorem utworu „Sklepy cynamonowe”?",
+    "options": [
+      "Bruno Schulz",
+      "George Orwell",
+      "Mary Shelley",
+      "Bolesław Prus"
+    ],
+    "answer": 0,
+    "timeLimitSec": 16,
+    "explanation": "Utwór „Sklepy cynamonowe” napisał(a) Bruno Schulz.",
+    "id": "lit_au_0013",
+    "category": "historia_lit"
+  },
+  {
+    "difficulty": 5,
+    "type": "mcq",
+    "prompt": "Które z poniższych dzieł napisał(a) Bruno Schulz?",
+    "options": [
+      "Sklepy cynamonowe",
+      "Syzyfowe prace",
+      "Mistrz i Małgorzata",
+      "Buszujący w zbożu"
+    ],
+    "answer": 0,
+    "timeLimitSec": 16,
+    "explanation": "Jednym ze znanych dzieł autora (Bruno Schulz) jest „Sklepy cynamonowe”.",
+    "id": "lit_ti_0010",
+    "category": "historia_lit"
+  },
+  {
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Kto jest autorem utworu „Solaris”?",
+    "options": [
+      "Stanisław Lem",
+      "George Orwell",
+      "J.D. Salinger",
+      "Carlo Collodi"
+    ],
+    "answer": 0,
+    "timeLimitSec": 16,
+    "explanation": "Utwór „Solaris” napisał(a) Stanisław Lem.",
+    "id": "lit_au_0014",
+    "category": "historia_lit"
+  },
+  {
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "Które z poniższych dzieł napisał(a) Stanisław Lem?",
+    "options": [
+      "Solaris",
+      "Alchemik",
+      "Makbet",
+      "Krzyżacy"
+    ],
+    "answer": 0,
+    "timeLimitSec": 16,
+    "explanation": "Jednym ze znanych dzieł autora (Stanisław Lem) jest „Solaris”.",
+    "id": "lit_ti_0011",
+    "category": "historia_lit"
+  },
+  {
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "Kto jest autorem utworu „Wiedźmin: Ostatnie życzenie”?",
+    "options": [
+      "Andrzej Sapkowski",
+      "Władysław Reymont",
+      "Juliusz Słowacki",
+      "Arthur Conan Doyle"
+    ],
+    "answer": 0,
+    "timeLimitSec": 16,
+    "explanation": "Utwór „Wiedźmin: Ostatnie życzenie” napisał(a) Andrzej Sapkowski.",
+    "id": "lit_au_0015",
+    "category": "historia_lit"
+  },
+  {
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Które z poniższych dzieł napisał(a) Andrzej Sapkowski?",
+    "options": [
+      "Wiedźmin: Ostatnie życzenie",
+      "Folwark zwierzęcy",
+      "Sto lat samotności",
+      "Duma i uprzedzenie"
+    ],
+    "answer": 0,
+    "timeLimitSec": 16,
+    "explanation": "Jednym ze znanych dzieł autora (Andrzej Sapkowski) jest „Wiedźmin: Ostatnie życzenie”.",
+    "id": "lit_ti_0012",
+    "category": "historia_lit"
+  },
+  {
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "Kto jest autorem utworu „Mały Książę”?",
+    "options": [
+      "Antoine de Saint-Exupéry",
+      "F. Scott Fitzgerald",
+      "Fiodor Dostojewski",
+      "Miguel de Cervantes"
+    ],
+    "answer": 0,
+    "timeLimitSec": 16,
+    "explanation": "Utwór „Mały Książę” napisał(a) Antoine de Saint-Exupéry.",
+    "id": "lit_au_0016",
+    "category": "historia_lit"
+  },
+  {
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Które z poniższych dzieł napisał(a) Antoine de Saint-Exupéry?",
+    "options": [
+      "Mały Książę",
+      "Romeo i Julia",
+      "Don Kichot",
+      "Przedwiośnie"
+    ],
+    "answer": 0,
+    "timeLimitSec": 16,
+    "explanation": "Jednym ze znanych dzieł autora (Antoine de Saint-Exupéry) jest „Mały Książę”.",
+    "id": "lit_ti_0013",
+    "category": "historia_lit"
+  },
+  {
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "Kto jest autorem utworu „Rok 1984”?",
+    "options": [
+      "George Orwell",
+      "Frank Herbert",
+      "J.R.R. Tolkien",
+      "Bruno Schulz"
+    ],
+    "answer": 0,
+    "timeLimitSec": 16,
+    "explanation": "Utwór „Rok 1984” napisał(a) George Orwell.",
+    "id": "lit_au_0017",
+    "category": "historia_lit"
+  },
+  {
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Które z poniższych dzieł napisał(a) George Orwell?",
+    "options": [
+      "Rok 1984",
+      "Krzyżacy",
+      "Alchemik",
+      "Solaris"
+    ],
+    "answer": 0,
+    "timeLimitSec": 16,
+    "explanation": "Jednym ze znanych dzieł autora (George Orwell) jest „Rok 1984”.",
+    "id": "lit_ti_0014",
+    "category": "historia_lit"
+  },
+  {
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "Kto jest autorem utworu „Folwark zwierzęcy”?",
+    "options": [
+      "George Orwell",
+      "Stanisław Lem",
+      "Carlo Collodi",
+      "Bolesław Prus"
+    ],
+    "answer": 0,
+    "timeLimitSec": 16,
+    "explanation": "Utwór „Folwark zwierzęcy” napisał(a) George Orwell.",
+    "id": "lit_au_0018",
+    "category": "historia_lit"
+  },
+  {
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Kto jest autorem utworu „Zbrodnia i kara”?",
+    "options": [
+      "Fiodor Dostojewski",
+      "Miguel de Cervantes",
+      "Witold Gombrowicz",
+      "Aleksander Kamiński"
+    ],
+    "answer": 0,
+    "timeLimitSec": 16,
+    "explanation": "Utwór „Zbrodnia i kara” napisał(a) Fiodor Dostojewski.",
+    "id": "lit_au_0019",
+    "category": "historia_lit"
+  },
+  {
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "Które z poniższych dzieł napisał(a) Fiodor Dostojewski?",
+    "options": [
+      "Zbrodnia i kara",
+      "Sklepy cynamonowe",
+      "Duma i uprzedzenie",
+      "Folwark zwierzęcy"
+    ],
+    "answer": 0,
+    "timeLimitSec": 16,
+    "explanation": "Jednym ze znanych dzieł autora (Fiodor Dostojewski) jest „Zbrodnia i kara”.",
+    "id": "lit_ti_0015",
+    "category": "historia_lit"
+  },
+  {
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Kto jest autorem utworu „Mistrz i Małgorzata”?",
+    "options": [
+      "Michaił Bułhakow",
+      "Carlos Ruiz Zafón",
+      "Juliusz Słowacki",
+      "Agatha Christie"
+    ],
+    "answer": 0,
+    "timeLimitSec": 16,
+    "explanation": "Utwór „Mistrz i Małgorzata” napisał(a) Michaił Bułhakow.",
+    "id": "lit_au_0020",
+    "category": "historia_lit"
+  },
+  {
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "Które z poniższych dzieł napisał(a) Michaił Bułhakow?",
+    "options": [
+      "Mistrz i Małgorzata",
+      "Folwark zwierzęcy",
+      "W pustyni i w puszczy",
+      "Sherlock Holmes"
+    ],
+    "answer": 0,
+    "timeLimitSec": 16,
+    "explanation": "Jednym ze znanych dzieł autora (Michaił Bułhakow) jest „Mistrz i Małgorzata”.",
+    "id": "lit_ti_0016",
+    "category": "historia_lit"
+  },
+  {
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "Kto jest autorem utworu „Hobbit”?",
+    "options": [
+      "J.R.R. Tolkien",
+      "Stanisław Lem",
+      "Stefan Żeromski",
+      "Frank Herbert"
+    ],
+    "answer": 0,
+    "timeLimitSec": 16,
+    "explanation": "Utwór „Hobbit” napisał(a) J.R.R. Tolkien.",
+    "id": "lit_au_0021",
+    "category": "historia_lit"
+  },
+  {
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Które z poniższych dzieł napisał(a) J.R.R. Tolkien?",
+    "options": [
+      "Hobbit",
+      "Makbet",
+      "Pinokio",
+      "Dziady"
+    ],
+    "answer": 0,
+    "timeLimitSec": 16,
+    "explanation": "Jednym ze znanych dzieł autora (J.R.R. Tolkien) jest „Hobbit”.",
+    "id": "lit_ti_0017",
+    "category": "historia_lit"
+  },
+  {
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Kto jest autorem utworu „Duma i uprzedzenie”?",
+    "options": [
+      "Jane Austen",
+      "Bruno Schulz",
+      "George Orwell",
+      "Paulo Coelho"
+    ],
+    "answer": 0,
+    "timeLimitSec": 16,
+    "explanation": "Utwór „Duma i uprzedzenie” napisał(a) Jane Austen.",
+    "id": "lit_au_0022",
+    "category": "historia_lit"
+  },
+  {
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "Które z poniższych dzieł napisał(a) Jane Austen?",
+    "options": [
+      "Duma i uprzedzenie",
+      "Sherlock Holmes",
+      "Folwark zwierzęcy",
+      "W pustyni i w puszczy"
+    ],
+    "answer": 0,
+    "timeLimitSec": 16,
+    "explanation": "Jednym ze znanych dzieł autora (Jane Austen) jest „Duma i uprzedzenie”.",
+    "id": "lit_ti_0018",
+    "category": "historia_lit"
+  },
+  {
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "Kto jest autorem utworu „Sto lat samotności”?",
+    "options": [
+      "Gabriel García Márquez",
+      "F. Scott Fitzgerald",
+      "Arthur Conan Doyle",
+      "Johann Wolfgang von Goethe"
+    ],
+    "answer": 0,
+    "timeLimitSec": 16,
+    "explanation": "Utwór „Sto lat samotności” napisał(a) Gabriel García Márquez.",
+    "id": "lit_au_0023",
+    "category": "historia_lit"
+  },
+  {
+    "difficulty": 4,
+    "type": "mcq",
+    "prompt": "Które z poniższych dzieł napisał(a) Gabriel García Márquez?",
+    "options": [
+      "Sto lat samotności",
+      "Mistrz i Małgorzata",
+      "Kamienie na szaniec",
+      "Akademia Pana Kleksa"
+    ],
+    "answer": 0,
+    "timeLimitSec": 16,
+    "explanation": "Jednym ze znanych dzieł autora (Gabriel García Márquez) jest „Sto lat samotności”.",
+    "id": "lit_ti_0019",
+    "category": "historia_lit"
+  },
+  {
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Kto jest autorem utworu „Wielki Gatsby”?",
+    "options": [
+      "F. Scott Fitzgerald",
+      "Aleksander Kamiński",
+      "Henryk Sienkiewicz",
+      "Miguel de Cervantes"
+    ],
+    "answer": 0,
+    "timeLimitSec": 16,
+    "explanation": "Utwór „Wielki Gatsby” napisał(a) F. Scott Fitzgerald.",
+    "id": "lit_au_0024",
+    "category": "historia_lit"
+  },
+  {
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "Które z poniższych dzieł napisał(a) F. Scott Fitzgerald?",
+    "options": [
+      "Wielki Gatsby",
+      "Cień wiatru",
+      "Romeo i Julia",
+      "Mały Książę"
+    ],
+    "answer": 0,
+    "timeLimitSec": 16,
+    "explanation": "Jednym ze znanych dzieł autora (F. Scott Fitzgerald) jest „Wielki Gatsby”.",
+    "id": "lit_ti_0020",
+    "category": "historia_lit"
+  },
+  {
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "Kto jest autorem utworu „Romeo i Julia”?",
+    "options": [
+      "William Shakespeare",
+      "Miguel de Cervantes",
+      "Lucy Maud Montgomery",
+      "Arthur Conan Doyle"
+    ],
+    "answer": 0,
+    "timeLimitSec": 16,
+    "explanation": "Utwór „Romeo i Julia” napisał(a) William Shakespeare.",
+    "id": "lit_au_0025",
+    "category": "historia_lit"
+  },
+  {
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Które z poniższych dzieł napisał(a) William Shakespeare?",
+    "options": [
+      "Romeo i Julia",
+      "Frankenstein",
+      "Cień wiatru",
+      "Syzyfowe prace"
+    ],
+    "answer": 0,
+    "timeLimitSec": 16,
+    "explanation": "Jednym ze znanych dzieł autora (William Shakespeare) jest „Romeo i Julia”.",
+    "id": "lit_ti_0021",
+    "category": "historia_lit"
+  },
+  {
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "Kto jest autorem utworu „Hamlet”?",
+    "options": [
+      "William Shakespeare",
+      "Władysław Reymont",
+      "Henryk Sienkiewicz",
+      "Carlos Ruiz Zafón"
+    ],
+    "answer": 0,
+    "timeLimitSec": 16,
+    "explanation": "Utwór „Hamlet” napisał(a) William Shakespeare.",
+    "id": "lit_au_0026",
+    "category": "historia_lit"
+  },
+  {
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Kto jest autorem utworu „Makbet”?",
+    "options": [
+      "William Shakespeare",
+      "Lucy Maud Montgomery",
+      "Fiodor Dostojewski",
+      "F. Scott Fitzgerald"
+    ],
+    "answer": 0,
+    "timeLimitSec": 16,
+    "explanation": "Utwór „Makbet” napisał(a) William Shakespeare.",
+    "id": "lit_au_0027",
+    "category": "historia_lit"
+  },
+  {
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "Kto jest autorem utworu „Faust”?",
+    "options": [
+      "Johann Wolfgang von Goethe",
+      "Gustaw Herling-Grudziński",
+      "Arthur Conan Doyle",
+      "Lucy Maud Montgomery"
+    ],
+    "answer": 0,
+    "timeLimitSec": 16,
+    "explanation": "Utwór „Faust” napisał(a) Johann Wolfgang von Goethe.",
+    "id": "lit_au_0028",
+    "category": "historia_lit"
+  },
+  {
+    "difficulty": 4,
+    "type": "mcq",
+    "prompt": "Które z poniższych dzieł napisał(a) Johann Wolfgang von Goethe?",
+    "options": [
+      "Faust",
+      "Makbet",
+      "Potop",
+      "Lalka"
+    ],
+    "answer": 0,
+    "timeLimitSec": 16,
+    "explanation": "Jednym ze znanych dzieł autora (Johann Wolfgang von Goethe) jest „Faust”.",
+    "id": "lit_ti_0022",
+    "category": "historia_lit"
+  },
+  {
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Kto jest autorem utworu „Don Kichot”?",
+    "options": [
+      "Miguel de Cervantes",
+      "Fiodor Dostojewski",
+      "Aleksander Kamiński",
+      "Stanisław Wyspiański"
+    ],
+    "answer": 0,
+    "timeLimitSec": 16,
+    "explanation": "Utwór „Don Kichot” napisał(a) Miguel de Cervantes.",
+    "id": "lit_au_0029",
+    "category": "historia_lit"
+  },
+  {
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "Które z poniższych dzieł napisał(a) Miguel de Cervantes?",
+    "options": [
+      "Don Kichot",
+      "Latarnik",
+      "Cień wiatru",
+      "Ferdydurke"
+    ],
+    "answer": 0,
+    "timeLimitSec": 16,
+    "explanation": "Jednym ze znanych dzieł autora (Miguel de Cervantes) jest „Don Kichot”.",
+    "id": "lit_ti_0023",
+    "category": "historia_lit"
+  },
+  {
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Kto jest autorem utworu „Frankenstein”?",
+    "options": [
+      "Mary Shelley",
+      "George Orwell",
+      "Bram Stoker",
+      "Bolesław Prus"
+    ],
+    "answer": 0,
+    "timeLimitSec": 16,
+    "explanation": "Utwór „Frankenstein” napisał(a) Mary Shelley.",
+    "id": "lit_au_0030",
+    "category": "historia_lit"
+  },
+  {
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "Które z poniższych dzieł napisał(a) Mary Shelley?",
+    "options": [
+      "Frankenstein",
+      "Ferdydurke",
+      "Inny świat",
+      "Kubuś Puchatek"
+    ],
+    "answer": 0,
+    "timeLimitSec": 16,
+    "explanation": "Jednym ze znanych dzieł autora (Mary Shelley) jest „Frankenstein”.",
+    "id": "lit_ti_0024",
+    "category": "historia_lit"
+  },
+  {
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Kto jest autorem utworu „Drakula”?",
+    "options": [
+      "Bram Stoker",
+      "Hanna Krall",
+      "J.D. Salinger",
+      "Mary Shelley"
+    ],
+    "answer": 0,
+    "timeLimitSec": 16,
+    "explanation": "Utwór „Drakula” napisał(a) Bram Stoker.",
+    "id": "lit_au_0031",
+    "category": "historia_lit"
+  },
+  {
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "Które z poniższych dzieł napisał(a) Bram Stoker?",
+    "options": [
+      "Drakula",
+      "Solaris",
+      "Zemsta",
+      "Chłopi"
+    ],
+    "answer": 0,
+    "timeLimitSec": 16,
+    "explanation": "Jednym ze znanych dzieł autora (Bram Stoker) jest „Drakula”.",
+    "id": "lit_ti_0025",
+    "category": "historia_lit"
+  },
+  {
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "Kto jest autorem utworu „Buszujący w zbożu”?",
+    "options": [
+      "J.D. Salinger",
+      "Bruno Schulz",
+      "Mary Shelley",
+      "Bolesław Prus"
+    ],
+    "answer": 0,
+    "timeLimitSec": 16,
+    "explanation": "Utwór „Buszujący w zbożu” napisał(a) J.D. Salinger.",
+    "id": "lit_au_0032",
+    "category": "historia_lit"
+  },
+  {
+    "difficulty": 4,
+    "type": "mcq",
+    "prompt": "Które z poniższych dzieł napisał(a) J.D. Salinger?",
+    "options": [
+      "Buszujący w zbożu",
+      "Sklepy cynamonowe",
+      "Sto lat samotności",
+      "Sherlock Holmes"
+    ],
+    "answer": 0,
+    "timeLimitSec": 16,
+    "explanation": "Jednym ze znanych dzieł autora (J.D. Salinger) jest „Buszujący w zbożu”.",
+    "id": "lit_ti_0026",
+    "category": "historia_lit"
+  },
+  {
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Kto jest autorem utworu „Diuna”?",
+    "options": [
+      "Frank Herbert",
+      "George Orwell",
+      "Bolesław Prus",
+      "Mary Shelley"
+    ],
+    "answer": 0,
+    "timeLimitSec": 16,
+    "explanation": "Utwór „Diuna” napisał(a) Frank Herbert.",
+    "id": "lit_au_0033",
+    "category": "historia_lit"
+  },
+  {
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "Które z poniższych dzieł napisał(a) Frank Herbert?",
+    "options": [
+      "Diuna",
+      "Zemsta",
+      "Chłopi",
+      "Hamlet"
+    ],
+    "answer": 0,
+    "timeLimitSec": 16,
+    "explanation": "Jednym ze znanych dzieł autora (Frank Herbert) jest „Diuna”.",
+    "id": "lit_ti_0027",
+    "category": "historia_lit"
+  },
+  {
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Kto jest autorem utworu „Alchemik”?",
+    "options": [
+      "Paulo Coelho",
+      "Bolesław Prus",
+      "Jan Brzechwa",
+      "Hanna Krall"
+    ],
+    "answer": 0,
+    "timeLimitSec": 16,
+    "explanation": "Utwór „Alchemik” napisał(a) Paulo Coelho.",
+    "id": "lit_au_0034",
+    "category": "historia_lit"
+  },
+  {
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "Które z poniższych dzieł napisał(a) Paulo Coelho?",
+    "options": [
+      "Alchemik",
+      "Latarnik",
+      "Quo vadis",
+      "Krzyżacy"
+    ],
+    "answer": 0,
+    "timeLimitSec": 16,
+    "explanation": "Jednym ze znanych dzieł autora (Paulo Coelho) jest „Alchemik”.",
+    "id": "lit_ti_0028",
+    "category": "historia_lit"
+  },
+  {
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "Kto jest autorem utworu „Cień wiatru”?",
+    "options": [
+      "Carlos Ruiz Zafón",
+      "Witold Gombrowicz",
+      "Henryk Sienkiewicz",
+      "Aleksander Fredro"
+    ],
+    "answer": 0,
+    "timeLimitSec": 16,
+    "explanation": "Utwór „Cień wiatru” napisał(a) Carlos Ruiz Zafón.",
+    "id": "lit_au_0035",
+    "category": "historia_lit"
+  },
+  {
+    "difficulty": 4,
+    "type": "mcq",
+    "prompt": "Które z poniższych dzieł napisał(a) Carlos Ruiz Zafón?",
+    "options": [
+      "Cień wiatru",
+      "Inny świat",
+      "Frankenstein",
+      "Romeo i Julia"
+    ],
+    "answer": 0,
+    "timeLimitSec": 16,
+    "explanation": "Jednym ze znanych dzieł autora (Carlos Ruiz Zafón) jest „Cień wiatru”.",
+    "id": "lit_ti_0029",
+    "category": "historia_lit"
+  },
+  {
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "Kto jest autorem utworu „Sherlock Holmes”?",
+    "options": [
+      "Arthur Conan Doyle",
+      "Aleksander Kamiński",
+      "Aleksander Fredro",
+      "Władysław Reymont"
+    ],
+    "answer": 0,
+    "timeLimitSec": 16,
+    "explanation": "Utwór „Sherlock Holmes” napisał(a) Arthur Conan Doyle.",
+    "id": "lit_au_0036",
+    "category": "historia_lit"
+  },
+  {
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Które z poniższych dzieł napisał(a) Arthur Conan Doyle?",
+    "options": [
+      "Sherlock Holmes",
+      "Syzyfowe prace",
+      "Zbrodnia i kara",
+      "Przedwiośnie"
+    ],
+    "answer": 0,
+    "timeLimitSec": 16,
+    "explanation": "Jednym ze znanych dzieł autora (Arthur Conan Doyle) jest „Sherlock Holmes”.",
+    "id": "lit_ti_0030",
+    "category": "historia_lit"
+  },
+  {
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Kto jest autorem utworu „Morderstwo w Orient Expressie”?",
+    "options": [
+      "Agatha Christie",
+      "George Orwell",
+      "Adam Mickiewicz",
+      "Carlos Ruiz Zafón"
+    ],
+    "answer": 0,
+    "timeLimitSec": 16,
+    "explanation": "Utwór „Morderstwo w Orient Expressie” napisał(a) Agatha Christie.",
+    "id": "lit_au_0037",
+    "category": "historia_lit"
+  },
+  {
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "Które z poniższych dzieł napisał(a) Agatha Christie?",
+    "options": [
+      "Morderstwo w Orient Expressie",
+      "Duma i uprzedzenie",
+      "W pustyni i w puszczy",
+      "Wiedźmin: Ostatnie życzenie"
+    ],
+    "answer": 0,
+    "timeLimitSec": 16,
+    "explanation": "Jednym ze znanych dzieł autora (Agatha Christie) jest „Morderstwo w Orient Expressie”.",
+    "id": "lit_ti_0031",
+    "category": "historia_lit"
+  },
+  {
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Kto jest autorem utworu „Pinokio”?",
+    "options": [
+      "Carlo Collodi",
+      "George Orwell",
+      "Jan Brzechwa",
+      "Bolesław Prus"
+    ],
+    "answer": 0,
+    "timeLimitSec": 16,
+    "explanation": "Utwór „Pinokio” napisał(a) Carlo Collodi.",
+    "id": "lit_au_0038",
+    "category": "historia_lit"
+  },
+  {
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "Które z poniższych dzieł napisał(a) Carlo Collodi?",
+    "options": [
+      "Pinokio",
+      "Dziady",
+      "Krzyżacy",
+      "Rok 1984"
+    ],
+    "answer": 0,
+    "timeLimitSec": 16,
+    "explanation": "Jednym ze znanych dzieł autora (Carlo Collodi) jest „Pinokio”.",
+    "id": "lit_ti_0032",
+    "category": "historia_lit"
+  },
+  {
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "Kto jest autorem utworu „Kubuś Puchatek”?",
+    "options": [
+      "A.A. Milne",
+      "Paulo Coelho",
+      "George Orwell",
+      "Bram Stoker"
+    ],
+    "answer": 0,
+    "timeLimitSec": 16,
+    "explanation": "Utwór „Kubuś Puchatek” napisał(a) A.A. Milne.",
+    "id": "lit_au_0039",
+    "category": "historia_lit"
+  },
+  {
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Które z poniższych dzieł napisał(a) A.A. Milne?",
+    "options": [
+      "Kubuś Puchatek",
+      "Wielki Gatsby",
+      "Frankenstein",
+      "Syzyfowe prace"
+    ],
+    "answer": 0,
+    "timeLimitSec": 16,
+    "explanation": "Jednym ze znanych dzieł autora (A.A. Milne) jest „Kubuś Puchatek”.",
+    "id": "lit_ti_0033",
+    "category": "historia_lit"
+  },
+  {
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "Kto jest autorem utworu „Akademia Pana Kleksa”?",
+    "options": [
+      "Jan Brzechwa",
+      "Paulo Coelho",
+      "Jane Austen",
+      "Frank Herbert"
+    ],
+    "answer": 0,
+    "timeLimitSec": 16,
+    "explanation": "Utwór „Akademia Pana Kleksa” napisał(a) Jan Brzechwa.",
+    "id": "lit_au_0040",
+    "category": "historia_lit"
+  },
+  {
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Które z poniższych dzieł napisał(a) Jan Brzechwa?",
+    "options": [
+      "Akademia Pana Kleksa",
+      "Sklepy cynamonowe",
+      "Duma i uprzedzenie",
+      "Folwark zwierzęcy"
+    ],
+    "answer": 0,
+    "timeLimitSec": 16,
+    "explanation": "Jednym ze znanych dzieł autora (Jan Brzechwa) jest „Akademia Pana Kleksa”.",
+    "id": "lit_ti_0034",
+    "category": "historia_lit"
+  },
+  {
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Kto jest autorem utworu „Ania z Zielonego Wzgórza”?",
+    "options": [
+      "Lucy Maud Montgomery",
+      "F. Scott Fitzgerald",
+      "Henryk Sienkiewicz",
+      "Stanisław Wyspiański"
+    ],
+    "answer": 0,
+    "timeLimitSec": 16,
+    "explanation": "Utwór „Ania z Zielonego Wzgórza” napisał(a) Lucy Maud Montgomery.",
+    "id": "lit_au_0041",
+    "category": "historia_lit"
+  },
+  {
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "Które z poniższych dzieł napisał(a) Lucy Maud Montgomery?",
+    "options": [
+      "Ania z Zielonego Wzgórza",
+      "Wiedźmin: Ostatnie życzenie",
+      "Mistrz i Małgorzata",
+      "W pustyni i w puszczy"
+    ],
+    "answer": 0,
+    "timeLimitSec": 16,
+    "explanation": "Jednym ze znanych dzieł autora (Lucy Maud Montgomery) jest „Ania z Zielonego Wzgórza”.",
+    "id": "lit_ti_0035",
+    "category": "historia_lit"
+  },
+  {
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "Kto jest autorem utworu „W pustyni i w puszczy”?",
+    "options": [
+      "Henryk Sienkiewicz",
+      "Witold Gombrowicz",
+      "Andrzej Sapkowski",
+      "Arthur Conan Doyle"
+    ],
+    "answer": 0,
+    "timeLimitSec": 16,
+    "explanation": "Utwór „W pustyni i w puszczy” napisał(a) Henryk Sienkiewicz.",
+    "id": "lit_au_0042",
+    "category": "historia_lit"
+  },
+  {
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Kto jest autorem utworu „Latarnik”?",
+    "options": [
+      "Henryk Sienkiewicz",
+      "Władysław Reymont",
+      "Aleksander Kamiński",
+      "Miguel de Cervantes"
+    ],
+    "answer": 0,
+    "timeLimitSec": 16,
+    "explanation": "Utwór „Latarnik” napisał(a) Henryk Sienkiewicz.",
+    "id": "lit_au_0043",
+    "category": "historia_lit"
+  },
+  {
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Kto jest autorem utworu „Syzyfowe prace”?",
+    "options": [
+      "Stefan Żeromski",
+      "Juliusz Słowacki",
+      "J.R.R. Tolkien",
+      "Andrzej Sapkowski"
+    ],
+    "answer": 0,
+    "timeLimitSec": 16,
+    "explanation": "Utwór „Syzyfowe prace” napisał(a) Stefan Żeromski.",
+    "id": "lit_au_0044",
+    "category": "historia_lit"
+  },
+  {
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "Kto jest autorem utworu „Kamienie na szaniec”?",
+    "options": [
+      "Aleksander Kamiński",
+      "Lucy Maud Montgomery",
+      "Arthur Conan Doyle",
+      "Witold Gombrowicz"
+    ],
+    "answer": 0,
+    "timeLimitSec": 16,
+    "explanation": "Utwór „Kamienie na szaniec” napisał(a) Aleksander Kamiński.",
+    "id": "lit_au_0045",
+    "category": "historia_lit"
+  },
+  {
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Które z poniższych dzieł napisał(a) Aleksander Kamiński?",
+    "options": [
+      "Kamienie na szaniec",
+      "Folwark zwierzęcy",
+      "Buszujący w zbożu",
+      "Duma i uprzedzenie"
+    ],
+    "answer": 0,
+    "timeLimitSec": 16,
+    "explanation": "Jednym ze znanych dzieł autora (Aleksander Kamiński) jest „Kamienie na szaniec”.",
+    "id": "lit_ti_0036",
+    "category": "historia_lit"
+  },
+  {
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "Kto jest autorem utworu „Inny świat”?",
+    "options": [
+      "Gustaw Herling-Grudziński",
+      "F. Scott Fitzgerald",
+      "Antoine de Saint-Exupéry",
+      "Stanisław Wyspiański"
+    ],
+    "answer": 0,
+    "timeLimitSec": 16,
+    "explanation": "Utwór „Inny świat” napisał(a) Gustaw Herling-Grudziński.",
+    "id": "lit_au_0046",
+    "category": "historia_lit"
+  },
+  {
+    "difficulty": 4,
+    "type": "mcq",
+    "prompt": "Które z poniższych dzieł napisał(a) Gustaw Herling-Grudziński?",
+    "options": [
+      "Inny świat",
+      "Krzyżacy",
+      "Quo vadis",
+      "Ferdydurke"
+    ],
+    "answer": 0,
+    "timeLimitSec": 16,
+    "explanation": "Jednym ze znanych dzieł autora (Gustaw Herling-Grudziński) jest „Inny świat”.",
+    "id": "lit_ti_0037",
+    "category": "historia_lit"
+  },
+  {
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "Kto jest autorem utworu „Zdążyć przed Panem Bogiem”?",
+    "options": [
+      "Hanna Krall",
+      "Jan Brzechwa",
+      "Bruno Schulz",
+      "Mary Shelley"
+    ],
+    "answer": 0,
+    "timeLimitSec": 16,
+    "explanation": "Utwór „Zdążyć przed Panem Bogiem” napisał(a) Hanna Krall.",
+    "id": "lit_au_0047",
+    "category": "historia_lit"
+  },
+  {
+    "difficulty": 4,
+    "type": "mcq",
+    "prompt": "Które z poniższych dzieł napisał(a) Hanna Krall?",
+    "options": [
+      "Zdążyć przed Panem Bogiem",
+      "Sto lat samotności",
+      "Kamienie na szaniec",
+      "Akademia Pana Kleksa"
+    ],
+    "answer": 0,
+    "timeLimitSec": 16,
+    "explanation": "Jednym ze znanych dzieł autora (Hanna Krall) jest „Zdążyć przed Panem Bogiem”.",
+    "id": "lit_ti_0038",
+    "category": "historia_lit"
+  },
+  {
+    "difficulty": 2,
+    "type": "order",
+    "prompt": "Ułóż wynalazki od najstarszego do najnowszego.",
+    "options": [
+      "Druk Gutenberga",
+      "Telefon",
+      "Internet",
+      "Smartfon"
+    ],
+    "timeLimitSec": 22,
+    "explanation": "1450 → 1876 → 1969/1983 → 2007.",
+    "id": "hi_ord_0001",
+    "category": "historia_lit"
+  },
+  {
+    "difficulty": 1,
+    "type": "order",
+    "prompt": "Ułóż epoki historyczne od najstarszej.",
+    "options": [
+      "Starożytność",
+      "Średniowiecze",
+      "Nowożytność",
+      "Współczesność"
+    ],
+    "timeLimitSec": 22,
+    "explanation": "Klasyczny podział dziejów ludzkości.",
+    "id": "hi_ord_0002",
+    "category": "historia_lit"
+  }
+]

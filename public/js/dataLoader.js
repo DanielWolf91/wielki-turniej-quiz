@@ -65,6 +65,87 @@ export function getAvatarColor(avatar, fallbackIndex = 0) {
   return ch ? ch.color : PODIUM_COLORS[fallbackIndex % PODIUM_COLORS.length];
 }
 
+export const GAME_MODES = [
+  {
+    id: 'classic',
+    name: 'Wielki Turniej',
+    icon: '🏆',
+    desc: 'Klasyczny turniej z Kołem Fortuny i rosnącą trudnością.',
+    badge: 'Klasyk',
+    timeLimitOverride: null,
+    onlyMedia: false,
+    difficultyOverride: null,
+    useWheelDefault: true,
+    survivalLives: 0,
+  },
+  {
+    id: 'blitz',
+    name: 'Błyskawica 8s',
+    icon: '⚡',
+    desc: 'Tylko 8 sekund na odpowiedź! Dynamiczne pytania A–D i Prawda/Fałsz.',
+    badge: '8 sek',
+    timeLimitOverride: 8,
+    onlyMedia: false,
+    allowedTypes: ['mcq', 'true_false'],
+    difficultyOverride: null,
+    useWheelDefault: false,
+    survivalLives: 0,
+  },
+  {
+    id: 'survival',
+    name: 'Przetrwanie',
+    icon: '❤️',
+    desc: 'Każdy gracz ma 3 życia. Błędna odpowiedź = strata serca!',
+    badge: '3 życia',
+    timeLimitOverride: 15,
+    onlyMedia: false,
+    difficultyOverride: null,
+    useWheelDefault: false,
+    survivalLives: 3,
+  },
+  {
+    id: 'visual',
+    name: 'Runda Obrazkowa',
+    icon: '🖼️',
+    desc: 'Same flagi, znaki drogowe, zegary, ułamki, figury i rebusy emoji!',
+    badge: '116 obrazków',
+    timeLimitOverride: 16,
+    onlyMedia: true,
+    difficultyOverride: null,
+    useWheelDefault: true,
+    survivalLives: 0,
+  },
+  {
+    id: 'expert',
+    name: 'Mistrz Ekspert',
+    icon: '🔥',
+    desc: 'Tylko trudniejsze pytania (poziom 3–5) ze wszystkich kategorii.',
+    badge: 'Trudny',
+    timeLimitOverride: 18,
+    onlyMedia: false,
+    difficultyOverride: 'hard',
+    useWheelDefault: true,
+    survivalLives: 0,
+  },
+];
+
+export function findGameMode(modeId) {
+  return GAME_MODES.find((m) => m.id === modeId) || GAME_MODES[0];
+}
+
+export function renderMediaHtml(media) {
+  if (!media || typeof media !== 'object') return '';
+  if (media.kind === 'image' && media.src) {
+    const alt = String(media.alt || 'Obrazek do pytania').replace(/[&<>"']/g, '');
+    return `<div class="question-media-wrap"><img src="${media.src}" alt="${alt}" class="question-media-img" loading="eager" /></div>`;
+  }
+  if (media.kind === 'emoji' && media.value) {
+    const val = String(media.value).replace(/[&<>"']/g, '');
+    return `<div class="question-media-wrap"><div class="question-media-emoji" aria-label="Rebus">${val}</div></div>`;
+  }
+  return '';
+}
+
 export function renderAvatarHtml(avatar, size = 56, extraClass = '') {
   const ch = findCharacterAvatar(avatar);
   if (ch) {

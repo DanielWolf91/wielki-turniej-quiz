@@ -1,142 +1,1262 @@
 [
   {
-    "id": "pl_001", "category": "polska", "difficulty": 1, "type": "mcq",
+    "id": "pl_001",
+    "category": "polska",
+    "difficulty": 1,
+    "type": "mcq",
     "prompt": "Która rzeka jest najdłuższą rzeką w Polsce?",
-    "options": ["Wisła", "Odra", "Warta", "Bug"],
-    "answer": 0, "timeLimitSec": 18,
+    "options": [
+      "Wisła",
+      "Odra",
+      "Warta",
+      "Bug"
+    ],
+    "answer": 0,
+    "timeLimitSec": 18,
     "explanation": "Wisła ma długość 1047 km i przepływa m.in. przez Kraków, Warszawę i Toruń."
   },
   {
-    "id": "pl_002", "category": "polska", "difficulty": 1, "type": "mcq",
+    "id": "pl_002",
+    "category": "polska",
+    "difficulty": 1,
+    "type": "mcq",
     "prompt": "Jakie miasto jest stolicą województwa małopolskiego?",
-    "options": ["Kraków", "Tarnów", "Katowice", "Kielce"],
-    "answer": 0, "timeLimitSec": 15,
+    "options": [
+      "Kraków",
+      "Tarnów",
+      "Katowice",
+      "Kielce"
+    ],
+    "answer": 0,
+    "timeLimitSec": 15,
     "explanation": "Kraków był także historyczną stolicą Polski do końca XVI wieku."
   },
   {
-    "id": "pl_003", "category": "polska", "difficulty": 2, "type": "mcq",
+    "id": "pl_003",
+    "category": "polska",
+    "difficulty": 2,
+    "type": "mcq",
     "prompt": "W którym roku odbył się chrzest Polski?",
-    "options": ["966", "1000", "1025", "1410"],
-    "answer": 0, "timeLimitSec": 18,
+    "options": [
+      "966",
+      "1000",
+      "1025",
+      "1410"
+    ],
+    "answer": 0,
+    "timeLimitSec": 18,
     "explanation": "Chrzest Mieszka I w 966 roku uznaje się za symboliczny początek państwa polskiego."
   },
   {
-    "id": "pl_004", "category": "polska", "difficulty": 2, "type": "mcq",
+    "id": "pl_004",
+    "category": "polska",
+    "difficulty": 2,
+    "type": "mcq",
     "prompt": "Które polskie pasmo górskie obejmuje najwyższy szczyt Rysy?",
-    "options": ["Tatry", "Bieszczady", "Karkonosze", "Beskidy"],
-    "answer": 0, "timeLimitSec": 18,
+    "options": [
+      "Tatry",
+      "Bieszczady",
+      "Karkonosze",
+      "Beskidy"
+    ],
+    "answer": 0,
+    "timeLimitSec": 18,
     "explanation": "Polski wierzchołek Rysów w Tatrach Wysokich wznosi się na wysokość 2499 m n.p.m."
   },
   {
-    "id": "pl_005", "category": "polska", "difficulty": 2, "type": "mcq",
+    "id": "pl_005",
+    "category": "polska",
+    "difficulty": 2,
+    "type": "mcq",
     "prompt": "Kto napisał epopeję narodową „Pan Tadeusz”?",
-    "options": ["Adam Mickiewicz", "Juliusz Słowacki", "Henryk Sienkiewicz", "Cyprian Norwid"],
-    "answer": 0, "timeLimitSec": 18,
+    "options": [
+      "Adam Mickiewicz",
+      "Juliusz Słowacki",
+      "Henryk Sienkiewicz",
+      "Cyprian Norwid"
+    ],
+    "answer": 0,
+    "timeLimitSec": 18,
     "explanation": "„Pan Tadeusz” ukazał się drukiem w Paryżu w 1834 roku."
   },
   {
-    "id": "pl_006", "category": "polska", "difficulty": 2, "type": "mcq",
+    "id": "pl_006",
+    "category": "polska",
+    "difficulty": 2,
+    "type": "mcq",
     "prompt": "Jakie miasto słynie z pierników i krzywej wieży?",
-    "options": ["Toruń", "Bydgoszcz", "Gdańsk", "Poznań"],
-    "answer": 0, "timeLimitSec": 15,
+    "options": [
+      "Toruń",
+      "Bydgoszcz",
+      "Gdańsk",
+      "Poznań"
+    ],
+    "answer": 0,
+    "timeLimitSec": 15,
     "explanation": "W Toruniu urodził się także astronom Mikołaj Kopernik."
   },
   {
-    "id": "pl_007", "category": "polska", "difficulty": 3, "type": "mcq",
+    "id": "pl_007",
+    "category": "polska",
+    "difficulty": 3,
+    "type": "mcq",
     "prompt": "Które jezioro jest największe pod względem powierzchni w Polsce?",
-    "options": ["Śniardwy", "Mamry", "Łebsko", "Hańcza"],
-    "answer": 0, "timeLimitSec": 20,
+    "options": [
+      "Śniardwy",
+      "Mamry",
+      "Łebsko",
+      "Hańcza"
+    ],
+    "answer": 0,
+    "timeLimitSec": 20,
     "explanation": "Śniardwy na Mazurach mają powierzchnię około 113,4 km², a najgłębsze jest jezioro Hańcza."
   },
   {
-    "id": "pl_008", "category": "polska", "difficulty": 3, "type": "mcq",
+    "id": "pl_008",
+    "category": "polska",
+    "difficulty": 3,
+    "type": "mcq",
     "prompt": "W którym mieście znajduje się słynny Zamek Krzyżacki nad Nogatem?",
-    "options": ["Malbork", "Elbląg", "Grudziądz", "Olsztyn"],
-    "answer": 0, "timeLimitSec": 18,
+    "options": [
+      "Malbork",
+      "Elbląg",
+      "Grudziądz",
+      "Olsztyn"
+    ],
+    "answer": 0,
+    "timeLimitSec": 18,
     "explanation": "Zamek w Malborku jest największym ceglanym zamkiem gotyckim na świecie."
   },
   {
-    "id": "pl_009", "category": "polska", "difficulty": 3, "type": "mcq",
+    "id": "pl_009",
+    "category": "polska",
+    "difficulty": 3,
+    "type": "mcq",
     "prompt": "Który polski naukowiec otrzymał dwie Nagrody Nobla?",
-    "options": ["Maria Skłodowska-Curie", "Mikołaj Kopernik", "Ignacy Łukasiewicz", "Stefan Banach"],
-    "answer": 0, "timeLimitSec": 18,
+    "options": [
+      "Maria Skłodowska-Curie",
+      "Mikołaj Kopernik",
+      "Ignacy Łukasiewicz",
+      "Stefan Banach"
+    ],
+    "answer": 0,
+    "timeLimitSec": 18,
     "explanation": "Otrzymała Nobla z fizyki (1903) i z chemii (1911) jako pierwsza osoba w historii w dwóch różnych dziedzinach."
   },
   {
-    "id": "pl_010", "category": "polska", "difficulty": 4, "type": "mcq",
+    "id": "pl_010",
+    "category": "polska",
+    "difficulty": 4,
+    "type": "mcq",
     "prompt": "Ile województw znajduje się w Polsce?",
-    "options": ["16", "14", "18", "12"],
-    "answer": 0, "timeLimitSec": 15,
+    "options": [
+      "16",
+      "14",
+      "18",
+      "12"
+    ],
+    "answer": 0,
+    "timeLimitSec": 15,
     "explanation": "Obecny podział administracyjny na 16 województw obowiązuje od 1 stycznia 1999 roku."
   },
   {
-    "id": "pl_011", "category": "polska", "difficulty": 4, "type": "mcq",
+    "id": "pl_011",
+    "category": "polska",
+    "difficulty": 4,
+    "type": "mcq",
     "prompt": "Która polska rzeka ma swoje źródło na Śnieżniku?",
-    "options": ["Nysa Kłodzka", "Wisłoka Górna", "Noteć Zachodnia", "Warta Środkowa"],
-    "answer": 0, "timeLimitSec": 22,
+    "options": [
+      "Nysa Kłodzka",
+      "Wisłoka Górna",
+      "Noteć Zachodnia",
+      "Warta Środkowa"
+    ],
+    "answer": 0,
+    "timeLimitSec": 22,
     "explanation": "Nysa Kłodzka jest lewym dopływem Odry i przepływa m.in. przez Kłodzko i Nysę."
   },
   {
-    "id": "pl_012", "category": "polska", "difficulty": 1, "type": "mcq",
+    "id": "pl_012",
+    "category": "polska",
+    "difficulty": 1,
+    "type": "mcq",
     "prompt": "Jakie dwa kolory widnieją na fladze Polski?",
-    "options": ["Biały i czerwony", "Niebieski i biały", "Zielony i żółty", "Czerwony i żółty"],
-    "answer": 0, "timeLimitSec": 12,
+    "options": [
+      "Biały i czerwony",
+      "Niebieski i biały",
+      "Zielony i żółty",
+      "Czerwony i żółty"
+    ],
+    "answer": 0,
+    "timeLimitSec": 12,
     "explanation": "Biel znajduje się u góry, a czerwień u dołu — zgodnie z zasadami heraldyki."
   },
   {
-    "id": "pl_013", "category": "polska", "difficulty": 2, "type": "mcq",
+    "id": "pl_013",
+    "category": "polska",
+    "difficulty": 2,
+    "type": "mcq",
     "prompt": "Które polskie miasto jest siedzibą słynnych koziołków na wieży ratusza?",
-    "options": ["Poznań", "Wrocław", "Lublin", "Szczecin"],
-    "answer": 0, "timeLimitSec": 15,
+    "options": [
+      "Poznań",
+      "Wrocław",
+      "Lublin",
+      "Szczecin"
+    ],
+    "answer": 0,
+    "timeLimitSec": 15,
     "explanation": "Poznańskie koziołki trykają się codziennie dokładnie w samo południe."
   },
   {
-    "id": "pl_014", "category": "polska", "difficulty": 3, "type": "mcq",
+    "id": "pl_014",
+    "category": "polska",
+    "difficulty": 3,
+    "type": "mcq",
     "prompt": "Z ilu małych figurek słynie Wrocław jako jego rozpoznawalny symbol turystyczny?",
-    "options": ["Krasnali", "Smoków", "Bocianów", "Gołębi"],
-    "answer": 0, "timeLimitSec": 15,
+    "options": [
+      "Krasnali",
+      "Smoków",
+      "Bocianów",
+      "Gołębi"
+    ],
+    "answer": 0,
+    "timeLimitSec": 15,
     "explanation": "Wrocławskich krasnali są już setki i każdego roku przybywają kolejne."
   },
   {
-    "id": "pl_015", "category": "polska", "difficulty": 3, "type": "mcq",
+    "id": "pl_015",
+    "category": "polska",
+    "difficulty": 3,
+    "type": "mcq",
     "prompt": "W którym roku Polska przystąpiła do Unii Europejskiej?",
-    "options": ["2004", "1999", "2007", "2001"],
-    "answer": 0, "timeLimitSec": 18,
+    "options": [
+      "2004",
+      "1999",
+      "2007",
+      "2001"
+    ],
+    "answer": 0,
+    "timeLimitSec": 18,
     "explanation": "Polska dołączyła do UE 1 maja 2004 roku razem z dziewięcioma innymi państwami."
   },
   {
-    "id": "pl_016", "category": "polska", "difficulty": 4, "type": "mcq",
+    "id": "pl_016",
+    "category": "polska",
+    "difficulty": 4,
+    "type": "mcq",
     "prompt": "Kto skomponował muzykę do hymnu Polski „Mazurek Dąbrowskiego”?",
-    "options": ["Autor pozostaje nieznany", "Fryderyk Chopin", "Stanisław Moniuszko", "Karol Kurpiński"],
-    "answer": 0, "timeLimitSec": 22,
+    "options": [
+      "Autor pozostaje nieznany",
+      "Fryderyk Chopin",
+      "Stanisław Moniuszko",
+      "Karol Kurpiński"
+    ],
+    "answer": 0,
+    "timeLimitSec": 22,
     "explanation": "Tekst napisał Józef Wybicki w 1797 roku, ale dokładny autor melodii ludowej nie jest znany."
   },
   {
-    "id": "pl_017", "category": "polska", "difficulty": 2, "type": "open_text",
+    "id": "pl_017",
+    "category": "polska",
+    "difficulty": 2,
+    "type": "open_text",
     "prompt": "Wpisz nazwę polskiego miasta, w którym stoi smok wawelski.",
-    "acceptedAnswers": ["Kraków", "Krakow", "w Krakowie"],
+    "acceptedAnswers": [
+      "Kraków",
+      "Krakow",
+      "w Krakowie"
+    ],
     "timeLimitSec": 18,
     "explanation": "Smok Wawelski stoi u stóp Wzgórza Wawelskiego w Krakowie i potrafi ziać ogniem."
   },
   {
-    "id": "pl_018", "category": "polska", "difficulty": 3, "type": "order",
+    "id": "pl_018",
+    "category": "polska",
+    "difficulty": 3,
+    "type": "order",
     "prompt": "Ułóż wydarzenia z historii Polski chronologicznie (od najstarszego).",
-    "options": ["Chrzest Polski", "Bitwa pod Grunwaldem", "Konstytucja 3 maja", "Wejście Polski do UE"],
+    "options": [
+      "Chrzest Polski",
+      "Bitwa pod Grunwaldem",
+      "Konstytucja 3 maja",
+      "Wejście Polski do UE"
+    ],
     "timeLimitSec": 25,
     "explanation": "966 → 1410 → 1791 → 2004."
   },
   {
-    "id": "pl_019", "category": "polska", "difficulty": 2, "type": "mcq",
+    "id": "pl_019",
+    "category": "polska",
+    "difficulty": 2,
+    "type": "mcq",
     "prompt": "Z jakiego regionu Polski pochodzą oscypki?",
-    "options": ["Podhale", "Kaszuby", "Mazowsze", "Suwalszczyzna"],
-    "answer": 0, "timeLimitSec": 15,
+    "options": [
+      "Podhale",
+      "Kaszuby",
+      "Mazowsze",
+      "Suwalszczyzna"
+    ],
+    "answer": 0,
+    "timeLimitSec": 15,
     "explanation": "Oscypek to tradycyjny wędzony ser owczy wytwarzany na Podhalu i objęty ochroną UE."
   },
   {
-    "id": "pl_020", "category": "polska", "difficulty": 5, "type": "mcq",
+    "id": "pl_020",
+    "category": "polska",
+    "difficulty": 5,
+    "type": "mcq",
     "prompt": "Która z polskich kopalń soli została wpisana na pierwszą listę UNESCO w 1978 roku?",
-    "options": ["Wieliczka", "Bochnia", "Kłodawa", "Sieroszowice"],
-    "answer": 0, "timeLimitSec": 20,
+    "options": [
+      "Wieliczka",
+      "Bochnia",
+      "Kłodawa",
+      "Sieroszowice"
+    ],
+    "answer": 0,
+    "timeLimitSec": 20,
     "explanation": "Kopalnia soli w Wieliczce znalazła się wśród pierwszych 12 obiektów wpisanych na listę UNESCO."
+  },
+  {
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Jakie miasto (lub miasta) jest stolicą województwa: dolnośląskie?",
+    "options": [
+      "Wrocław",
+      "Olsztyn",
+      "Poznań",
+      "Rzeszów"
+    ],
+    "answer": 0,
+    "timeLimitSec": 16,
+    "explanation": "Siedzibą władz województwa dolnośląskie jest Wrocław.",
+    "id": "pl_voi_0001",
+    "category": "polska"
+  },
+  {
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "W którym województwie leży miasto Wrocław?",
+    "options": [
+      "dolnośląskie",
+      "mazowieckie",
+      "lubuskie",
+      "świętokrzyskie"
+    ],
+    "answer": 0,
+    "timeLimitSec": 16,
+    "explanation": "Wrocław znajduje się w województwie dolnośląskie.",
+    "id": "pl_vcp_0001",
+    "category": "polska"
+  },
+  {
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Jakie miasto (lub miasta) jest stolicą województwa: kujawsko-pomorskie?",
+    "options": [
+      "Bydgoszcz i Toruń",
+      "Kraków",
+      "Olsztyn",
+      "Warszawa"
+    ],
+    "answer": 0,
+    "timeLimitSec": 16,
+    "explanation": "Siedzibą władz województwa kujawsko-pomorskie jest Bydgoszcz i Toruń.",
+    "id": "pl_voi_0002",
+    "category": "polska"
+  },
+  {
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "W którym województwie leży miasto Bydgoszcz?",
+    "options": [
+      "kujawsko-pomorskie",
+      "wielkopolskie",
+      "małopolskie",
+      "dolnośląskie"
+    ],
+    "answer": 0,
+    "timeLimitSec": 16,
+    "explanation": "Bydgoszcz znajduje się w województwie kujawsko-pomorskie.",
+    "id": "pl_vcp_0002",
+    "category": "polska"
+  },
+  {
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Jakie miasto (lub miasta) jest stolicą województwa: lubelskie?",
+    "options": [
+      "Lublin",
+      "Kraków",
+      "Katowice",
+      "Olsztyn"
+    ],
+    "answer": 0,
+    "timeLimitSec": 16,
+    "explanation": "Siedzibą władz województwa lubelskie jest Lublin.",
+    "id": "pl_voi_0003",
+    "category": "polska"
+  },
+  {
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "W którym województwie leży miasto Lublin?",
+    "options": [
+      "lubelskie",
+      "podkarpackie",
+      "mazowieckie",
+      "łódzkie"
+    ],
+    "answer": 0,
+    "timeLimitSec": 16,
+    "explanation": "Lublin znajduje się w województwie lubelskie.",
+    "id": "pl_vcp_0003",
+    "category": "polska"
+  },
+  {
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Jakie miasto (lub miasta) jest stolicą województwa: lubuskie?",
+    "options": [
+      "Gorzów Wielkopolski i Zielona Góra",
+      "Gdańsk",
+      "Warszawa",
+      "Szczecin"
+    ],
+    "answer": 0,
+    "timeLimitSec": 16,
+    "explanation": "Siedzibą władz województwa lubuskie jest Gorzów Wielkopolski i Zielona Góra.",
+    "id": "pl_voi_0004",
+    "category": "polska"
+  },
+  {
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "W którym województwie leży miasto Gorzów Wielkopolski?",
+    "options": [
+      "lubuskie",
+      "śląskie",
+      "lubelskie",
+      "podlaskie"
+    ],
+    "answer": 0,
+    "timeLimitSec": 16,
+    "explanation": "Gorzów Wielkopolski znajduje się w województwie lubuskie.",
+    "id": "pl_vcp_0004",
+    "category": "polska"
+  },
+  {
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Jakie miasto (lub miasta) jest stolicą województwa: łódzkie?",
+    "options": [
+      "Łódź",
+      "Wrocław",
+      "Kielce",
+      "Olsztyn"
+    ],
+    "answer": 0,
+    "timeLimitSec": 16,
+    "explanation": "Siedzibą władz województwa łódzkie jest Łódź.",
+    "id": "pl_voi_0005",
+    "category": "polska"
+  },
+  {
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "W którym województwie leży miasto Łódź?",
+    "options": [
+      "łódzkie",
+      "podlaskie",
+      "opolskie",
+      "podkarpackie"
+    ],
+    "answer": 0,
+    "timeLimitSec": 16,
+    "explanation": "Łódź znajduje się w województwie łódzkie.",
+    "id": "pl_vcp_0005",
+    "category": "polska"
+  },
+  {
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Jakie miasto (lub miasta) jest stolicą województwa: małopolskie?",
+    "options": [
+      "Kraków",
+      "Rzeszów",
+      "Opole",
+      "Szczecin"
+    ],
+    "answer": 0,
+    "timeLimitSec": 16,
+    "explanation": "Siedzibą władz województwa małopolskie jest Kraków.",
+    "id": "pl_voi_0006",
+    "category": "polska"
+  },
+  {
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "W którym województwie leży miasto Kraków?",
+    "options": [
+      "małopolskie",
+      "opolskie",
+      "podlaskie",
+      "dolnośląskie"
+    ],
+    "answer": 0,
+    "timeLimitSec": 16,
+    "explanation": "Kraków znajduje się w województwie małopolskie.",
+    "id": "pl_vcp_0006",
+    "category": "polska"
+  },
+  {
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Jakie miasto (lub miasta) jest stolicą województwa: mazowieckie?",
+    "options": [
+      "Warszawa",
+      "Wrocław",
+      "Gdańsk",
+      "Szczecin"
+    ],
+    "answer": 0,
+    "timeLimitSec": 16,
+    "explanation": "Siedzibą władz województwa mazowieckie jest Warszawa.",
+    "id": "pl_voi_0007",
+    "category": "polska"
+  },
+  {
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "W którym województwie leży miasto Warszawa?",
+    "options": [
+      "mazowieckie",
+      "wielkopolskie",
+      "podlaskie",
+      "opolskie"
+    ],
+    "answer": 0,
+    "timeLimitSec": 16,
+    "explanation": "Warszawa znajduje się w województwie mazowieckie.",
+    "id": "pl_vcp_0007",
+    "category": "polska"
+  },
+  {
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Jakie miasto (lub miasta) jest stolicą województwa: opolskie?",
+    "options": [
+      "Opole",
+      "Wrocław",
+      "Szczecin",
+      "Kielce"
+    ],
+    "answer": 0,
+    "timeLimitSec": 16,
+    "explanation": "Siedzibą władz województwa opolskie jest Opole.",
+    "id": "pl_voi_0008",
+    "category": "polska"
+  },
+  {
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "W którym województwie leży miasto Opole?",
+    "options": [
+      "opolskie",
+      "mazowieckie",
+      "śląskie",
+      "dolnośląskie"
+    ],
+    "answer": 0,
+    "timeLimitSec": 16,
+    "explanation": "Opole znajduje się w województwie opolskie.",
+    "id": "pl_vcp_0008",
+    "category": "polska"
+  },
+  {
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Jakie miasto (lub miasta) jest stolicą województwa: podkarpackie?",
+    "options": [
+      "Rzeszów",
+      "Gdańsk",
+      "Warszawa",
+      "Kraków"
+    ],
+    "answer": 0,
+    "timeLimitSec": 16,
+    "explanation": "Siedzibą władz województwa podkarpackie jest Rzeszów.",
+    "id": "pl_voi_0009",
+    "category": "polska"
+  },
+  {
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "W którym województwie leży miasto Rzeszów?",
+    "options": [
+      "podkarpackie",
+      "świętokrzyskie",
+      "opolskie",
+      "lubelskie"
+    ],
+    "answer": 0,
+    "timeLimitSec": 16,
+    "explanation": "Rzeszów znajduje się w województwie podkarpackie.",
+    "id": "pl_vcp_0009",
+    "category": "polska"
+  },
+  {
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Jakie miasto (lub miasta) jest stolicą województwa: podlaskie?",
+    "options": [
+      "Białystok",
+      "Szczecin",
+      "Poznań",
+      "Gdańsk"
+    ],
+    "answer": 0,
+    "timeLimitSec": 16,
+    "explanation": "Siedzibą władz województwa podlaskie jest Białystok.",
+    "id": "pl_voi_0010",
+    "category": "polska"
+  },
+  {
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "W którym województwie leży miasto Białystok?",
+    "options": [
+      "podlaskie",
+      "śląskie",
+      "łódzkie",
+      "pomorskie"
+    ],
+    "answer": 0,
+    "timeLimitSec": 16,
+    "explanation": "Białystok znajduje się w województwie podlaskie.",
+    "id": "pl_vcp_0010",
+    "category": "polska"
+  },
+  {
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Jakie miasto (lub miasta) jest stolicą województwa: pomorskie?",
+    "options": [
+      "Gdańsk",
+      "Lublin",
+      "Katowice",
+      "Rzeszów"
+    ],
+    "answer": 0,
+    "timeLimitSec": 16,
+    "explanation": "Siedzibą władz województwa pomorskie jest Gdańsk.",
+    "id": "pl_voi_0011",
+    "category": "polska"
+  },
+  {
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "W którym województwie leży miasto Gdańsk?",
+    "options": [
+      "pomorskie",
+      "podkarpackie",
+      "lubelskie",
+      "śląskie"
+    ],
+    "answer": 0,
+    "timeLimitSec": 16,
+    "explanation": "Gdańsk znajduje się w województwie pomorskie.",
+    "id": "pl_vcp_0011",
+    "category": "polska"
+  },
+  {
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Jakie miasto (lub miasta) jest stolicą województwa: śląskie?",
+    "options": [
+      "Katowice",
+      "Gdańsk",
+      "Poznań",
+      "Białystok"
+    ],
+    "answer": 0,
+    "timeLimitSec": 16,
+    "explanation": "Siedzibą władz województwa śląskie jest Katowice.",
+    "id": "pl_voi_0012",
+    "category": "polska"
+  },
+  {
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "W którym województwie leży miasto Katowice?",
+    "options": [
+      "śląskie",
+      "dolnośląskie",
+      "pomorskie",
+      "podkarpackie"
+    ],
+    "answer": 0,
+    "timeLimitSec": 16,
+    "explanation": "Katowice znajduje się w województwie śląskie.",
+    "id": "pl_vcp_0012",
+    "category": "polska"
+  },
+  {
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Jakie miasto (lub miasta) jest stolicą województwa: świętokrzyskie?",
+    "options": [
+      "Kielce",
+      "Katowice",
+      "Opole",
+      "Kraków"
+    ],
+    "answer": 0,
+    "timeLimitSec": 16,
+    "explanation": "Siedzibą władz województwa świętokrzyskie jest Kielce.",
+    "id": "pl_voi_0013",
+    "category": "polska"
+  },
+  {
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "W którym województwie leży miasto Kielce?",
+    "options": [
+      "świętokrzyskie",
+      "mazowieckie",
+      "dolnośląskie",
+      "warmińsko-mazurskie"
+    ],
+    "answer": 0,
+    "timeLimitSec": 16,
+    "explanation": "Kielce znajduje się w województwie świętokrzyskie.",
+    "id": "pl_vcp_0013",
+    "category": "polska"
+  },
+  {
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Jakie miasto (lub miasta) jest stolicą województwa: warmińsko-mazurskie?",
+    "options": [
+      "Olsztyn",
+      "Rzeszów",
+      "Gdańsk",
+      "Kielce"
+    ],
+    "answer": 0,
+    "timeLimitSec": 16,
+    "explanation": "Siedzibą władz województwa warmińsko-mazurskie jest Olsztyn.",
+    "id": "pl_voi_0014",
+    "category": "polska"
+  },
+  {
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "W którym województwie leży miasto Olsztyn?",
+    "options": [
+      "warmińsko-mazurskie",
+      "mazowieckie",
+      "świętokrzyskie",
+      "kujawsko-pomorskie"
+    ],
+    "answer": 0,
+    "timeLimitSec": 16,
+    "explanation": "Olsztyn znajduje się w województwie warmińsko-mazurskie.",
+    "id": "pl_vcp_0014",
+    "category": "polska"
+  },
+  {
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Jakie miasto (lub miasta) jest stolicą województwa: wielkopolskie?",
+    "options": [
+      "Poznań",
+      "Kielce",
+      "Lublin",
+      "Gdańsk"
+    ],
+    "answer": 0,
+    "timeLimitSec": 16,
+    "explanation": "Siedzibą władz województwa wielkopolskie jest Poznań.",
+    "id": "pl_voi_0015",
+    "category": "polska"
+  },
+  {
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "W którym województwie leży miasto Poznań?",
+    "options": [
+      "wielkopolskie",
+      "małopolskie",
+      "lubelskie",
+      "świętokrzyskie"
+    ],
+    "answer": 0,
+    "timeLimitSec": 16,
+    "explanation": "Poznań znajduje się w województwie wielkopolskie.",
+    "id": "pl_vcp_0015",
+    "category": "polska"
+  },
+  {
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Jakie miasto (lub miasta) jest stolicą województwa: zachodniopomorskie?",
+    "options": [
+      "Szczecin",
+      "Rzeszów",
+      "Katowice",
+      "Olsztyn"
+    ],
+    "answer": 0,
+    "timeLimitSec": 16,
+    "explanation": "Siedzibą władz województwa zachodniopomorskie jest Szczecin.",
+    "id": "pl_voi_0016",
+    "category": "polska"
+  },
+  {
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "W którym województwie leży miasto Szczecin?",
+    "options": [
+      "zachodniopomorskie",
+      "warmińsko-mazurskie",
+      "mazowieckie",
+      "podkarpackie"
+    ],
+    "answer": 0,
+    "timeLimitSec": 16,
+    "explanation": "Szczecin znajduje się w województwie zachodniopomorskie.",
+    "id": "pl_vcp_0016",
+    "category": "polska"
+  },
+  {
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "Nad jaką rzeką leży miasto Warszawa?",
+    "options": [
+      "Wisła",
+      "Biała",
+      "Pilica",
+      "Narew"
+    ],
+    "answer": 0,
+    "timeLimitSec": 16,
+    "explanation": "Warszawa leży nad rzeką Wisła.",
+    "id": "pl_riv_0001",
+    "category": "polska"
+  },
+  {
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "Nad jaką rzeką leży miasto Kraków?",
+    "options": [
+      "Wisła",
+      "Prosna",
+      "Wisłok",
+      "Narew"
+    ],
+    "answer": 0,
+    "timeLimitSec": 16,
+    "explanation": "Kraków leży nad rzeką Wisła.",
+    "id": "pl_riv_0002",
+    "category": "polska"
+  },
+  {
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "Nad jaką rzeką leży miasto Toruń?",
+    "options": [
+      "Wisła",
+      "Nida",
+      "Warta",
+      "Wieprz"
+    ],
+    "answer": 0,
+    "timeLimitSec": 16,
+    "explanation": "Toruń leży nad rzeką Wisła.",
+    "id": "pl_riv_0003",
+    "category": "polska"
+  },
+  {
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "Nad jaką rzeką leży miasto Gdańsk?",
+    "options": [
+      "Motława",
+      "Wieprz",
+      "Warta",
+      "Wisłok"
+    ],
+    "answer": 0,
+    "timeLimitSec": 16,
+    "explanation": "Gdańsk leży nad rzeką Motława.",
+    "id": "pl_riv_0004",
+    "category": "polska"
+  },
+  {
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "Nad jaką rzeką leży miasto Wrocław?",
+    "options": [
+      "Odra",
+      "Brda",
+      "Narew",
+      "Noteć"
+    ],
+    "answer": 0,
+    "timeLimitSec": 16,
+    "explanation": "Wrocław leży nad rzeką Odra.",
+    "id": "pl_riv_0005",
+    "category": "polska"
+  },
+  {
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "Nad jaką rzeką leży miasto Szczecin?",
+    "options": [
+      "Odra",
+      "Nida",
+      "San",
+      "Brda"
+    ],
+    "answer": 0,
+    "timeLimitSec": 16,
+    "explanation": "Szczecin leży nad rzeką Odra.",
+    "id": "pl_riv_0006",
+    "category": "polska"
+  },
+  {
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "Nad jaką rzeką leży miasto Poznań?",
+    "options": [
+      "Warta",
+      "Wisła",
+      "Brda",
+      "Wieprz"
+    ],
+    "answer": 0,
+    "timeLimitSec": 16,
+    "explanation": "Poznań leży nad rzeką Warta.",
+    "id": "pl_riv_0007",
+    "category": "polska"
+  },
+  {
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "Nad jaką rzeką leży miasto Gorzów Wielkopolski?",
+    "options": [
+      "Warta",
+      "Nida",
+      "Biała",
+      "Wieprz"
+    ],
+    "answer": 0,
+    "timeLimitSec": 16,
+    "explanation": "Gorzów Wielkopolski leży nad rzeką Warta.",
+    "id": "pl_riv_0008",
+    "category": "polska"
+  },
+  {
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "Nad jaką rzeką leży miasto Opole?",
+    "options": [
+      "Odra",
+      "Wisła",
+      "Nida",
+      "Bug"
+    ],
+    "answer": 0,
+    "timeLimitSec": 16,
+    "explanation": "Opole leży nad rzeką Odra.",
+    "id": "pl_riv_0009",
+    "category": "polska"
+  },
+  {
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "Nad jaką rzeką leży miasto Rzeszów?",
+    "options": [
+      "Wisłok",
+      "Wisła",
+      "Narew",
+      "Pilica"
+    ],
+    "answer": 0,
+    "timeLimitSec": 16,
+    "explanation": "Rzeszów leży nad rzeką Wisłok.",
+    "id": "pl_riv_0010",
+    "category": "polska"
+  },
+  {
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "Nad jaką rzeką leży miasto Lublin?",
+    "options": [
+      "Bystrzyca",
+      "Noteć",
+      "Warta",
+      "Narew"
+    ],
+    "answer": 0,
+    "timeLimitSec": 16,
+    "explanation": "Lublin leży nad rzeką Bystrzyca.",
+    "id": "pl_riv_0011",
+    "category": "polska"
+  },
+  {
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "Nad jaką rzeką leży miasto Bydgoszcz?",
+    "options": [
+      "Brda",
+      "Odra",
+      "Bug",
+      "Wisła"
+    ],
+    "answer": 0,
+    "timeLimitSec": 16,
+    "explanation": "Bydgoszcz leży nad rzeką Brda.",
+    "id": "pl_riv_0012",
+    "category": "polska"
+  },
+  {
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "Nad jaką rzeką leży miasto Kalisz?",
+    "options": [
+      "Prosna",
+      "Biała",
+      "Motława",
+      "Noteć"
+    ],
+    "answer": 0,
+    "timeLimitSec": 16,
+    "explanation": "Kalisz leży nad rzeką Prosna.",
+    "id": "pl_riv_0013",
+    "category": "polska"
+  },
+  {
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "Nad jaką rzeką leży miasto Przemyśl?",
+    "options": [
+      "San",
+      "Nida",
+      "Bug",
+      "Narew"
+    ],
+    "answer": 0,
+    "timeLimitSec": 16,
+    "explanation": "Przemyśl leży nad rzeką San.",
+    "id": "pl_riv_0014",
+    "category": "polska"
+  },
+  {
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "Nad jaką rzeką leży miasto Łomża?",
+    "options": [
+      "Narew",
+      "Pilica",
+      "Brda",
+      "Warta"
+    ],
+    "answer": 0,
+    "timeLimitSec": 16,
+    "explanation": "Łomża leży nad rzeką Narew.",
+    "id": "pl_riv_0015",
+    "category": "polska"
+  },
+  {
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "Nad jaką rzeką leży miasto Tarnów?",
+    "options": [
+      "Biała",
+      "Wieprz",
+      "Odra",
+      "Pilica"
+    ],
+    "answer": 0,
+    "timeLimitSec": 16,
+    "explanation": "Tarnów leży nad rzeką Biała.",
+    "id": "pl_riv_0016",
+    "category": "polska"
+  },
+  {
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "Co znajduje się w symbolu (logo) miejsca: Białowieski Park Narodowy?",
+    "options": [
+      "żubr",
+      "mewa",
+      "dzik",
+      "nietoperz"
+    ],
+    "answer": 0,
+    "timeLimitSec": 18,
+    "explanation": "Logo Białowieski Park Narodowy przedstawia symbol: żubr.",
+    "id": "pl_prk_0001",
+    "category": "polska"
+  },
+  {
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "Co znajduje się w symbolu (logo) miejsca: Tatrzański Park Narodowy?",
+    "options": [
+      "kozica",
+      "mewa",
+      "batalion",
+      "ryś"
+    ],
+    "answer": 0,
+    "timeLimitSec": 18,
+    "explanation": "Logo Tatrzański Park Narodowy przedstawia symbol: kozica.",
+    "id": "pl_prk_0002",
+    "category": "polska"
+  },
+  {
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "Co znajduje się w symbolu (logo) miejsca: Biebrzański Park Narodowy?",
+    "options": [
+      "batalion",
+      "nietoperz",
+      "foka",
+      "bielik"
+    ],
+    "answer": 0,
+    "timeLimitSec": 18,
+    "explanation": "Logo Biebrzański Park Narodowy przedstawia symbol: batalion.",
+    "id": "pl_prk_0003",
+    "category": "polska"
+  },
+  {
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "Co znajduje się w symbolu (logo) miejsca: Słowiński Park Narodowy?",
+    "options": [
+      "mewa",
+      "bocian",
+      "foka",
+      "bielik"
+    ],
+    "answer": 0,
+    "timeLimitSec": 18,
+    "explanation": "Logo Słowiński Park Narodowy przedstawia symbol: mewa.",
+    "id": "pl_prk_0004",
+    "category": "polska"
+  },
+  {
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "Co znajduje się w symbolu (logo) miejsca: Karkonoski Park Narodowy?",
+    "options": [
+      "dzwonek karkonoski",
+      "bielik",
+      "bocian",
+      "nietoperz"
+    ],
+    "answer": 0,
+    "timeLimitSec": 18,
+    "explanation": "Logo Karkonoski Park Narodowy przedstawia symbol: dzwonek karkonoski.",
+    "id": "pl_prk_0005",
+    "category": "polska"
+  },
+  {
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "Co znajduje się w symbolu (logo) miejsca: Bieszczadzki Park Narodowy?",
+    "options": [
+      "ryś",
+      "mewa",
+      "łoś",
+      "foka"
+    ],
+    "answer": 0,
+    "timeLimitSec": 18,
+    "explanation": "Logo Bieszczadzki Park Narodowy przedstawia symbol: ryś.",
+    "id": "pl_prk_0006",
+    "category": "polska"
+  },
+  {
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "Co znajduje się w symbolu (logo) miejsca: Kampinoski Park Narodowy?",
+    "options": [
+      "łoś",
+      "foka",
+      "batalion",
+      "kozica"
+    ],
+    "answer": 0,
+    "timeLimitSec": 18,
+    "explanation": "Logo Kampinoski Park Narodowy przedstawia symbol: łoś.",
+    "id": "pl_prk_0007",
+    "category": "polska"
+  },
+  {
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "Co znajduje się w symbolu (logo) miejsca: Pieniński Park Narodowy?",
+    "options": [
+      "Trzy Korony",
+      "foka",
+      "mewa",
+      "batalion"
+    ],
+    "answer": 0,
+    "timeLimitSec": 18,
+    "explanation": "Logo Pieniński Park Narodowy przedstawia symbol: Trzy Korony.",
+    "id": "pl_prk_0008",
+    "category": "polska"
+  },
+  {
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "Co znajduje się w symbolu (logo) miejsca: Ojcowski Park Narodowy?",
+    "options": [
+      "nietoperz",
+      "Trzy Korony",
+      "foka",
+      "bielik"
+    ],
+    "answer": 0,
+    "timeLimitSec": 18,
+    "explanation": "Logo Ojcowski Park Narodowy przedstawia symbol: nietoperz.",
+    "id": "pl_prk_0009",
+    "category": "polska"
+  },
+  {
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "Co znajduje się w symbolu (logo) miejsca: Woliński Park Narodowy?",
+    "options": [
+      "bielik",
+      "batalion",
+      "ryś",
+      "żubr"
+    ],
+    "answer": 0,
+    "timeLimitSec": 18,
+    "explanation": "Logo Woliński Park Narodowy przedstawia symbol: bielik.",
+    "id": "pl_prk_0010",
+    "category": "polska"
+  },
+  {
+    "difficulty": 2,
+    "type": "order",
+    "prompt": "Ułóż polskie miasta od największego do najmniejszego (liczba mieszkańców).",
+    "options": [
+      "Warszawa",
+      "Kraków",
+      "Wrocław",
+      "Gdańsk"
+    ],
+    "timeLimitSec": 22,
+    "explanation": "Warszawa > Kraków > Wrocław > Gdańsk.",
+    "id": "po_ord_0001",
+    "category": "polska"
   }
 ]

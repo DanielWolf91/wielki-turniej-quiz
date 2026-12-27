@@ -1,142 +1,640 @@
 [
   {
-    "id": "pop_001", "category": "popkultura", "difficulty": 1, "type": "mcq",
+    "id": "pop_001",
+    "category": "popkultura",
+    "difficulty": 1,
+    "type": "mcq",
     "prompt": "Kto wyreżyserował trylogię „Władca Pierścieni”?",
-    "options": ["Peter Jackson", "Steven Spielberg", "Christopher Nolan", "Ridley Scott"],
-    "answer": 0, "timeLimitSec": 18,
+    "options": [
+      "Peter Jackson",
+      "Steven Spielberg",
+      "Christopher Nolan",
+      "Ridley Scott"
+    ],
+    "answer": 0,
+    "timeLimitSec": 18,
     "explanation": "Wszystkie trzy części kręcono równocześnie w Nowej Zelandii."
   },
   {
-    "id": "pop_002", "category": "popkultura", "difficulty": 1, "type": "mcq",
+    "id": "pop_002",
+    "category": "popkultura",
+    "difficulty": 1,
+    "type": "mcq",
     "prompt": "Jak ma na imię główny bohater gry „Wiedźmin 3: Dziki Gon”?",
-    "options": ["Geralt", "Vesemir", "Jaskier", "Eskel"],
-    "answer": 0, "timeLimitSec": 15,
+    "options": [
+      "Geralt",
+      "Vesemir",
+      "Jaskier",
+      "Eskel"
+    ],
+    "answer": 0,
+    "timeLimitSec": 15,
     "explanation": "Gra polskiego studia CD Projekt Red zdobyła setki nagród Gry Roku."
   },
   {
-    "id": "pop_003", "category": "popkultura", "difficulty": 2, "type": "mcq",
+    "id": "pop_003",
+    "category": "popkultura",
+    "difficulty": 2,
+    "type": "mcq",
     "prompt": "Który zespół nagrał słynny utwór „Bohemian Rhapsody”?",
-    "options": ["Queen", "The Beatles", "Pink Floyd", "Led Zeppelin"],
-    "answer": 0, "timeLimitSec": 15,
+    "options": [
+      "Queen",
+      "The Beatles",
+      "Pink Floyd",
+      "Led Zeppelin"
+    ],
+    "answer": 0,
+    "timeLimitSec": 15,
     "explanation": "Utwór z 1975 roku trwa prawie 6 minut i łączy rock z operą."
   },
   {
-    "id": "pop_004", "category": "popkultura", "difficulty": 2, "type": "mcq",
+    "id": "pop_004",
+    "category": "popkultura",
+    "difficulty": 2,
+    "type": "mcq",
     "prompt": "Z którego kraju pochodzi serial „Dom z papieru” (La Casa de Papel)?",
-    "options": ["Hiszpania", "Włochy", "Portugalia", "Meksyk"],
-    "answer": 0, "timeLimitSec": 15,
+    "options": [
+      "Hiszpania",
+      "Włochy",
+      "Portugalia",
+      "Meksyk"
+    ],
+    "answer": 0,
+    "timeLimitSec": 15,
     "explanation": "Serial stał się jednym z najpopularniejszych nieanglojęzycznych hitów streamingowych."
   },
   {
-    "id": "pop_005", "category": "popkultura", "difficulty": 2, "type": "mcq",
+    "id": "pop_005",
+    "category": "popkultura",
+    "difficulty": 2,
+    "type": "mcq",
     "prompt": "Jak nazywa się fikcyjne miasteczko z serialu „Ranczo”?",
-    "options": ["Wilkowyje", "Brzeziny", "Krakówek", "Lipiny"],
-    "answer": 0, "timeLimitSec": 15,
+    "options": [
+      "Wilkowyje",
+      "Brzeziny",
+      "Krakówek",
+      "Lipiny"
+    ],
+    "answer": 0,
+    "timeLimitSec": 15,
     "explanation": "Serial kręcono głównie we wsi Jeruzal w województwie mazowieckim."
   },
   {
-    "id": "pop_006", "category": "popkultura", "difficulty": 2, "type": "mcq",
+    "id": "pop_006",
+    "category": "popkultura",
+    "difficulty": 2,
+    "type": "mcq",
     "prompt": "Która gra wideo spopularyzowała budowanie z sześcianów i tryb przetrwania?",
-    "options": ["Minecraft", "Terraria", "Roblox", "Fortnite"],
-    "answer": 0, "timeLimitSec": 15,
+    "options": [
+      "Minecraft",
+      "Terraria",
+      "Roblox",
+      "Fortnite"
+    ],
+    "answer": 0,
+    "timeLimitSec": 15,
     "explanation": "Minecraft jest najlepiej sprzedającą się grą w historii."
   },
   {
-    "id": "pop_007", "category": "popkultura", "difficulty": 3, "type": "mcq",
+    "id": "pop_007",
+    "category": "popkultura",
+    "difficulty": 3,
+    "type": "mcq",
     "prompt": "Kto zagrał główną rolę w polskim filmie „Chłopaki nie płaczą” jako Kuba Brenner?",
-    "options": ["Maciej Stuhr", "Cezary Pazura", "Michał Milowicz", "Olaf Lubaszenko"],
-    "answer": 0, "timeLimitSec": 18,
+    "options": [
+      "Maciej Stuhr",
+      "Cezary Pazura",
+      "Michał Milowicz",
+      "Olaf Lubaszenko"
+    ],
+    "answer": 0,
+    "timeLimitSec": 18,
     "explanation": "Kultowa komedia w reżyserii Olafa Lubaszenki miała premierę w 2000 roku."
   },
   {
-    "id": "pop_008", "category": "popkultura", "difficulty": 3, "type": "mcq",
+    "id": "pop_008",
+    "category": "popkultura",
+    "difficulty": 3,
+    "type": "mcq",
     "prompt": "Ile strun ma klasyczna gitara akustyczna?",
-    "options": ["6", "4", "5", "8"],
-    "answer": 0, "timeLimitSec": 15,
+    "options": [
+      "6",
+      "4",
+      "5",
+      "8"
+    ],
+    "answer": 0,
+    "timeLimitSec": 15,
     "explanation": "Standardowy strój gitary to E-A-D-G-B-E."
   },
   {
-    "id": "pop_009", "category": "popkultura", "difficulty": 3, "type": "mcq",
+    "id": "pop_009",
+    "category": "popkultura",
+    "difficulty": 3,
+    "type": "mcq",
     "prompt": "Który film zdobył Oscara za najlepszy film jako pierwszy nieanglojęzyczny tytuł?",
-    "options": ["Parasite", "Roma", "Amelie", "Życie jest piękne"],
-    "answer": 0, "timeLimitSec": 20,
+    "options": [
+      "Parasite",
+      "Roma",
+      "Amelie",
+      "Życie jest piękne"
+    ],
+    "answer": 0,
+    "timeLimitSec": 20,
     "explanation": "Południowokoreański „Parasite” Bonga Joon-ho zwyciężył na gali Oscarów w 2020 roku."
   },
   {
-    "id": "pop_010", "category": "popkultura", "difficulty": 1, "type": "mcq",
+    "id": "pop_010",
+    "category": "popkultura",
+    "difficulty": 1,
+    "type": "mcq",
     "prompt": "Który polski zespół nagrał hit „Małgośka” w wykonaniu Maryli Rodowicz? A kto napisał tekst?",
-    "options": ["Agnieszka Osiecka", "Wisława Szymborska", "Jacek Cygan", "Kora"],
-    "answer": 0, "timeLimitSec": 20,
+    "options": [
+      "Agnieszka Osiecka",
+      "Wisława Szymborska",
+      "Jacek Cygan",
+      "Kora"
+    ],
+    "answer": 0,
+    "timeLimitSec": 20,
     "explanation": "Tekst „Małgośki” napisała Agnieszka Osiecka, a muzykę skomponowała Katarzyna Gärtner."
   },
   {
-    "id": "pop_011", "category": "popkultura", "difficulty": 2, "type": "mcq",
+    "id": "pop_011",
+    "category": "popkultura",
+    "difficulty": 2,
+    "type": "mcq",
     "prompt": "W której szkole uczył się Harry Potter?",
-    "options": ["Hogwart", "Beauxbatons", "Durmstrang", "Ilvermorny"],
-    "answer": 0, "timeLimitSec": 12,
+    "options": [
+      "Hogwart",
+      "Beauxbatons",
+      "Durmstrang",
+      "Ilvermorny"
+    ],
+    "answer": 0,
+    "timeLimitSec": 12,
     "explanation": "Hogwart dzielił się na cztery domy: Gryffindor, Slytherin, Ravenclaw i Hufflepuff."
   },
   {
-    "id": "pop_012", "category": "popkultura", "difficulty": 4, "type": "mcq",
+    "id": "pop_012",
+    "category": "popkultura",
+    "difficulty": 4,
+    "type": "mcq",
     "prompt": "Kto skomponował ścieżkę dźwiękową do filmów „Incepcja”, „Interstellar” i „Diuna”?",
-    "options": ["Hans Zimmer", "John Williams", "Ennio Morricone", "Howard Shore"],
-    "answer": 0, "timeLimitSec": 18,
+    "options": [
+      "Hans Zimmer",
+      "John Williams",
+      "Ennio Morricone",
+      "Howard Shore"
+    ],
+    "answer": 0,
+    "timeLimitSec": 18,
     "explanation": "Hans Zimmer zdobył za muzykę do „Diuny” swojego drugiego Oscara."
   },
   {
-    "id": "pop_013", "category": "popkultura", "difficulty": 3, "type": "mcq",
+    "id": "pop_013",
+    "category": "popkultura",
+    "difficulty": 3,
+    "type": "mcq",
     "prompt": "Z jakiego miasta pochodzi serialowy gang z „Peaky Blinders”?",
-    "options": ["Birmingham", "Manchester", "Londyn", "Liverpool"],
-    "answer": 0, "timeLimitSec": 18,
+    "options": [
+      "Birmingham",
+      "Manchester",
+      "Londyn",
+      "Liverpool"
+    ],
+    "answer": 0,
+    "timeLimitSec": 18,
     "explanation": "Rodzina Shelbych działała w przemysłowym Birmingham po I wojnie światowej."
   },
   {
-    "id": "pop_014", "category": "popkultura", "difficulty": 2, "type": "mcq",
+    "id": "pop_014",
+    "category": "popkultura",
+    "difficulty": 2,
+    "type": "mcq",
     "prompt": "Który bohater kreskówki mieszka w ananasie na dnie morza?",
-    "options": ["SpongeBob Kanciastoporty", "Patryk Rozgwiazda", "Skalmar Obłynos", "Scooby-Doo"],
-    "answer": 0, "timeLimitSec": 12,
+    "options": [
+      "SpongeBob Kanciastoporty",
+      "Patryk Rozgwiazda",
+      "Skalmar Obłynos",
+      "Scooby-Doo"
+    ],
+    "answer": 0,
+    "timeLimitSec": 12,
     "explanation": "SpongeBob mieszka w fikcyjnym miasteczku Bikini Dolne."
   },
   {
-    "id": "pop_015", "category": "popkultura", "difficulty": 3, "type": "open_text",
+    "id": "pop_015",
+    "category": "popkultura",
+    "difficulty": 3,
+    "type": "open_text",
     "prompt": "Podaj nazwisko głównego wokalisty zespołu Queen.",
-    "acceptedAnswers": ["Freddie Mercury", "Mercury", "Farrokh Bulsara"],
+    "acceptedAnswers": [
+      "Freddie Mercury",
+      "Mercury",
+      "Farrokh Bulsara"
+    ],
     "timeLimitSec": 18,
     "explanation": "Freddie Mercury słynął z niezwykłej skali głosu i charyzmy scenicznej."
   },
   {
-    "id": "pop_016", "category": "popkultura", "difficulty": 4, "type": "mcq",
+    "id": "pop_016",
+    "category": "popkultura",
+    "difficulty": 4,
+    "type": "mcq",
     "prompt": "W którym roku miała premierę pierwsza część filmu „Matrix”?",
-    "options": ["1999", "1996", "2001", "2003"],
-    "answer": 0, "timeLimitSec": 18,
+    "options": [
+      "1999",
+      "1996",
+      "2001",
+      "2003"
+    ],
+    "answer": 0,
+    "timeLimitSec": 18,
     "explanation": "„Matrix” z 1999 roku zrewolucjonizował efekty specjalne w kinie (efekt bullet time)."
   },
   {
-    "id": "pop_017", "category": "popkultura", "difficulty": 1, "type": "mcq",
+    "id": "pop_017",
+    "category": "popkultura",
+    "difficulty": 1,
+    "type": "mcq",
     "prompt": "Który z tych filmów jest klasyczną polską komedią Stanisława Barei?",
-    "options": ["Miś", "Kiler", "Vabank", "Sami swoi"],
-    "answer": 0, "timeLimitSec": 15,
+    "options": [
+      "Miś",
+      "Kiler",
+      "Vabank",
+      "Sami swoi"
+    ],
+    "answer": 0,
+    "timeLimitSec": 15,
     "explanation": "„Miś” z 1980 roku to jedna z najczęściej cytowanych polskich komedii."
   },
   {
-    "id": "pop_018", "category": "popkultura", "difficulty": 3, "type": "mcq",
+    "id": "pop_018",
+    "category": "popkultura",
+    "difficulty": 3,
+    "type": "mcq",
     "prompt": "Jak nazywa się konsola do gier wprowadzona przez firmę Sony w 1994 roku?",
-    "options": ["PlayStation", "GameCube", "Xbox", "Dreamcast"],
-    "answer": 0, "timeLimitSec": 15,
+    "options": [
+      "PlayStation",
+      "GameCube",
+      "Xbox",
+      "Dreamcast"
+    ],
+    "answer": 0,
+    "timeLimitSec": 15,
     "explanation": "Pierwsze PlayStation sprzedało się w ponad 100 milionach egzemplarzy."
   },
   {
-    "id": "pop_019", "category": "popkultura", "difficulty": 2, "type": "mcq",
+    "id": "pop_019",
+    "category": "popkultura",
+    "difficulty": 2,
+    "type": "mcq",
     "prompt": "Jak nazywa się słynny fioletowy smok z serii gier na konsolę PlayStation?",
-    "options": ["Spyro", "Crash", "Rayman", "Sonic"],
-    "answer": 0, "timeLimitSec": 15,
+    "options": [
+      "Spyro",
+      "Crash",
+      "Rayman",
+      "Sonic"
+    ],
+    "answer": 0,
+    "timeLimitSec": 15,
     "explanation": "Spyro zadebiutował w 1998 roku i szybko stał się ikoną platformówek."
   },
   {
-    "id": "pop_020", "category": "popkultura", "difficulty": 4, "type": "mcq",
+    "id": "pop_020",
+    "category": "popkultura",
+    "difficulty": 4,
+    "type": "mcq",
     "prompt": "Który serial komediowy rozgrywa się w papierniczej firmie Dunder Mifflin?",
-    "options": ["The Office", "Friends", "Brooklyn Nine-Nine", "Parks and Recreation"],
-    "answer": 0, "timeLimitSec": 18,
+    "options": [
+      "The Office",
+      "Friends",
+      "Brooklyn Nine-Nine",
+      "Parks and Recreation"
+    ],
+    "answer": 0,
+    "timeLimitSec": 18,
     "explanation": "Amerykańska wersja „The Office” dzieje się w mieście Scranton w Pensylwanii."
+  },
+  {
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Który zespół śpiewa utwór „Smells Like Teen Spirit”?",
+    "options": [
+      "Nirvana",
+      "Metallica",
+      "Pearl Jam",
+      "Oasis"
+    ],
+    "answer": 0,
+    "timeLimitSec": 16,
+    "explanation": "Hymn grunge'u z albumu Nevermind (1991).",
+    "id": "po_ex_0001",
+    "category": "popkultura"
+  },
+  {
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "Kto jest autorem albumu „Thriller” (najlepiej sprzedającego się albumu w historii)?",
+    "options": [
+      "Michael Jackson",
+      "Prince",
+      "Madonna",
+      "Elvis Presley"
+    ],
+    "answer": 0,
+    "timeLimitSec": 16,
+    "explanation": "Album ukazał się w 1982 roku.",
+    "id": "po_ex_0002",
+    "category": "popkultura"
+  },
+  {
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "Który polski zespół nagrał „Autobiografię”?",
+    "options": [
+      "Perfect",
+      "Lady Pank",
+      "Maanam",
+      "Budka Suflera"
+    ],
+    "answer": 0,
+    "timeLimitSec": 16,
+    "explanation": "Jeden z największych klasyków polskiego rocka z 1982 roku.",
+    "id": "po_ex_0003",
+    "category": "popkultura"
+  },
+  {
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "Który polski zespół śpiewał „Mniej niż zero” i „Zawsze tam, gdzie ty”?",
+    "options": [
+      "Lady Pank",
+      "Dżem",
+      "Lombard",
+      "T.Love"
+    ],
+    "answer": 0,
+    "timeLimitSec": 16,
+    "explanation": "Lady Pank zadebiutował na początku lat 80.",
+    "id": "po_ex_0004",
+    "category": "popkultura"
+  },
+  {
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "Który zespół był związany z legendarnym wokalistą Ryszardem Riedlem?",
+    "options": [
+      "Dżem",
+      "Hey",
+      "Myslovitz",
+      "Kult"
+    ],
+    "answer": 0,
+    "timeLimitSec": 16,
+    "explanation": "Rysiek Riedel śpiewał m.in. „Whisky” i „List do M.”.",
+    "id": "po_ex_0005",
+    "category": "popkultura"
+  },
+  {
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "Która gra jest kultową serią wyścigów Nintendo z Mario?",
+    "options": [
+      "Mario Kart",
+      "Gran Turismo",
+      "Need for Speed",
+      "Forza Horizon"
+    ],
+    "answer": 0,
+    "timeLimitSec": 16,
+    "explanation": "Zaczęła się w 1992 roku na SNES.",
+    "id": "po_ex_0006",
+    "category": "popkultura"
+  },
+  {
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "Które polskie studio stworzyło grę „Cyberpunk 2077”?",
+    "options": [
+      "CD Projekt Red",
+      "Techland",
+      "People Can Fly",
+      "11 bit studios"
+    ],
+    "answer": 0,
+    "timeLimitSec": 16,
+    "explanation": "Gra dzieje się w futurystycznym Night City.",
+    "id": "po_ex_0007",
+    "category": "popkultura"
+  },
+  {
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Które polskie studio stworzyło serię „Dying Light”?",
+    "options": [
+      "Techland",
+      "CD Projekt Red",
+      "CI Games",
+      "Bloober Team"
+    ],
+    "answer": 0,
+    "timeLimitSec": 16,
+    "explanation": "Techland ma siedzibę we Wrocławiu.",
+    "id": "po_ex_0008",
+    "category": "popkultura"
+  },
+  {
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "Które polskie studio stworzyło grę „Frostpunk” i „This War of Mine”?",
+    "options": [
+      "11 bit studios",
+      "Techland",
+      "CD Projekt Red",
+      "Artifex Mundi"
+    ],
+    "answer": 0,
+    "timeLimitSec": 16,
+    "explanation": "Świetnie oceniane gry survivalowe z trudnymi wyborami moralnymi.",
+    "id": "po_ex_0009",
+    "category": "popkultura"
+  },
+  {
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "Kto zagrał główną rolę w filmach „Mission: Impossible”?",
+    "options": [
+      "Tom Cruise",
+      "Brad Pitt",
+      "Keanu Reeves",
+      "Matt Damon"
+    ],
+    "answer": 0,
+    "timeLimitSec": 16,
+    "explanation": "Tom Cruise słynie z samodzielnego wykonywania kaskaderskich scen.",
+    "id": "po_ex_0010",
+    "category": "popkultura"
+  },
+  {
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "Kto zagrał główną rolę w serii „John Wick”?",
+    "options": [
+      "Keanu Reeves",
+      "Jason Statham",
+      "Liam Neeson",
+      "Tom Hardy"
+    ],
+    "answer": 0,
+    "timeLimitSec": 16,
+    "explanation": "Pierwsza część miała premierę w 2014 roku.",
+    "id": "po_ex_0011",
+    "category": "popkultura"
+  },
+  {
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Kto wyreżyserował „Pulp Fiction” i „Django”?",
+    "options": [
+      "Quentin Tarantino",
+      "Martin Scorsese",
+      "David Fincher",
+      "Guy Ritchie"
+    ],
+    "answer": 0,
+    "timeLimitSec": 16,
+    "explanation": "Słynie z ostrych dialogów i nieliniowej narracji.",
+    "id": "po_ex_0012",
+    "category": "popkultura"
+  },
+  {
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "Który aktor podkładał głos Shrekowi w polskiej wersji językowej?",
+    "options": [
+      "Zbigniew Zamachowski",
+      "Jerzy Stuhr",
+      "Cezary Pazura",
+      "Piotr Fronczewski"
+    ],
+    "answer": 0,
+    "timeLimitSec": 16,
+    "explanation": "A Osiołkowi głos podłożył Jerzy Stuhr.",
+    "id": "po_ex_0013",
+    "category": "popkultura"
+  },
+  {
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "Jak nazywa się żółty przyjaciel Asha Ketchuma z serii Pokémon?",
+    "options": [
+      "Pikachu",
+      "Charmander",
+      "Bulbasaur",
+      "Squirtle"
+    ],
+    "answer": 0,
+    "timeLimitSec": 16,
+    "explanation": "Pikachu to elektryczny Pokémon i maskotka całej serii.",
+    "id": "po_ex_0014",
+    "category": "popkultura"
+  },
+  {
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Z którego kraju pochodzi firma Nintendo?",
+    "options": [
+      "Japonia",
+      "USA",
+      "Korea Południowa",
+      "Niemcy"
+    ],
+    "answer": 0,
+    "timeLimitSec": 16,
+    "explanation": "Nintendo powstało w Kioto w 1889 roku jako producent kart.",
+    "id": "po_ex_0015",
+    "category": "popkultura"
+  },
+  {
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Jak nazywa się fikcyjny kraj z filmu „Czarna Pantera”?",
+    "options": [
+      "Wakanda",
+      "Narnia",
+      "Mordor",
+      "Panem"
+    ],
+    "answer": 0,
+    "timeLimitSec": 16,
+    "explanation": "Wakanda słynie z zasobów wibranium.",
+    "id": "po_ex_0016",
+    "category": "popkultura"
+  },
+  {
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "Ile odcinków liczy typowa seria sitcomu „Friends” (Przyjaciele) — ile głównych bohaterów?",
+    "options": [
+      "6",
+      "4",
+      "5",
+      "8"
+    ],
+    "answer": 0,
+    "timeLimitSec": 16,
+    "explanation": "Rachel, Monica, Phoebe, Joey, Chandler i Ross.",
+    "id": "po_ex_0017",
+    "category": "popkultura"
+  },
+  {
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Który kompozytor stworzył „Cztery pory roku”?",
+    "options": [
+      "Antonio Vivaldi",
+      "Wolfgang Amadeus Mozart",
+      "Ludwig van Beethoven",
+      "Johann Sebastian Bach"
+    ],
+    "answer": 0,
+    "timeLimitSec": 16,
+    "explanation": "Cykl koncertów skrzypcowych z XVIII wieku.",
+    "id": "po_ex_0018",
+    "category": "popkultura"
+  },
+  {
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "Który polski muzyk grał na skrzypcach i jest symbolem wirtuozerii XIX wieku?",
+    "options": [
+      "Henryk Wieniawski",
+      "Stanisław Moniuszko",
+      "Witold Lutosławski",
+      "Krzysztof Penderecki"
+    ],
+    "answer": 0,
+    "timeLimitSec": 16,
+    "explanation": "Na jego cześć odbywa się Konkurs Skrzypcowy w Poznaniu.",
+    "id": "po_ex_0019",
+    "category": "popkultura"
+  },
+  {
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "Jak nazywa się słynny film animowany o lwie Simbie?",
+    "options": [
+      "Król Lew",
+      "Bambi",
+      "Zakręcony czas",
+      "Dumbo"
+    ],
+    "answer": 0,
+    "timeLimitSec": 16,
+    "explanation": "Wersja z 1994 roku zdobyła dwa Oscary.",
+    "id": "po_ex_0020",
+    "category": "popkultura"
   }
 ]

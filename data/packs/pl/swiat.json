@@ -1,142 +1,3324 @@
 [
   {
-    "id": "sw_001", "category": "swiat", "difficulty": 1, "type": "mcq",
+    "id": "sw_001",
+    "category": "swiat",
+    "difficulty": 1,
+    "type": "mcq",
     "prompt": "Która planeta Układu Słonecznego jest nazywana Czerwoną Planetą?",
-    "options": ["Mars", "Wenus", "Jowisz", "Merkury"],
-    "answer": 0, "timeLimitSec": 15,
+    "options": [
+      "Mars",
+      "Wenus",
+      "Jowisz",
+      "Merkury"
+    ],
+    "answer": 0,
+    "timeLimitSec": 15,
     "explanation": "Czerwonawy kolor Marsa pochodzi od tlenków żelaza pokrywających jego powierzchnię."
   },
   {
-    "id": "sw_002", "category": "swiat", "difficulty": 1, "type": "mcq",
+    "id": "sw_002",
+    "category": "swiat",
+    "difficulty": 1,
+    "type": "mcq",
     "prompt": "Jaki ocean jest największym oceanem na Ziemi?",
-    "options": ["Spokojny", "Atlantycki", "Indyjski", "Arktyczny"],
-    "answer": 0, "timeLimitSec": 15,
+    "options": [
+      "Spokojny",
+      "Atlantycki",
+      "Indyjski",
+      "Arktyczny"
+    ],
+    "answer": 0,
+    "timeLimitSec": 15,
     "explanation": "Ocean Spokojny (Pacyfik) zajmuje około jednej trzeciej powierzchni całej Ziemi."
   },
   {
-    "id": "sw_003", "category": "swiat", "difficulty": 2, "type": "mcq",
+    "id": "sw_003",
+    "category": "swiat",
+    "difficulty": 2,
+    "type": "mcq",
     "prompt": "Które miasto jest stolicą Słowenii?",
-    "options": ["Lublana", "Zagrzeb", "Bratysława", "Sarajewo"],
-    "answer": 0, "timeLimitSec": 18,
+    "options": [
+      "Lublana",
+      "Zagrzeb",
+      "Bratysława",
+      "Sarajewo"
+    ],
+    "answer": 0,
+    "timeLimitSec": 18,
     "explanation": "Lublana (Ljubljana) leży nad rzeką Lublanicą i słynie z zielonego centrum miasta."
   },
   {
-    "id": "sw_004", "category": "swiat", "difficulty": 2, "type": "mcq",
+    "id": "sw_004",
+    "category": "swiat",
+    "difficulty": 2,
+    "type": "mcq",
     "prompt": "Jaki pierwiastek chemiczny ma symbol Au?",
-    "options": ["Złoto", "Srebro", "Glin", "Argon"],
-    "answer": 0, "timeLimitSec": 18,
+    "options": [
+      "Złoto",
+      "Srebro",
+      "Glin",
+      "Argon"
+    ],
+    "answer": 0,
+    "timeLimitSec": 18,
     "explanation": "Symbol Au pochodzi od łacińskiego słowa „aurum”, oznaczającego złoto."
   },
   {
-    "id": "sw_005", "category": "swiat", "difficulty": 2, "type": "mcq",
+    "id": "sw_005",
+    "category": "swiat",
+    "difficulty": 2,
+    "type": "mcq",
     "prompt": "W którym kraju znajduje się miasto Machu Picchu?",
-    "options": ["Peru", "Meksyk", "Boliwia", "Chile"],
-    "answer": 0, "timeLimitSec": 18,
+    "options": [
+      "Peru",
+      "Meksyk",
+      "Boliwia",
+      "Chile"
+    ],
+    "answer": 0,
+    "timeLimitSec": 18,
     "explanation": "Machu Picchu to inkaskie miasto położone w Andach na wysokości ponad 2400 m n.p.m."
   },
   {
-    "id": "sw_006", "category": "swiat", "difficulty": 3, "type": "mcq",
+    "id": "sw_006",
+    "category": "swiat",
+    "difficulty": 3,
+    "type": "mcq",
     "prompt": "Który kontynent nie ma żadnej stałej ludności poza pracownikami stacji badawczych?",
-    "options": ["Antarktyda", "Australia", "Ameryka Południowa", "Europa"],
-    "answer": 0, "timeLimitSec": 15,
+    "options": [
+      "Antarktyda",
+      "Australia",
+      "Ameryka Południowa",
+      "Europa"
+    ],
+    "answer": 0,
+    "timeLimitSec": 15,
     "explanation": "Na Antarktydzie obowiązują międzynarodowe traktaty chroniące ją wyłącznie dla celów naukowych."
   },
   {
-    "id": "sw_007", "category": "swiat", "difficulty": 3, "type": "mcq",
+    "id": "sw_007",
+    "category": "swiat",
+    "difficulty": 3,
+    "type": "mcq",
     "prompt": "Ile kości ma przeciętny dorosły człowiek?",
-    "options": ["206", "186", "256", "306"],
-    "answer": 0, "timeLimitSec": 20,
+    "options": [
+      "206",
+      "186",
+      "256",
+      "306"
+    ],
+    "answer": 0,
+    "timeLimitSec": 20,
     "explanation": "Noworodek ma ich około 270–300, ale wiele z nich zrasta się podczas dorastania."
   },
   {
-    "id": "sw_008", "category": "swiat", "difficulty": 3, "type": "mcq",
+    "id": "sw_008",
+    "category": "swiat",
+    "difficulty": 3,
+    "type": "mcq",
     "prompt": "Jaki gaz stanowi około 78% ziemskiej atmosfery?",
-    "options": ["Azot", "Tlen", "Argon", "Dwutlenek węgla"],
-    "answer": 0, "timeLimitSec": 18,
+    "options": [
+      "Azot",
+      "Tlen",
+      "Argon",
+      "Dwutlenek węgla"
+    ],
+    "answer": 0,
+    "timeLimitSec": 18,
     "explanation": "Tlen to tylko około 21% powietrza, a resztę stanowi głównie argon i śladowe gazy."
   },
   {
-    "id": "sw_009", "category": "swiat", "difficulty": 4, "type": "mcq",
+    "id": "sw_009",
+    "category": "swiat",
+    "difficulty": 4,
+    "type": "mcq",
     "prompt": "Które państwo ma największą liczbę wysp na świecie?",
-    "options": ["Szwecja", "Indonezja", "Japonia", "Filipiny"],
-    "answer": 0, "timeLimitSec": 22,
+    "options": [
+      "Szwecja",
+      "Indonezja",
+      "Japonia",
+      "Filipiny"
+    ],
+    "answer": 0,
+    "timeLimitSec": 22,
     "explanation": "Szwecja ma ponad 267 tysięcy wysp — choć większość z nich jest niezamieszkana."
   },
   {
-    "id": "sw_010", "category": "swiat", "difficulty": 2, "type": "mcq",
+    "id": "sw_010",
+    "category": "swiat",
+    "difficulty": 2,
+    "type": "mcq",
     "prompt": "Jaka jest stolica Kanady?",
-    "options": ["Ottawa", "Toronto", "Vancouver", "Montreal"],
-    "answer": 0, "timeLimitSec": 18,
+    "options": [
+      "Ottawa",
+      "Toronto",
+      "Vancouver",
+      "Montreal"
+    ],
+    "answer": 0,
+    "timeLimitSec": 18,
     "explanation": "Choć Toronto jest największym miastem, to Ottawa pełni funkcję stolicy od 1857 roku."
   },
   {
-    "id": "sw_011", "category": "swiat", "difficulty": 1, "type": "mcq",
+    "id": "sw_011",
+    "category": "swiat",
+    "difficulty": 1,
+    "type": "mcq",
     "prompt": "Które zwierzę jest największym ssakiem na Ziemi?",
-    "options": ["Płetwal błękitny", "Słoń afrykański", "Kaszałot", "Orka"],
-    "answer": 0, "timeLimitSec": 15,
+    "options": [
+      "Płetwal błękitny",
+      "Słoń afrykański",
+      "Kaszałot",
+      "Orka"
+    ],
+    "answer": 0,
+    "timeLimitSec": 15,
     "explanation": "Płetwal błękitny może osiągać ponad 30 metrów długości i ważyć ponad 150 ton."
   },
   {
-    "id": "sw_012", "category": "swiat", "difficulty": 3, "type": "mcq",
+    "id": "sw_012",
+    "category": "swiat",
+    "difficulty": 3,
+    "type": "mcq",
     "prompt": "Które miasto leży na dwóch kontynentach — w Europie i w Azji?",
-    "options": ["Stambuł", "Ateny", "Kair", "Baku"],
-    "answer": 0, "timeLimitSec": 18,
+    "options": [
+      "Stambuł",
+      "Ateny",
+      "Kair",
+      "Baku"
+    ],
+    "answer": 0,
+    "timeLimitSec": 18,
     "explanation": "Europejską i azjatycką część Stambułu oddziela cieśnina Bosfor."
   },
   {
-    "id": "sw_013", "category": "swiat", "difficulty": 4, "type": "mcq",
+    "id": "sw_013",
+    "category": "swiat",
+    "difficulty": 4,
+    "type": "mcq",
     "prompt": "Który metal jest ciekły w temperaturze pokojowej?",
-    "options": ["Rtęć", "Ołów", "Cyna", "Kadm"],
-    "answer": 0, "timeLimitSec": 18,
+    "options": [
+      "Rtęć",
+      "Ołów",
+      "Cyna",
+      "Kadm"
+    ],
+    "answer": 0,
+    "timeLimitSec": 18,
     "explanation": "Rtęć topnieje w temperaturze -38,8 °C, dlatego w temperaturze pokojowej jest cieczą."
   },
   {
-    "id": "sw_014", "category": "swiat", "difficulty": 2, "type": "mcq",
+    "id": "sw_014",
+    "category": "swiat",
+    "difficulty": 2,
+    "type": "mcq",
     "prompt": "Ile minut trwa droga światła ze Słońca na Ziemię?",
-    "options": ["Około 8 minut", "Około 2 minuty", "Około 30 minut", "Około 1 sekundy"],
-    "answer": 0, "timeLimitSec": 18,
+    "options": [
+      "Około 8 minut",
+      "Około 2 minuty",
+      "Około 30 minut",
+      "Około 1 sekundy"
+    ],
+    "answer": 0,
+    "timeLimitSec": 18,
     "explanation": "Światło pokonuje około 150 milionów kilometrów w mniej więcej 8 minut i 20 sekund."
   },
   {
-    "id": "sw_015", "category": "swiat", "difficulty": 4, "type": "mcq",
+    "id": "sw_015",
+    "category": "swiat",
+    "difficulty": 4,
+    "type": "mcq",
     "prompt": "Jak nazywa się najgłębsze miejsce na Ziemi w Oceanie Spokojnym?",
-    "options": ["Rów Mariański", "Rów Tonga", "Rów Filipiński", "Rów Japoński"],
-    "answer": 0, "timeLimitSec": 18,
+    "options": [
+      "Rów Mariański",
+      "Rów Tonga",
+      "Rów Filipiński",
+      "Rów Japoński"
+    ],
+    "answer": 0,
+    "timeLimitSec": 18,
     "explanation": "Głębia Challengera w Rowie Mariańskim schodzi na głębokość prawie 11 km."
   },
   {
-    "id": "sw_016", "category": "swiat", "difficulty": 2, "type": "open_text",
+    "id": "sw_016",
+    "category": "swiat",
+    "difficulty": 2,
+    "type": "open_text",
     "prompt": "Wpisz stolicę Japonii.",
-    "acceptedAnswers": ["Tokio", "Tokyo"],
+    "acceptedAnswers": [
+      "Tokio",
+      "Tokyo"
+    ],
     "timeLimitSec": 15,
     "explanation": "Aglomeracja Tokio jest jednym z najludniejszych obszarów metropolitalnych na świecie."
   },
   {
-    "id": "sw_017", "category": "swiat", "difficulty": 3, "type": "order",
+    "id": "sw_017",
+    "category": "swiat",
+    "difficulty": 3,
+    "type": "order",
     "prompt": "Ułóż planety od najbliższej Słońcu.",
-    "options": ["Merkury", "Wenus", "Ziemia", "Mars"],
+    "options": [
+      "Merkury",
+      "Wenus",
+      "Ziemia",
+      "Mars"
+    ],
     "timeLimitSec": 22,
     "explanation": "To cztery wewnętrzne planety skaliste Układu Słonecznego."
   },
   {
-    "id": "sw_018", "category": "swiat", "difficulty": 5, "type": "mcq",
+    "id": "sw_018",
+    "category": "swiat",
+    "difficulty": 5,
+    "type": "mcq",
     "prompt": "Która waluta jest oficjalnym środkiem płatniczym w Islandii?",
-    "options": ["Korona islandzka", "Euro", "Frank islandzki", "Funt północny"],
-    "answer": 0, "timeLimitSec": 18,
+    "options": [
+      "Korona islandzka",
+      "Euro",
+      "Frank islandzki",
+      "Funt północny"
+    ],
+    "answer": 0,
+    "timeLimitSec": 18,
     "explanation": "Islandia nie należy do Unii Europejskiej i posługuje się koroną islandzką (ISK)."
   },
   {
-    "id": "sw_019", "category": "swiat", "difficulty": 1, "type": "mcq",
+    "id": "sw_019",
+    "category": "swiat",
+    "difficulty": 1,
+    "type": "mcq",
     "prompt": "Ile kolorów ma klasyczna tęcza?",
-    "options": ["7", "5", "9", "10"],
-    "answer": 0, "timeLimitSec": 12,
+    "options": [
+      "7",
+      "5",
+      "9",
+      "10"
+    ],
+    "answer": 0,
+    "timeLimitSec": 12,
     "explanation": "Tradycyjnie wymienia się 7 barw: czerwony, pomarańczowy, żółty, zielony, niebieski, indygo i fioletowy."
   },
   {
-    "id": "sw_020", "category": "swiat", "difficulty": 4, "type": "mcq",
+    "id": "sw_020",
+    "category": "swiat",
+    "difficulty": 4,
+    "type": "mcq",
     "prompt": "Które państwo słynie z fiordów i leży na zachodzie Półwyspu Skandynawskiego?",
-    "options": ["Norwegia", "Finlandia", "Dania", "Estonia"],
-    "answer": 0, "timeLimitSec": 15,
+    "options": [
+      "Norwegia",
+      "Finlandia",
+      "Dania",
+      "Estonia"
+    ],
+    "answer": 0,
+    "timeLimitSec": 15,
     "explanation": "Norweskie fiordy powstały dzięki działalności lodowców w epoce lodowcowej."
+  },
+  {
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "Jaka jest stolica państwa: Francja?",
+    "options": [
+      "Paryż",
+      "Praga",
+      "Pekin",
+      "Hanoi"
+    ],
+    "answer": 0,
+    "timeLimitSec": 15,
+    "explanation": "Stolicą kraju Francja (Europa) jest Paryż.",
+    "id": "sw_cap_0001",
+    "category": "swiat"
+  },
+  {
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Którego państwa stolicą jest miasto Paryż?",
+    "options": [
+      "Francja",
+      "Nigeria",
+      "Malezja",
+      "Szwecja"
+    ],
+    "answer": 0,
+    "timeLimitSec": 16,
+    "explanation": "Paryż to stolica państwa Francja.",
+    "id": "sw_ctr_0001",
+    "category": "swiat"
+  },
+  {
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "Jaka jest stolica państwa: Niemcy?",
+    "options": [
+      "Berlin",
+      "Ottawa",
+      "Londyn",
+      "Panama"
+    ],
+    "answer": 0,
+    "timeLimitSec": 15,
+    "explanation": "Stolicą kraju Niemcy (Europa) jest Berlin.",
+    "id": "sw_cap_0002",
+    "category": "swiat"
+  },
+  {
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Którego państwa stolicą jest miasto Berlin?",
+    "options": [
+      "Niemcy",
+      "Izrael",
+      "Gruzja",
+      "Belgia"
+    ],
+    "answer": 0,
+    "timeLimitSec": 16,
+    "explanation": "Berlin to stolica państwa Niemcy.",
+    "id": "sw_ctr_0002",
+    "category": "swiat"
+  },
+  {
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "Jaka jest stolica państwa: Włochy?",
+    "options": [
+      "Rzym",
+      "Seul",
+      "Ryga",
+      "Doha"
+    ],
+    "answer": 0,
+    "timeLimitSec": 15,
+    "explanation": "Stolicą kraju Włochy (Europa) jest Rzym.",
+    "id": "sw_cap_0003",
+    "category": "swiat"
+  },
+  {
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Którego państwa stolicą jest miasto Rzym?",
+    "options": [
+      "Włochy",
+      "Izrael",
+      "Czechy",
+      "Meksyk"
+    ],
+    "answer": 0,
+    "timeLimitSec": 16,
+    "explanation": "Rzym to stolica państwa Włochy.",
+    "id": "sw_ctr_0003",
+    "category": "swiat"
+  },
+  {
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "Jaka jest stolica państwa: Hiszpania?",
+    "options": [
+      "Madryt",
+      "Panama",
+      "Astana",
+      "Dublin"
+    ],
+    "answer": 0,
+    "timeLimitSec": 15,
+    "explanation": "Stolicą kraju Hiszpania (Europa) jest Madryt.",
+    "id": "sw_cap_0004",
+    "category": "swiat"
+  },
+  {
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Którego państwa stolicą jest miasto Madryt?",
+    "options": [
+      "Hiszpania",
+      "Mołdawia",
+      "Kostaryka",
+      "Argentyna"
+    ],
+    "answer": 0,
+    "timeLimitSec": 16,
+    "explanation": "Madryt to stolica państwa Hiszpania.",
+    "id": "sw_ctr_0004",
+    "category": "swiat"
+  },
+  {
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Jaka jest stolica państwa: Portugalia?",
+    "options": [
+      "Lizbona",
+      "Tallinn",
+      "Bangkok",
+      "Belgrad"
+    ],
+    "answer": 0,
+    "timeLimitSec": 15,
+    "explanation": "Stolicą kraju Portugalia (Europa) jest Lizbona.",
+    "id": "sw_cap_0005",
+    "category": "swiat"
+  },
+  {
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "Którego państwa stolicą jest miasto Lizbona?",
+    "options": [
+      "Portugalia",
+      "Szwajcaria",
+      "Hiszpania",
+      "Luksemburg"
+    ],
+    "answer": 0,
+    "timeLimitSec": 16,
+    "explanation": "Lizbona to stolica państwa Portugalia.",
+    "id": "sw_ctr_0005",
+    "category": "swiat"
+  },
+  {
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "Jaka jest stolica państwa: Wielka Brytania?",
+    "options": [
+      "Londyn",
+      "Dodoma",
+      "Ottawa",
+      "Bogota"
+    ],
+    "answer": 0,
+    "timeLimitSec": 15,
+    "explanation": "Stolicą kraju Wielka Brytania (Europa) jest Londyn.",
+    "id": "sw_cap_0006",
+    "category": "swiat"
+  },
+  {
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Którego państwa stolicą jest miasto Londyn?",
+    "options": [
+      "Wielka Brytania",
+      "Madagaskar",
+      "Czarnogóra",
+      "Korea Południowa"
+    ],
+    "answer": 0,
+    "timeLimitSec": 16,
+    "explanation": "Londyn to stolica państwa Wielka Brytania.",
+    "id": "sw_ctr_0006",
+    "category": "swiat"
+  },
+  {
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Jaka jest stolica państwa: Irlandia?",
+    "options": [
+      "Dublin",
+      "Meksyk",
+      "Bagdad",
+      "Wiedeń"
+    ],
+    "answer": 0,
+    "timeLimitSec": 15,
+    "explanation": "Stolicą kraju Irlandia (Europa) jest Dublin.",
+    "id": "sw_cap_0007",
+    "category": "swiat"
+  },
+  {
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "Którego państwa stolicą jest miasto Dublin?",
+    "options": [
+      "Irlandia",
+      "Norwegia",
+      "Islandia",
+      "Filipiny"
+    ],
+    "answer": 0,
+    "timeLimitSec": 16,
+    "explanation": "Dublin to stolica państwa Irlandia.",
+    "id": "sw_ctr_0007",
+    "category": "swiat"
+  },
+  {
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Jaka jest stolica państwa: Holandia?",
+    "options": [
+      "Amsterdam",
+      "Kingston",
+      "Kiszyniów",
+      "Bukareszt"
+    ],
+    "answer": 0,
+    "timeLimitSec": 15,
+    "explanation": "Stolicą kraju Holandia (Europa) jest Amsterdam.",
+    "id": "sw_cap_0008",
+    "category": "swiat"
+  },
+  {
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "Którego państwa stolicą jest miasto Amsterdam?",
+    "options": [
+      "Holandia",
+      "Algieria",
+      "Pakistan",
+      "Islandia"
+    ],
+    "answer": 0,
+    "timeLimitSec": 16,
+    "explanation": "Amsterdam to stolica państwa Holandia.",
+    "id": "sw_ctr_0008",
+    "category": "swiat"
+  },
+  {
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Jaka jest stolica państwa: Belgia?",
+    "options": [
+      "Bruksela",
+      "Helsinki",
+      "San José",
+      "Taszkent"
+    ],
+    "answer": 0,
+    "timeLimitSec": 15,
+    "explanation": "Stolicą kraju Belgia (Europa) jest Bruksela.",
+    "id": "sw_cap_0009",
+    "category": "swiat"
+  },
+  {
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "Którego państwa stolicą jest miasto Bruksela?",
+    "options": [
+      "Belgia",
+      "Kanada",
+      "Meksyk",
+      "Panama"
+    ],
+    "answer": 0,
+    "timeLimitSec": 16,
+    "explanation": "Bruksela to stolica państwa Belgia.",
+    "id": "sw_ctr_0009",
+    "category": "swiat"
+  },
+  {
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Jaka jest stolica państwa: Szwajcaria?",
+    "options": [
+      "Berno",
+      "Mińsk",
+      "Praga",
+      "Ateny"
+    ],
+    "answer": 0,
+    "timeLimitSec": 15,
+    "explanation": "Stolicą kraju Szwajcaria (Europa) jest Berno.",
+    "id": "sw_cap_0010",
+    "category": "swiat"
+  },
+  {
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "Którego państwa stolicą jest miasto Berno?",
+    "options": [
+      "Szwajcaria",
+      "Portugalia",
+      "Uzbekistan",
+      "Luksemburg"
+    ],
+    "answer": 0,
+    "timeLimitSec": 16,
+    "explanation": "Berno to stolica państwa Szwajcaria.",
+    "id": "sw_ctr_0010",
+    "category": "swiat"
+  },
+  {
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "Jaka jest stolica państwa: Austria?",
+    "options": [
+      "Wiedeń",
+      "Londyn",
+      "Dublin",
+      "Bogota"
+    ],
+    "answer": 0,
+    "timeLimitSec": 15,
+    "explanation": "Stolicą kraju Austria (Europa) jest Wiedeń.",
+    "id": "sw_cap_0011",
+    "category": "swiat"
+  },
+  {
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Którego państwa stolicą jest miasto Wiedeń?",
+    "options": [
+      "Austria",
+      "Malezja",
+      "Francja",
+      "Estonia"
+    ],
+    "answer": 0,
+    "timeLimitSec": 16,
+    "explanation": "Wiedeń to stolica państwa Austria.",
+    "id": "sw_ctr_0011",
+    "category": "swiat"
+  },
+  {
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "Jaka jest stolica państwa: Czechy?",
+    "options": [
+      "Praga",
+      "Kijów",
+      "Tokio",
+      "Dakar"
+    ],
+    "answer": 0,
+    "timeLimitSec": 15,
+    "explanation": "Stolicą kraju Czechy (Europa) jest Praga.",
+    "id": "sw_cap_0012",
+    "category": "swiat"
+  },
+  {
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Którego państwa stolicą jest miasto Praga?",
+    "options": [
+      "Czechy",
+      "Niemcy",
+      "Turcja",
+      "Meksyk"
+    ],
+    "answer": 0,
+    "timeLimitSec": 16,
+    "explanation": "Praga to stolica państwa Czechy.",
+    "id": "sw_ctr_0012",
+    "category": "swiat"
+  },
+  {
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Jaka jest stolica państwa: Słowacja?",
+    "options": [
+      "Bratysława",
+      "Ułan Bator",
+      "Kopenhaga",
+      "Wellington"
+    ],
+    "answer": 0,
+    "timeLimitSec": 15,
+    "explanation": "Stolicą kraju Słowacja (Europa) jest Bratysława.",
+    "id": "sw_cap_0013",
+    "category": "swiat"
+  },
+  {
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "Którego państwa stolicą jest miasto Bratysława?",
+    "options": [
+      "Słowacja",
+      "Słowenia",
+      "Bułgaria",
+      "Kolumbia"
+    ],
+    "answer": 0,
+    "timeLimitSec": 16,
+    "explanation": "Bratysława to stolica państwa Słowacja.",
+    "id": "sw_ctr_0013",
+    "category": "swiat"
+  },
+  {
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Jaka jest stolica państwa: Węgry?",
+    "options": [
+      "Budapeszt",
+      "Bratysława",
+      "New Delhi",
+      "Bukareszt"
+    ],
+    "answer": 0,
+    "timeLimitSec": 15,
+    "explanation": "Stolicą kraju Węgry (Europa) jest Budapeszt.",
+    "id": "sw_cap_0014",
+    "category": "swiat"
+  },
+  {
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "Którego państwa stolicą jest miasto Budapeszt?",
+    "options": [
+      "Węgry",
+      "Łotwa",
+      "Dania",
+      "Katar"
+    ],
+    "answer": 0,
+    "timeLimitSec": 16,
+    "explanation": "Budapeszt to stolica państwa Węgry.",
+    "id": "sw_ctr_0014",
+    "category": "swiat"
+  },
+  {
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Jaka jest stolica państwa: Rumunia?",
+    "options": [
+      "Bukareszt",
+      "Budapeszt",
+      "Sztokholm",
+      "Kiszyniów"
+    ],
+    "answer": 0,
+    "timeLimitSec": 15,
+    "explanation": "Stolicą kraju Rumunia (Europa) jest Bukareszt.",
+    "id": "sw_cap_0015",
+    "category": "swiat"
+  },
+  {
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "Którego państwa stolicą jest miasto Bukareszt?",
+    "options": [
+      "Rumunia",
+      "Szwecja",
+      "Albania",
+      "Japonia"
+    ],
+    "answer": 0,
+    "timeLimitSec": 16,
+    "explanation": "Bukareszt to stolica państwa Rumunia.",
+    "id": "sw_ctr_0015",
+    "category": "swiat"
+  },
+  {
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Jaka jest stolica państwa: Bułgaria?",
+    "options": [
+      "Sofia",
+      "Tokio",
+      "Kijów",
+      "Ateny"
+    ],
+    "answer": 0,
+    "timeLimitSec": 15,
+    "explanation": "Stolicą kraju Bułgaria (Europa) jest Sofia.",
+    "id": "sw_cap_0016",
+    "category": "swiat"
+  },
+  {
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "Którego państwa stolicą jest miasto Sofia?",
+    "options": [
+      "Bułgaria",
+      "Singapur",
+      "Białoruś",
+      "Mołdawia"
+    ],
+    "answer": 0,
+    "timeLimitSec": 16,
+    "explanation": "Sofia to stolica państwa Bułgaria.",
+    "id": "sw_ctr_0016",
+    "category": "swiat"
+  },
+  {
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Jaka jest stolica państwa: Grecja?",
+    "options": [
+      "Ateny",
+      "Rijad",
+      "Pekin",
+      "Tokio"
+    ],
+    "answer": 0,
+    "timeLimitSec": 15,
+    "explanation": "Stolicą kraju Grecja (Europa) jest Ateny.",
+    "id": "sw_cap_0017",
+    "category": "swiat"
+  },
+  {
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "Którego państwa stolicą jest miasto Ateny?",
+    "options": [
+      "Grecja",
+      "Meksyk",
+      "Włochy",
+      "Belgia"
+    ],
+    "answer": 0,
+    "timeLimitSec": 16,
+    "explanation": "Ateny to stolica państwa Grecja.",
+    "id": "sw_ctr_0017",
+    "category": "swiat"
+  },
+  {
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Jaka jest stolica państwa: Chorwacja?",
+    "options": [
+      "Zagrzeb",
+      "Bangkok",
+      "Lublana",
+      "Caracas"
+    ],
+    "answer": 0,
+    "timeLimitSec": 15,
+    "explanation": "Stolicą kraju Chorwacja (Europa) jest Zagrzeb.",
+    "id": "sw_cap_0018",
+    "category": "swiat"
+  },
+  {
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "Którego państwa stolicą jest miasto Zagrzeb?",
+    "options": [
+      "Chorwacja",
+      "Finlandia",
+      "Argentyna",
+      "Indonezja"
+    ],
+    "answer": 0,
+    "timeLimitSec": 16,
+    "explanation": "Zagrzeb to stolica państwa Chorwacja.",
+    "id": "sw_ctr_0018",
+    "category": "swiat"
+  },
+  {
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Jaka jest stolica państwa: Słowenia?",
+    "options": [
+      "Lublana",
+      "Bangkok",
+      "Nikozja",
+      "Nairobi"
+    ],
+    "answer": 0,
+    "timeLimitSec": 15,
+    "explanation": "Stolicą kraju Słowenia (Europa) jest Lublana.",
+    "id": "sw_cap_0019",
+    "category": "swiat"
+  },
+  {
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "Którego państwa stolicą jest miasto Lublana?",
+    "options": [
+      "Słowenia",
+      "Tanzania",
+      "Białoruś",
+      "Pakistan"
+    ],
+    "answer": 0,
+    "timeLimitSec": 16,
+    "explanation": "Lublana to stolica państwa Słowenia.",
+    "id": "sw_ctr_0019",
+    "category": "swiat"
+  },
+  {
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Jaka jest stolica państwa: Serbia?",
+    "options": [
+      "Belgrad",
+      "Bangkok",
+      "Tbilisi",
+      "Nairobi"
+    ],
+    "answer": 0,
+    "timeLimitSec": 15,
+    "explanation": "Stolicą kraju Serbia (Europa) jest Belgrad.",
+    "id": "sw_cap_0020",
+    "category": "swiat"
+  },
+  {
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "Którego państwa stolicą jest miasto Belgrad?",
+    "options": [
+      "Serbia",
+      "Włochy",
+      "Kanada",
+      "Belgia"
+    ],
+    "answer": 0,
+    "timeLimitSec": 16,
+    "explanation": "Belgrad to stolica państwa Serbia.",
+    "id": "sw_ctr_0020",
+    "category": "swiat"
+  },
+  {
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Jaka jest stolica państwa: Bośnia i Hercegowina?",
+    "options": [
+      "Sarajewo",
+      "Asunción",
+      "Katmandu",
+      "Pretoria"
+    ],
+    "answer": 0,
+    "timeLimitSec": 15,
+    "explanation": "Stolicą kraju Bośnia i Hercegowina (Europa) jest Sarajewo.",
+    "id": "sw_cap_0021",
+    "category": "swiat"
+  },
+  {
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "Którego państwa stolicą jest miasto Sarajewo?",
+    "options": [
+      "Bośnia i Hercegowina",
+      "Szwajcaria",
+      "Azerbejdżan",
+      "Nowa Zelandia"
+    ],
+    "answer": 0,
+    "timeLimitSec": 16,
+    "explanation": "Sarajewo to stolica państwa Bośnia i Hercegowina.",
+    "id": "sw_ctr_0021",
+    "category": "swiat"
+  },
+  {
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Jaka jest stolica państwa: Czarnogóra?",
+    "options": [
+      "Podgorica",
+      "New Delhi",
+      "Helsinki",
+      "Budapeszt"
+    ],
+    "answer": 0,
+    "timeLimitSec": 15,
+    "explanation": "Stolicą kraju Czarnogóra (Europa) jest Podgorica.",
+    "id": "sw_cap_0022",
+    "category": "swiat"
+  },
+  {
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "Którego państwa stolicą jest miasto Podgorica?",
+    "options": [
+      "Czarnogóra",
+      "Luksemburg",
+      "Uzbekistan",
+      "Szwajcaria"
+    ],
+    "answer": 0,
+    "timeLimitSec": 16,
+    "explanation": "Podgorica to stolica państwa Czarnogóra.",
+    "id": "sw_ctr_0022",
+    "category": "swiat"
+  },
+  {
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Jaka jest stolica państwa: Albania?",
+    "options": [
+      "Tirana",
+      "Bogota",
+      "Manila",
+      "Madryt"
+    ],
+    "answer": 0,
+    "timeLimitSec": 15,
+    "explanation": "Stolicą kraju Albania (Europa) jest Tirana.",
+    "id": "sw_cap_0023",
+    "category": "swiat"
+  },
+  {
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "Którego państwa stolicą jest miasto Tirana?",
+    "options": [
+      "Albania",
+      "Malezja",
+      "Armenia",
+      "Japonia"
+    ],
+    "answer": 0,
+    "timeLimitSec": 16,
+    "explanation": "Tirana to stolica państwa Albania.",
+    "id": "sw_ctr_0023",
+    "category": "swiat"
+  },
+  {
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Jaka jest stolica państwa: Macedonia Północna?",
+    "options": [
+      "Skopje",
+      "Panama",
+      "Manila",
+      "Abudża"
+    ],
+    "answer": 0,
+    "timeLimitSec": 15,
+    "explanation": "Stolicą kraju Macedonia Północna (Europa) jest Skopje.",
+    "id": "sw_cap_0024",
+    "category": "swiat"
+  },
+  {
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "Którego państwa stolicą jest miasto Skopje?",
+    "options": [
+      "Macedonia Północna",
+      "Azerbejdżan",
+      "Kazachstan",
+      "Szwajcaria"
+    ],
+    "answer": 0,
+    "timeLimitSec": 16,
+    "explanation": "Skopje to stolica państwa Macedonia Północna.",
+    "id": "sw_ctr_0024",
+    "category": "swiat"
+  },
+  {
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Jaka jest stolica państwa: Dania?",
+    "options": [
+      "Kopenhaga",
+      "Budapeszt",
+      "New Delhi",
+      "Bukareszt"
+    ],
+    "answer": 0,
+    "timeLimitSec": 15,
+    "explanation": "Stolicą kraju Dania (Europa) jest Kopenhaga.",
+    "id": "sw_cap_0025",
+    "category": "swiat"
+  },
+  {
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "Którego państwa stolicą jest miasto Kopenhaga?",
+    "options": [
+      "Dania",
+      "Chiny",
+      "Ghana",
+      "Kenia"
+    ],
+    "answer": 0,
+    "timeLimitSec": 16,
+    "explanation": "Kopenhaga to stolica państwa Dania.",
+    "id": "sw_ctr_0025",
+    "category": "swiat"
+  },
+  {
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Jaka jest stolica państwa: Norwegia?",
+    "options": [
+      "Oslo",
+      "Sofia",
+      "Baku",
+      "Lima"
+    ],
+    "answer": 0,
+    "timeLimitSec": 15,
+    "explanation": "Stolicą kraju Norwegia (Europa) jest Oslo.",
+    "id": "sw_cap_0026",
+    "category": "swiat"
+  },
+  {
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "Którego państwa stolicą jest miasto Oslo?",
+    "options": [
+      "Norwegia",
+      "Mołdawia",
+      "Islandia",
+      "Holandia"
+    ],
+    "answer": 0,
+    "timeLimitSec": 16,
+    "explanation": "Oslo to stolica państwa Norwegia.",
+    "id": "sw_ctr_0026",
+    "category": "swiat"
+  },
+  {
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Jaka jest stolica państwa: Szwecja?",
+    "options": [
+      "Sztokholm",
+      "Budapeszt",
+      "Kopenhaga",
+      "Kiszyniów"
+    ],
+    "answer": 0,
+    "timeLimitSec": 15,
+    "explanation": "Stolicą kraju Szwecja (Europa) jest Sztokholm.",
+    "id": "sw_cap_0027",
+    "category": "swiat"
+  },
+  {
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "Którego państwa stolicą jest miasto Sztokholm?",
+    "options": [
+      "Szwecja",
+      "Boliwia",
+      "Wietnam",
+      "Francja"
+    ],
+    "answer": 0,
+    "timeLimitSec": 16,
+    "explanation": "Sztokholm to stolica państwa Szwecja.",
+    "id": "sw_ctr_0027",
+    "category": "swiat"
+  },
+  {
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Jaka jest stolica państwa: Finlandia?",
+    "options": [
+      "Helsinki",
+      "Katmandu",
+      "Asunción",
+      "Santiago"
+    ],
+    "answer": 0,
+    "timeLimitSec": 15,
+    "explanation": "Stolicą kraju Finlandia (Europa) jest Helsinki.",
+    "id": "sw_cap_0028",
+    "category": "swiat"
+  },
+  {
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "Którego państwa stolicą jest miasto Helsinki?",
+    "options": [
+      "Finlandia",
+      "Wenezuela",
+      "Argentyna",
+      "Australia"
+    ],
+    "answer": 0,
+    "timeLimitSec": 16,
+    "explanation": "Helsinki to stolica państwa Finlandia.",
+    "id": "sw_ctr_0028",
+    "category": "swiat"
+  },
+  {
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Jaka jest stolica państwa: Islandia?",
+    "options": [
+      "Reykjavik",
+      "New Delhi",
+      "Bukareszt",
+      "Podgorica"
+    ],
+    "answer": 0,
+    "timeLimitSec": 15,
+    "explanation": "Stolicą kraju Islandia (Europa) jest Reykjavik.",
+    "id": "sw_cap_0029",
+    "category": "swiat"
+  },
+  {
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "Którego państwa stolicą jest miasto Reykjavik?",
+    "options": [
+      "Islandia",
+      "Paragwaj",
+      "Filipiny",
+      "Białoruś"
+    ],
+    "answer": 0,
+    "timeLimitSec": 16,
+    "explanation": "Reykjavik to stolica państwa Islandia.",
+    "id": "sw_ctr_0029",
+    "category": "swiat"
+  },
+  {
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Jaka jest stolica państwa: Estonia?",
+    "options": [
+      "Tallinn",
+      "Nikozja",
+      "Zagrzeb",
+      "Tbilisi"
+    ],
+    "answer": 0,
+    "timeLimitSec": 15,
+    "explanation": "Stolicą kraju Estonia (Europa) jest Tallinn.",
+    "id": "sw_cap_0030",
+    "category": "swiat"
+  },
+  {
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "Którego państwa stolicą jest miasto Tallinn?",
+    "options": [
+      "Estonia",
+      "Austria",
+      "Albania",
+      "Francja"
+    ],
+    "answer": 0,
+    "timeLimitSec": 16,
+    "explanation": "Tallinn to stolica państwa Estonia.",
+    "id": "sw_ctr_0030",
+    "category": "swiat"
+  },
+  {
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Jaka jest stolica państwa: Łotwa?",
+    "options": [
+      "Ryga",
+      "Oslo",
+      "Seul",
+      "Kair"
+    ],
+    "answer": 0,
+    "timeLimitSec": 15,
+    "explanation": "Stolicą kraju Łotwa (Europa) jest Ryga.",
+    "id": "sw_cap_0031",
+    "category": "swiat"
+  },
+  {
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "Którego państwa stolicą jest miasto Ryga?",
+    "options": [
+      "Łotwa",
+      "Litwa",
+      "Nepal",
+      "Węgry"
+    ],
+    "answer": 0,
+    "timeLimitSec": 16,
+    "explanation": "Ryga to stolica państwa Łotwa.",
+    "id": "sw_ctr_0031",
+    "category": "swiat"
+  },
+  {
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Jaka jest stolica państwa: Litwa?",
+    "options": [
+      "Wilno",
+      "Amman",
+      "Quito",
+      "Sucre"
+    ],
+    "answer": 0,
+    "timeLimitSec": 15,
+    "explanation": "Stolicą kraju Litwa (Europa) jest Wilno.",
+    "id": "sw_cap_0032",
+    "category": "swiat"
+  },
+  {
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "Którego państwa stolicą jest miasto Wilno?",
+    "options": [
+      "Litwa",
+      "Egipt",
+      "Indie",
+      "Rosja"
+    ],
+    "answer": 0,
+    "timeLimitSec": 16,
+    "explanation": "Wilno to stolica państwa Litwa.",
+    "id": "sw_ctr_0032",
+    "category": "swiat"
+  },
+  {
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "Jaka jest stolica państwa: Ukraina?",
+    "options": [
+      "Kijów",
+      "Sofia",
+      "Paryż",
+      "Rabat"
+    ],
+    "answer": 0,
+    "timeLimitSec": 15,
+    "explanation": "Stolicą kraju Ukraina (Europa) jest Kijów.",
+    "id": "sw_cap_0033",
+    "category": "swiat"
+  },
+  {
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Którego państwa stolicą jest miasto Kijów?",
+    "options": [
+      "Ukraina",
+      "Senegal",
+      "Estonia",
+      "Malezja"
+    ],
+    "answer": 0,
+    "timeLimitSec": 16,
+    "explanation": "Kijów to stolica państwa Ukraina.",
+    "id": "sw_ctr_0033",
+    "category": "swiat"
+  },
+  {
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Jaka jest stolica państwa: Białoruś?",
+    "options": [
+      "Mińsk",
+      "Rabat",
+      "Hanoi",
+      "Tokio"
+    ],
+    "answer": 0,
+    "timeLimitSec": 15,
+    "explanation": "Stolicą kraju Białoruś (Europa) jest Mińsk.",
+    "id": "sw_cap_0034",
+    "category": "swiat"
+  },
+  {
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "Którego państwa stolicą jest miasto Mińsk?",
+    "options": [
+      "Białoruś",
+      "Irlandia",
+      "Słowacja",
+      "Mołdawia"
+    ],
+    "answer": 0,
+    "timeLimitSec": 16,
+    "explanation": "Mińsk to stolica państwa Białoruś.",
+    "id": "sw_ctr_0034",
+    "category": "swiat"
+  },
+  {
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Jaka jest stolica państwa: Mołdawia?",
+    "options": [
+      "Kiszyniów",
+      "New Delhi",
+      "Podgorica",
+      "Sztokholm"
+    ],
+    "answer": 0,
+    "timeLimitSec": 15,
+    "explanation": "Stolicą kraju Mołdawia (Europa) jest Kiszyniów.",
+    "id": "sw_cap_0035",
+    "category": "swiat"
+  },
+  {
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "Którego państwa stolicą jest miasto Kiszyniów?",
+    "options": [
+      "Mołdawia",
+      "Słowacja",
+      "Jordania",
+      "Filipiny"
+    ],
+    "answer": 0,
+    "timeLimitSec": 16,
+    "explanation": "Kiszyniów to stolica państwa Mołdawia.",
+    "id": "sw_ctr_0035",
+    "category": "swiat"
+  },
+  {
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Jaka jest stolica państwa: Rosja?",
+    "options": [
+      "Moskwa",
+      "Berlin",
+      "Ankara",
+      "Astana"
+    ],
+    "answer": 0,
+    "timeLimitSec": 15,
+    "explanation": "Stolicą kraju Rosja (Europa/Azja) jest Moskwa.",
+    "id": "sw_cap_0036",
+    "category": "swiat"
+  },
+  {
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "Którego państwa stolicą jest miasto Moskwa?",
+    "options": [
+      "Rosja",
+      "Chile",
+      "Dania",
+      "Łotwa"
+    ],
+    "answer": 0,
+    "timeLimitSec": 16,
+    "explanation": "Moskwa to stolica państwa Rosja.",
+    "id": "sw_ctr_0036",
+    "category": "swiat"
+  },
+  {
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Jaka jest stolica państwa: Malta?",
+    "options": [
+      "Valletta",
+      "Dżakarta",
+      "Asunción",
+      "Katmandu"
+    ],
+    "answer": 0,
+    "timeLimitSec": 15,
+    "explanation": "Stolicą kraju Malta (Europa) jest Valletta.",
+    "id": "sw_cap_0037",
+    "category": "swiat"
+  },
+  {
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "Którego państwa stolicą jest miasto Valletta?",
+    "options": [
+      "Malta",
+      "Dania",
+      "Katar",
+      "Łotwa"
+    ],
+    "answer": 0,
+    "timeLimitSec": 16,
+    "explanation": "Valletta to stolica państwa Malta.",
+    "id": "sw_ctr_0037",
+    "category": "swiat"
+  },
+  {
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Jaka jest stolica państwa: Cypr?",
+    "options": [
+      "Nikozja",
+      "Tallinn",
+      "Nairobi",
+      "Bangkok"
+    ],
+    "answer": 0,
+    "timeLimitSec": 15,
+    "explanation": "Stolicą kraju Cypr (Europa/Azja) jest Nikozja.",
+    "id": "sw_cap_0038",
+    "category": "swiat"
+  },
+  {
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "Którego państwa stolicą jest miasto Nikozja?",
+    "options": [
+      "Cypr",
+      "Malta",
+      "Katar",
+      "Irak"
+    ],
+    "answer": 0,
+    "timeLimitSec": 16,
+    "explanation": "Nikozja to stolica państwa Cypr.",
+    "id": "sw_ctr_0038",
+    "category": "swiat"
+  },
+  {
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Jaka jest stolica państwa: Turcja?",
+    "options": [
+      "Ankara",
+      "Ottawa",
+      "Tirana",
+      "Meksyk"
+    ],
+    "answer": 0,
+    "timeLimitSec": 15,
+    "explanation": "Stolicą kraju Turcja (Azja/Europa) jest Ankara.",
+    "id": "sw_cap_0039",
+    "category": "swiat"
+  },
+  {
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "Którego państwa stolicą jest miasto Ankara?",
+    "options": [
+      "Turcja",
+      "Grecja",
+      "Izrael",
+      "Niemcy"
+    ],
+    "answer": 0,
+    "timeLimitSec": 16,
+    "explanation": "Ankara to stolica państwa Turcja.",
+    "id": "sw_ctr_0039",
+    "category": "swiat"
+  },
+  {
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Jaka jest stolica państwa: Gruzja?",
+    "options": [
+      "Tbilisi",
+      "Tallinn",
+      "Lublana",
+      "Bangkok"
+    ],
+    "answer": 0,
+    "timeLimitSec": 15,
+    "explanation": "Stolicą kraju Gruzja (Azja/Europa) jest Tbilisi.",
+    "id": "sw_cap_0040",
+    "category": "swiat"
+  },
+  {
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "Którego państwa stolicą jest miasto Tbilisi?",
+    "options": [
+      "Gruzja",
+      "Belgia",
+      "Grecja",
+      "Niemcy"
+    ],
+    "answer": 0,
+    "timeLimitSec": 16,
+    "explanation": "Tbilisi to stolica państwa Gruzja.",
+    "id": "sw_ctr_0040",
+    "category": "swiat"
+  },
+  {
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Jaka jest stolica państwa: Armenia?",
+    "options": [
+      "Erywań",
+      "Hawana",
+      "Moskwa",
+      "Algier"
+    ],
+    "answer": 0,
+    "timeLimitSec": 15,
+    "explanation": "Stolicą kraju Armenia (Azja/Europa) jest Erywań.",
+    "id": "sw_cap_0041",
+    "category": "swiat"
+  },
+  {
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "Którego państwa stolicą jest miasto Erywań?",
+    "options": [
+      "Armenia",
+      "Szwecja",
+      "Etiopia",
+      "Wietnam"
+    ],
+    "answer": 0,
+    "timeLimitSec": 16,
+    "explanation": "Erywań to stolica państwa Armenia.",
+    "id": "sw_ctr_0041",
+    "category": "swiat"
+  },
+  {
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Jaka jest stolica państwa: Azerbejdżan?",
+    "options": [
+      "Baku",
+      "Rzym",
+      "Kair",
+      "Ryga"
+    ],
+    "answer": 0,
+    "timeLimitSec": 15,
+    "explanation": "Stolicą kraju Azerbejdżan (Azja/Europa) jest Baku.",
+    "id": "sw_cap_0042",
+    "category": "swiat"
+  },
+  {
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "Którego państwa stolicą jest miasto Baku?",
+    "options": [
+      "Azerbejdżan",
+      "Indonezja",
+      "Wenezuela",
+      "Luksemburg"
+    ],
+    "answer": 0,
+    "timeLimitSec": 16,
+    "explanation": "Baku to stolica państwa Azerbejdżan.",
+    "id": "sw_ctr_0042",
+    "category": "swiat"
+  },
+  {
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "Jaka jest stolica państwa: Japonia?",
+    "options": [
+      "Tokio",
+      "Paryż",
+      "Ateny",
+      "Wilno"
+    ],
+    "answer": 0,
+    "timeLimitSec": 15,
+    "explanation": "Stolicą kraju Japonia (Azja) jest Tokio.",
+    "id": "sw_cap_0043",
+    "category": "swiat"
+  },
+  {
+    "difficulty": 4,
+    "type": "mcq",
+    "prompt": "Którego państwa stolicą jest miasto Tokio?",
+    "options": [
+      "Japonia",
+      "Ekwador",
+      "Albania",
+      "Senegal"
+    ],
+    "answer": 0,
+    "timeLimitSec": 16,
+    "explanation": "Tokio to stolica państwa Japonia.",
+    "id": "sw_ctr_0043",
+    "category": "swiat"
+  },
+  {
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "Jaka jest stolica państwa: Chiny?",
+    "options": [
+      "Pekin",
+      "Mińsk",
+      "Rijad",
+      "Sofia"
+    ],
+    "answer": 0,
+    "timeLimitSec": 15,
+    "explanation": "Stolicą kraju Chiny (Azja) jest Pekin.",
+    "id": "sw_cap_0044",
+    "category": "swiat"
+  },
+  {
+    "difficulty": 4,
+    "type": "mcq",
+    "prompt": "Którego państwa stolicą jest miasto Pekin?",
+    "options": [
+      "Chiny",
+      "Katar",
+      "Ghana",
+      "Egipt"
+    ],
+    "answer": 0,
+    "timeLimitSec": 16,
+    "explanation": "Pekin to stolica państwa Chiny.",
+    "id": "sw_ctr_0044",
+    "category": "swiat"
+  },
+  {
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "Jaka jest stolica państwa: Korea Południowa?",
+    "options": [
+      "Seul",
+      "Baku",
+      "Sofia",
+      "Oslo"
+    ],
+    "answer": 0,
+    "timeLimitSec": 15,
+    "explanation": "Stolicą kraju Korea Południowa (Azja) jest Seul.",
+    "id": "sw_cap_0045",
+    "category": "swiat"
+  },
+  {
+    "difficulty": 4,
+    "type": "mcq",
+    "prompt": "Którego państwa stolicą jest miasto Seul?",
+    "options": [
+      "Korea Południowa",
+      "Wielka Brytania",
+      "Azerbejdżan",
+      "Nowa Zelandia"
+    ],
+    "answer": 0,
+    "timeLimitSec": 16,
+    "explanation": "Seul to stolica państwa Korea Południowa.",
+    "id": "sw_ctr_0045",
+    "category": "swiat"
+  },
+  {
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "Jaka jest stolica państwa: Indie?",
+    "options": [
+      "New Delhi",
+      "Abu Zabi",
+      "Budapeszt",
+      "Islamabad"
+    ],
+    "answer": 0,
+    "timeLimitSec": 15,
+    "explanation": "Stolicą kraju Indie (Azja) jest New Delhi.",
+    "id": "sw_cap_0046",
+    "category": "swiat"
+  },
+  {
+    "difficulty": 4,
+    "type": "mcq",
+    "prompt": "Którego państwa stolicą jest miasto New Delhi?",
+    "options": [
+      "Indie",
+      "Węgry",
+      "Malta",
+      "Chiny"
+    ],
+    "answer": 0,
+    "timeLimitSec": 16,
+    "explanation": "New Delhi to stolica państwa Indie.",
+    "id": "sw_ctr_0046",
+    "category": "swiat"
+  },
+  {
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "Jaka jest stolica państwa: Tajlandia?",
+    "options": [
+      "Bangkok",
+      "Caracas",
+      "Tallinn",
+      "Teheran"
+    ],
+    "answer": 0,
+    "timeLimitSec": 15,
+    "explanation": "Stolicą kraju Tajlandia (Azja) jest Bangkok.",
+    "id": "sw_cap_0047",
+    "category": "swiat"
+  },
+  {
+    "difficulty": 4,
+    "type": "mcq",
+    "prompt": "Którego państwa stolicą jest miasto Bangkok?",
+    "options": [
+      "Tajlandia",
+      "Sri Lanka",
+      "Algieria",
+      "Australia"
+    ],
+    "answer": 0,
+    "timeLimitSec": 16,
+    "explanation": "Bangkok to stolica państwa Tajlandia.",
+    "id": "sw_ctr_0047",
+    "category": "swiat"
+  },
+  {
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "Jaka jest stolica państwa: Wietnam?",
+    "options": [
+      "Hanoi",
+      "Praga",
+      "Rijad",
+      "Berno"
+    ],
+    "answer": 0,
+    "timeLimitSec": 15,
+    "explanation": "Stolicą kraju Wietnam (Azja) jest Hanoi.",
+    "id": "sw_cap_0048",
+    "category": "swiat"
+  },
+  {
+    "difficulty": 4,
+    "type": "mcq",
+    "prompt": "Którego państwa stolicą jest miasto Hanoi?",
+    "options": [
+      "Wietnam",
+      "Austria",
+      "Japonia",
+      "Malezja"
+    ],
+    "answer": 0,
+    "timeLimitSec": 16,
+    "explanation": "Hanoi to stolica państwa Wietnam.",
+    "id": "sw_ctr_0048",
+    "category": "swiat"
+  },
+  {
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "Jaka jest stolica państwa: Indonezja?",
+    "options": [
+      "Dżakarta",
+      "Kingston",
+      "Singapur",
+      "Sarajewo"
+    ],
+    "answer": 0,
+    "timeLimitSec": 15,
+    "explanation": "Stolicą kraju Indonezja (Azja) jest Dżakarta.",
+    "id": "sw_cap_0049",
+    "category": "swiat"
+  },
+  {
+    "difficulty": 4,
+    "type": "mcq",
+    "prompt": "Którego państwa stolicą jest miasto Dżakarta?",
+    "options": [
+      "Indonezja",
+      "Hiszpania",
+      "Tajlandia",
+      "Wenezuela"
+    ],
+    "answer": 0,
+    "timeLimitSec": 16,
+    "explanation": "Dżakarta to stolica państwa Indonezja.",
+    "id": "sw_ctr_0049",
+    "category": "swiat"
+  },
+  {
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "Jaka jest stolica państwa: Malezja?",
+    "options": [
+      "Kuala Lumpur",
+      "Antananarywa",
+      "Ułan Bator",
+      "Montevideo"
+    ],
+    "answer": 0,
+    "timeLimitSec": 15,
+    "explanation": "Stolicą kraju Malezja (Azja) jest Kuala Lumpur.",
+    "id": "sw_cap_0050",
+    "category": "swiat"
+  },
+  {
+    "difficulty": 4,
+    "type": "mcq",
+    "prompt": "Którego państwa stolicą jest miasto Kuala Lumpur?",
+    "options": [
+      "Malezja",
+      "Estonia",
+      "Wietnam",
+      "Francja"
+    ],
+    "answer": 0,
+    "timeLimitSec": 16,
+    "explanation": "Kuala Lumpur to stolica państwa Malezja.",
+    "id": "sw_ctr_0050",
+    "category": "swiat"
+  },
+  {
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "Jaka jest stolica państwa: Filipiny?",
+    "options": [
+      "Manila",
+      "Algier",
+      "Londyn",
+      "Berlin"
+    ],
+    "answer": 0,
+    "timeLimitSec": 15,
+    "explanation": "Stolicą kraju Filipiny (Azja) jest Manila.",
+    "id": "sw_cap_0051",
+    "category": "swiat"
+  },
+  {
+    "difficulty": 4,
+    "type": "mcq",
+    "prompt": "Którego państwa stolicą jest miasto Manila?",
+    "options": [
+      "Filipiny",
+      "Singapur",
+      "Mołdawia",
+      "Islandia"
+    ],
+    "answer": 0,
+    "timeLimitSec": 16,
+    "explanation": "Manila to stolica państwa Filipiny.",
+    "id": "sw_ctr_0051",
+    "category": "swiat"
+  },
+  {
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "Jaka jest stolica państwa: Kazachstan?",
+    "options": [
+      "Astana",
+      "Skopje",
+      "Ottawa",
+      "Meksyk"
+    ],
+    "answer": 0,
+    "timeLimitSec": 15,
+    "explanation": "Stolicą kraju Kazachstan (Azja) jest Astana.",
+    "id": "sw_cap_0052",
+    "category": "swiat"
+  },
+  {
+    "difficulty": 4,
+    "type": "mcq",
+    "prompt": "Którego państwa stolicą jest miasto Astana?",
+    "options": [
+      "Kazachstan",
+      "Tajlandia",
+      "Kostaryka",
+      "Luksemburg"
+    ],
+    "answer": 0,
+    "timeLimitSec": 16,
+    "explanation": "Astana to stolica państwa Kazachstan.",
+    "id": "sw_ctr_0052",
+    "category": "swiat"
+  },
+  {
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "Jaka jest stolica państwa: Mongolia?",
+    "options": [
+      "Ułan Bator",
+      "Islamabad",
+      "Jerozolima",
+      "Luksemburg"
+    ],
+    "answer": 0,
+    "timeLimitSec": 15,
+    "explanation": "Stolicą kraju Mongolia (Azja) jest Ułan Bator.",
+    "id": "sw_cap_0053",
+    "category": "swiat"
+  },
+  {
+    "difficulty": 4,
+    "type": "mcq",
+    "prompt": "Którego państwa stolicą jest miasto Ułan Bator?",
+    "options": [
+      "Mongolia",
+      "Słowenia",
+      "Holandia",
+      "Islandia"
+    ],
+    "answer": 0,
+    "timeLimitSec": 16,
+    "explanation": "Ułan Bator to stolica państwa Mongolia.",
+    "id": "sw_ctr_0053",
+    "category": "swiat"
+  },
+  {
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "Jaka jest stolica państwa: Nepal?",
+    "options": [
+      "Katmandu",
+      "Abu Zabi",
+      "Canberra",
+      "Helsinki"
+    ],
+    "answer": 0,
+    "timeLimitSec": 15,
+    "explanation": "Stolicą kraju Nepal (Azja) jest Katmandu.",
+    "id": "sw_cap_0054",
+    "category": "swiat"
+  },
+  {
+    "difficulty": 4,
+    "type": "mcq",
+    "prompt": "Którego państwa stolicą jest miasto Katmandu?",
+    "options": [
+      "Nepal",
+      "Rosja",
+      "Ghana",
+      "Indie"
+    ],
+    "answer": 0,
+    "timeLimitSec": 16,
+    "explanation": "Katmandu to stolica państwa Nepal.",
+    "id": "sw_ctr_0054",
+    "category": "swiat"
+  },
+  {
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "Jaka jest stolica państwa: Sri Lanka?",
+    "options": [
+      "Sri Dźajawardanapura Kotte",
+      "Bratysława",
+      "Luksemburg",
+      "Jerozolima"
+    ],
+    "answer": 0,
+    "timeLimitSec": 15,
+    "explanation": "Stolicą kraju Sri Lanka (Azja) jest Sri Dźajawardanapura Kotte.",
+    "id": "sw_cap_0055",
+    "category": "swiat"
+  },
+  {
+    "difficulty": 4,
+    "type": "mcq",
+    "prompt": "Którego państwa stolicą jest miasto Sri Dźajawardanapura Kotte?",
+    "options": [
+      "Sri Lanka",
+      "Finlandia",
+      "Tajlandia",
+      "Jordania"
+    ],
+    "answer": 0,
+    "timeLimitSec": 16,
+    "explanation": "Sri Dźajawardanapura Kotte to stolica państwa Sri Lanka.",
+    "id": "sw_ctr_0055",
+    "category": "swiat"
+  },
+  {
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "Jaka jest stolica państwa: Pakistan?",
+    "options": [
+      "Islamabad",
+      "Amsterdam",
+      "Kiszyniów",
+      "Budapeszt"
+    ],
+    "answer": 0,
+    "timeLimitSec": 15,
+    "explanation": "Stolicą kraju Pakistan (Azja) jest Islamabad.",
+    "id": "sw_cap_0056",
+    "category": "swiat"
+  },
+  {
+    "difficulty": 4,
+    "type": "mcq",
+    "prompt": "Którego państwa stolicą jest miasto Islamabad?",
+    "options": [
+      "Pakistan",
+      "Holandia",
+      "Brazylia",
+      "Paragwaj"
+    ],
+    "answer": 0,
+    "timeLimitSec": 16,
+    "explanation": "Islamabad to stolica państwa Pakistan.",
+    "id": "sw_ctr_0056",
+    "category": "swiat"
+  },
+  {
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "Jaka jest stolica państwa: Iran?",
+    "options": [
+      "Teheran",
+      "Bangkok",
+      "Lizbona",
+      "Tbilisi"
+    ],
+    "answer": 0,
+    "timeLimitSec": 15,
+    "explanation": "Stolicą kraju Iran (Azja) jest Teheran.",
+    "id": "sw_cap_0057",
+    "category": "swiat"
+  },
+  {
+    "difficulty": 4,
+    "type": "mcq",
+    "prompt": "Którego państwa stolicą jest miasto Teheran?",
+    "options": [
+      "Iran",
+      "Cypr",
+      "Irak",
+      "Nepal"
+    ],
+    "answer": 0,
+    "timeLimitSec": 16,
+    "explanation": "Teheran to stolica państwa Iran.",
+    "id": "sw_ctr_0057",
+    "category": "swiat"
+  },
+  {
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "Jaka jest stolica państwa: Irak?",
+    "options": [
+      "Bagdad",
+      "Skopje",
+      "Manila",
+      "Ankara"
+    ],
+    "answer": 0,
+    "timeLimitSec": 15,
+    "explanation": "Stolicą kraju Irak (Azja) jest Bagdad.",
+    "id": "sw_cap_0058",
+    "category": "swiat"
+  },
+  {
+    "difficulty": 4,
+    "type": "mcq",
+    "prompt": "Którego państwa stolicą jest miasto Bagdad?",
+    "options": [
+      "Irak",
+      "Iran",
+      "Rosja",
+      "Kuba"
+    ],
+    "answer": 0,
+    "timeLimitSec": 16,
+    "explanation": "Bagdad to stolica państwa Irak.",
+    "id": "sw_ctr_0058",
+    "category": "swiat"
+  },
+  {
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "Jaka jest stolica państwa: Arabia Saudyjska?",
+    "options": [
+      "Rijad",
+      "Ateny",
+      "Kijów",
+      "Tunis"
+    ],
+    "answer": 0,
+    "timeLimitSec": 15,
+    "explanation": "Stolicą kraju Arabia Saudyjska (Azja) jest Rijad.",
+    "id": "sw_cap_0059",
+    "category": "swiat"
+  },
+  {
+    "difficulty": 4,
+    "type": "mcq",
+    "prompt": "Którego państwa stolicą jest miasto Rijad?",
+    "options": [
+      "Arabia Saudyjska",
+      "Wielka Brytania",
+      "Madagaskar",
+      "Szwajcaria"
+    ],
+    "answer": 0,
+    "timeLimitSec": 16,
+    "explanation": "Rijad to stolica państwa Arabia Saudyjska.",
+    "id": "sw_ctr_0059",
+    "category": "swiat"
+  },
+  {
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "Jaka jest stolica państwa: Izrael?",
+    "options": [
+      "Jerozolima",
+      "Wellington",
+      "Budapeszt",
+      "Bratysława"
+    ],
+    "answer": 0,
+    "timeLimitSec": 15,
+    "explanation": "Stolicą kraju Izrael (Azja) jest Jerozolima.",
+    "id": "sw_cap_0060",
+    "category": "swiat"
+  },
+  {
+    "difficulty": 4,
+    "type": "mcq",
+    "prompt": "Którego państwa stolicą jest miasto Jerozolima?",
+    "options": [
+      "Izrael",
+      "Panama",
+      "Maroko",
+      "Grecja"
+    ],
+    "answer": 0,
+    "timeLimitSec": 16,
+    "explanation": "Jerozolima to stolica państwa Izrael.",
+    "id": "sw_ctr_0060",
+    "category": "swiat"
+  },
+  {
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "Jaka jest stolica państwa: Jordania?",
+    "options": [
+      "Amman",
+      "Tokio",
+      "Berno",
+      "Rijad"
+    ],
+    "answer": 0,
+    "timeLimitSec": 15,
+    "explanation": "Stolicą kraju Jordania (Azja) jest Amman.",
+    "id": "sw_cap_0061",
+    "category": "swiat"
+  },
+  {
+    "difficulty": 4,
+    "type": "mcq",
+    "prompt": "Którego państwa stolicą jest miasto Amman?",
+    "options": [
+      "Jordania",
+      "Mongolia",
+      "Filipiny",
+      "Singapur"
+    ],
+    "answer": 0,
+    "timeLimitSec": 16,
+    "explanation": "Amman to stolica państwa Jordania.",
+    "id": "sw_ctr_0061",
+    "category": "swiat"
+  },
+  {
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "Jaka jest stolica państwa: Zjednoczone Emiraty Arabskie?",
+    "options": [
+      "Abu Zabi",
+      "Sarajewo",
+      "Katmandu",
+      "Kingston"
+    ],
+    "answer": 0,
+    "timeLimitSec": 15,
+    "explanation": "Stolicą kraju Zjednoczone Emiraty Arabskie (Azja) jest Abu Zabi.",
+    "id": "sw_cap_0062",
+    "category": "swiat"
+  },
+  {
+    "difficulty": 4,
+    "type": "mcq",
+    "prompt": "Którego państwa stolicą jest miasto Abu Zabi?",
+    "options": [
+      "Zjednoczone Emiraty Arabskie",
+      "Uzbekistan",
+      "Korea Południowa",
+      "Bośnia i Hercegowina"
+    ],
+    "answer": 0,
+    "timeLimitSec": 16,
+    "explanation": "Abu Zabi to stolica państwa Zjednoczone Emiraty Arabskie.",
+    "id": "sw_ctr_0062",
+    "category": "swiat"
+  },
+  {
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "Jaka jest stolica państwa: Katar?",
+    "options": [
+      "Doha",
+      "Kair",
+      "Rabat",
+      "Rijad"
+    ],
+    "answer": 0,
+    "timeLimitSec": 15,
+    "explanation": "Stolicą kraju Katar (Azja) jest Doha.",
+    "id": "sw_cap_0063",
+    "category": "swiat"
+  },
+  {
+    "difficulty": 4,
+    "type": "mcq",
+    "prompt": "Którego państwa stolicą jest miasto Doha?",
+    "options": [
+      "Katar",
+      "Dania",
+      "Egipt",
+      "Indie"
+    ],
+    "answer": 0,
+    "timeLimitSec": 16,
+    "explanation": "Doha to stolica państwa Katar.",
+    "id": "sw_ctr_0063",
+    "category": "swiat"
+  },
+  {
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "Jaka jest stolica państwa: Uzbekistan?",
+    "options": [
+      "Taszkent",
+      "Dżakarta",
+      "Bruksela",
+      "Asunción"
+    ],
+    "answer": 0,
+    "timeLimitSec": 15,
+    "explanation": "Stolicą kraju Uzbekistan (Azja) jest Taszkent.",
+    "id": "sw_cap_0064",
+    "category": "swiat"
+  },
+  {
+    "difficulty": 4,
+    "type": "mcq",
+    "prompt": "Którego państwa stolicą jest miasto Taszkent?",
+    "options": [
+      "Uzbekistan",
+      "Szwajcaria",
+      "Azerbejdżan",
+      "Portugalia"
+    ],
+    "answer": 0,
+    "timeLimitSec": 16,
+    "explanation": "Taszkent to stolica państwa Uzbekistan.",
+    "id": "sw_ctr_0064",
+    "category": "swiat"
+  },
+  {
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "Jaka jest stolica państwa: USA?",
+    "options": [
+      "Waszyngton",
+      "Bratysława",
+      "Montevideo",
+      "Wellington"
+    ],
+    "answer": 0,
+    "timeLimitSec": 15,
+    "explanation": "Stolicą kraju USA (Ameryka Północna) jest Waszyngton.",
+    "id": "sw_cap_0065",
+    "category": "swiat"
+  },
+  {
+    "difficulty": 4,
+    "type": "mcq",
+    "prompt": "Którego państwa stolicą jest miasto Waszyngton?",
+    "options": [
+      "USA",
+      "Iran",
+      "RPA",
+      "Irak"
+    ],
+    "answer": 0,
+    "timeLimitSec": 16,
+    "explanation": "Waszyngton to stolica państwa USA.",
+    "id": "sw_ctr_0065",
+    "category": "swiat"
+  },
+  {
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "Jaka jest stolica państwa: Kanada?",
+    "options": [
+      "Ottawa",
+      "Madryt",
+      "Algier",
+      "Hawana"
+    ],
+    "answer": 0,
+    "timeLimitSec": 15,
+    "explanation": "Stolicą kraju Kanada (Ameryka Północna) jest Ottawa.",
+    "id": "sw_cap_0066",
+    "category": "swiat"
+  },
+  {
+    "difficulty": 4,
+    "type": "mcq",
+    "prompt": "Którego państwa stolicą jest miasto Ottawa?",
+    "options": [
+      "Kanada",
+      "Panama",
+      "Gruzja",
+      "Czechy"
+    ],
+    "answer": 0,
+    "timeLimitSec": 16,
+    "explanation": "Ottawa to stolica państwa Kanada.",
+    "id": "sw_ctr_0066",
+    "category": "swiat"
+  },
+  {
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "Jaka jest stolica państwa: Kuba?",
+    "options": [
+      "Hawana",
+      "Wiedeń",
+      "Algier",
+      "Ottawa"
+    ],
+    "answer": 0,
+    "timeLimitSec": 15,
+    "explanation": "Stolicą kraju Kuba (Ameryka Północna) jest Hawana.",
+    "id": "sw_cap_0067",
+    "category": "swiat"
+  },
+  {
+    "difficulty": 4,
+    "type": "mcq",
+    "prompt": "Którego państwa stolicą jest miasto Hawana?",
+    "options": [
+      "Kuba",
+      "Egipt",
+      "Rosja",
+      "Iran"
+    ],
+    "answer": 0,
+    "timeLimitSec": 16,
+    "explanation": "Hawana to stolica państwa Kuba.",
+    "id": "sw_ctr_0067",
+    "category": "swiat"
+  },
+  {
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "Jaka jest stolica państwa: Jamajka?",
+    "options": [
+      "Kingston",
+      "Pretoria",
+      "Singapur",
+      "San José"
+    ],
+    "answer": 0,
+    "timeLimitSec": 15,
+    "explanation": "Stolicą kraju Jamajka (Ameryka Północna) jest Kingston.",
+    "id": "sw_cap_0068",
+    "category": "swiat"
+  },
+  {
+    "difficulty": 4,
+    "type": "mcq",
+    "prompt": "Którego państwa stolicą jest miasto Kingston?",
+    "options": [
+      "Jamajka",
+      "Austria",
+      "Etiopia",
+      "Nigeria"
+    ],
+    "answer": 0,
+    "timeLimitSec": 16,
+    "explanation": "Kingston to stolica państwa Jamajka.",
+    "id": "sw_ctr_0068",
+    "category": "swiat"
+  },
+  {
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "Jaka jest stolica państwa: Kostaryka?",
+    "options": [
+      "San José",
+      "Sarajewo",
+      "Asunción",
+      "Helsinki"
+    ],
+    "answer": 0,
+    "timeLimitSec": 15,
+    "explanation": "Stolicą kraju Kostaryka (Ameryka Północna) jest San José.",
+    "id": "sw_cap_0069",
+    "category": "swiat"
+  },
+  {
+    "difficulty": 4,
+    "type": "mcq",
+    "prompt": "Którego państwa stolicą jest miasto San José?",
+    "options": [
+      "Kostaryka",
+      "Bułgaria",
+      "Argentyna",
+      "Hiszpania"
+    ],
+    "answer": 0,
+    "timeLimitSec": 16,
+    "explanation": "San José to stolica państwa Kostaryka.",
+    "id": "sw_ctr_0069",
+    "category": "swiat"
+  },
+  {
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "Jaka jest stolica państwa: Brazylia?",
+    "options": [
+      "Brasília",
+      "Abu Zabi",
+      "Pretoria",
+      "Dżakarta"
+    ],
+    "answer": 0,
+    "timeLimitSec": 15,
+    "explanation": "Stolicą kraju Brazylia (Ameryka Południowa) jest Brasília.",
+    "id": "sw_cap_0070",
+    "category": "swiat"
+  },
+  {
+    "difficulty": 4,
+    "type": "mcq",
+    "prompt": "Którego państwa stolicą jest miasto Brasília?",
+    "options": [
+      "Brazylia",
+      "Mołdawia",
+      "Bułgaria",
+      "Islandia"
+    ],
+    "answer": 0,
+    "timeLimitSec": 16,
+    "explanation": "Brasília to stolica państwa Brazylia.",
+    "id": "sw_ctr_0070",
+    "category": "swiat"
+  },
+  {
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "Jaka jest stolica państwa: Argentyna?",
+    "options": [
+      "Buenos Aires",
+      "Addis Abeba",
+      "Bratysława",
+      "Luksemburg"
+    ],
+    "answer": 0,
+    "timeLimitSec": 15,
+    "explanation": "Stolicą kraju Argentyna (Ameryka Południowa) jest Buenos Aires.",
+    "id": "sw_cap_0071",
+    "category": "swiat"
+  },
+  {
+    "difficulty": 4,
+    "type": "mcq",
+    "prompt": "Którego państwa stolicą jest miasto Buenos Aires?",
+    "options": [
+      "Argentyna",
+      "Tajlandia",
+      "Chorwacja",
+      "Sri Lanka"
+    ],
+    "answer": 0,
+    "timeLimitSec": 16,
+    "explanation": "Buenos Aires to stolica państwa Argentyna.",
+    "id": "sw_ctr_0071",
+    "category": "swiat"
+  },
+  {
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "Jaka jest stolica państwa: Chile?",
+    "options": [
+      "Santiago",
+      "Sarajewo",
+      "Dżakarta",
+      "Abu Zabi"
+    ],
+    "answer": 0,
+    "timeLimitSec": 15,
+    "explanation": "Stolicą kraju Chile (Ameryka Południowa) jest Santiago.",
+    "id": "sw_cap_0072",
+    "category": "swiat"
+  },
+  {
+    "difficulty": 4,
+    "type": "mcq",
+    "prompt": "Którego państwa stolicą jest miasto Santiago?",
+    "options": [
+      "Chile",
+      "Litwa",
+      "Indie",
+      "Nepal"
+    ],
+    "answer": 0,
+    "timeLimitSec": 16,
+    "explanation": "Santiago to stolica państwa Chile.",
+    "id": "sw_ctr_0072",
+    "category": "swiat"
+  },
+  {
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "Jaka jest stolica państwa: Kolumbia?",
+    "options": [
+      "Bogota",
+      "Ottawa",
+      "Tirana",
+      "Meksyk"
+    ],
+    "answer": 0,
+    "timeLimitSec": 15,
+    "explanation": "Stolicą kraju Kolumbia (Ameryka Południowa) jest Bogota.",
+    "id": "sw_cap_0073",
+    "category": "swiat"
+  },
+  {
+    "difficulty": 4,
+    "type": "mcq",
+    "prompt": "Którego państwa stolicą jest miasto Bogota?",
+    "options": [
+      "Kolumbia",
+      "Białoruś",
+      "Islandia",
+      "Norwegia"
+    ],
+    "answer": 0,
+    "timeLimitSec": 16,
+    "explanation": "Bogota to stolica państwa Kolumbia.",
+    "id": "sw_ctr_0073",
+    "category": "swiat"
+  },
+  {
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "Jaka jest stolica państwa: Peru?",
+    "options": [
+      "Lima",
+      "Kair",
+      "Rzym",
+      "Ryga"
+    ],
+    "answer": 0,
+    "timeLimitSec": 15,
+    "explanation": "Stolicą kraju Peru (Ameryka Południowa) jest Lima.",
+    "id": "sw_cap_0074",
+    "category": "swiat"
+  },
+  {
+    "difficulty": 4,
+    "type": "mcq",
+    "prompt": "Którego państwa stolicą jest miasto Lima?",
+    "options": [
+      "Peru",
+      "Węgry",
+      "Kuba",
+      "Nepal"
+    ],
+    "answer": 0,
+    "timeLimitSec": 16,
+    "explanation": "Lima to stolica państwa Peru.",
+    "id": "sw_ctr_0074",
+    "category": "swiat"
+  },
+  {
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "Jaka jest stolica państwa: Ekwador?",
+    "options": [
+      "Quito",
+      "Wilno",
+      "Tokio",
+      "Berno"
+    ],
+    "answer": 0,
+    "timeLimitSec": 15,
+    "explanation": "Stolicą kraju Ekwador (Ameryka Południowa) jest Quito.",
+    "id": "sw_cap_0075",
+    "category": "swiat"
+  },
+  {
+    "difficulty": 4,
+    "type": "mcq",
+    "prompt": "Którego państwa stolicą jest miasto Quito?",
+    "options": [
+      "Ekwador",
+      "Etiopia",
+      "Wietnam",
+      "Rumunia"
+    ],
+    "answer": 0,
+    "timeLimitSec": 16,
+    "explanation": "Quito to stolica państwa Ekwador.",
+    "id": "sw_ctr_0075",
+    "category": "swiat"
+  },
+  {
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "Jaka jest stolica państwa: Urugwaj?",
+    "options": [
+      "Montevideo",
+      "New Delhi",
+      "Kopenhaga",
+      "Waszyngton"
+    ],
+    "answer": 0,
+    "timeLimitSec": 15,
+    "explanation": "Stolicą kraju Urugwaj (Ameryka Południowa) jest Montevideo.",
+    "id": "sw_cap_0076",
+    "category": "swiat"
+  },
+  {
+    "difficulty": 4,
+    "type": "mcq",
+    "prompt": "Którego państwa stolicą jest miasto Montevideo?",
+    "options": [
+      "Urugwaj",
+      "Nigeria",
+      "Malezja",
+      "Ukraina"
+    ],
+    "answer": 0,
+    "timeLimitSec": 16,
+    "explanation": "Montevideo to stolica państwa Urugwaj.",
+    "id": "sw_ctr_0076",
+    "category": "swiat"
+  },
+  {
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "Jaka jest stolica państwa: Paragwaj?",
+    "options": [
+      "Asunción",
+      "Taszkent",
+      "Dżakarta",
+      "Kingston"
+    ],
+    "answer": 0,
+    "timeLimitSec": 15,
+    "explanation": "Stolicą kraju Paragwaj (Ameryka Południowa) jest Asunción.",
+    "id": "sw_cap_0077",
+    "category": "swiat"
+  },
+  {
+    "difficulty": 4,
+    "type": "mcq",
+    "prompt": "Którego państwa stolicą jest miasto Asunción?",
+    "options": [
+      "Paragwaj",
+      "Irlandia",
+      "Białoruś",
+      "Algieria"
+    ],
+    "answer": 0,
+    "timeLimitSec": 16,
+    "explanation": "Asunción to stolica państwa Paragwaj.",
+    "id": "sw_ctr_0077",
+    "category": "swiat"
+  },
+  {
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "Jaka jest stolica państwa: Boliwia?",
+    "options": [
+      "Sucre",
+      "Hanoi",
+      "Rijad",
+      "Berno"
+    ],
+    "answer": 0,
+    "timeLimitSec": 15,
+    "explanation": "Stolicą kraju Boliwia (Ameryka Południowa) jest Sucre.",
+    "id": "sw_cap_0078",
+    "category": "swiat"
+  },
+  {
+    "difficulty": 4,
+    "type": "mcq",
+    "prompt": "Którego państwa stolicą jest miasto Sucre?",
+    "options": [
+      "Boliwia",
+      "Szwecja",
+      "Armenia",
+      "Etiopia"
+    ],
+    "answer": 0,
+    "timeLimitSec": 16,
+    "explanation": "Sucre to stolica państwa Boliwia.",
+    "id": "sw_ctr_0078",
+    "category": "swiat"
+  },
+  {
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "Jaka jest stolica państwa: Wenezuela?",
+    "options": [
+      "Caracas",
+      "Nairobi",
+      "Teheran",
+      "Tallinn"
+    ],
+    "answer": 0,
+    "timeLimitSec": 15,
+    "explanation": "Stolicą kraju Wenezuela (Ameryka Południowa) jest Caracas.",
+    "id": "sw_cap_0079",
+    "category": "swiat"
+  },
+  {
+    "difficulty": 4,
+    "type": "mcq",
+    "prompt": "Którego państwa stolicą jest miasto Caracas?",
+    "options": [
+      "Wenezuela",
+      "Finlandia",
+      "Kostaryka",
+      "Hiszpania"
+    ],
+    "answer": 0,
+    "timeLimitSec": 16,
+    "explanation": "Caracas to stolica państwa Wenezuela.",
+    "id": "sw_ctr_0079",
+    "category": "swiat"
+  },
+  {
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "Jaka jest stolica państwa: Egipt?",
+    "options": [
+      "Kair",
+      "Oslo",
+      "Doha",
+      "Lima"
+    ],
+    "answer": 0,
+    "timeLimitSec": 15,
+    "explanation": "Stolicą kraju Egipt (Afryka) jest Kair.",
+    "id": "sw_cap_0080",
+    "category": "swiat"
+  },
+  {
+    "difficulty": 4,
+    "type": "mcq",
+    "prompt": "Którego państwa stolicą jest miasto Kair?",
+    "options": [
+      "Egipt",
+      "Nepal",
+      "Chiny",
+      "Węgry"
+    ],
+    "answer": 0,
+    "timeLimitSec": 16,
+    "explanation": "Kair to stolica państwa Egipt.",
+    "id": "sw_ctr_0080",
+    "category": "swiat"
+  },
+  {
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "Jaka jest stolica państwa: Maroko?",
+    "options": [
+      "Rabat",
+      "Tokio",
+      "Paryż",
+      "Mińsk"
+    ],
+    "answer": 0,
+    "timeLimitSec": 15,
+    "explanation": "Stolicą kraju Maroko (Afryka) jest Rabat.",
+    "id": "sw_cap_0081",
+    "category": "swiat"
+  },
+  {
+    "difficulty": 4,
+    "type": "mcq",
+    "prompt": "Którego państwa stolicą jest miasto Rabat?",
+    "options": [
+      "Maroko",
+      "Kanada",
+      "Serbia",
+      "Czechy"
+    ],
+    "answer": 0,
+    "timeLimitSec": 16,
+    "explanation": "Rabat to stolica państwa Maroko.",
+    "id": "sw_ctr_0081",
+    "category": "swiat"
+  },
+  {
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "Jaka jest stolica państwa: Algieria?",
+    "options": [
+      "Algier",
+      "Moskwa",
+      "Astana",
+      "Skopje"
+    ],
+    "answer": 0,
+    "timeLimitSec": 15,
+    "explanation": "Stolicą kraju Algieria (Afryka) jest Algier.",
+    "id": "sw_cap_0082",
+    "category": "swiat"
+  },
+  {
+    "difficulty": 4,
+    "type": "mcq",
+    "prompt": "Którego państwa stolicą jest miasto Algier?",
+    "options": [
+      "Algieria",
+      "Holandia",
+      "Mongolia",
+      "Bułgaria"
+    ],
+    "answer": 0,
+    "timeLimitSec": 16,
+    "explanation": "Algier to stolica państwa Algieria.",
+    "id": "sw_ctr_0082",
+    "category": "swiat"
+  },
+  {
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "Jaka jest stolica państwa: Tunezja?",
+    "options": [
+      "Tunis",
+      "Pekin",
+      "Tokio",
+      "Praga"
+    ],
+    "answer": 0,
+    "timeLimitSec": 15,
+    "explanation": "Stolicą kraju Tunezja (Afryka) jest Tunis.",
+    "id": "sw_cap_0083",
+    "category": "swiat"
+  },
+  {
+    "difficulty": 4,
+    "type": "mcq",
+    "prompt": "Którego państwa stolicą jest miasto Tunis?",
+    "options": [
+      "Tunezja",
+      "Ekwador",
+      "Austria",
+      "Rumunia"
+    ],
+    "answer": 0,
+    "timeLimitSec": 16,
+    "explanation": "Tunis to stolica państwa Tunezja.",
+    "id": "sw_ctr_0083",
+    "category": "swiat"
+  },
+  {
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "Jaka jest stolica państwa: RPA?",
+    "options": [
+      "Pretoria",
+      "Singapur",
+      "Canberra",
+      "San José"
+    ],
+    "answer": 0,
+    "timeLimitSec": 15,
+    "explanation": "Stolicą kraju RPA (Afryka) jest Pretoria.",
+    "id": "sw_cap_0084",
+    "category": "swiat"
+  },
+  {
+    "difficulty": 4,
+    "type": "mcq",
+    "prompt": "Którego państwa stolicą jest miasto Pretoria?",
+    "options": [
+      "RPA",
+      "Irak",
+      "Malta",
+      "Kenia"
+    ],
+    "answer": 0,
+    "timeLimitSec": 16,
+    "explanation": "Pretoria to stolica państwa RPA.",
+    "id": "sw_ctr_0084",
+    "category": "swiat"
+  },
+  {
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "Jaka jest stolica państwa: Kenia?",
+    "options": [
+      "Nairobi",
+      "Belgrad",
+      "Teheran",
+      "Bangkok"
+    ],
+    "answer": 0,
+    "timeLimitSec": 15,
+    "explanation": "Stolicą kraju Kenia (Afryka) jest Nairobi.",
+    "id": "sw_cap_0085",
+    "category": "swiat"
+  },
+  {
+    "difficulty": 4,
+    "type": "mcq",
+    "prompt": "Którego państwa stolicą jest miasto Nairobi?",
+    "options": [
+      "Kenia",
+      "Chiny",
+      "Nepal",
+      "Ghana"
+    ],
+    "answer": 0,
+    "timeLimitSec": 16,
+    "explanation": "Nairobi to stolica państwa Kenia.",
+    "id": "sw_ctr_0085",
+    "category": "swiat"
+  },
+  {
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "Jaka jest stolica państwa: Nigeria?",
+    "options": [
+      "Abudża",
+      "Manila",
+      "Erywań",
+      "Ankara"
+    ],
+    "answer": 0,
+    "timeLimitSec": 15,
+    "explanation": "Stolicą kraju Nigeria (Afryka) jest Abudża.",
+    "id": "sw_cap_0086",
+    "category": "swiat"
+  },
+  {
+    "difficulty": 4,
+    "type": "mcq",
+    "prompt": "Którego państwa stolicą jest miasto Abudża?",
+    "options": [
+      "Nigeria",
+      "Estonia",
+      "Francja",
+      "Japonia"
+    ],
+    "answer": 0,
+    "timeLimitSec": 16,
+    "explanation": "Abudża to stolica państwa Nigeria.",
+    "id": "sw_ctr_0086",
+    "category": "swiat"
+  },
+  {
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "Jaka jest stolica państwa: Etiopia?",
+    "options": [
+      "Addis Abeba",
+      "Kuala Lumpur",
+      "Luksemburg",
+      "Antananarywa"
+    ],
+    "answer": 0,
+    "timeLimitSec": 15,
+    "explanation": "Stolicą kraju Etiopia (Afryka) jest Addis Abeba.",
+    "id": "sw_cap_0087",
+    "category": "swiat"
+  },
+  {
+    "difficulty": 4,
+    "type": "mcq",
+    "prompt": "Którego państwa stolicą jest miasto Addis Abeba?",
+    "options": [
+      "Etiopia",
+      "Armenia",
+      "Ekwador",
+      "Ukraina"
+    ],
+    "answer": 0,
+    "timeLimitSec": 16,
+    "explanation": "Addis Abeba to stolica państwa Etiopia.",
+    "id": "sw_ctr_0087",
+    "category": "swiat"
+  },
+  {
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "Jaka jest stolica państwa: Ghana?",
+    "options": [
+      "Akra",
+      "Ryga",
+      "Wilno",
+      "Lima"
+    ],
+    "answer": 0,
+    "timeLimitSec": 15,
+    "explanation": "Stolicą kraju Ghana (Afryka) jest Akra.",
+    "id": "sw_cap_0088",
+    "category": "swiat"
+  },
+  {
+    "difficulty": 4,
+    "type": "mcq",
+    "prompt": "Którego państwa stolicą jest miasto Akra?",
+    "options": [
+      "Ghana",
+      "Dania",
+      "Indie",
+      "Kenia"
+    ],
+    "answer": 0,
+    "timeLimitSec": 16,
+    "explanation": "Akra to stolica państwa Ghana.",
+    "id": "sw_ctr_0088",
+    "category": "swiat"
+  },
+  {
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "Jaka jest stolica państwa: Senegal?",
+    "options": [
+      "Dakar",
+      "Kijów",
+      "Mińsk",
+      "Wilno"
+    ],
+    "answer": 0,
+    "timeLimitSec": 15,
+    "explanation": "Stolicą kraju Senegal (Afryka) jest Dakar.",
+    "id": "sw_cap_0089",
+    "category": "swiat"
+  },
+  {
+    "difficulty": 4,
+    "type": "mcq",
+    "prompt": "Którego państwa stolicą jest miasto Dakar?",
+    "options": [
+      "Senegal",
+      "Armenia",
+      "Boliwia",
+      "Rumunia"
+    ],
+    "answer": 0,
+    "timeLimitSec": 16,
+    "explanation": "Dakar to stolica państwa Senegal.",
+    "id": "sw_ctr_0089",
+    "category": "swiat"
+  },
+  {
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "Jaka jest stolica państwa: Tanzania?",
+    "options": [
+      "Dodoma",
+      "Wiedeń",
+      "Algier",
+      "Manila"
+    ],
+    "answer": 0,
+    "timeLimitSec": 15,
+    "explanation": "Stolicą kraju Tanzania (Afryka) jest Dodoma.",
+    "id": "sw_cap_0090",
+    "category": "swiat"
+  },
+  {
+    "difficulty": 4,
+    "type": "mcq",
+    "prompt": "Którego państwa stolicą jest miasto Dodoma?",
+    "options": [
+      "Tanzania",
+      "Kolumbia",
+      "Algieria",
+      "Filipiny"
+    ],
+    "answer": 0,
+    "timeLimitSec": 16,
+    "explanation": "Dodoma to stolica państwa Tanzania.",
+    "id": "sw_ctr_0090",
+    "category": "swiat"
+  },
+  {
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "Jaka jest stolica państwa: Madagaskar?",
+    "options": [
+      "Antananarywa",
+      "Jerozolima",
+      "Wellington",
+      "Addis Abeba"
+    ],
+    "answer": 0,
+    "timeLimitSec": 15,
+    "explanation": "Stolicą kraju Madagaskar (Afryka) jest Antananarywa.",
+    "id": "sw_cap_0091",
+    "category": "swiat"
+  },
+  {
+    "difficulty": 4,
+    "type": "mcq",
+    "prompt": "Którego państwa stolicą jest miasto Antananarywa?",
+    "options": [
+      "Madagaskar",
+      "Indonezja",
+      "Luksemburg",
+      "Chorwacja"
+    ],
+    "answer": 0,
+    "timeLimitSec": 16,
+    "explanation": "Antananarywa to stolica państwa Madagaskar.",
+    "id": "sw_ctr_0091",
+    "category": "swiat"
+  },
+  {
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "Jaka jest stolica państwa: Australia?",
+    "options": [
+      "Canberra",
+      "Taszkent",
+      "Valletta",
+      "Abu Zabi"
+    ],
+    "answer": 0,
+    "timeLimitSec": 15,
+    "explanation": "Stolicą kraju Australia (Australia i Oceania) jest Canberra.",
+    "id": "sw_cap_0092",
+    "category": "swiat"
+  },
+  {
+    "difficulty": 4,
+    "type": "mcq",
+    "prompt": "Którego państwa stolicą jest miasto Canberra?",
+    "options": [
+      "Australia",
+      "Kostaryka",
+      "Chorwacja",
+      "Wenezuela"
+    ],
+    "answer": 0,
+    "timeLimitSec": 16,
+    "explanation": "Canberra to stolica państwa Australia.",
+    "id": "sw_ctr_0092",
+    "category": "swiat"
+  },
+  {
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "Jaka jest stolica państwa: Nowa Zelandia?",
+    "options": [
+      "Wellington",
+      "Montevideo",
+      "Luksemburg",
+      "Waszyngton"
+    ],
+    "answer": 0,
+    "timeLimitSec": 15,
+    "explanation": "Stolicą kraju Nowa Zelandia (Australia i Oceania) jest Wellington.",
+    "id": "sw_cap_0093",
+    "category": "swiat"
+  },
+  {
+    "difficulty": 4,
+    "type": "mcq",
+    "prompt": "Którego państwa stolicą jest miasto Wellington?",
+    "options": [
+      "Nowa Zelandia",
+      "Portugalia",
+      "Szwajcaria",
+      "Wielka Brytania"
+    ],
+    "answer": 0,
+    "timeLimitSec": 16,
+    "explanation": "Wellington to stolica państwa Nowa Zelandia.",
+    "id": "sw_ctr_0093",
+    "category": "swiat"
+  },
+  {
+    "difficulty": 2,
+    "type": "order",
+    "prompt": "Ułóż kontynenty od największego do najmniejszego.",
+    "options": [
+      "Azja",
+      "Afryka",
+      "Ameryka Północna",
+      "Europa"
+    ],
+    "timeLimitSec": 22,
+    "explanation": "Azja (~44 mln km²) jest zdecydowanie największa.",
+    "id": "sw_ord_0001",
+    "category": "swiat"
+  },
+  {
+    "difficulty": 2,
+    "type": "order",
+    "prompt": "Ułóż oceany od największego do najmniejszego.",
+    "options": [
+      "Spokojny",
+      "Atlantycki",
+      "Indyjski",
+      "Arktyczny"
+    ],
+    "timeLimitSec": 22,
+    "explanation": "Pacyfik zajmuje około 1/3 powierzchni Ziemi.",
+    "id": "sw_ord_0002",
+    "category": "swiat"
   }
 ]

@@ -1,13 +1,70 @@
 {
   "schemaVersion": 1,
   "lang": "pl",
-  "title": "Wielki Turniej — Baza Pytań PL",
+  "title": "Wielki Turniej — Baza 1000+ Pytań PL",
   "packs": [
-    { "id": "polska", "name": "Polska i Historia", "icon": "🇵🇱", "file": "polska.json", "color": "#D92638" },
-    { "id": "swiat", "name": "Świat i Nauka", "icon": "🌍", "file": "swiat.json", "color": "#3B82F6" },
-    { "id": "popkultura", "name": "Film, Muzyka i Gry", "icon": "🎬", "file": "popkultura.json", "color": "#8B5CF6" },
-    { "id": "kuchnia", "name": "Jedzenie i Życie", "icon": "🌭", "file": "kuchnia.json", "color": "#66C200" },
-    { "id": "sport_tech", "name": "Sport i Technologia", "icon": "⚽", "file": "sport_tech.json", "color": "#F59E0B" },
-    { "id": "szybkie", "name": "Szybkie i Liczbowe", "icon": "⚡", "file": "szybkie.json", "color": "#F06449" }
+    {
+      "id": "obrazkowe",
+      "name": "Obrazkowe i Rebusy",
+      "icon": "🖼️",
+      "file": "obrazkowe.json",
+      "color": "#EC4899"
+    },
+    {
+      "id": "polska",
+      "name": "Polska i Geografia",
+      "icon": "🇵🇱",
+      "file": "polska.json",
+      "color": "#D92638"
+    },
+    {
+      "id": "swiat",
+      "name": "Świat i Stolice",
+      "icon": "🌍",
+      "file": "swiat.json",
+      "color": "#3B82F6"
+    },
+    {
+      "id": "historia_lit",
+      "name": "Historia i Literatura",
+      "icon": "📚",
+      "file": "historia_lit.json",
+      "color": "#A855F7"
+    },
+    {
+      "id": "nauka_matma",
+      "name": "Nauka i Matematyka",
+      "icon": "🧪",
+      "file": "nauka_matma.json",
+      "color": "#14B8A6"
+    },
+    {
+      "id": "popkultura",
+      "name": "Film, Muzyka i Gry",
+      "icon": "🎬",
+      "file": "popkultura.json",
+      "color": "#8B5CF6"
+    },
+    {
+      "id": "kuchnia",
+      "name": "Jedzenie i Życie",
+      "icon": "🌭",
+      "file": "kuchnia.json",
+      "color": "#66C200"
+    },
+    {
+      "id": "sport_tech",
+      "name": "Sport i Technologia",
+      "icon": "⚽",
+      "file": "sport_tech.json",
+      "color": "#F59E0B"
+    },
+    {
+      "id": "szybkie",
+      "name": "Szybkie P/F i Liczby",
+      "icon": "⚡",
+      "file": "szybkie.json",
+      "color": "#F06449"
+    }
   ]
 }

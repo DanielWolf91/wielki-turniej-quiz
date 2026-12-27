@@ -1,4 +1,4 @@
-import { AVATARS, CHARACTER_AVATARS, renderAvatarHtml } from './js/dataLoader.js';
+import { AVATARS, CHARACTER_AVATARS, renderAvatarHtml, renderMediaHtml } from './js/dataLoader.js';
 
 const LETTERS = ['A', 'B', 'C', 'D', 'E', 'F'];
 
@@ -154,6 +154,7 @@ function renderState(state) {
     const q = state.question;
     document.getElementById('play-mod').textContent = `🎡 ${state.wheel?.shortLabel || '×1'}`;
     document.getElementById('play-prompt').textContent = q.prompt;
+    document.getElementById('play-media').innerHTML = renderMediaHtml(q.media);
     const area = document.getElementById('play-input-area');
 
     if (q.type === 'mcq' && Array.isArray(q.options)) {

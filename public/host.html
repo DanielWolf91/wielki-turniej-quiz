@@ -50,7 +50,11 @@
         </div>
 
         <div class="card">
-          <h3 style="margin:0 0 12px;">Ustawienia turnieju</h3>
+          <h3 style="margin:0 0 12px;">Tryb gry i ustawienia</h3>
+          <div class="field" style="margin-bottom:14px;">
+            <label>Wybierz tryb</label>
+            <div id="cfg-modes" class="mode-grid"></div>
+          </div>
           <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:12px;margin-bottom:14px;">
             <div class="field">
               <label for="cfg-count">Liczba pytań</label>
@@ -59,6 +63,7 @@
                 <option value="10" selected>10 (standard)</option>
                 <option value="15">15 (dłuższa)</option>
                 <option value="20">20 (maraton)</option>
+                <option value="30">30 (turniej mega)</option>
               </select>
             </div>
             <div class="field">
@@ -120,6 +125,7 @@
         <div class="timer-track"><div class="timer-fill" id="q-timer-bar"></div></div>
 
         <h2 class="question-text" id="q-prompt">Treść pytania</h2>
+        <div id="q-media"></div>
 
         <div id="q-options" class="options-grid"></div>
         <div id="q-special-hint" class="explanation-box hidden" style="background:rgba(59,130,246,0.14);border-color:rgba(59,130,246,0.45);"></div>

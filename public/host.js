@@ -7,7 +7,16 @@ import {
   calculateScore,
   pickWheelSegment,
 } from './js/quizEngine.js';
-import { loadQuestionBank, AVATARS, isValidAvatar, getAvatarColor, renderAvatarHtml } from './js/dataLoader.js';
+import {
+  loadQuestionBank,
+  AVATARS,
+  GAME_MODES,
+  findGameMode,
+  isValidAvatar,
+  getAvatarColor,
+  renderAvatarHtml,
+  renderMediaHtml,
+} from './js/dataLoader.js';
 
 const LETTERS = ['A', 'B', 'C', 'D', 'E', 'F'];
 const TYPE_LABELS = {
@@ -112,6 +121,7 @@ function makePublicSnapshot() {
       color: p.color,
       score: p.score,
       streak: p.streak,
+      lives: typeof p.lives === 'number' ? p.lives : null,
       connected: p.connected,
       answered: room.phase === 'QUESTION' ? room.answers.has(p.id) : false,
       lastDelta: p.lastDelta ?? 0,
@@ -186,7 +196,8 @@ function lockAndRevealRoom() {
 
   const currentQ = room.questions[room.roundIndex];
   const wheel = room.currentWheel || WHEEL_SEGMENTS[0];
-  const timeLimitSec = wheel.timeLimitOverride || currentQ.timeLimitSec || 20;
+  const mode = findGameMode(room.settings.modeId);
+  const timeLimitSec = wheel.timeLimitOverride || mode.timeLimitOverride || currentQ.timeLimitSec || 20;
 
   for (const player of room.players.values()) {
     const sub = room.answers.get(player.id);
@@ -209,6 +220,9 @@ function lockAndRevealRoom() {
       player.streak = 0;
       player.lastDelta = 0;
       player.lastCorrect = sub ? false : null;
+      if (mode.survivalLives > 0 && typeof player.lives === 'number' && player.lives > 0) {
+        player.lives -= 1;
+      }
     }
   }
 
@@ -229,7 +243,9 @@ function startQuestionPhase() {
     return;
   }
   const wheel = room.currentWheel || WHEEL_SEGMENTS[0];
-  const timeLimitSec = room.settings.noTimer ? 0 : (wheel.timeLimitOverride || currentQ.timeLimitSec || 20);
+  const mode = findGameMode(room.settings.modeId);
+  const baseLimit = mode.timeLimitOverride || currentQ.timeLimitSec || 20;
+  const timeLimitSec = room.settings.noTimer ? 0 : (wheel.timeLimitOverride || baseLimit);
   room.answers.clear();
   room.phase = 'QUESTION';
   room.questionStartedAt = Date.now();
@@ -290,6 +306,7 @@ function renderPlayerPodiums(containerId, players, allowKick = false, revealMode
         <div class="player-avatar">${renderAvatarHtml(p.avatar, 62)}</div>
         <div class="player-name">${escapeHtml(p.name)}</div>
         <div class="player-score">${p.score}</div>
+        ${typeof p.lives === 'number' && room?.settings?.modeId === 'survival' ? `<div class="lives-row">${p.lives > 0 ? '❤️'.repeat(p.lives) : '💔'}</div>` : ''}
         ${status ? `<div style="margin-top:6px;font-size:0.82rem;font-weight:800;color:${p.lastCorrect ? '#98f033' : '#a7c9b3'};">${status}</div>` : ''}
         ${p.streak >= 2 ? `<div style="margin-top:4px;font-size:0.78rem;color:#fde047;font-weight:800;">🔥 seria ${p.streak}</div>` : ''}
       </div>
@@ -377,6 +394,7 @@ function renderRoom(state) {
     document.getElementById('q-type-badge').textContent = TYPE_LABELS[q.type] || q.type;
     document.getElementById('q-progress').textContent = `${state.answeredCount} / ${state.totalPlayers} odpowiedziało`;
     document.getElementById('q-prompt').textContent = q.prompt;
+    document.getElementById('q-media').innerHTML = renderMediaHtml(q.media);
 
     const optsEl = document.getElementById('q-options');
     const hintEl = document.getElementById('q-special-hint');
@@ -590,8 +608,11 @@ function handlePlayerConnection(conn) {
   });
 }
 
+let selectedModeId = 'classic';
+
 function readSettings() {
   return {
+    modeId: selectedModeId,
     count: Number(document.getElementById('cfg-count').value) || 10,
     difficulty: document.getElementById('cfg-diff').value || 'all',
     categories: Array.from(document.querySelectorAll('#cfg-cats .chip.active')).map((b) => b.dataset.cat),
@@ -648,6 +669,26 @@ async function init() {
     questionBank = bank.questions;
     packs = bank.packs;
 
+    const modesEl = document.getElementById('cfg-modes');
+    if (modesEl) {
+      modesEl.innerHTML = GAME_MODES.map((m, i) => `
+        <button type="button" class="mode-card ${i === 0 ? 'active' : ''}" data-mode="${m.id}">
+          <div class="mode-card-title">${m.icon} ${m.name}</div>
+          <div class="mode-card-desc">${m.desc}</div>
+        </button>
+      `).join('');
+      modesEl.querySelectorAll('.mode-card').forEach((card) => {
+        card.addEventListener('click', () => {
+          modesEl.querySelectorAll('.mode-card').forEach((c) => c.classList.remove('active'));
+          card.classList.add('active');
+          selectedModeId = card.dataset.mode;
+          const m = findGameMode(selectedModeId);
+          document.getElementById('cfg-wheel').checked = Boolean(m.useWheelDefault);
+          if (room) room.settings = readSettings();
+        });
+      });
+    }
+
     const catsEl = document.getElementById('cfg-cats');
     catsEl.innerHTML = packs.map((p) =>
       `<button type="button" class="chip" data-cat="${escapeHtml(p.id)}">${escapeHtml(p.icon)} ${escapeHtml(p.name)} (${p.count})</button>`
@@ -674,19 +715,26 @@ async function init() {
 document.getElementById('btn-start').addEventListener('click', () => {
   window.WT_SFX.ensure();
   room.settings = readSettings();
-  const picked = selectQuestions(questionBank, {
+  const mode = findGameMode(room.settings.modeId);
+  const pool = mode.onlyMedia ? questionBank.filter((q) => Boolean(q.media)) : questionBank;
+  const picked = selectQuestions(pool, {
     count: room.settings.count,
-    categories: room.settings.categories.length ? room.settings.categories : null,
-    difficulty: room.settings.difficulty,
+    categories: mode.onlyMedia ? null : (room.settings.categories.length ? room.settings.categories : null),
+    types: mode.allowedTypes || null,
+    difficulty: mode.difficultyOverride || room.settings.difficulty,
     seenMap: room.seenMap,
-    progressiveDifficulty: true,
+    progressiveDifficulty: !mode.difficultyOverride,
   });
   const now = Date.now();
   for (const q of picked.questions) room.seenMap[q.id] = now;
   room.questions = picked.questions;
   room.roundIndex = 0;
   for (const p of room.players.values()) {
-    p.score = 0; p.streak = 0; p.lastDelta = 0; p.lastCorrect = null;
+    p.score = 0;
+    p.streak = 0;
+    p.lives = mode.survivalLives > 0 ? mode.survivalLives : null;
+    p.lastDelta = 0;
+    p.lastCorrect = null;
   }
   if (room.settings.useWheel) {
     const spin = pickWheelSegment();

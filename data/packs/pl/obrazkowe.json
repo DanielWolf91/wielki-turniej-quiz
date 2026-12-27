@@ -1,0 +1,2438 @@
+[
+  {
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "Czyja to flaga?",
+    "options": [
+      "Polska",
+      "Czechy",
+      "Japonia",
+      "Gabon"
+    ],
+    "answer": 0,
+    "timeLimitSec": 15,
+    "media": {
+      "kind": "image",
+      "src": "./assets/quiz/flags/polska.svg",
+      "alt": "Flaga państwa"
+    },
+    "explanation": "To oficjalna flaga państwa: Polska.",
+    "id": "img_flag_0001",
+    "category": "obrazkowe"
+  },
+  {
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "Czyja to flaga?",
+    "options": [
+      "Niemcy",
+      "Grecja",
+      "Turcja",
+      "Belgia"
+    ],
+    "answer": 0,
+    "timeLimitSec": 15,
+    "media": {
+      "kind": "image",
+      "src": "./assets/quiz/flags/niemcy.svg",
+      "alt": "Flaga państwa"
+    },
+    "explanation": "To oficjalna flaga państwa: Niemcy.",
+    "id": "img_flag_0002",
+    "category": "obrazkowe"
+  },
+  {
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "Czyja to flaga?",
+    "options": [
+      "Francja",
+      "Estonia",
+      "Ukraina",
+      "Islandia"
+    ],
+    "answer": 0,
+    "timeLimitSec": 15,
+    "media": {
+      "kind": "image",
+      "src": "./assets/quiz/flags/francja.svg",
+      "alt": "Flaga państwa"
+    },
+    "explanation": "To oficjalna flaga państwa: Francja.",
+    "id": "img_flag_0003",
+    "category": "obrazkowe"
+  },
+  {
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "Czyja to flaga?",
+    "options": [
+      "Włochy",
+      "Niemcy",
+      "Czechy",
+      "Kanada"
+    ],
+    "answer": 0,
+    "timeLimitSec": 15,
+    "media": {
+      "kind": "image",
+      "src": "./assets/quiz/flags/wlochy.svg",
+      "alt": "Flaga państwa"
+    },
+    "explanation": "To oficjalna flaga państwa: Włochy.",
+    "id": "img_flag_0004",
+    "category": "obrazkowe"
+  },
+  {
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "Czyja to flaga?",
+    "options": [
+      "Ukraina",
+      "Estonia",
+      "Szwecja",
+      "Rumunia"
+    ],
+    "answer": 0,
+    "timeLimitSec": 15,
+    "media": {
+      "kind": "image",
+      "src": "./assets/quiz/flags/ukraina.svg",
+      "alt": "Flaga państwa"
+    },
+    "explanation": "To oficjalna flaga państwa: Ukraina.",
+    "id": "img_flag_0005",
+    "category": "obrazkowe"
+  },
+  {
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Czyja to flaga?",
+    "options": [
+      "Czechy",
+      "Belgia",
+      "Polska",
+      "Francja"
+    ],
+    "answer": 0,
+    "timeLimitSec": 15,
+    "media": {
+      "kind": "image",
+      "src": "./assets/quiz/flags/czechy.svg",
+      "alt": "Flaga państwa"
+    },
+    "explanation": "To oficjalna flaga państwa: Czechy.",
+    "id": "img_flag_0006",
+    "category": "obrazkowe"
+  },
+  {
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "Czyja to flaga?",
+    "options": [
+      "Hiszpania",
+      "Brazylia",
+      "Finlandia",
+      "Holandia"
+    ],
+    "answer": 0,
+    "timeLimitSec": 15,
+    "media": {
+      "kind": "image",
+      "src": "./assets/quiz/flags/hiszpania.svg",
+      "alt": "Flaga państwa"
+    },
+    "explanation": "To oficjalna flaga państwa: Hiszpania.",
+    "id": "img_flag_0007",
+    "category": "obrazkowe"
+  },
+  {
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "Czyja to flaga?",
+    "options": [
+      "Japonia",
+      "Szwecja",
+      "Armenia",
+      "Austria"
+    ],
+    "answer": 0,
+    "timeLimitSec": 15,
+    "media": {
+      "kind": "image",
+      "src": "./assets/quiz/flags/japonia.svg",
+      "alt": "Flaga państwa"
+    },
+    "explanation": "To oficjalna flaga państwa: Japonia.",
+    "id": "img_flag_0008",
+    "category": "obrazkowe"
+  },
+  {
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "Czyja to flaga?",
+    "options": [
+      "Szwecja",
+      "Rumunia",
+      "Japonia",
+      "Estonia"
+    ],
+    "answer": 0,
+    "timeLimitSec": 15,
+    "media": {
+      "kind": "image",
+      "src": "./assets/quiz/flags/szwecja.svg",
+      "alt": "Flaga państwa"
+    },
+    "explanation": "To oficjalna flaga państwa: Szwecja.",
+    "id": "img_flag_0009",
+    "category": "obrazkowe"
+  },
+  {
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Czyja to flaga?",
+    "options": [
+      "Norwegia",
+      "Rumunia",
+      "Francja",
+      "Brazylia"
+    ],
+    "answer": 0,
+    "timeLimitSec": 15,
+    "media": {
+      "kind": "image",
+      "src": "./assets/quiz/flags/norwegia.svg",
+      "alt": "Flaga państwa"
+    },
+    "explanation": "To oficjalna flaga państwa: Norwegia.",
+    "id": "img_flag_0010",
+    "category": "obrazkowe"
+  },
+  {
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Czyja to flaga?",
+    "options": [
+      "Finlandia",
+      "Islandia",
+      "Bułgaria",
+      "Holandia"
+    ],
+    "answer": 0,
+    "timeLimitSec": 15,
+    "media": {
+      "kind": "image",
+      "src": "./assets/quiz/flags/finlandia.svg",
+      "alt": "Flaga państwa"
+    },
+    "explanation": "To oficjalna flaga państwa: Finlandia.",
+    "id": "img_flag_0011",
+    "category": "obrazkowe"
+  },
+  {
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Czyja to flaga?",
+    "options": [
+      "Dania",
+      "Turcja",
+      "Węgry",
+      "Malta"
+    ],
+    "answer": 0,
+    "timeLimitSec": 15,
+    "media": {
+      "kind": "image",
+      "src": "./assets/quiz/flags/dania.svg",
+      "alt": "Flaga państwa"
+    },
+    "explanation": "To oficjalna flaga państwa: Dania.",
+    "id": "img_flag_0012",
+    "category": "obrazkowe"
+  },
+  {
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "Czyja to flaga?",
+    "options": [
+      "Islandia",
+      "Holandia",
+      "Hiszpania",
+      "Irlandia"
+    ],
+    "answer": 0,
+    "timeLimitSec": 15,
+    "media": {
+      "kind": "image",
+      "src": "./assets/quiz/flags/islandia.svg",
+      "alt": "Flaga państwa"
+    },
+    "explanation": "To oficjalna flaga państwa: Islandia.",
+    "id": "img_flag_0013",
+    "category": "obrazkowe"
+  },
+  {
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "Czyja to flaga?",
+    "options": [
+      "Szwajcaria",
+      "Finlandia",
+      "Tajlandia",
+      "Argentyna"
+    ],
+    "answer": 0,
+    "timeLimitSec": 15,
+    "media": {
+      "kind": "image",
+      "src": "./assets/quiz/flags/szwajcaria.svg",
+      "alt": "Flaga państwa"
+    },
+    "explanation": "To oficjalna flaga państwa: Szwajcaria.",
+    "id": "img_flag_0014",
+    "category": "obrazkowe"
+  },
+  {
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Czyja to flaga?",
+    "options": [
+      "Austria",
+      "Bułgaria",
+      "Japonia",
+      "Rumunia"
+    ],
+    "answer": 0,
+    "timeLimitSec": 15,
+    "media": {
+      "kind": "image",
+      "src": "./assets/quiz/flags/austria.svg",
+      "alt": "Flaga państwa"
+    },
+    "explanation": "To oficjalna flaga państwa: Austria.",
+    "id": "img_flag_0015",
+    "category": "obrazkowe"
+  },
+  {
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Czyja to flaga?",
+    "options": [
+      "Belgia",
+      "Kanada",
+      "Czechy",
+      "Polska"
+    ],
+    "answer": 0,
+    "timeLimitSec": 15,
+    "media": {
+      "kind": "image",
+      "src": "./assets/quiz/flags/belgia.svg",
+      "alt": "Flaga państwa"
+    },
+    "explanation": "To oficjalna flaga państwa: Belgia.",
+    "id": "img_flag_0016",
+    "category": "obrazkowe"
+  },
+  {
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Czyja to flaga?",
+    "options": [
+      "Holandia",
+      "Botswana",
+      "Islandia",
+      "Brazylia"
+    ],
+    "answer": 0,
+    "timeLimitSec": 15,
+    "media": {
+      "kind": "image",
+      "src": "./assets/quiz/flags/holandia.svg",
+      "alt": "Flaga państwa"
+    },
+    "explanation": "To oficjalna flaga państwa: Holandia.",
+    "id": "img_flag_0017",
+    "category": "obrazkowe"
+  },
+  {
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Czyja to flaga?",
+    "options": [
+      "Irlandia",
+      "Norwegia",
+      "Islandia",
+      "Holandia"
+    ],
+    "answer": 0,
+    "timeLimitSec": 15,
+    "media": {
+      "kind": "image",
+      "src": "./assets/quiz/flags/irlandia.svg",
+      "alt": "Flaga państwa"
+    },
+    "explanation": "To oficjalna flaga państwa: Irlandia.",
+    "id": "img_flag_0018",
+    "category": "obrazkowe"
+  },
+  {
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Czyja to flaga?",
+    "options": [
+      "Węgry",
+      "Niemcy",
+      "Rosja",
+      "Gabon"
+    ],
+    "answer": 0,
+    "timeLimitSec": 15,
+    "media": {
+      "kind": "image",
+      "src": "./assets/quiz/flags/wegry.svg",
+      "alt": "Flaga państwa"
+    },
+    "explanation": "To oficjalna flaga państwa: Węgry.",
+    "id": "img_flag_0019",
+    "category": "obrazkowe"
+  },
+  {
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "Czyja to flaga?",
+    "options": [
+      "Rumunia",
+      "Estonia",
+      "Austria",
+      "Japonia"
+    ],
+    "answer": 0,
+    "timeLimitSec": 15,
+    "media": {
+      "kind": "image",
+      "src": "./assets/quiz/flags/rumunia.svg",
+      "alt": "Flaga państwa"
+    },
+    "explanation": "To oficjalna flaga państwa: Rumunia.",
+    "id": "img_flag_0020",
+    "category": "obrazkowe"
+  },
+  {
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "Czyja to flaga?",
+    "options": [
+      "Bułgaria",
+      "Botswana",
+      "Ukraina",
+      "Holandia"
+    ],
+    "answer": 0,
+    "timeLimitSec": 15,
+    "media": {
+      "kind": "image",
+      "src": "./assets/quiz/flags/bulgaria.svg",
+      "alt": "Flaga państwa"
+    },
+    "explanation": "To oficjalna flaga państwa: Bułgaria.",
+    "id": "img_flag_0021",
+    "category": "obrazkowe"
+  },
+  {
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Czyja to flaga?",
+    "options": [
+      "Litwa",
+      "Węgry",
+      "Gabon",
+      "Belgia"
+    ],
+    "answer": 0,
+    "timeLimitSec": 15,
+    "media": {
+      "kind": "image",
+      "src": "./assets/quiz/flags/litwa.svg",
+      "alt": "Flaga państwa"
+    },
+    "explanation": "To oficjalna flaga państwa: Litwa.",
+    "id": "img_flag_0022",
+    "category": "obrazkowe"
+  },
+  {
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "Czyja to flaga?",
+    "options": [
+      "Łotwa",
+      "Czechy",
+      "Litwa",
+      "Peru"
+    ],
+    "answer": 0,
+    "timeLimitSec": 15,
+    "media": {
+      "kind": "image",
+      "src": "./assets/quiz/flags/lotwa.svg",
+      "alt": "Flaga państwa"
+    },
+    "explanation": "To oficjalna flaga państwa: Łotwa.",
+    "id": "img_flag_0023",
+    "category": "obrazkowe"
+  },
+  {
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "Czyja to flaga?",
+    "options": [
+      "Estonia",
+      "Armenia",
+      "Kolumbia",
+      "Ukraina"
+    ],
+    "answer": 0,
+    "timeLimitSec": 15,
+    "media": {
+      "kind": "image",
+      "src": "./assets/quiz/flags/estonia.svg",
+      "alt": "Flaga państwa"
+    },
+    "explanation": "To oficjalna flaga państwa: Estonia.",
+    "id": "img_flag_0024",
+    "category": "obrazkowe"
+  },
+  {
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "Czyja to flaga?",
+    "options": [
+      "Rosja",
+      "Belgia",
+      "Malta",
+      "Węgry"
+    ],
+    "answer": 0,
+    "timeLimitSec": 15,
+    "media": {
+      "kind": "image",
+      "src": "./assets/quiz/flags/rosja.svg",
+      "alt": "Flaga państwa"
+    },
+    "explanation": "To oficjalna flaga państwa: Rosja.",
+    "id": "img_flag_0025",
+    "category": "obrazkowe"
+  },
+  {
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "Czyja to flaga?",
+    "options": [
+      "Brazylia",
+      "Botswana",
+      "Indonezja",
+      "Ukraina"
+    ],
+    "answer": 0,
+    "timeLimitSec": 15,
+    "media": {
+      "kind": "image",
+      "src": "./assets/quiz/flags/brazylia.svg",
+      "alt": "Flaga państwa"
+    },
+    "explanation": "To oficjalna flaga państwa: Brazylia.",
+    "id": "img_flag_0026",
+    "category": "obrazkowe"
+  },
+  {
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Czyja to flaga?",
+    "options": [
+      "Argentyna",
+      "Brazylia",
+      "Szwajcaria",
+      "Indonezja"
+    ],
+    "answer": 0,
+    "timeLimitSec": 15,
+    "media": {
+      "kind": "image",
+      "src": "./assets/quiz/flags/argentyna.svg",
+      "alt": "Flaga państwa"
+    },
+    "explanation": "To oficjalna flaga państwa: Argentyna.",
+    "id": "img_flag_0027",
+    "category": "obrazkowe"
+  },
+  {
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "Czyja to flaga?",
+    "options": [
+      "Kanada",
+      "Gabon",
+      "Włochy",
+      "Niemcy"
+    ],
+    "answer": 0,
+    "timeLimitSec": 15,
+    "media": {
+      "kind": "image",
+      "src": "./assets/quiz/flags/kanada.svg",
+      "alt": "Flaga państwa"
+    },
+    "explanation": "To oficjalna flaga państwa: Kanada.",
+    "id": "img_flag_0028",
+    "category": "obrazkowe"
+  },
+  {
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "Czyja to flaga?",
+    "options": [
+      "Indonezja",
+      "Finlandia",
+      "Hiszpania",
+      "Luksemburg"
+    ],
+    "answer": 0,
+    "timeLimitSec": 15,
+    "media": {
+      "kind": "image",
+      "src": "./assets/quiz/flags/indonezja.svg",
+      "alt": "Flaga państwa"
+    },
+    "explanation": "To oficjalna flaga państwa: Indonezja.",
+    "id": "img_flag_0029",
+    "category": "obrazkowe"
+  },
+  {
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "Czyja to flaga?",
+    "options": [
+      "Tajlandia",
+      "Finlandia",
+      "Kolumbia",
+      "Luksemburg"
+    ],
+    "answer": 0,
+    "timeLimitSec": 15,
+    "media": {
+      "kind": "image",
+      "src": "./assets/quiz/flags/tajlandia.svg",
+      "alt": "Flaga państwa"
+    },
+    "explanation": "To oficjalna flaga państwa: Tajlandia.",
+    "id": "img_flag_0030",
+    "category": "obrazkowe"
+  },
+  {
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Czyja to flaga?",
+    "options": [
+      "Grecja",
+      "Polska",
+      "Węgry",
+      "Szwecja"
+    ],
+    "answer": 0,
+    "timeLimitSec": 15,
+    "media": {
+      "kind": "image",
+      "src": "./assets/quiz/flags/grecja.svg",
+      "alt": "Flaga państwa"
+    },
+    "explanation": "To oficjalna flaga państwa: Grecja.",
+    "id": "img_flag_0031",
+    "category": "obrazkowe"
+  },
+  {
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Czyja to flaga?",
+    "options": [
+      "Turcja",
+      "Belgia",
+      "Łotwa",
+      "Kanada"
+    ],
+    "answer": 0,
+    "timeLimitSec": 15,
+    "media": {
+      "kind": "image",
+      "src": "./assets/quiz/flags/turcja.svg",
+      "alt": "Flaga państwa"
+    },
+    "explanation": "To oficjalna flaga państwa: Turcja.",
+    "id": "img_flag_0032",
+    "category": "obrazkowe"
+  },
+  {
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "Czyja to flaga?",
+    "options": [
+      "Nigeria",
+      "Ukraina",
+      "Armenia",
+      "Szwecja"
+    ],
+    "answer": 0,
+    "timeLimitSec": 15,
+    "media": {
+      "kind": "image",
+      "src": "./assets/quiz/flags/nigeria.svg",
+      "alt": "Flaga państwa"
+    },
+    "explanation": "To oficjalna flaga państwa: Nigeria.",
+    "id": "img_flag_0033",
+    "category": "obrazkowe"
+  },
+  {
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "Czyja to flaga?",
+    "options": [
+      "Wielka Brytania",
+      "Argentyna",
+      "Sierra Leone",
+      "Tajlandia"
+    ],
+    "answer": 0,
+    "timeLimitSec": 15,
+    "media": {
+      "kind": "image",
+      "src": "./assets/quiz/flags/wielka_brytania.svg",
+      "alt": "Flaga państwa"
+    },
+    "explanation": "To oficjalna flaga państwa: Wielka Brytania.",
+    "id": "img_flag_0034",
+    "category": "obrazkowe"
+  },
+  {
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "Czyja to flaga?",
+    "options": [
+      "Kolumbia",
+      "Austria",
+      "Brazylia",
+      "Bułgaria"
+    ],
+    "answer": 0,
+    "timeLimitSec": 15,
+    "media": {
+      "kind": "image",
+      "src": "./assets/quiz/flags/kolumbia.svg",
+      "alt": "Flaga państwa"
+    },
+    "explanation": "To oficjalna flaga państwa: Kolumbia.",
+    "id": "img_flag_0035",
+    "category": "obrazkowe"
+  },
+  {
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "Czyja to flaga?",
+    "options": [
+      "Peru",
+      "Belgia",
+      "Malta",
+      "Litwa"
+    ],
+    "answer": 0,
+    "timeLimitSec": 15,
+    "media": {
+      "kind": "image",
+      "src": "./assets/quiz/flags/peru.svg",
+      "alt": "Flaga państwa"
+    },
+    "explanation": "To oficjalna flaga państwa: Peru.",
+    "id": "img_flag_0036",
+    "category": "obrazkowe"
+  },
+  {
+    "difficulty": 4,
+    "type": "mcq",
+    "prompt": "Czyja to flaga?",
+    "options": [
+      "Wybrzeże Kości Słoniowej",
+      "Tajlandia",
+      "Luksemburg",
+      "Wielka Brytania"
+    ],
+    "answer": 0,
+    "timeLimitSec": 15,
+    "media": {
+      "kind": "image",
+      "src": "./assets/quiz/flags/wybrzeze.svg",
+      "alt": "Flaga państwa"
+    },
+    "explanation": "To oficjalna flaga państwa: Wybrzeże Kości Słoniowej.",
+    "id": "img_flag_0037",
+    "category": "obrazkowe"
+  },
+  {
+    "difficulty": 4,
+    "type": "mcq",
+    "prompt": "Czyja to flaga?",
+    "options": [
+      "Malta",
+      "Litwa",
+      "Dania",
+      "Włochy"
+    ],
+    "answer": 0,
+    "timeLimitSec": 15,
+    "media": {
+      "kind": "image",
+      "src": "./assets/quiz/flags/malta.svg",
+      "alt": "Flaga państwa"
+    },
+    "explanation": "To oficjalna flaga państwa: Malta.",
+    "id": "img_flag_0038",
+    "category": "obrazkowe"
+  },
+  {
+    "difficulty": 4,
+    "type": "mcq",
+    "prompt": "Czyja to flaga?",
+    "options": [
+      "Luksemburg",
+      "Argentyna",
+      "Sierra Leone",
+      "Botswana"
+    ],
+    "answer": 0,
+    "timeLimitSec": 15,
+    "media": {
+      "kind": "image",
+      "src": "./assets/quiz/flags/luksemburg.svg",
+      "alt": "Flaga państwa"
+    },
+    "explanation": "To oficjalna flaga państwa: Luksemburg.",
+    "id": "img_flag_0039",
+    "category": "obrazkowe"
+  },
+  {
+    "difficulty": 4,
+    "type": "mcq",
+    "prompt": "Czyja to flaga?",
+    "options": [
+      "Armenia",
+      "Austria",
+      "Rumunia",
+      "Nigeria"
+    ],
+    "answer": 0,
+    "timeLimitSec": 15,
+    "media": {
+      "kind": "image",
+      "src": "./assets/quiz/flags/armenia.svg",
+      "alt": "Flaga państwa"
+    },
+    "explanation": "To oficjalna flaga państwa: Armenia.",
+    "id": "img_flag_0040",
+    "category": "obrazkowe"
+  },
+  {
+    "difficulty": 4,
+    "type": "mcq",
+    "prompt": "Czyja to flaga?",
+    "options": [
+      "Botswana",
+      "Rumunia",
+      "Irlandia",
+      "Holandia"
+    ],
+    "answer": 0,
+    "timeLimitSec": 15,
+    "media": {
+      "kind": "image",
+      "src": "./assets/quiz/flags/botswana.svg",
+      "alt": "Flaga państwa"
+    },
+    "explanation": "To oficjalna flaga państwa: Botswana.",
+    "id": "img_flag_0041",
+    "category": "obrazkowe"
+  },
+  {
+    "difficulty": 4,
+    "type": "mcq",
+    "prompt": "Czyja to flaga?",
+    "options": [
+      "Gabon",
+      "Malta",
+      "Węgry",
+      "Niemcy"
+    ],
+    "answer": 0,
+    "timeLimitSec": 15,
+    "media": {
+      "kind": "image",
+      "src": "./assets/quiz/flags/gabon.svg",
+      "alt": "Flaga państwa"
+    },
+    "explanation": "To oficjalna flaga państwa: Gabon.",
+    "id": "img_flag_0042",
+    "category": "obrazkowe"
+  },
+  {
+    "difficulty": 4,
+    "type": "mcq",
+    "prompt": "Czyja to flaga?",
+    "options": [
+      "Sierra Leone",
+      "Tajlandia",
+      "Argentyna",
+      "Hiszpania"
+    ],
+    "answer": 0,
+    "timeLimitSec": 15,
+    "media": {
+      "kind": "image",
+      "src": "./assets/quiz/flags/sierra_leone.svg",
+      "alt": "Flaga państwa"
+    },
+    "explanation": "To oficjalna flaga państwa: Sierra Leone.",
+    "id": "img_flag_0043",
+    "category": "obrazkowe"
+  },
+  {
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "Czyja to flaga?",
+    "options": [
+      "Bangladesz",
+      "Luksemburg",
+      "Brazylia",
+      "Finlandia"
+    ],
+    "answer": 0,
+    "timeLimitSec": 15,
+    "media": {
+      "kind": "image",
+      "src": "./assets/quiz/flags/bangladesz.svg",
+      "alt": "Flaga państwa"
+    },
+    "explanation": "To oficjalna flaga państwa: Bangladesz.",
+    "id": "img_flag_0044",
+    "category": "obrazkowe"
+  },
+  {
+    "difficulty": 4,
+    "type": "mcq",
+    "prompt": "Czyja to flaga?",
+    "options": [
+      "Palau",
+      "Łotwa",
+      "Czechy",
+      "Dania"
+    ],
+    "answer": 0,
+    "timeLimitSec": 15,
+    "media": {
+      "kind": "image",
+      "src": "./assets/quiz/flags/palau.svg",
+      "alt": "Flaga państwa"
+    },
+    "explanation": "To oficjalna flaga państwa: Palau.",
+    "id": "img_flag_0045",
+    "category": "obrazkowe"
+  },
+  {
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "Co oznacza ten znak drogowy?",
+    "options": [
+      "STOP",
+      "Zakaz wjazdu",
+      "Ustąp pierwszeństwa",
+      "Zakaz zatrzymywania się"
+    ],
+    "answer": 0,
+    "timeLimitSec": 15,
+    "media": {
+      "kind": "image",
+      "src": "./assets/quiz/signs/stop.svg",
+      "alt": "Znak drogowy"
+    },
+    "explanation": "STOP — Obowiązek zatrzymania pojazdu.",
+    "id": "img_sign_0001",
+    "category": "obrazkowe"
+  },
+  {
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "Co oznacza ten znak drogowy?",
+    "options": [
+      "Zakaz wjazdu",
+      "Ruch okrężny (rondo)",
+      "Droga jednokierunkowa",
+      "Droga z pierwszeństwem"
+    ],
+    "answer": 0,
+    "timeLimitSec": 15,
+    "media": {
+      "kind": "image",
+      "src": "./assets/quiz/signs/no_entry.svg",
+      "alt": "Znak drogowy"
+    },
+    "explanation": "Zakaz wjazdu — Zakaz wjazdu od strony znaku.",
+    "id": "img_sign_0002",
+    "category": "obrazkowe"
+  },
+  {
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "Co oznacza ten znak drogowy?",
+    "options": [
+      "Ustąp pierwszeństwa",
+      "Zakaz zatrzymywania się",
+      "Parking",
+      "Inne niebezpieczeństwo"
+    ],
+    "answer": 0,
+    "timeLimitSec": 15,
+    "media": {
+      "kind": "image",
+      "src": "./assets/quiz/signs/yield.svg",
+      "alt": "Znak drogowy"
+    },
+    "explanation": "Ustąp pierwszeństwa — Znak ostrzegawczy trójkątny w dół.",
+    "id": "img_sign_0003",
+    "category": "obrazkowe"
+  },
+  {
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "Co oznacza ten znak drogowy?",
+    "options": [
+      "Droga z pierwszeństwem",
+      "Zakaz wjazdu",
+      "Zakaz postoju",
+      "Zakaz ruchu w obu kierunkach"
+    ],
+    "answer": 0,
+    "timeLimitSec": 15,
+    "media": {
+      "kind": "image",
+      "src": "./assets/quiz/signs/priority_road.svg",
+      "alt": "Znak drogowy"
+    },
+    "explanation": "Droga z pierwszeństwem — Droga z pierwszeństwem przejazdu.",
+    "id": "img_sign_0004",
+    "category": "obrazkowe"
+  },
+  {
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Co oznacza ten znak drogowy?",
+    "options": [
+      "Zakaz postoju",
+      "Zakaz ruchu w obu kierunkach",
+      "Droga z pierwszeństwem",
+      "Zakaz zatrzymywania się"
+    ],
+    "answer": 0,
+    "timeLimitSec": 15,
+    "media": {
+      "kind": "image",
+      "src": "./assets/quiz/signs/no_parking.svg",
+      "alt": "Znak drogowy"
+    },
+    "explanation": "Zakaz postoju — Niebieskie koło z jedną ukośną linią.",
+    "id": "img_sign_0005",
+    "category": "obrazkowe"
+  },
+  {
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Co oznacza ten znak drogowy?",
+    "options": [
+      "Zakaz zatrzymywania się",
+      "Droga z pierwszeństwem",
+      "Zakaz postoju",
+      "Ograniczenie prędkości do 50 km/h"
+    ],
+    "answer": 0,
+    "timeLimitSec": 15,
+    "media": {
+      "kind": "image",
+      "src": "./assets/quiz/signs/no_stopping.svg",
+      "alt": "Znak drogowy"
+    },
+    "explanation": "Zakaz zatrzymywania się — Niebieskie koło z krzyżem.",
+    "id": "img_sign_0006",
+    "category": "obrazkowe"
+  },
+  {
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "Co oznacza ten znak drogowy?",
+    "options": [
+      "Ograniczenie prędkości do 50 km/h",
+      "Ruch okrężny (rondo)",
+      "Droga jednokierunkowa",
+      "Zakaz postoju"
+    ],
+    "answer": 0,
+    "timeLimitSec": 15,
+    "media": {
+      "kind": "image",
+      "src": "./assets/quiz/signs/speed_50.svg",
+      "alt": "Znak drogowy"
+    },
+    "explanation": "Ograniczenie prędkości do 50 km/h — Dozwolona prędkość do 50 km/h.",
+    "id": "img_sign_0007",
+    "category": "obrazkowe"
+  },
+  {
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "Co oznacza ten znak drogowy?",
+    "options": [
+      "Parking",
+      "Droga jednokierunkowa",
+      "Zakaz ruchu w obu kierunkach",
+      "Zakaz postoju"
+    ],
+    "answer": 0,
+    "timeLimitSec": 15,
+    "media": {
+      "kind": "image",
+      "src": "./assets/quiz/signs/parking.svg",
+      "alt": "Znak drogowy"
+    },
+    "explanation": "Parking — Miejsce przeznaczone do parkowania.",
+    "id": "img_sign_0008",
+    "category": "obrazkowe"
+  },
+  {
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Co oznacza ten znak drogowy?",
+    "options": [
+      "Droga jednokierunkowa",
+      "Ograniczenie prędkości do 50 km/h",
+      "Zakaz ruchu w obu kierunkach",
+      "Inne niebezpieczeństwo"
+    ],
+    "answer": 0,
+    "timeLimitSec": 15,
+    "media": {
+      "kind": "image",
+      "src": "./assets/quiz/signs/one_way.svg",
+      "alt": "Znak drogowy"
+    },
+    "explanation": "Droga jednokierunkowa — Niebieski kwadrat ze strzałką w górę.",
+    "id": "img_sign_0009",
+    "category": "obrazkowe"
+  },
+  {
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Co oznacza ten znak drogowy?",
+    "options": [
+      "Inne niebezpieczeństwo",
+      "Zakaz postoju",
+      "Zakaz wjazdu",
+      "Zakaz zatrzymywania się"
+    ],
+    "answer": 0,
+    "timeLimitSec": 15,
+    "media": {
+      "kind": "image",
+      "src": "./assets/quiz/signs/warning.svg",
+      "alt": "Znak drogowy"
+    },
+    "explanation": "Inne niebezpieczeństwo — Żółty trójkąt z wykrzyknikiem.",
+    "id": "img_sign_0010",
+    "category": "obrazkowe"
+  },
+  {
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Co oznacza ten znak drogowy?",
+    "options": [
+      "Ruch okrężny (rondo)",
+      "Droga z pierwszeństwem",
+      "Ustąp pierwszeństwa",
+      "Zakaz zatrzymywania się"
+    ],
+    "answer": 0,
+    "timeLimitSec": 15,
+    "media": {
+      "kind": "image",
+      "src": "./assets/quiz/signs/roundabout.svg",
+      "alt": "Znak drogowy"
+    },
+    "explanation": "Ruch okrężny (rondo) — Niebieskie koło z trzema strzałkami.",
+    "id": "img_sign_0011",
+    "category": "obrazkowe"
+  },
+  {
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Co oznacza ten znak drogowy?",
+    "options": [
+      "Zakaz ruchu w obu kierunkach",
+      "Ograniczenie prędkości do 50 km/h",
+      "Droga jednokierunkowa",
+      "Droga z pierwszeństwem"
+    ],
+    "answer": 0,
+    "timeLimitSec": 15,
+    "media": {
+      "kind": "image",
+      "src": "./assets/quiz/signs/no_traffic.svg",
+      "alt": "Znak drogowy"
+    },
+    "explanation": "Zakaz ruchu w obu kierunkach — Białe koło z czerwoną obwódką.",
+    "id": "img_sign_0012",
+    "category": "obrazkowe"
+  },
+  {
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "Którą godzinę wskazuje ten zegar?",
+    "options": [
+      "3:00",
+      "9:45",
+      "7:00",
+      "8:00"
+    ],
+    "answer": 0,
+    "timeLimitSec": 15,
+    "media": {
+      "kind": "image",
+      "src": "./assets/quiz/visual/clock_3_00.svg",
+      "alt": "Zegar analogowy"
+    },
+    "explanation": "Krótka wskazówka pokazuje godzinę 3, a długa (czerwona) 00 min.",
+    "id": "img_clk_0001",
+    "category": "obrazkowe"
+  },
+  {
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Którą godzinę wskazuje ten zegar?",
+    "options": [
+      "6:30",
+      "6:15",
+      "3:00",
+      "8:00"
+    ],
+    "answer": 0,
+    "timeLimitSec": 15,
+    "media": {
+      "kind": "image",
+      "src": "./assets/quiz/visual/clock_6_30.svg",
+      "alt": "Zegar analogowy"
+    },
+    "explanation": "Krótka wskazówka pokazuje godzinę 6, a długa (czerwona) 30 min.",
+    "id": "img_clk_0002",
+    "category": "obrazkowe"
+  },
+  {
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Którą godzinę wskazuje ten zegar?",
+    "options": [
+      "9:15",
+      "5:30",
+      "2:15",
+      "1:30"
+    ],
+    "answer": 0,
+    "timeLimitSec": 15,
+    "media": {
+      "kind": "image",
+      "src": "./assets/quiz/visual/clock_9_15.svg",
+      "alt": "Zegar analogowy"
+    },
+    "explanation": "Krótka wskazówka pokazuje godzinę 9, a długa (czerwona) 15 min.",
+    "id": "img_clk_0003",
+    "category": "obrazkowe"
+  },
+  {
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Którą godzinę wskazuje ten zegar?",
+    "options": [
+      "1:30",
+      "8:00",
+      "7:00",
+      "6:15"
+    ],
+    "answer": 0,
+    "timeLimitSec": 15,
+    "media": {
+      "kind": "image",
+      "src": "./assets/quiz/visual/clock_1_30.svg",
+      "alt": "Zegar analogowy"
+    },
+    "explanation": "Krótka wskazówka pokazuje godzinę 1, a długa (czerwona) 30 min.",
+    "id": "img_clk_0004",
+    "category": "obrazkowe"
+  },
+  {
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Którą godzinę wskazuje ten zegar?",
+    "options": [
+      "4:45",
+      "5:30",
+      "3:00",
+      "9:15"
+    ],
+    "answer": 0,
+    "timeLimitSec": 15,
+    "media": {
+      "kind": "image",
+      "src": "./assets/quiz/visual/clock_4_45.svg",
+      "alt": "Zegar analogowy"
+    },
+    "explanation": "Krótka wskazówka pokazuje godzinę 4, a długa (czerwona) 45 min.",
+    "id": "img_clk_0005",
+    "category": "obrazkowe"
+  },
+  {
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "Którą godzinę wskazuje ten zegar?",
+    "options": [
+      "7:00",
+      "8:45",
+      "3:00",
+      "6:30"
+    ],
+    "answer": 0,
+    "timeLimitSec": 15,
+    "media": {
+      "kind": "image",
+      "src": "./assets/quiz/visual/clock_7_00.svg",
+      "alt": "Zegar analogowy"
+    },
+    "explanation": "Krótka wskazówka pokazuje godzinę 7, a długa (czerwona) 00 min.",
+    "id": "img_clk_0006",
+    "category": "obrazkowe"
+  },
+  {
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Którą godzinę wskazuje ten zegar?",
+    "options": [
+      "10:30",
+      "8:45",
+      "12:00",
+      "6:30"
+    ],
+    "answer": 0,
+    "timeLimitSec": 15,
+    "media": {
+      "kind": "image",
+      "src": "./assets/quiz/visual/clock_10_30.svg",
+      "alt": "Zegar analogowy"
+    },
+    "explanation": "Krótka wskazówka pokazuje godzinę 10, a długa (czerwona) 30 min.",
+    "id": "img_clk_0007",
+    "category": "obrazkowe"
+  },
+  {
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Którą godzinę wskazuje ten zegar?",
+    "options": [
+      "2:15",
+      "7:00",
+      "3:30",
+      "4:45"
+    ],
+    "answer": 0,
+    "timeLimitSec": 15,
+    "media": {
+      "kind": "image",
+      "src": "./assets/quiz/visual/clock_2_15.svg",
+      "alt": "Zegar analogowy"
+    },
+    "explanation": "Krótka wskazówka pokazuje godzinę 2, a długa (czerwona) 15 min.",
+    "id": "img_clk_0008",
+    "category": "obrazkowe"
+  },
+  {
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Którą godzinę wskazuje ten zegar?",
+    "options": [
+      "8:45",
+      "2:15",
+      "7:00",
+      "3:00"
+    ],
+    "answer": 0,
+    "timeLimitSec": 15,
+    "media": {
+      "kind": "image",
+      "src": "./assets/quiz/visual/clock_8_45.svg",
+      "alt": "Zegar analogowy"
+    },
+    "explanation": "Krótka wskazówka pokazuje godzinę 8, a długa (czerwona) 45 min.",
+    "id": "img_clk_0009",
+    "category": "obrazkowe"
+  },
+  {
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Którą godzinę wskazuje ten zegar?",
+    "options": [
+      "11:15",
+      "7:00",
+      "6:15",
+      "4:45"
+    ],
+    "answer": 0,
+    "timeLimitSec": 15,
+    "media": {
+      "kind": "image",
+      "src": "./assets/quiz/visual/clock_11_15.svg",
+      "alt": "Zegar analogowy"
+    },
+    "explanation": "Krótka wskazówka pokazuje godzinę 11, a długa (czerwona) 15 min.",
+    "id": "img_clk_0010",
+    "category": "obrazkowe"
+  },
+  {
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Jaki ułamek koła jest zaznaczony na zielono?",
+    "options": [
+      "1/2",
+      "2/3",
+      "1/4",
+      "1/3"
+    ],
+    "answer": 0,
+    "timeLimitSec": 16,
+    "media": {
+      "kind": "image",
+      "src": "./assets/quiz/visual/frac_1_2.svg",
+      "alt": "Diagram ułamka"
+    },
+    "explanation": "Zamalowano 1 z 2 równych części koła, czyli 1/2.",
+    "id": "img_frac_0001",
+    "category": "obrazkowe"
+  },
+  {
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Jaki ułamek koła jest zaznaczony na zielono?",
+    "options": [
+      "1/3",
+      "5/8",
+      "1/4",
+      "7/8"
+    ],
+    "answer": 0,
+    "timeLimitSec": 16,
+    "media": {
+      "kind": "image",
+      "src": "./assets/quiz/visual/frac_1_3.svg",
+      "alt": "Diagram ułamka"
+    },
+    "explanation": "Zamalowano 1 z 3 równych części koła, czyli 1/3.",
+    "id": "img_frac_0002",
+    "category": "obrazkowe"
+  },
+  {
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Jaki ułamek koła jest zaznaczony na zielono?",
+    "options": [
+      "2/3",
+      "1/3",
+      "4/5",
+      "7/8"
+    ],
+    "answer": 0,
+    "timeLimitSec": 16,
+    "media": {
+      "kind": "image",
+      "src": "./assets/quiz/visual/frac_2_3.svg",
+      "alt": "Diagram ułamka"
+    },
+    "explanation": "Zamalowano 2 z 3 równych części koła, czyli 2/3.",
+    "id": "img_frac_0003",
+    "category": "obrazkowe"
+  },
+  {
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Jaki ułamek koła jest zaznaczony na zielono?",
+    "options": [
+      "1/4",
+      "5/8",
+      "3/5",
+      "2/5"
+    ],
+    "answer": 0,
+    "timeLimitSec": 16,
+    "media": {
+      "kind": "image",
+      "src": "./assets/quiz/visual/frac_1_4.svg",
+      "alt": "Diagram ułamka"
+    },
+    "explanation": "Zamalowano 1 z 4 równych części koła, czyli 1/4.",
+    "id": "img_frac_0004",
+    "category": "obrazkowe"
+  },
+  {
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Jaki ułamek koła jest zaznaczony na zielono?",
+    "options": [
+      "3/4",
+      "1/2",
+      "2/5",
+      "7/8"
+    ],
+    "answer": 0,
+    "timeLimitSec": 16,
+    "media": {
+      "kind": "image",
+      "src": "./assets/quiz/visual/frac_3_4.svg",
+      "alt": "Diagram ułamka"
+    },
+    "explanation": "Zamalowano 3 z 4 równych części koła, czyli 3/4.",
+    "id": "img_frac_0005",
+    "category": "obrazkowe"
+  },
+  {
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Jaki ułamek koła jest zaznaczony na zielono?",
+    "options": [
+      "2/5",
+      "1/3",
+      "5/8",
+      "1/4"
+    ],
+    "answer": 0,
+    "timeLimitSec": 16,
+    "media": {
+      "kind": "image",
+      "src": "./assets/quiz/visual/frac_2_5.svg",
+      "alt": "Diagram ułamka"
+    },
+    "explanation": "Zamalowano 2 z 5 równych części koła, czyli 2/5.",
+    "id": "img_frac_0006",
+    "category": "obrazkowe"
+  },
+  {
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Jaki ułamek koła jest zaznaczony na zielono?",
+    "options": [
+      "3/5",
+      "1/4",
+      "7/8",
+      "5/8"
+    ],
+    "answer": 0,
+    "timeLimitSec": 16,
+    "media": {
+      "kind": "image",
+      "src": "./assets/quiz/visual/frac_3_5.svg",
+      "alt": "Diagram ułamka"
+    },
+    "explanation": "Zamalowano 3 z 5 równych części koła, czyli 3/5.",
+    "id": "img_frac_0007",
+    "category": "obrazkowe"
+  },
+  {
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Jaki ułamek koła jest zaznaczony na zielono?",
+    "options": [
+      "5/8",
+      "1/2",
+      "2/3",
+      "1/4"
+    ],
+    "answer": 0,
+    "timeLimitSec": 16,
+    "media": {
+      "kind": "image",
+      "src": "./assets/quiz/visual/frac_5_8.svg",
+      "alt": "Diagram ułamka"
+    },
+    "explanation": "Zamalowano 5 z 8 równych części koła, czyli 5/8.",
+    "id": "img_frac_0008",
+    "category": "obrazkowe"
+  },
+  {
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "Jaka to figura geometryczna (ile ma boków)?",
+    "options": [
+      "Trójkąt",
+      "Siedmiokąt",
+      "Dziewięciokąt",
+      "Pięciokąt"
+    ],
+    "answer": 0,
+    "timeLimitSec": 14,
+    "media": {
+      "kind": "image",
+      "src": "./assets/quiz/visual/poly_3.svg",
+      "alt": "Wielokąt foremny"
+    },
+    "explanation": "Ta figura ma dokładnie 3 boków, więc jest to trójkąt.",
+    "id": "img_poly_0001",
+    "category": "obrazkowe"
+  },
+  {
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "Jaka to figura geometryczna (ile ma boków)?",
+    "options": [
+      "Pięciokąt",
+      "Trójkąt",
+      "Dziesięciokąt",
+      "Sześciokąt"
+    ],
+    "answer": 0,
+    "timeLimitSec": 14,
+    "media": {
+      "kind": "image",
+      "src": "./assets/quiz/visual/poly_5.svg",
+      "alt": "Wielokąt foremny"
+    },
+    "explanation": "Ta figura ma dokładnie 5 boków, więc jest to pięciokąt.",
+    "id": "img_poly_0002",
+    "category": "obrazkowe"
+  },
+  {
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "Jaka to figura geometryczna (ile ma boków)?",
+    "options": [
+      "Sześciokąt",
+      "Dziesięciokąt",
+      "Pięciokąt",
+      "Ośmiokąt"
+    ],
+    "answer": 0,
+    "timeLimitSec": 14,
+    "media": {
+      "kind": "image",
+      "src": "./assets/quiz/visual/poly_6.svg",
+      "alt": "Wielokąt foremny"
+    },
+    "explanation": "Ta figura ma dokładnie 6 boków, więc jest to sześciokąt.",
+    "id": "img_poly_0003",
+    "category": "obrazkowe"
+  },
+  {
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Jaka to figura geometryczna (ile ma boków)?",
+    "options": [
+      "Siedmiokąt",
+      "Czworokąt",
+      "Pięciokąt",
+      "Sześciokąt"
+    ],
+    "answer": 0,
+    "timeLimitSec": 14,
+    "media": {
+      "kind": "image",
+      "src": "./assets/quiz/visual/poly_7.svg",
+      "alt": "Wielokąt foremny"
+    },
+    "explanation": "Ta figura ma dokładnie 7 boków, więc jest to siedmiokąt.",
+    "id": "img_poly_0004",
+    "category": "obrazkowe"
+  },
+  {
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Jaka to figura geometryczna (ile ma boków)?",
+    "options": [
+      "Ośmiokąt",
+      "Dziesięciokąt",
+      "Sześciokąt",
+      "Czworokąt"
+    ],
+    "answer": 0,
+    "timeLimitSec": 14,
+    "media": {
+      "kind": "image",
+      "src": "./assets/quiz/visual/poly_8.svg",
+      "alt": "Wielokąt foremny"
+    },
+    "explanation": "Ta figura ma dokładnie 8 boków, więc jest to ośmiokąt.",
+    "id": "img_poly_0005",
+    "category": "obrazkowe"
+  },
+  {
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Jaka to figura geometryczna (ile ma boków)?",
+    "options": [
+      "Dziesięciokąt",
+      "Czworokąt",
+      "Trójkąt",
+      "Sześciokąt"
+    ],
+    "answer": 0,
+    "timeLimitSec": 14,
+    "media": {
+      "kind": "image",
+      "src": "./assets/quiz/visual/poly_10.svg",
+      "alt": "Wielokąt foremny"
+    },
+    "explanation": "Ta figura ma dokładnie 10 boków, więc jest to dziesięciokąt.",
+    "id": "img_poly_0006",
+    "category": "obrazkowe"
+  },
+  {
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "Zgadnij hasło na podstawie rebusu!",
+    "options": [
+      "Król Lew",
+      "Madagaskar",
+      "Tarzan",
+      "Księga Dżungli"
+    ],
+    "answer": 0,
+    "timeLimitSec": 15,
+    "media": {
+      "kind": "emoji",
+      "value": "🦁👑",
+      "alt": "Rebus emoji"
+    },
+    "explanation": "Klasyczny film animowany Disneya z 1994 roku.",
+    "id": "img_emj_0001",
+    "category": "obrazkowe"
+  },
+  {
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "Zgadnij hasło na podstawie rebusu!",
+    "options": [
+      "Titanic",
+      "Avatar",
+      "Lodowa epoka",
+      "Piraci z Karaibów"
+    ],
+    "answer": 0,
+    "timeLimitSec": 15,
+    "media": {
+      "kind": "emoji",
+      "value": "🚢❄️💔",
+      "alt": "Rebus emoji"
+    },
+    "explanation": "Oscarowy melodramat Jamesa Camerona z 1997 roku.",
+    "id": "img_emj_0002",
+    "category": "obrazkowe"
+  },
+  {
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "Zgadnij hasło na podstawie rebusu!",
+    "options": [
+      "Harry Potter",
+      "Władca Pierścieni",
+      "Wiedźmin",
+      "Narnia"
+    ],
+    "answer": 0,
+    "timeLimitSec": 15,
+    "media": {
+      "kind": "emoji",
+      "value": "🧙‍♂️⚡👓",
+      "alt": "Rebus emoji"
+    },
+    "explanation": "Seria powieści i filmów o młodym czarodzieju.",
+    "id": "img_emj_0003",
+    "category": "obrazkowe"
+  },
+  {
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "Zgadnij hasło na podstawie rebusu!",
+    "options": [
+      "Spider-Man",
+      "Batman",
+      "Iron Man",
+      "Hulk"
+    ],
+    "answer": 0,
+    "timeLimitSec": 15,
+    "media": {
+      "kind": "emoji",
+      "value": "🕷️🧑",
+      "alt": "Rebus emoji"
+    },
+    "explanation": "Superbohater ugryziony przez radioaktywnego pająka.",
+    "id": "img_emj_0004",
+    "category": "obrazkowe"
+  },
+  {
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "Zgadnij hasło na podstawie rebusu!",
+    "options": [
+      "Batman",
+      "Superman",
+      "Joker",
+      "Daredevil"
+    ],
+    "answer": 0,
+    "timeLimitSec": 15,
+    "media": {
+      "kind": "emoji",
+      "value": "🦇🌃",
+      "alt": "Rebus emoji"
+    },
+    "explanation": "Mroczny Rycerz strzegący miasta Gotham.",
+    "id": "img_emj_0005",
+    "category": "obrazkowe"
+  },
+  {
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "Zgadnij hasło na podstawie rebusu!",
+    "options": [
+      "Kung Fu Panda",
+      "Shrek",
+      "Zwierzogród",
+      "Ratatuj"
+    ],
+    "answer": 0,
+    "timeLimitSec": 15,
+    "media": {
+      "kind": "emoji",
+      "value": "🐼🥋",
+      "alt": "Rebus emoji"
+    },
+    "explanation": "Animated hit o pandzie Po uczącej się sztuk walki.",
+    "id": "img_emj_0006",
+    "category": "obrazkowe"
+  },
+  {
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "Zgadnij hasło na podstawie rebusu!",
+    "options": [
+      "Ratatuj",
+      "Toy Story",
+      "Auta",
+      "Gdzie jest Nemo"
+    ],
+    "answer": 0,
+    "timeLimitSec": 15,
+    "media": {
+      "kind": "emoji",
+      "value": "🐀👨‍🍳",
+      "alt": "Rebus emoji"
+    },
+    "explanation": "Szczurek Remy marzy o gotowaniu w Paryżu.",
+    "id": "img_emj_0007",
+    "category": "obrazkowe"
+  },
+  {
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "Zgadnij hasło na podstawie rebusu!",
+    "options": [
+      "Gdzie jest Nemo",
+      "Mała Syrenka",
+      "Rybki z ferajny",
+      "Lilo i Stich"
+    ],
+    "answer": 0,
+    "timeLimitSec": 15,
+    "media": {
+      "kind": "emoji",
+      "value": "🐠🔍",
+      "alt": "Rebus emoji"
+    },
+    "explanation": "Ojciec Marlin szuka małego błazenka Nemo.",
+    "id": "img_emj_0008",
+    "category": "obrazkowe"
+  },
+  {
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "Zgadnij hasło na podstawie rebusu!",
+    "options": [
+      "Odlot",
+      "W głowie się nie mieści",
+      "Coco",
+      "Wall-E"
+    ],
+    "answer": 0,
+    "timeLimitSec": 15,
+    "media": {
+      "kind": "emoji",
+      "value": "🎈🏠",
+      "alt": "Rebus emoji"
+    },
+    "explanation": "Staruszek Carl unosi swój dom tysiącami balonów.",
+    "id": "img_emj_0009",
+    "category": "obrazkowe"
+  },
+  {
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "Zgadnij hasło na podstawie rebusu!",
+    "options": [
+      "Park Jurajski",
+      "King Kong",
+      "Godzilla",
+      "Jumanji"
+    ],
+    "answer": 0,
+    "timeLimitSec": 15,
+    "media": {
+      "kind": "emoji",
+      "value": "🦖🏝️",
+      "alt": "Rebus emoji"
+    },
+    "explanation": "Słynny film sci-fi o klonowaniu dinozaurów.",
+    "id": "img_emj_0010",
+    "category": "obrazkowe"
+  },
+  {
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Zgadnij hasło na podstawie rebusu!",
+    "options": [
+      "Powrót do przyszłości",
+      "Szybcy i wściekli",
+      "Transformers",
+      "Drive"
+    ],
+    "answer": 0,
+    "timeLimitSec": 15,
+    "media": {
+      "kind": "emoji",
+      "value": "🚗⏰⚡",
+      "alt": "Rebus emoji"
+    },
+    "explanation": "Podróże w czasie samochodem DeLorean.",
+    "id": "img_emj_0011",
+    "category": "obrazkowe"
+  },
+  {
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "Zgadnij hasło na podstawie rebusu!",
+    "options": [
+      "Pogromcy duchów",
+      "Sok z żuka",
+      "Obecność",
+      "Casper"
+    ],
+    "answer": 0,
+    "timeLimitSec": 15,
+    "media": {
+      "kind": "emoji",
+      "value": "👻🚫",
+      "alt": "Rebus emoji"
+    },
+    "explanation": "Ekipa z Nowego Jorku łapiąca duchy.",
+    "id": "img_emj_0012",
+    "category": "obrazkowe"
+  },
+  {
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "Zgadnij hasło na podstawie rebusu!",
+    "options": [
+      "Charlie i fabryka czekolady",
+      "Matylda",
+      "Koralina",
+      "Shrek"
+    ],
+    "answer": 0,
+    "timeLimitSec": 15,
+    "media": {
+      "kind": "emoji",
+      "value": "🍫🏭",
+      "alt": "Rebus emoji"
+    },
+    "explanation": "Złoty bilet do fabryki Willy'ego Wonki.",
+    "id": "img_emj_0013",
+    "category": "obrazkowe"
+  },
+  {
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "Zgadnij hasło na podstawie rebusu!",
+    "options": [
+      "Gwiezdne Wojny",
+      "Star Trek",
+      "Diuna",
+      "Interstellar"
+    ],
+    "answer": 0,
+    "timeLimitSec": 15,
+    "media": {
+      "kind": "emoji",
+      "value": "⚔️🌌",
+      "alt": "Rebus emoji"
+    },
+    "explanation": "Saga o Jedi, Sithach i Mocy.",
+    "id": "img_emj_0014",
+    "category": "obrazkowe"
+  },
+  {
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "Zgadnij hasło na podstawie rebusu!",
+    "options": [
+      "Piraci z Karaibów",
+      "Wyspa Skarbów",
+      "Wodny świat",
+      "Hook"
+    ],
+    "answer": 0,
+    "timeLimitSec": 15,
+    "media": {
+      "kind": "emoji",
+      "value": "🏴‍☠️🧭",
+      "alt": "Rebus emoji"
+    },
+    "explanation": "Przygody kapitana Jacka Sparrowa.",
+    "id": "img_emj_0015",
+    "category": "obrazkowe"
+  },
+  {
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "Zgadnij hasło na podstawie rebusu!",
+    "options": [
+      "Toy Story",
+      "Minionki",
+      "Lego Przygoda",
+      "Potwory i spółka"
+    ],
+    "answer": 0,
+    "timeLimitSec": 15,
+    "media": {
+      "kind": "emoji",
+      "value": "🧸🤠🚀",
+      "alt": "Rebus emoji"
+    },
+    "explanation": "Zabawki Chudy i Buzz Astral ożywają.",
+    "id": "img_emj_0016",
+    "category": "obrazkowe"
+  },
+  {
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "Zgadnij hasło na podstawie rebusu!",
+    "options": [
+      "Kraina Lodu",
+      "Zaplątani",
+      "Merida Waleczna",
+      "Kopalina"
+    ],
+    "answer": 0,
+    "timeLimitSec": 15,
+    "media": {
+      "kind": "emoji",
+      "value": "❄️👸⛄",
+      "alt": "Rebus emoji"
+    },
+    "explanation": "Historia sióstr Elsy i Anny z bałwanem Olafem.",
+    "id": "img_emj_0017",
+    "category": "obrazkowe"
+  },
+  {
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "Zgadnij hasło na podstawie rebusu!",
+    "options": [
+      "Pizza",
+      "Paella",
+      "Tacos",
+      "Sushi"
+    ],
+    "answer": 0,
+    "timeLimitSec": 15,
+    "media": {
+      "kind": "emoji",
+      "value": "🇮🇹🍕",
+      "alt": "Rebus emoji"
+    },
+    "explanation": "Włoski placek z sosem pomidorowym i serem.",
+    "id": "img_emj_0018",
+    "category": "obrazkowe"
+  },
+  {
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "Zgadnij hasło na podstawie rebusu!",
+    "options": [
+      "Sushi",
+      "Ramen",
+      "Kimchi",
+      "Pad Thai"
+    ],
+    "answer": 0,
+    "timeLimitSec": 15,
+    "media": {
+      "kind": "emoji",
+      "value": "🇯🇵🍣",
+      "alt": "Rebus emoji"
+    },
+    "explanation": "Tradycyjna japońska potrawa z ryżem i rybą.",
+    "id": "img_emj_0019",
+    "category": "obrazkowe"
+  },
+  {
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "Zgadnij hasło na podstawie rebusu!",
+    "options": [
+      "Tacos",
+      "Kebab",
+      "Pierogi",
+      "Burger"
+    ],
+    "answer": 0,
+    "timeLimitSec": 15,
+    "media": {
+      "kind": "emoji",
+      "value": "🇲🇽🌮",
+      "alt": "Rebus emoji"
+    },
+    "explanation": "Meksykańskie placki tortilla z nadzieniem.",
+    "id": "img_emj_0020",
+    "category": "obrazkowe"
+  },
+  {
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "Zgadnij hasło na podstawie rebusu!",
+    "options": [
+      "Croissant",
+      "Bajgiel",
+      "Pączek",
+      "Sernik"
+    ],
+    "answer": 0,
+    "timeLimitSec": 15,
+    "media": {
+      "kind": "emoji",
+      "value": "🇫🇷🥐",
+      "alt": "Rebus emoji"
+    },
+    "explanation": "Słynny francuski rogalik z ciasta francuskiego.",
+    "id": "img_emj_0021",
+    "category": "obrazkowe"
+  },
+  {
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "Zgadnij hasło na podstawie rebusu!",
+    "options": [
+      "Pierogi",
+      "Penne",
+      "Tortilla",
+      "Falafel"
+    ],
+    "answer": 0,
+    "timeLimitSec": 15,
+    "media": {
+      "kind": "emoji",
+      "value": "🇵🇱🥟",
+      "alt": "Rebus emoji"
+    },
+    "explanation": "Jedno z najbardziej znanych polskich dań.",
+    "id": "img_emj_0022",
+    "category": "obrazkowe"
+  },
+  {
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "Zgadnij hasło na podstawie rebusu!",
+    "options": [
+      "Latte",
+      "Espresso",
+      "Herbata",
+      "Lemoniada"
+    ],
+    "answer": 0,
+    "timeLimitSec": 15,
+    "media": {
+      "kind": "emoji",
+      "value": "☕🥛",
+      "alt": "Rebus emoji"
+    },
+    "explanation": "Kawa z dużą ilością spienionego mleka.",
+    "id": "img_emj_0023",
+    "category": "obrazkowe"
+  },
+  {
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "Zgadnij hasło na podstawie rebusu!",
+    "options": [
+      "Miód",
+      "Dżem",
+      "Karmel",
+      "Syrop"
+    ],
+    "answer": 0,
+    "timeLimitSec": 15,
+    "media": {
+      "kind": "emoji",
+      "value": "🐝🍯",
+      "alt": "Rebus emoji"
+    },
+    "explanation": "Słodki wyrób pszczół, który się nie psuje.",
+    "id": "img_emj_0024",
+    "category": "obrazkowe"
+  },
+  {
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Zgadnij hasło na podstawie rebusu!",
+    "options": [
+      "Kwaśne winogrona",
+      "Wilk i owca",
+      "Lis i kruk",
+      "Czerwony Kapturek"
+    ],
+    "answer": 0,
+    "timeLimitSec": 15,
+    "media": {
+      "kind": "emoji",
+      "value": "🦊🍇",
+      "alt": "Rebus emoji"
+    },
+    "explanation": "Słynna bajka Ezopa o lisie i winogronach.",
+    "id": "img_emj_0025",
+    "category": "obrazkowe"
+  },
+  {
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Zgadnij hasło na podstawie rebusu!",
+    "options": [
+      "Zakazany owoc",
+      "Złota rybka",
+      "Czarna owca",
+      "Biały kruk"
+    ],
+    "answer": 0,
+    "timeLimitSec": 15,
+    "media": {
+      "kind": "emoji",
+      "value": "🍎🐍",
+      "alt": "Rebus emoji"
+    },
+    "explanation": "Popularny związek frazeologiczny.",
+    "id": "img_emj_0026",
+    "category": "obrazkowe"
+  },
+  {
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Zgadnij hasło na podstawie rebusu!",
+    "options": [
+      "Wilk w owczej skórze",
+      "Czarny koń",
+      "Słoń w składzie",
+      "Kura znosząca złote jaja"
+    ],
+    "answer": 0,
+    "timeLimitSec": 15,
+    "media": {
+      "kind": "emoji",
+      "value": "🐺🐑",
+      "alt": "Rebus emoji"
+    },
+    "explanation": "Ktoś udający niewinnego, choć ma złe zamiary.",
+    "id": "img_emj_0027",
+    "category": "obrazkowe"
+  },
+  {
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "Zgadnij hasło na podstawie rebusu!",
+    "options": [
+      "Mistrzostwa Świata",
+      "Tour de France",
+      "Wimbledon",
+      "Super Bowl"
+    ],
+    "answer": 0,
+    "timeLimitSec": 15,
+    "media": {
+      "kind": "emoji",
+      "value": "⚽🏆",
+      "alt": "Rebus emoji"
+    },
+    "explanation": "Najważniejszy turniej piłkarski na świecie.",
+    "id": "img_emj_0028",
+    "category": "obrazkowe"
+  },
+  {
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "Zgadnij hasło na podstawie rebusu!",
+    "options": [
+      "NBA",
+      "NHL",
+      "NFL",
+      "MLB"
+    ],
+    "answer": 0,
+    "timeLimitSec": 15,
+    "media": {
+      "kind": "emoji",
+      "value": "🏀🇺🇸",
+      "alt": "Rebus emoji"
+    },
+    "explanation": "Najsłynniejsza liga koszykówki na świecie.",
+    "id": "img_emj_0029",
+    "category": "obrazkowe"
+  },
+  {
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Zgadnij hasło na podstawie rebusu!",
+    "options": [
+      "Wimbledon",
+      "Roland Garros",
+      "US Open",
+      "Australian Open"
+    ],
+    "answer": 0,
+    "timeLimitSec": 15,
+    "media": {
+      "kind": "emoji",
+      "value": "🎾🍓",
+      "alt": "Rebus emoji"
+    },
+    "explanation": "Najstarszy turniej tenisowy — słynie z truskawek ze śmietaną.",
+    "id": "img_emj_0030",
+    "category": "obrazkowe"
+  },
+  {
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "Zgadnij hasło na podstawie rebusu!",
+    "options": [
+      "Skoki narciarskie",
+      "Pływanie",
+      "Kajakarstwo",
+      "Boks"
+    ],
+    "answer": 0,
+    "timeLimitSec": 15,
+    "media": {
+      "kind": "emoji",
+      "value": "⛷️❄️",
+      "alt": "Rebus emoji"
+    },
+    "explanation": "Polska specjalność zimowa — Małysz, Stoch, Kubacki.",
+    "id": "img_emj_0031",
+    "category": "obrazkowe"
+  },
+  {
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "Zgadnij hasło na podstawie rebusu!",
+    "options": [
+      "Minecraft",
+      "FIFA",
+      "CS2",
+      "Valorant"
+    ],
+    "answer": 0,
+    "timeLimitSec": 15,
+    "media": {
+      "kind": "emoji",
+      "value": "🎮🧱",
+      "alt": "Rebus emoji"
+    },
+    "explanation": "Gra o budowaniu z sześciennych klocków.",
+    "id": "img_emj_0032",
+    "category": "obrazkowe"
+  },
+  {
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Zgadnij hasło na podstawie rebusu!",
+    "options": [
+      "Rocket League",
+      "Need for Speed",
+      "Forza",
+      "Mario Kart"
+    ],
+    "answer": 0,
+    "timeLimitSec": 15,
+    "media": {
+      "kind": "emoji",
+      "value": "🚗⚽",
+      "alt": "Rebus emoji"
+    },
+    "explanation": "Piłka nożna rozgrywana samochodami.",
+    "id": "img_emj_0033",
+    "category": "obrazkowe"
+  },
+  {
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Zgadnij hasło na podstawie rebusu!",
+    "options": [
+      "Plants vs Zombies",
+      "The Sims",
+      "Wiedźmin",
+      "Hearthstone"
+    ],
+    "answer": 0,
+    "timeLimitSec": 15,
+    "media": {
+      "kind": "emoji",
+      "value": "🧟🌿",
+      "alt": "Rebus emoji"
+    },
+    "explanation": "Rośliny bronią ogrodu przed falą zombie.",
+    "id": "img_emj_0034",
+    "category": "obrazkowe"
+  },
+  {
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "Zgadnij hasło na podstawie rebusu!",
+    "options": [
+      "Polska",
+      "Szwecja",
+      "Niemcy",
+      "Włochy"
+    ],
+    "answer": 0,
+    "timeLimitSec": 15,
+    "media": {
+      "kind": "emoji",
+      "value": "🔴⚪",
+      "alt": "Rebus emoji"
+    },
+    "explanation": "Dwie barwy polskiej flagi narodowej.",
+    "id": "img_emj_0035",
+    "category": "obrazkowe"
+  }
+]

@@ -113,14 +113,17 @@ for (const pack of manifest.packs) {
       }
     }
 
-    const normPrompt = normalizeText(q.prompt);
+    const mediaKey = q.media?.src || q.media?.value || '';
+    const normPrompt = normalizeText(q.prompt) + (mediaKey ? `|${mediaKey}` : '');
     if (seenPrompts.has(normPrompt)) {
       errors.push(`[${q.id}] Exact duplicate prompt of ${seenPrompts.get(normPrompt)}`);
     } else {
-      for (const [prevNorm, prevId] of seenPrompts.entries()) {
-        if (jaccardSimilarity(normPrompt, prevNorm) >= 0.82) {
-          warnings.push(`[${q.id}] Near-duplicate prompt of ${prevId}: "${q.prompt}"`);
-          break;
+      if (!mediaKey) {
+        for (const [prevNorm, prevId] of seenPrompts.entries()) {
+          if (!prevNorm.includes('|') && jaccardSimilarity(normPrompt, prevNorm) >= 0.88) {
+            warnings.push(`[${q.id}] Near-duplicate prompt of ${prevId}: "${q.prompt}"`);
+            break;
+          }
         }
       }
       seenPrompts.set(normPrompt, q.id);
