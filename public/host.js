@@ -84,15 +84,22 @@ function getJoinUrl(code) {
 async function renderQr(code) {
   const url = getJoinUrl(code);
   document.getElementById('lobby-url').textContent = url;
+  const img = document.getElementById('lobby-qr');
   try {
-    const dataUrl = await window.QRCode.toDataURL(url, {
+    const qrApi = window.WT_QR || window.QRCode;
+    if (!qrApi || typeof qrApi.toDataURL !== 'function') {
+      throw new Error('QR library missing');
+    }
+    const dataUrl = await qrApi.toDataURL(url, {
       margin: 1,
       width: 280,
       color: { dark: '#0B2413', light: '#FFFFFF' },
     });
-    document.getElementById('lobby-qr').src = dataUrl;
-  } catch {
-    document.getElementById('lobby-qr').alt = url;
+    img.src = dataUrl;
+    img.style.display = 'block';
+  } catch (err) {
+    console.error('QR error:', err);
+    img.alt = 'Nie udało się wygenerować kodu QR';
   }
 }
 
