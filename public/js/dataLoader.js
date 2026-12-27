@@ -37,5 +37,33 @@ export async function loadQuestionBank() {
   };
 }
 
+export const CHARACTER_AVATARS = [
+  { id: 'char:janusz', name: 'Janusz', img: './assets/avatars/janusz.png', color: '#7ED321' },
+  { id: 'char:grazyna', name: 'Grażyna', img: './assets/avatars/grazyna.png', color: '#EC4899' },
+  { id: 'char:sebek', name: 'Sebek', img: './assets/avatars/sebek.png', color: '#3B82F6' },
+];
+
 export const AVATARS = ['🐸', '🌭', '☕', '🎉', '🔥', '😎', '🦊', '🚀', '🎸', '🍕', '⭐', '🏆'];
 export const PODIUM_COLORS = ['#3B82F6', '#F06449', '#FACC15', '#7ED321', '#A855F7', '#EC4899', '#14B8A6', '#F97316'];
+
+export function findCharacterAvatar(avatar) {
+  return CHARACTER_AVATARS.find((c) => c.id === avatar) || null;
+}
+
+export function isValidAvatar(avatar) {
+  return Boolean(findCharacterAvatar(avatar)) || AVATARS.includes(avatar);
+}
+
+export function getAvatarColor(avatar, fallbackIndex = 0) {
+  const ch = findCharacterAvatar(avatar);
+  return ch ? ch.color : PODIUM_COLORS[fallbackIndex % PODIUM_COLORS.length];
+}
+
+export function renderAvatarHtml(avatar, size = 56, extraClass = '') {
+  const ch = findCharacterAvatar(avatar);
+  if (ch) {
+    return `<img src="${ch.img}" alt="${ch.name}" class="avatar-img ${extraClass}" style="width:${size}px;height:${size}px;border-color:${ch.color};" />`;
+  }
+  const safe = String(avatar ?? '🐸').replace(/[&<>"']/g, '');
+  return `<span class="avatar-emoji ${extraClass}" style="font-size:${Math.round(size * 0.62)}px;line-height:1;">${safe}</span>`;
+}

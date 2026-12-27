@@ -7,7 +7,7 @@ import {
   calculateScore,
   pickWheelSegment,
 } from './js/quizEngine.js';
-import { loadQuestionBank, AVATARS, PODIUM_COLORS } from './js/dataLoader.js';
+import { loadQuestionBank, AVATARS, isValidAvatar, getAvatarColor, renderAvatarHtml } from './js/dataLoader.js';
 
 const LETTERS = ['A', 'B', 'C', 'D', 'E', 'F'];
 const TYPE_LABELS = {
@@ -280,7 +280,7 @@ function renderPlayerPodiums(containerId, players, allowKick = false, revealMode
     return `
       <div class="${cls}" style="--podium-color:${escapeHtml(p.color)}">
         ${allowKick ? `<button class="kick-btn" data-kick="${escapeHtml(p.id)}" title="Usuń gracza">×</button>` : ''}
-        <div class="player-avatar">${escapeHtml(p.avatar)}</div>
+        <div class="player-avatar">${renderAvatarHtml(p.avatar, 62)}</div>
         <div class="player-name">${escapeHtml(p.name)}</div>
         <div class="player-score">${p.score}</div>
         ${status ? `<div style="margin-top:6px;font-size:0.82rem;font-weight:800;color:${p.lastCorrect ? '#98f033' : '#a7c9b3'};">${status}</div>` : ''}
@@ -449,7 +449,7 @@ function renderRoom(state) {
     document.getElementById('lb-list').innerHTML = state.players.map((p, idx) => `
       <div class="leader-row rank-${idx + 1}">
         <div class="leader-rank">${idx + 1}</div>
-        <div style="font-size:1.6rem;">${escapeHtml(p.avatar)}</div>
+        <div style="font-size:1.6rem;">${renderAvatarHtml(p.avatar, 44)}</div>
         <div style="flex:1;">
           <div style="font-weight:900;font-size:1.1rem;">${escapeHtml(p.name)}</div>
           <div class="muted" style="font-size:0.85rem;">${p.lastDelta ? `+${p.lastDelta} pkt w ostatniej rundzie` : '0 pkt w ostatniej rundzie'}${p.streak >= 2 ? ` • 🔥 ${p.streak}` : ''}</div>
@@ -471,7 +471,7 @@ function renderRoom(state) {
       return `
         <div class="podium-col ${item.cls}">
           <div style="font-size:2.4rem;">${item.medal}</div>
-          <div style="font-size:2rem;margin:4px 0;">${escapeHtml(item.p.avatar)}</div>
+          <div style="margin:6px 0;">${renderAvatarHtml(item.p.avatar, 74)}</div>
           <div style="font-weight:900;font-size:1.1rem;">${escapeHtml(item.p.name)}</div>
           <div class="player-score" style="margin-top:8px;">${item.p.score}</div>
         </div>
@@ -480,7 +480,7 @@ function renderRoom(state) {
     document.getElementById('podium-rest').innerHTML = top.slice(3).map((p, idx) => `
       <div class="leader-row">
         <div class="leader-rank">${idx + 4}</div>
-        <div style="font-size:1.4rem;">${escapeHtml(p.avatar)}</div>
+        <div style="font-size:1.4rem;">${renderAvatarHtml(p.avatar, 38)}</div>
         <div style="flex:1;font-weight:800;">${escapeHtml(p.name)}</div>
         <div class="player-score">${p.score} pkt</div>
       </div>
@@ -511,12 +511,13 @@ function handlePlayerConnection(conn) {
 
       const playerId = makeToken();
       const playerToken = makeToken();
+      const safeAvatar = isValidAvatar(msg.avatar) ? msg.avatar : AVATARS[room.players.size % AVATARS.length];
       const player = {
         id: playerId,
         token: playerToken,
         name: finalName,
-        avatar: AVATARS.includes(msg.avatar) ? msg.avatar : AVATARS[room.players.size % AVATARS.length],
-        color: PODIUM_COLORS[room.players.size % PODIUM_COLORS.length],
+        avatar: safeAvatar,
+        color: getAvatarColor(safeAvatar, room.players.size),
         score: 0,
         streak: 0,
         connected: true,

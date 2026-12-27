@@ -32,6 +32,11 @@ for (const pack of manifest.packs) {
 }
 
 const AVATARS = ['🐸', '🌭', '☕', '🎉', '🔥', '😎', '🦊', '🚀', '🎸', '🍕', '⭐', '🏆'];
+const CHARACTER_AVATAR_COLORS = {
+  'char:janusz': '#7ED321',
+  'char:grazyna': '#EC4899',
+  'char:sebek': '#3B82F6',
+};
 const PODIUM_COLORS = ['#3B82F6', '#F06449', '#FACC15', '#7ED321', '#A855F7', '#EC4899', '#14B8A6', '#F97316'];
 
 const app = express();
@@ -313,8 +318,8 @@ io.on('connection', (socket) => {
 
     const playerId = crypto.randomBytes(8).toString('hex');
     const playerToken = crypto.randomBytes(16).toString('hex');
-    const color = PODIUM_COLORS[room.players.size % PODIUM_COLORS.length];
-    const safeAvatar = AVATARS.includes(avatar) ? avatar : AVATARS[room.players.size % AVATARS.length];
+    const color = CHARACTER_AVATAR_COLORS[avatar] || PODIUM_COLORS[room.players.size % PODIUM_COLORS.length];
+    const safeAvatar = (CHARACTER_AVATAR_COLORS[avatar] || AVATARS.includes(avatar)) ? avatar : AVATARS[room.players.size % AVATARS.length];
 
     const player = {
       id: playerId,

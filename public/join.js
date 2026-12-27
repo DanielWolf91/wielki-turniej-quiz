@@ -1,10 +1,10 @@
-import { AVATARS } from './js/dataLoader.js';
+import { AVATARS, CHARACTER_AVATARS, renderAvatarHtml } from './js/dataLoader.js';
 
 const LETTERS = ['A', 'B', 'C', 'D', 'E', 'F'];
 
 let peer = null;
 let hostConn = null;
-let selectedAvatar = AVATARS[0];
+let selectedAvatar = CHARACTER_AVATARS[0].id;
 let myPlayer = null;
 let myToken = null;
 let submittedRound = -1;
@@ -45,13 +45,34 @@ function escapeHtml(str) {
   }[c]));
 }
 
+const charPicker = document.getElementById('char-avatar-picker');
 const picker = document.getElementById('avatar-picker');
-picker.innerHTML = AVATARS.map((av, idx) =>
-  `<button type="button" class="avatar-btn ${idx === 0 ? 'active' : ''}" data-av="${av}">${av}</button>`
+
+function clearAvatarActive() {
+  charPicker.querySelectorAll('.char-avatar-btn').forEach((b) => b.classList.remove('active'));
+  picker.querySelectorAll('.avatar-btn').forEach((b) => b.classList.remove('active'));
+}
+
+charPicker.innerHTML = CHARACTER_AVATARS.map((ch, idx) =>
+  `<button type="button" class="char-avatar-btn ${idx === 0 ? 'active' : ''}" data-av="${ch.id}" style="--char-color:${ch.color}">
+    <img src="${ch.img}" alt="${ch.name}" />
+    <span>${ch.name}</span>
+  </button>`
+).join('');
+charPicker.querySelectorAll('.char-avatar-btn').forEach((btn) => {
+  btn.addEventListener('click', () => {
+    clearAvatarActive();
+    btn.classList.add('active');
+    selectedAvatar = btn.dataset.av;
+  });
+});
+
+picker.innerHTML = AVATARS.map((av) =>
+  `<button type="button" class="avatar-btn" data-av="${av}">${av}</button>`
 ).join('');
 picker.querySelectorAll('.avatar-btn').forEach((btn) => {
   btn.addEventListener('click', () => {
-    picker.querySelectorAll('.avatar-btn').forEach((b) => b.classList.remove('active'));
+    clearAvatarActive();
     btn.classList.add('active');
     selectedAvatar = btn.dataset.av;
   });
@@ -113,7 +134,7 @@ function renderState(state) {
   if (state.phase === 'LOBBY') {
     submittedRound = -1;
     showView('wait');
-    document.getElementById('wait-avatar').textContent = myPlayer.avatar;
+    document.getElementById('wait-avatar').innerHTML = renderAvatarHtml(myPlayer.avatar, 86);
     document.getElementById('wait-title').textContent = `Hej, ${myPlayer.name}!`;
     document.getElementById('wait-subtitle').textContent = `W pokoju jest ${state.players.length} graczy. Czekamy na start.`;
   } else if (state.phase === 'WHEEL') {
