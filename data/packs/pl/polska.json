@@ -1434,5 +1434,645 @@
     "answer": 0,
     "timeLimitSec": 18,
     "explanation": "Stare Miasto w Zamościu znajduje się na liście UNESCO."
+  },
+  {
+    "id": "plh_0001",
+    "category": "polska",
+    "difficulty": 4,
+    "type": "mcq",
+    "prompt": "Który polski król jako ostatni pochodził z dynastii Piastów?",
+    "options": [
+      "Kazimierz III Wielki",
+      "Władysław Łokietek",
+      "Ludwik Węgierski",
+      "Przemysł II"
+    ],
+    "answer": 0,
+    "timeLimitSec": 20,
+    "explanation": "Zmarł bez męskiego potomka w 1370 roku."
+  },
+  {
+    "id": "plh_0002",
+    "category": "polska",
+    "difficulty": 4,
+    "type": "mcq",
+    "prompt": "W którym roku uchwalono w Polsce pierwszą konstytucję marcową w II RP?",
+    "options": [
+      "1921",
+      "1919",
+      "1926",
+      "1935"
+    ],
+    "answer": 0,
+    "timeLimitSec": 20,
+    "explanation": "Konstytucja kwietniowa została uchwalona w 1935 roku."
+  },
+  {
+    "id": "plh_0003",
+    "category": "polska",
+    "difficulty": 5,
+    "type": "mcq",
+    "prompt": "Który traktat z 1525 roku zakończył wojnę polsko-krzyżacką i zapoczątkował hołd pruski?",
+    "options": [
+      "Traktat krakowski",
+      "Pokój toruński",
+      "Pokój oliwski",
+      "Rozejm w Altmarku"
+    ],
+    "answer": 0,
+    "timeLimitSec": 20,
+    "explanation": "Zawarto go między Zygmuntem I Starym a Albrechtem Hohenzollernem."
+  },
+  {
+    "id": "plh_0004",
+    "category": "polska",
+    "difficulty": 5,
+    "type": "mcq",
+    "prompt": "Jak nazywał się pierwszy rektor Akademii Krakowskiej po jej odnowieniu w 1400 roku?",
+    "options": [
+      "Stanisław ze Skarbimierza",
+      "Paweł Włodkowic",
+      "Jan Długosz",
+      "Wojciech z Brudzewa"
+    ],
+    "answer": 0,
+    "timeLimitSec": 20,
+    "explanation": "Wybitny prawnik i autor traktatu o wojnie sprawiedliwej."
+  },
+  {
+    "id": "plh_0005",
+    "category": "polska",
+    "difficulty": 4,
+    "type": "mcq",
+    "prompt": "Które polskie miasto jest siedzibą najstarszej czynnej kopalni soli na świecie (od XIII w.)?",
+    "options": [
+      "Bochnia",
+      "Wieliczka",
+      "Inowrocław",
+      "Kłodawa"
+    ],
+    "answer": 0,
+    "timeLimitSec": 20,
+    "explanation": "Wydobycie rozpoczęto tam już w 1248 roku."
+  },
+  {
+    "id": "plh_0006",
+    "category": "polska",
+    "difficulty": 4,
+    "type": "mcq",
+    "prompt": "W którym województwie znajduje się największe pod względem powierzchni jezioro polskie — Śniardwy?",
+    "options": [
+      "warmińsko-mazurskie",
+      "podlaskie",
+      "pomorskie",
+      "kujawsko-pomorskie"
+    ],
+    "answer": 0,
+    "timeLimitSec": 20,
+    "explanation": "Leży w Krainie Wielkich Jezior Mazurskich."
+  },
+  {
+    "id": "plh_0007",
+    "category": "polska",
+    "difficulty": 5,
+    "type": "mcq",
+    "prompt": "Jaka jest najdłuższa rzeka leżąca wyłącznie w granicach Polski (bez odcinków granicznych)?",
+    "options": [
+      "Warta",
+      "Wisła",
+      "Pilica",
+      "Narew"
+    ],
+    "answer": 0,
+    "timeLimitSec": 20,
+    "explanation": "Warta ma 808 km i płynie w całości przez Polskę."
+  },
+  {
+    "id": "plh_0008",
+    "category": "polska",
+    "difficulty": 4,
+    "type": "mcq",
+    "prompt": "Który szczyt jest najwyższym wierzchołkiem Gór Stołowych?",
+    "options": [
+      "Szczeliniec Wielki",
+      "Skalniak",
+      "Narożnik",
+      "Błędne Skały"
+    ],
+    "answer": 0,
+    "timeLimitSec": 20,
+    "explanation": "Wznosi się na wysokość 919 m n.p.m."
+  },
+  {
+    "id": "plh_0009",
+    "category": "polska",
+    "difficulty": 4,
+    "type": "mcq",
+    "prompt": "W którym paśmie górskim w Polsce leży szczyt Turbacz?",
+    "options": [
+      "Gorce",
+      "Beskid Śląski",
+      "Pieniny",
+      "Beskid Sądecki"
+    ],
+    "answer": 0,
+    "timeLimitSec": 20,
+    "explanation": "Mierzy 1310 m n.p.m."
+  },
+  {
+    "id": "plh_0010",
+    "category": "polska",
+    "difficulty": 4,
+    "type": "mcq",
+    "prompt": "Jak nazywa się najwyższy szczyt Pienin Centralnych?",
+    "options": [
+      "Trzy Korony",
+      "Sokolica",
+      "Wysoka",
+      "Palenica"
+    ],
+    "answer": 0,
+    "timeLimitSec": 20,
+    "explanation": "Jego najwyższa turnia to Okrąglica (982 m n.p.m.)."
+  },
+  {
+    "id": "plh_0011",
+    "category": "polska",
+    "difficulty": 4,
+    "type": "mcq",
+    "prompt": "W którym mieście znajduje się drewniany Kościół Pokoju wpisany na listę UNESCO?",
+    "options": [
+      "Świdnica",
+      "Jelenia Góra",
+      "Wałbrzych",
+      "Kłodzko"
+    ],
+    "answer": 0,
+    "timeLimitSec": 20,
+    "explanation": "Drugi Kościół Pokoju na Dolnym Śląsku znajduje się w Jaworze."
+  },
+  {
+    "id": "plh_0012",
+    "category": "polska",
+    "difficulty": 4,
+    "type": "mcq",
+    "prompt": "Który polski hetman dowodził wojskami w bitwie pod Kłuszynem w 1610 roku?",
+    "options": [
+      "Stanisław Żółkiewski",
+      "Jan Karol Chodkiewicz",
+      "Stefan Czarniecki",
+      "Jan Zamoyski"
+    ],
+    "answer": 0,
+    "timeLimitSec": 20,
+    "explanation": "Zwycięstwo otworzyło Polakom drogę na Moskwę."
+  },
+  {
+    "id": "plh_0013",
+    "category": "polska",
+    "difficulty": 4,
+    "type": "mcq",
+    "prompt": "Który polski hetman zwyciężył pod Kircholmem w 1605 roku?",
+    "options": [
+      "Jan Karol Chodkiewicz",
+      "Stanisław Koniecpolski",
+      "Mikołaj Radziwiłł",
+      "Krzysztof Arciszewski"
+    ],
+    "answer": 0,
+    "timeLimitSec": 20,
+    "explanation": "Słynny triumf husarii nad liczniejszą armią szwedzką."
+  },
+  {
+    "id": "plh_0014",
+    "category": "polska",
+    "difficulty": 4,
+    "type": "mcq",
+    "prompt": "Gdzie w 1660 roku podpisano pokój kończący potop szwedzki?",
+    "options": [
+      "Oliwa",
+      "Szczecin",
+      "Toruń",
+      "Bydgoszcz"
+    ],
+    "answer": 0,
+    "timeLimitSec": 20,
+    "explanation": "Dzisiaj to dzielnica Gdańska."
+  },
+  {
+    "id": "plh_0015",
+    "category": "polska",
+    "difficulty": 4,
+    "type": "mcq",
+    "prompt": "Który z królów Polski był wcześniej elektorem Saksonii z dynastii Wettynów?",
+    "options": [
+      "August II Mocny",
+      "Stanisław Leszczyński",
+      "Michał Korybut Wiśniowiecki",
+      "Jan Kazimierz"
+    ],
+    "answer": 0,
+    "timeLimitSec": 20,
+    "explanation": "Panował w Rzeczypospolitej z przerwą od 1697 roku."
+  },
+  {
+    "id": "plh_0016",
+    "category": "polska",
+    "difficulty": 4,
+    "type": "mcq",
+    "prompt": "W jakim mieście odbyła się słynna konfederacja barska w 1768 roku?",
+    "options": [
+      "Bar",
+      "Targowica",
+      "Sandomierz",
+      "Grodno"
+    ],
+    "answer": 0,
+    "timeLimitSec": 20,
+    "explanation": "Bar leży na historycznym Podolu (dzisiejsza Ukraina)."
+  },
+  {
+    "id": "plh_0017",
+    "category": "polska",
+    "difficulty": 5,
+    "type": "mcq",
+    "prompt": "Kto był pierwszym premierem rządu II Rzeczypospolitej powołanym w Lublinie w 1918 roku?",
+    "options": [
+      "Ignacy Daszyński",
+      "Jędrzej Moraczewski",
+      "Wincenty Witos",
+      "Władysław Grabski"
+    ],
+    "answer": 0,
+    "timeLimitSec": 20,
+    "explanation": "Stało się to w nocy z 6 na 7 listopada 1918 roku."
+  },
+  {
+    "id": "plh_0018",
+    "category": "polska",
+    "difficulty": 4,
+    "type": "mcq",
+    "prompt": "Który polski polityk przeprowadził reformę walutową wprowadzającą złotego w 1924 roku?",
+    "options": [
+      "Władysław Grabski",
+      "Eugeniusz Kwiatkowski",
+      "Gabriel Narutowicz",
+      "Ignacy Mościcki"
+    ],
+    "answer": 0,
+    "timeLimitSec": 20,
+    "explanation": "Zastąpił markę polską stabilnym złotym."
+  },
+  {
+    "id": "plh_0019",
+    "category": "polska",
+    "difficulty": 4,
+    "type": "mcq",
+    "prompt": "Jak nazywał się twórca budowy portu i miasta Gdyni oraz Centralnego Okręgu Przemysłowego?",
+    "options": [
+      "Eugeniusz Kwiatkowski",
+      "Józef Beck",
+      "Roman Dmowski",
+      "Władysław Sikorski"
+    ],
+    "answer": 0,
+    "timeLimitSec": 20,
+    "explanation": "Kluczowa postać gospodarcza II RP."
+  },
+  {
+    "id": "plh_0020",
+    "category": "polska",
+    "difficulty": 4,
+    "type": "mcq",
+    "prompt": "W którym roku wprowadzono w Polsce stan wojenny?",
+    "options": [
+      "1981",
+      "1980",
+      "1983",
+      "1976"
+    ],
+    "answer": 0,
+    "timeLimitSec": 20,
+    "explanation": "Ogłoszony w nocy z 12 na 13 grudnia 1981 roku."
+  },
+  {
+    "id": "plh_0021",
+    "category": "polska",
+    "difficulty": 4,
+    "type": "mcq",
+    "prompt": "Który polski reżyser stworzył trylogię filmową „Trzy kolory” (Niebieski, Biały, Czerwony)?",
+    "options": [
+      "Krzysztof Kieślowski",
+      "Andrzej Wajda",
+      "Roman Polański",
+      "Krzysztof Zanussi"
+    ],
+    "answer": 0,
+    "timeLimitSec": 20,
+    "explanation": "Premiera filmów odbyła się w latach 1993–1994."
+  },
+  {
+    "id": "plh_0022",
+    "category": "polska",
+    "difficulty": 4,
+    "type": "mcq",
+    "prompt": "Za który film Andrzej Wajda otrzymał Złotą Palmę w Cannes w 1981 roku?",
+    "options": [
+      "Człowiek z żelaza",
+      "Człowiek z marmuru",
+      "Popiół i diament",
+      "Ziemia obiecana"
+    ],
+    "answer": 0,
+    "timeLimitSec": 20,
+    "explanation": "Film nawiązywał do powstania Solidarności."
+  },
+  {
+    "id": "plh_0023",
+    "category": "polska",
+    "difficulty": 4,
+    "type": "mcq",
+    "prompt": "Które polskie miasto jest historyczną stolicą Kaszub?",
+    "options": [
+      "Kartuzy",
+      "Kościerzyna",
+      "Wejherowo",
+      "Bytów"
+    ],
+    "answer": 0,
+    "timeLimitSec": 20,
+    "explanation": "Słynie z kolegiaty z dachem w kształcie wieka trumny."
+  },
+  {
+    "id": "plh_0024",
+    "category": "polska",
+    "difficulty": 4,
+    "type": "mcq",
+    "prompt": "Która z polskich wysp na Bałtyku ma w większości charakter parku narodowego z klifami?",
+    "options": [
+      "Wolin",
+      "Uznam",
+      "Karsibór",
+      "Sobieszewska"
+    ],
+    "answer": 0,
+    "timeLimitSec": 20,
+    "explanation": "Woliński Park Narodowy słynie z bielika i żubrów."
+  },
+  {
+    "id": "plh_0025",
+    "category": "polska",
+    "difficulty": 4,
+    "type": "mcq",
+    "prompt": "Które miasto w Polsce posiada najstarszy działający uniwersytet w Europie Środkowej po Pradze?",
+    "options": [
+      "Kraków",
+      "Wrocław",
+      "Poznań",
+      "Lublin"
+    ],
+    "answer": 0,
+    "timeLimitSec": 20,
+    "explanation": "Uniwersytet Jagielloński założono w 1364 roku."
+  },
+  {
+    "id": "plh_0026",
+    "category": "polska",
+    "difficulty": 4,
+    "type": "mcq",
+    "prompt": "Kto namalował słynny obraz „Stańczyk” oraz „Bitwę pod Grunwaldem”?",
+    "options": [
+      "Jan Matejko",
+      "Józef Chełmoński",
+      "Jacek Malczewski",
+      "Artur Grottger"
+    ],
+    "answer": 0,
+    "timeLimitSec": 20,
+    "explanation": "Najwybitniejszy przedstawiciel polskiego malarstwa historycznego."
+  },
+  {
+    "id": "plh_0027",
+    "category": "polska",
+    "difficulty": 4,
+    "type": "mcq",
+    "prompt": "Kto jest autorem cyklu obrazów „Babie lato” i „Czwórka”?",
+    "options": [
+      "Józef Chełmoński",
+      "Stanisław Wyspiański",
+      "Julian Fałat",
+      "Maksymilian Gierymski"
+    ],
+    "answer": 0,
+    "timeLimitSec": 20,
+    "explanation": "Czołowy malarz polskiego realizmu XIX wieku."
+  },
+  {
+    "id": "plh_0028",
+    "category": "polska",
+    "difficulty": 5,
+    "type": "mcq",
+    "prompt": "Kto namalował obraz „Pomarańczarka” (Żydówka z pomarańczami)?",
+    "options": [
+      "Aleksander Gierymski",
+      "Jan Matejko",
+      "Leon Wyczółkowski",
+      "Olga Boznańska"
+    ],
+    "answer": 0,
+    "timeLimitSec": 20,
+    "explanation": "Obraz został skradziony podczas II wojny światowej i odzyskany w 2010 roku."
+  },
+  {
+    "id": "plh_0029",
+    "category": "polska",
+    "difficulty": 5,
+    "type": "mcq",
+    "prompt": "Który architekt zaprojektował monumentalny gmach Teatru Wielkiego w Warszawie (1833)?",
+    "options": [
+      "Antonio Corazzi",
+      "Tylman z Gameren",
+      "Dominik Merlini",
+      "Szymon Bogumił Zug"
+    ],
+    "answer": 0,
+    "timeLimitSec": 20,
+    "explanation": "Gmach oddano do użytku w 1833 roku."
+  },
+  {
+    "id": "plh_0030",
+    "category": "polska",
+    "difficulty": 4,
+    "type": "mcq",
+    "prompt": "W którym mieście znajduje się najstarszy w Polsce ogród zoologiczny (otwarty w 1865 r.)?",
+    "options": [
+      "Wrocław",
+      "Warszawa",
+      "Kraków",
+      "Poznań"
+    ],
+    "answer": 0,
+    "timeLimitSec": 20,
+    "explanation": "Słynie m.in. z Afrykarium."
+  },
+  {
+    "id": "plh_0031",
+    "category": "polska",
+    "difficulty": 4,
+    "type": "mcq",
+    "prompt": "Jak nazywa się najdłuższy tunel drogowy w Polsce pod górą Luboń Mały (na trasie S7)?",
+    "options": [
+      "Tunel im. Marii i Lecha Kaczyńskich",
+      "Tunel pod Martwą Wisłą",
+      "Tunel pod Świną",
+      "Tunel na Ursynowie"
+    ],
+    "answer": 0,
+    "timeLimitSec": 20,
+    "explanation": "Ma długość 2058 m."
+  },
+  {
+    "id": "plh_0032",
+    "category": "polska",
+    "difficulty": 4,
+    "type": "mcq",
+    "prompt": "Który polski kompozytor napisał słynną operę „Straszny dwór”?",
+    "options": [
+      "Stanisław Moniuszko",
+      "Karol Szymanowski",
+      "Mieczysław Karłowicz",
+      "Henryk Górecki"
+    ],
+    "answer": 0,
+    "timeLimitSec": 20,
+    "explanation": "Premiera odbyła się w Warszawie w 1865 roku."
+  },
+  {
+    "id": "plh_0033",
+    "category": "polska",
+    "difficulty": 5,
+    "type": "mcq",
+    "prompt": "Kto skomponował „III Symfonię” (Symfonię pieśni żałosnych), która odniosła światowy sukces?",
+    "options": [
+      "Henryk Mikołaj Górecki",
+      "Krzysztof Penderecki",
+      "Witold Lutosławski",
+      "Wojciech Kilar"
+    ],
+    "answer": 0,
+    "timeLimitSec": 20,
+    "explanation": "Nagranie z 1992 roku sprzedało się w ponad milionie egzemplarzy."
+  },
+  {
+    "id": "plh_0034",
+    "category": "polska",
+    "difficulty": 4,
+    "type": "mcq",
+    "prompt": "Jak nazywa się największy zamek na Jurze Krakowsko-Częstochowskiej, który zachował się w całości (bez ruiny)?",
+    "options": [
+      "Pieskowa Skała",
+      "Ogrodzieniec",
+      "Mirów",
+      "Tenczyn"
+    ],
+    "answer": 0,
+    "timeLimitSec": 20,
+    "explanation": "Obok zamku stoi słynna Maczuga Herkulesa."
+  },
+  {
+    "id": "plh_0035",
+    "category": "polska",
+    "difficulty": 5,
+    "type": "mcq",
+    "prompt": "W którym mieście stoi słynny renesansowy zamek nazywany „małym Wawelem”?",
+    "options": [
+      "Baranów Sandomierski",
+      "Krasiczyn",
+      "Łańcut",
+      "Niepołomice"
+    ],
+    "answer": 0,
+    "timeLimitSec": 20,
+    "explanation": "Zaprojektowany przez Santi Gucciego pod koniec XVI wieku."
+  },
+  {
+    "id": "plh_0036",
+    "category": "polska",
+    "difficulty": 5,
+    "type": "mcq",
+    "prompt": "Które polskie miasto jest siedzibą słynnej Huty Miedzi i ma w herbie lwa trzymającego klucze?",
+    "options": [
+      "Legnica",
+      "Lubin",
+      "Głogów",
+      "Polkowice"
+    ],
+    "answer": 0,
+    "timeLimitSec": 20,
+    "explanation": "Historyczna stolica księstwa legnickiego."
+  },
+  {
+    "id": "plh_0037",
+    "category": "polska",
+    "difficulty": 4,
+    "type": "mcq",
+    "prompt": "Które jezioro na Pojezierzu Kaszubskim jest jednym z najpopularniejszych i tworzy tzw. Kółko Raduńskie?",
+    "options": [
+      "Jezioro Raduńskie",
+      "Jezioro Wdzydze",
+      "Jezioro Charzykowskie",
+      "Jezioro Żarnowieckie"
+    ],
+    "answer": 0,
+    "timeLimitSec": 20,
+    "explanation": "Dzieli się na Raduńskie Górne i Dolne."
+  },
+  {
+    "id": "plh_0038",
+    "category": "polska",
+    "difficulty": 4,
+    "type": "mcq",
+    "prompt": "Który polski geograf i podróżnik opisał Nową Południową Walię i nazwał Górę Kościuszki?",
+    "options": [
+      "Paweł Edmund Strzelecki",
+      "Ignacy Domeyko",
+      "Benedykt Dybowski",
+      "Bronisław Piłsudski"
+    ],
+    "answer": 0,
+    "timeLimitSec": 20,
+    "explanation": "Nadał najwyższemu szczytowi Australii nazwę na cześć Tadeusza Kościuszki w 1840 r."
+  },
+  {
+    "id": "plh_0039",
+    "category": "polska",
+    "difficulty": 4,
+    "type": "mcq",
+    "prompt": "W jakim kraju głównie prowadził badania geologiczne i był rektorem uniwersytetu Ignacy Domeyko?",
+    "options": [
+      "Chile",
+      "Peru",
+      "Argentyna",
+      "Meksyk"
+    ],
+    "answer": 0,
+    "timeLimitSec": 20,
+    "explanation": "Na jego cześć nazwano pasmo górskie Cordillera Domeyko."
+  },
+  {
+    "id": "plh_0040",
+    "category": "polska",
+    "difficulty": 4,
+    "type": "mcq",
+    "prompt": "Który z poniższych polskich parków narodowych jest najmniejszy pod względem powierzchni?",
+    "options": [
+      "Ojcowski Park Narodowy",
+      "Babiogórski Park Narodowy",
+      "Pieniński Park Narodowy",
+      "Narwiański Park Narodowy"
+    ],
+    "answer": 0,
+    "timeLimitSec": 20,
+    "explanation": "Ojcowski PN zajmuje tylko nieco ponad 21 km²."
   }
 ]

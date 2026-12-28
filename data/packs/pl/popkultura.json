@@ -1196,5 +1196,565 @@
     "answer": 0,
     "timeLimitSec": 18,
     "explanation": "Znany m.in. z utworów „Arahja” i „Polska”."
+  },
+  {
+    "id": "poph_0001",
+    "category": "popkultura",
+    "difficulty": 4,
+    "type": "mcq",
+    "prompt": "Który reżyser stworzył arcydzieła kina niemego „Światła wielkiego miasta” i „Dzisiejsze czasy”?",
+    "options": [
+      "Charlie Chaplin",
+      "Buster Keaton",
+      "Siergiej Eisenstein",
+      "Fritz Lang"
+    ],
+    "answer": 0,
+    "timeLimitSec": 20,
+    "explanation": "Odgrywał w nich kultową postać Trampa."
+  },
+  {
+    "id": "poph_0002",
+    "category": "popkultura",
+    "difficulty": 5,
+    "type": "mcq",
+    "prompt": "Kto wyreżyserował niemiecki ekspresjonistyczny film sci-fi „Metropolis” z 1927 roku?",
+    "options": [
+      "Fritz Lang",
+      "F.W. Murnau",
+      "Billy Wilder",
+      "Ernst Lubitsch"
+    ],
+    "answer": 0,
+    "timeLimitSec": 20,
+    "explanation": "Jeden z najbardziej wpływowych filmów w historii kina."
+  },
+  {
+    "id": "poph_0003",
+    "category": "popkultura",
+    "difficulty": 4,
+    "type": "mcq",
+    "prompt": "Kto wyreżyserował „Siedmiu samurajów” oraz „Rashomon”?",
+    "options": [
+      "Akira Kurosawa",
+      "Hayao Miyazaki",
+      "Yasujirō Ozu",
+      "Takeshi Kitano"
+    ],
+    "answer": 0,
+    "timeLimitSec": 20,
+    "explanation": "„Siedmiu samurajów” zainspirowało western „Siedmiu wspaniałych”."
+  },
+  {
+    "id": "poph_0004",
+    "category": "popkultura",
+    "difficulty": 4,
+    "type": "mcq",
+    "prompt": "Który reżyser stworzył kultowe thrillery „Psychoza”, „Zawrót głowy” i „Okno na podwórze”?",
+    "options": [
+      "Alfred Hitchcock",
+      "Orson Welles",
+      "Roman Polański",
+      "David Lynch"
+    ],
+    "answer": 0,
+    "timeLimitSec": 20,
+    "explanation": "Nazywany „mistrzem suspensu”."
+  },
+  {
+    "id": "poph_0005",
+    "category": "popkultura",
+    "difficulty": 4,
+    "type": "mcq",
+    "prompt": "Kto wyreżyserował „Obywatela Kane'a” (1941)?",
+    "options": [
+      "Orson Welles",
+      "John Ford",
+      "Frank Capra",
+      "Howard Hawks"
+    ],
+    "answer": 0,
+    "timeLimitSec": 20,
+    "explanation": "Często uznawany za jeden z najlepszych filmów w historii."
+  },
+  {
+    "id": "poph_0006",
+    "category": "popkultura",
+    "difficulty": 4,
+    "type": "mcq",
+    "prompt": "Który reżyser otrzymał Oscary za „Lot nad kukułczym gniazdem” i „Amadeusza”?",
+    "options": [
+      "Miloš Forman",
+      "Roman Polański",
+      "Ridley Scott",
+      "Martin Scorsese"
+    ],
+    "answer": 0,
+    "timeLimitSec": 20,
+    "explanation": "Czesko-amerykański twórca."
+  },
+  {
+    "id": "poph_0007",
+    "category": "popkultura",
+    "difficulty": 4,
+    "type": "mcq",
+    "prompt": "Kto wyreżyserował „Taksówkarza”, „Chłopców z ferajny” i „Infiltrację”?",
+    "options": [
+      "Martin Scorsese",
+      "Francis Ford Coppola",
+      "Brian De Palma",
+      "Michael Mann"
+    ],
+    "answer": 0,
+    "timeLimitSec": 20,
+    "explanation": "Za „Infiltrację” zdobył Oscara za reżyserię."
+  },
+  {
+    "id": "poph_0008",
+    "category": "popkultura",
+    "difficulty": 4,
+    "type": "mcq",
+    "prompt": "Który polski operator filmowy zdobył dwa Oscary (m.in. za „Listę Schindlera” i „Szeregowca Ryana”)?",
+    "options": [
+      "Janusz Kamiński",
+      "Sławomir Idziak",
+      "Paweł Edelman",
+      "Łukasz Żal"
+    ],
+    "answer": 0,
+    "timeLimitSec": 20,
+    "explanation": "Stały współpracownik Stevena Spielberga."
+  },
+  {
+    "id": "poph_0009",
+    "category": "popkultura",
+    "difficulty": 5,
+    "type": "mcq",
+    "prompt": "Który film był pierwszym w historii zdobywcą tzw. Wielkiej Piątki Oscarów (1934)?",
+    "options": [
+      "Ich noce",
+      "Przeminęło z wiatrem",
+      "Lot nad kukułczym gniazdem",
+      "Milczenie owiec"
+    ],
+    "answer": 0,
+    "timeLimitSec": 20,
+    "explanation": "Później dokonały tego tylko „Lot nad kukułczym gniazdem” i „Milczenie owiec”."
+  },
+  {
+    "id": "poph_0010",
+    "category": "popkultura",
+    "difficulty": 4,
+    "type": "mcq",
+    "prompt": "Który reżyser wyreżyserował „Twin Peaks” i „Mulholland Drive”?",
+    "options": [
+      "David Lynch",
+      "Darren Aronofsky",
+      "Paul Thomas Anderson",
+      "Wes Anderson"
+    ],
+    "answer": 0,
+    "timeLimitSec": 20,
+    "explanation": "Mistrz surrealistycznej atmosfery."
+  },
+  {
+    "id": "poph_0011",
+    "category": "popkultura",
+    "difficulty": 4,
+    "type": "mcq",
+    "prompt": "Który kompozytor jest autorem „Odę do radości” w swojej IX Symfonii?",
+    "options": [
+      "Ludwig van Beethoven",
+      "Wolfgang Amadeus Mozart",
+      "Franz Schubert",
+      "Johannes Brahms"
+    ],
+    "answer": 0,
+    "timeLimitSec": 20,
+    "explanation": "Jej fragment jest oficjalnym hymnem Unii Europejskiej."
+  },
+  {
+    "id": "poph_0012",
+    "category": "popkultura",
+    "difficulty": 4,
+    "type": "mcq",
+    "prompt": "Kto skomponował słynną operę „Czarodziejski flet” i „Wesele Figara”?",
+    "options": [
+      "Wolfgang Amadeus Mozart",
+      "Gioachino Rossini",
+      "Giuseppe Verdi",
+      "Richard Wagner"
+    ],
+    "answer": 0,
+    "timeLimitSec": 20,
+    "explanation": "Zmarł w wieku zaledwie 35 lat."
+  },
+  {
+    "id": "poph_0013",
+    "category": "popkultura",
+    "difficulty": 4,
+    "type": "mcq",
+    "prompt": "Kto skomponował operę „La Traviata” i „Aida”?",
+    "options": [
+      "Giuseppe Verdi",
+      "Giacomo Puccini",
+      "Richard Wagner",
+      "Georges Bizet"
+    ],
+    "answer": 0,
+    "timeLimitSec": 20,
+    "explanation": "Jeden z najwybitniejszych twórców opery włoskiej."
+  },
+  {
+    "id": "poph_0014",
+    "category": "popkultura",
+    "difficulty": 4,
+    "type": "mcq",
+    "prompt": "Kto skomponował operę „Carmen”?",
+    "options": [
+      "Georges Bizet",
+      "Giuseppe Verdi",
+      "Giacomo Puccini",
+      "Charles Gounod"
+    ],
+    "answer": 0,
+    "timeLimitSec": 20,
+    "explanation": "Jedna z najczęściej wystawianych oper na świecie."
+  },
+  {
+    "id": "poph_0015",
+    "category": "popkultura",
+    "difficulty": 4,
+    "type": "mcq",
+    "prompt": "Kto skomponował „Bolero”?",
+    "options": [
+      "Maurice Ravel",
+      "Claude Debussy",
+      "Igor Strawiński",
+      "Erik Satie"
+    ],
+    "answer": 0,
+    "timeLimitSec": 20,
+    "explanation": "Słynne dzieło orkiestrowe ze stopniowym crescendo."
+  },
+  {
+    "id": "poph_0016",
+    "category": "popkultura",
+    "difficulty": 4,
+    "type": "mcq",
+    "prompt": "Kto skomponował balet „Jezioro łabędzie” i „Dziadek do orzechów”?",
+    "options": [
+      "Piotr Czajkowski",
+      "Siergiej Prokofiew",
+      "Igor Strawiński",
+      "Modest Musorgski"
+    ],
+    "answer": 0,
+    "timeLimitSec": 20,
+    "explanation": "Klasyka rosyjskiego baletu."
+  },
+  {
+    "id": "poph_0017",
+    "category": "popkultura",
+    "difficulty": 4,
+    "type": "mcq",
+    "prompt": "Kto skomponował słynne „Koncerty brandenburskie” oraz „Toccata i fuga d-moll”?",
+    "options": [
+      "Johann Sebastian Bach",
+      "Georg Friedrich Händel",
+      "Antonio Vivaldi",
+      "Claudio Monteverdi"
+    ],
+    "answer": 0,
+    "timeLimitSec": 20,
+    "explanation": "Kluczowa postać muzyki barokowej."
+  },
+  {
+    "id": "poph_0018",
+    "category": "popkultura",
+    "difficulty": 5,
+    "type": "mcq",
+    "prompt": "Kto jest autorem cyklu oper „Pierścień Nibelunga”?",
+    "options": [
+      "Richard Wagner",
+      "Johannes Brahms",
+      "Franz Liszt",
+      "Gustav Mahler"
+    ],
+    "answer": 0,
+    "timeLimitSec": 20,
+    "explanation": "Inspirowany mitologią nordycką i germańską."
+  },
+  {
+    "id": "poph_0019",
+    "category": "popkultura",
+    "difficulty": 4,
+    "type": "mcq",
+    "prompt": "Jaki styl muzyczny reprezentuje Miles Davis (album „Kind of Blue”)?",
+    "options": [
+      "Jazz",
+      "Blues",
+      "Soul",
+      "Funk"
+    ],
+    "answer": 0,
+    "timeLimitSec": 20,
+    "explanation": "„Kind of Blue” to najlepiej sprzedający się album jazzowy w historii."
+  },
+  {
+    "id": "poph_0020",
+    "category": "popkultura",
+    "difficulty": 4,
+    "type": "mcq",
+    "prompt": "Który zespół nagrał w 1991 roku tzw. „Czarny Album” (The Black Album)?",
+    "options": [
+      "Metallica",
+      "Iron Maiden",
+      "Slayer",
+      "Megadeth"
+    ],
+    "answer": 0,
+    "timeLimitSec": 20,
+    "explanation": "Zawiera m.in. „Enter Sandman” i „Nothing Else Matters”."
+  },
+  {
+    "id": "poph_0021",
+    "category": "popkultura",
+    "difficulty": 4,
+    "type": "mcq",
+    "prompt": "Który brytyjski wokalista był nazywany „Kameleonem Rocka” (alter ego Ziggy Stardust)?",
+    "options": [
+      "David Bowie",
+      "Freddie Mercury",
+      "Elton John",
+      "Iggy Pop"
+    ],
+    "answer": 0,
+    "timeLimitSec": 20,
+    "explanation": "Wydał kultowy album „The Rise and Fall of Ziggy Stardust”."
+  },
+  {
+    "id": "poph_0022",
+    "category": "popkultura",
+    "difficulty": 4,
+    "type": "mcq",
+    "prompt": "Który muzyk zdobył literacką Nagrodę Nobla w 2016 roku?",
+    "options": [
+      "Bob Dylan",
+      "Leonard Cohen",
+      "Paul Simon",
+      "Bruce Springsteen"
+    ],
+    "answer": 0,
+    "timeLimitSec": 20,
+    "explanation": "Za stworzenie nowej poetyckiej ekspresji w amerykańskiej tradycji pieśni."
+  },
+  {
+    "id": "poph_0023",
+    "category": "popkultura",
+    "difficulty": 4,
+    "type": "mcq",
+    "prompt": "Kto skomponował muzykę do gry „Wiedźmin 3: Dziki Gon” (wraz z zespołem Percival)?",
+    "options": [
+      "Marcin Przybyłowicz",
+      "Adam Skorupa",
+      "Jesper Kyd",
+      "Gustavo Santaolalla"
+    ],
+    "answer": 0,
+    "timeLimitSec": 20,
+    "explanation": "Łączy słowiańskie instrumentarium z orkiestrą."
+  },
+  {
+    "id": "poph_0024",
+    "category": "popkultura",
+    "difficulty": 5,
+    "type": "mcq",
+    "prompt": "Kto skomponował muzykę do gry „The Last of Us”?",
+    "options": [
+      "Gustavo Santaolalla",
+      "Hans Zimmer",
+      "Akira Yamaoka",
+      "Jeremy Soule"
+    ],
+    "answer": 0,
+    "timeLimitSec": 20,
+    "explanation": "Dwukrotny zdobywca Oscara (za „Tajemnicę Brokeback Mountain” i „Babel”)."
+  },
+  {
+    "id": "poph_0025",
+    "category": "popkultura",
+    "difficulty": 5,
+    "type": "mcq",
+    "prompt": "Kto skomponował muzykę do serii „Silent Hill”?",
+    "options": [
+      "Akira Yamaoka",
+      "Nobuo Uematsu",
+      "Koji Kondo",
+      "Yoko Shimomura"
+    ],
+    "answer": 0,
+    "timeLimitSec": 20,
+    "explanation": "Słynie z industrialnego i melancholijnego brzmienia."
+  },
+  {
+    "id": "poph_0026",
+    "category": "popkultura",
+    "difficulty": 4,
+    "type": "mcq",
+    "prompt": "Kto skomponował muzykę do oryginalnych gier „Super Mario Bros.” i „The Legend of Zelda”?",
+    "options": [
+      "Koji Kondo",
+      "Nobuo Uematsu",
+      "Yoko Kanno",
+      "Kenji Yamamoto"
+    ],
+    "answer": 0,
+    "timeLimitSec": 20,
+    "explanation": "Legenda kompozytorów Nintendo."
+  },
+  {
+    "id": "poph_0027",
+    "category": "popkultura",
+    "difficulty": 4,
+    "type": "mcq",
+    "prompt": "Kto jest twórcą legendarnej serii gier „Metal Gear Solid”?",
+    "options": [
+      "Hideo Kojima",
+      "Shigeru Miyamoto",
+      "Hidetaka Miyazaki",
+      "Gabe Newell"
+    ],
+    "answer": 0,
+    "timeLimitSec": 20,
+    "explanation": "Uważany za pioniera filmowej narracji w grach."
+  },
+  {
+    "id": "poph_0028",
+    "category": "popkultura",
+    "difficulty": 5,
+    "type": "mcq",
+    "prompt": "Który polski zespół nagrał kultowy album „Korowód”?",
+    "options": [
+      "Marek Grechuta & Anawa",
+      "SBB",
+      "Breakout",
+      "Skaldowie"
+    ],
+    "answer": 0,
+    "timeLimitSec": 20,
+    "explanation": "Jeden z najważniejszych albumów w historii polskiej muzyki."
+  },
+  {
+    "id": "poph_0029",
+    "category": "popkultura",
+    "difficulty": 4,
+    "type": "mcq",
+    "prompt": "Kto był założycielem i gitarzystą polskiego zespołu Breakout?",
+    "options": [
+      "Tadeusz Nalepa",
+      "Ryszard Riedel",
+      "Grzegorz Markowski",
+      "Jan Borysewicz"
+    ],
+    "answer": 0,
+    "timeLimitSec": 20,
+    "explanation": "Współpracował z wokalistką Mirą Kubasińską."
+  },
+  {
+    "id": "poph_0030",
+    "category": "popkultura",
+    "difficulty": 4,
+    "type": "mcq",
+    "prompt": "Która aktorka zagrała główną rolę w filmach „Kill Bill”?",
+    "options": [
+      "Uma Thurman",
+      "Scarlett Johansson",
+      "Charlize Theron",
+      "Milla Jovovich"
+    ],
+    "answer": 0,
+    "timeLimitSec": 20,
+    "explanation": "Wcieliła się w rolę Panny Młodej."
+  },
+  {
+    "id": "poph_0031",
+    "category": "popkultura",
+    "difficulty": 4,
+    "type": "mcq",
+    "prompt": "Który serial HBO opowiada o rodzinie Royów walczącej o medialne imperium Waystar Royco?",
+    "options": [
+      "Sukcesja (Succession)",
+      "Billions",
+      "Mad Men",
+      "House of Cards"
+    ],
+    "answer": 0,
+    "timeLimitSec": 20,
+    "explanation": "Zdobył liczne nagrody Emmy."
+  },
+  {
+    "id": "poph_0032",
+    "category": "popkultura",
+    "difficulty": 4,
+    "type": "mcq",
+    "prompt": "Jak nazywa się główny detektyw w kultowym brytyjskim serialu „Luther”?",
+    "options": [
+      "John Luther (Idris Elba)",
+      "Sherlock Holmes",
+      "Hercule Poirot",
+      "Patrick Jane"
+    ],
+    "answer": 0,
+    "timeLimitSec": 20,
+    "explanation": "Mroczny londyński kryminał BBC."
+  },
+  {
+    "id": "poph_0033",
+    "category": "popkultura",
+    "difficulty": 4,
+    "type": "mcq",
+    "prompt": "W jakim mieście rozgrywa się akcja serialu „The Wire” (Prawo ulicy)?",
+    "options": [
+      "Baltimore",
+      "Chicago",
+      "Detroit",
+      "Filadelfia"
+    ],
+    "answer": 0,
+    "timeLimitSec": 20,
+    "explanation": "Często uznawany za jeden z najlepszych seriali w historii TV."
+  },
+  {
+    "id": "poph_0034",
+    "category": "popkultura",
+    "difficulty": 4,
+    "type": "mcq",
+    "prompt": "Który film z 1994 roku z Timem Robbinsem i Morganem Freemanem zajmuje od lat szczyt rankingu IMDb?",
+    "options": [
+      "Skazani na Shawshank",
+      "Zielona mila",
+      "Forrest Gump",
+      "Pulp Fiction"
+    ],
+    "answer": 0,
+    "timeLimitSec": 20,
+    "explanation": "Oparty na opowiadaniu Stephena Kinga."
+  },
+  {
+    "id": "poph_0035",
+    "category": "popkultura",
+    "difficulty": 4,
+    "type": "mcq",
+    "prompt": "Która polska komedia z 1967 roku opowiada o sporze Kargula i Pawlaka?",
+    "options": [
+      "Sami swoi",
+      "Nie ma mocnych",
+      "Kochaj albo rzuć",
+      "Poszukiwany, poszukiwana"
+    ],
+    "answer": 0,
+    "timeLimitSec": 20,
+    "explanation": "Wyreżyserowana przez Sylwestra Chęcińskiego."
   }
 ]

@@ -3004,5 +3004,885 @@
     "answer": 0,
     "timeLimitSec": 18,
     "explanation": "Wielka Karta Swobód podpisana przez króla Jana bez Ziemi."
+  },
+  {
+    "id": "hlh_0001",
+    "category": "historia_lit",
+    "difficulty": 4,
+    "type": "mcq",
+    "prompt": "W którym roku upadło Cesarstwo Zachodniorzymskie?",
+    "options": [
+      "476",
+      "410",
+      "395",
+      "527"
+    ],
+    "answer": 0,
+    "timeLimitSec": 20,
+    "explanation": "Ostatnim cesarzem był Romulus Augustulus."
+  },
+  {
+    "id": "hlh_0002",
+    "category": "historia_lit",
+    "difficulty": 4,
+    "type": "mcq",
+    "prompt": "W którym roku upadł Konstantynopol (koniec Cesarstwa Bizantyńskiego)?",
+    "options": [
+      "1453",
+      "1492",
+      "1389",
+      "1415"
+    ],
+    "answer": 0,
+    "timeLimitSec": 20,
+    "explanation": "Miasto zdobył sułtan Mehmed II Zdobywca."
+  },
+  {
+    "id": "hlh_0003",
+    "category": "historia_lit",
+    "difficulty": 5,
+    "type": "mcq",
+    "prompt": "Która bitwa z 331 r. p.n.e. przypieczętowała upadek imperium perskiego pod ciosami Aleksandra Wielkiego?",
+    "options": [
+      "Bitwa pod Gaugamelą",
+      "Bitwa pod Maratonem",
+      "Bitwa pod Issos",
+      "Bitwa pod Salaminą"
+    ],
+    "answer": 0,
+    "timeLimitSec": 20,
+    "explanation": "Aleksander pokonał Dariusza III."
+  },
+  {
+    "id": "hlh_0004",
+    "category": "historia_lit",
+    "difficulty": 4,
+    "type": "mcq",
+    "prompt": "W której bitwie z 480 r. p.n.e. król Sparty Leonidas bronił przesmyku przed Persami?",
+    "options": [
+      "Termopile",
+      "Plateje",
+      "Maraton",
+      "Salamina"
+    ],
+    "answer": 0,
+    "timeLimitSec": 20,
+    "explanation": "Heroiczna obrona ok. 300 Spartan i ich sojuszników."
+  },
+  {
+    "id": "hlh_0005",
+    "category": "historia_lit",
+    "difficulty": 4,
+    "type": "mcq",
+    "prompt": "Który rzymski cesarz przeniósł stolicę imperium do Bizancjum (Konstantynopola)?",
+    "options": [
+      "Konstantyn Wielki",
+      "Dioklecjan",
+      "Trajan",
+      "Justynian I"
+    ],
+    "answer": 0,
+    "timeLimitSec": 20,
+    "explanation": "Uroczyste otwarcie Nowego Rzymu odbyło się w 330 roku."
+  },
+  {
+    "id": "hlh_0006",
+    "category": "historia_lit",
+    "difficulty": 5,
+    "type": "mcq",
+    "prompt": "Który traktat z 843 roku podzielił imperium Karola Wielkiego między trzech wnuków?",
+    "options": [
+      "Traktat w Verdun",
+      "Pokój augsburski",
+      "Pokój westfalski",
+      "Traktat z Tordesillas"
+    ],
+    "answer": 0,
+    "timeLimitSec": 20,
+    "explanation": "Dał początek późniejszej Francji i Niemcom."
+  },
+  {
+    "id": "hlh_0007",
+    "category": "historia_lit",
+    "difficulty": 4,
+    "type": "mcq",
+    "prompt": "Który pokój z 1648 roku zakończył wojnę trzydziestoletnią w Europie?",
+    "options": [
+      "Pokój westfalski",
+      "Pokój w Utrecht",
+      "Kongres wiedeński",
+      "Pokój w Ryswick"
+    ],
+    "answer": 0,
+    "timeLimitSec": 20,
+    "explanation": "Ukształtował nowożytny system suwerennych państw w Europie."
+  },
+  {
+    "id": "hlh_0008",
+    "category": "historia_lit",
+    "difficulty": 5,
+    "type": "mcq",
+    "prompt": "Który traktat z 1494 roku podzielił Nowy Świat między Hiszpanię a Portugalię?",
+    "options": [
+      "Traktat z Tordesillas",
+      "Traktat z Saragossy",
+      "Traktat z Verdun",
+      "Pokój w Cateau-Cambrésis"
+    ],
+    "answer": 0,
+    "timeLimitSec": 20,
+    "explanation": "Linię podziału wyznaczono 370 lig na zachód od Wysp Zielonego Przylądka."
+  },
+  {
+    "id": "hlh_0009",
+    "category": "historia_lit",
+    "difficulty": 4,
+    "type": "mcq",
+    "prompt": "Kto był twórcą pierwszego kodeksu prawnego w historii (wyrytego na bazaltowej steli)?",
+    "options": [
+      "Hammurabi",
+      "Sargon",
+      "Nebuchadnezzar",
+      "Asurbanipal"
+    ],
+    "answer": 0,
+    "timeLimitSec": 20,
+    "explanation": "Słynął z zasady „oko za oko, ząb za ząb”."
+  },
+  {
+    "id": "hlh_0010",
+    "category": "historia_lit",
+    "difficulty": 4,
+    "type": "mcq",
+    "prompt": "Kto dowodził brytyjską flotą w bitwie pod Trafalgarem w 1805 roku?",
+    "options": [
+      "Admirał Horatio Nelson",
+      "Książę Wellington",
+      "Francis Drake",
+      "James Cook"
+    ],
+    "answer": 0,
+    "timeLimitSec": 20,
+    "explanation": "Zginął podczas bitwy, ale zapewnił Wielkiej Brytanii panowanie na morzach."
+  },
+  {
+    "id": "hlh_0011",
+    "category": "historia_lit",
+    "difficulty": 4,
+    "type": "mcq",
+    "prompt": "Kto pokonał Napoleona Bonaparte w bitwie pod Waterloo w 1815 roku?",
+    "options": [
+      "Książę Wellington (i Blücher)",
+      "Admirał Nelson",
+      "Generał Kutuzow",
+      "Karol XII"
+    ],
+    "answer": 0,
+    "timeLimitSec": 20,
+    "explanation": "Waterloo leży na terenie dzisiejszej Belgii."
+  },
+  {
+    "id": "hlh_0012",
+    "category": "historia_lit",
+    "difficulty": 5,
+    "type": "mcq",
+    "prompt": "W którym roku miała miejsce bitwa narodów pod Lipskiem?",
+    "options": [
+      "1813",
+      "1807",
+      "1812",
+      "1815"
+    ],
+    "answer": 0,
+    "timeLimitSec": 20,
+    "explanation": "Największa bitwa wojen napoleońskich przed Waterloo."
+  },
+  {
+    "id": "hlh_0013",
+    "category": "historia_lit",
+    "difficulty": 4,
+    "type": "mcq",
+    "prompt": "Które wydarzenie z 1914 roku stało się bezpośrednią iskrą wybuchu I wojny światowej?",
+    "options": [
+      "Zamach w Sarajewie na arcyksięcia Franciszka Ferdynanda",
+      "Zatonięcie Lusitanii",
+      "Kryzys marokański",
+      "Upadek Port Artur"
+    ],
+    "answer": 0,
+    "timeLimitSec": 20,
+    "explanation": "Dokonany 28 czerwca 1914 przez Gawriło Principa."
+  },
+  {
+    "id": "hlh_0014",
+    "category": "historia_lit",
+    "difficulty": 4,
+    "type": "mcq",
+    "prompt": "Która bitwa I wojny światowej na froncie zachodnim trwała 10 miesięcy w 1916 roku i pochłonęła setki tysięcy ofiar?",
+    "options": [
+      "Verdun",
+      "Tannenberg",
+      "Gallipoli",
+      "Jutlandia"
+    ],
+    "answer": 0,
+    "timeLimitSec": 20,
+    "explanation": "Symbol wyniszczającej wojny pozycyjnej."
+  },
+  {
+    "id": "hlh_0015",
+    "category": "historia_lit",
+    "difficulty": 4,
+    "type": "mcq",
+    "prompt": "W którym roku odbyła się bitwa pod Stalingradem (przełomowy punkt na froncie wschodnim)?",
+    "options": [
+      "1942–1943",
+      "1941",
+      "1944",
+      "1945"
+    ],
+    "answer": 0,
+    "timeLimitSec": 20,
+    "explanation": "Zakończyła się kapitulacją niemieckiej 6. Armii w lutym 1943 r."
+  },
+  {
+    "id": "hlh_0016",
+    "category": "historia_lit",
+    "difficulty": 4,
+    "type": "mcq",
+    "prompt": "Jak nazywał się kryptonim lądowania aliantów w Normandii w czerwcu 1944 roku?",
+    "options": [
+      "Operacja Overlord",
+      "Operacja Barbarossa",
+      "Operacja Market Garden",
+      "Operacja Torch"
+    ],
+    "answer": 0,
+    "timeLimitSec": 20,
+    "explanation": "D-Day miał miejsce 6 czerwca 1944 roku."
+  },
+  {
+    "id": "hlh_0017",
+    "category": "historia_lit",
+    "difficulty": 4,
+    "type": "mcq",
+    "prompt": "Jak nazywał się amerykański projekt badawczy, w ramach którego zbudowano pierwszą bombę atomową?",
+    "options": [
+      "Projekt Manhattan",
+      "Projekt Apollo",
+      "Projekt Mercury",
+      "Projekt Enigma"
+    ],
+    "answer": 0,
+    "timeLimitSec": 20,
+    "explanation": "Kierował nim fizyk J. Robert Oppenheimer."
+  },
+  {
+    "id": "hlh_0018",
+    "category": "historia_lit",
+    "difficulty": 4,
+    "type": "mcq",
+    "prompt": "Kto był premierem Wielkiej Brytanii przez większość II wojny światowej (1940–1945)?",
+    "options": [
+      "Winston Churchill",
+      "Neville Chamberlain",
+      "Clement Attlee",
+      "Anthony Eden"
+    ],
+    "answer": 0,
+    "timeLimitSec": 20,
+    "explanation": "Laureat literackiej Nagrody Nobla w 1953 roku."
+  },
+  {
+    "id": "hlh_0019",
+    "category": "historia_lit",
+    "difficulty": 4,
+    "type": "mcq",
+    "prompt": "Który przywódca Indii spopularyzował ideę walki bez przemocy (ahimsy)?",
+    "options": [
+      "Mahatma Gandhi",
+      "Jawaharlal Nehru",
+      "Subhas Chandra Bose",
+      "Dalajlama"
+    ],
+    "answer": 0,
+    "timeLimitSec": 20,
+    "explanation": "Zorganizował m.in. Marsz Solny w 1930 roku."
+  },
+  {
+    "id": "hlh_0020",
+    "category": "historia_lit",
+    "difficulty": 4,
+    "type": "mcq",
+    "prompt": "W którym roku rozwiązano oficjalnie Związek Radziecki (ZSRR)?",
+    "options": [
+      "1991",
+      "1989",
+      "1990",
+      "1993"
+    ],
+    "answer": 0,
+    "timeLimitSec": 20,
+    "explanation": "26 grudnia 1991 roku."
+  },
+  {
+    "id": "hlh_0021",
+    "category": "historia_lit",
+    "difficulty": 5,
+    "type": "mcq",
+    "prompt": "Kto był pierwszym kosmonautą, który wyszedł na otwarty spacer kosmiczny (1965)?",
+    "options": [
+      "Aleksiej Leonow",
+      "Jurij Gagarin",
+      "Ed White",
+      "Neil Armstrong"
+    ],
+    "answer": 0,
+    "timeLimitSec": 20,
+    "explanation": "Spędził poza statkiem Woschod 2 około 12 minut."
+  },
+  {
+    "id": "hlh_0022",
+    "category": "historia_lit",
+    "difficulty": 4,
+    "type": "mcq",
+    "prompt": "Kto napisał „Boską komedię”?",
+    "options": [
+      "Dante Alighieri",
+      "Giovanni Boccaccio",
+      "Francesco Petrarca",
+      "Niccolò Machiavelli"
+    ],
+    "answer": 0,
+    "timeLimitSec": 20,
+    "explanation": "Opisał wędrówkę przez Piekło, Czyściec i Raj."
+  },
+  {
+    "id": "hlh_0023",
+    "category": "historia_lit",
+    "difficulty": 4,
+    "type": "mcq",
+    "prompt": "Kto napisał traktat polityczny „Książę”?",
+    "options": [
+      "Niccolò Machiavelli",
+      "Tomasz Morus",
+      "Thomas Hobbes",
+      "John Locke"
+    ],
+    "answer": 0,
+    "timeLimitSec": 20,
+    "explanation": "Wydany pośmiertnie w 1532 roku."
+  },
+  {
+    "id": "hlh_0024",
+    "category": "historia_lit",
+    "difficulty": 4,
+    "type": "mcq",
+    "prompt": "Kto jest autorem „Odysei” i „Iliady”?",
+    "options": [
+      "Homer",
+      "Sofokles",
+      "Eurypides",
+      "Hezjod"
+    ],
+    "answer": 0,
+    "timeLimitSec": 20,
+    "explanation": "Dwa fundamentalne eposy starożytnej Grecji."
+  },
+  {
+    "id": "hlh_0025",
+    "category": "historia_lit",
+    "difficulty": 4,
+    "type": "mcq",
+    "prompt": "Kto napisał starożytną tragedię „Antygona” i „Król Edyp”?",
+    "options": [
+      "Sofokles",
+      "Ajschylos",
+      "Eurypides",
+      "Arystofanes"
+    ],
+    "answer": 0,
+    "timeLimitSec": 20,
+    "explanation": "Jedne z najważniejszych dramatów antycznych."
+  },
+  {
+    "id": "hlh_0026",
+    "category": "historia_lit",
+    "difficulty": 4,
+    "type": "mcq",
+    "prompt": "Kto napisał „Eneidę”?",
+    "options": [
+      "Wergiliusz",
+      "Owidiusz",
+      "Horacy",
+      "Cyceron"
+    ],
+    "answer": 0,
+    "timeLimitSec": 20,
+    "explanation": "Epos rzymski opisujący losy Eneasza."
+  },
+  {
+    "id": "hlh_0027",
+    "category": "historia_lit",
+    "difficulty": 5,
+    "type": "mcq",
+    "prompt": "Kto napisał powieść „Ulisses” (1922)?",
+    "options": [
+      "James Joyce",
+      "Virginia Woolf",
+      "Samuel Beckett",
+      "Marcel Proust"
+    ],
+    "answer": 0,
+    "timeLimitSec": 20,
+    "explanation": "Akcja całej powieści rozgrywa się jednego dnia w Dublinie."
+  },
+  {
+    "id": "hlh_0028",
+    "category": "historia_lit",
+    "difficulty": 4,
+    "type": "mcq",
+    "prompt": "Kto jest autorem monumentalnego cyklu „W poszukiwaniu straconego czasu”?",
+    "options": [
+      "Marcel Proust",
+      "Gustave Flaubert",
+      "Émile Zola",
+      "Honoré de Balzac"
+    ],
+    "answer": 0,
+    "timeLimitSec": 20,
+    "explanation": "Jedna z najdłuższych powieści w historii literatury."
+  },
+  {
+    "id": "hlh_0029",
+    "category": "historia_lit",
+    "difficulty": 4,
+    "type": "mcq",
+    "prompt": "Kto napisał powieść „Pani Bovary”?",
+    "options": [
+      "Gustave Flaubert",
+      "Stendhal",
+      "Wiktor Hugo",
+      "Aleksander Dumas"
+    ],
+    "answer": 0,
+    "timeLimitSec": 20,
+    "explanation": "Uznawana za arcydzieło realizmu XIX wieku."
+  },
+  {
+    "id": "hlh_0030",
+    "category": "historia_lit",
+    "difficulty": 4,
+    "type": "mcq",
+    "prompt": "Kto napisał „Nędzników” i „Katedrę Marii Panny w Paryżu”?",
+    "options": [
+      "Wiktor Hugo",
+      "Aleksander Dumas",
+      "Jules Verne",
+      "Honoré de Balzac"
+    ],
+    "answer": 0,
+    "timeLimitSec": 20,
+    "explanation": "Kultowe dzieła francuskiego romantyzmu."
+  },
+  {
+    "id": "hlh_0031",
+    "category": "historia_lit",
+    "difficulty": 4,
+    "type": "mcq",
+    "prompt": "Kto napisał powieść „Bracia Karamazow” oraz „Idiota”?",
+    "options": [
+      "Fiodor Dostojewski",
+      "Lew Tołstoj",
+      "Antoni Czechow",
+      "Iwan Turgieniew"
+    ],
+    "answer": 0,
+    "timeLimitSec": 20,
+    "explanation": "Kluczowe dzieła rosyjskiej prozy psychologicznej."
+  },
+  {
+    "id": "hlh_0032",
+    "category": "historia_lit",
+    "difficulty": 4,
+    "type": "mcq",
+    "prompt": "Kto napisał „Annę Kareninę” i „Wojnę i pokój”?",
+    "options": [
+      "Lew Tołstoj",
+      "Fiodor Dostojewski",
+      "Nikołaj Gogol",
+      "Borys Pasternak"
+    ],
+    "answer": 0,
+    "timeLimitSec": 20,
+    "explanation": "Jedna z największych epopei w dziejach literatury."
+  },
+  {
+    "id": "hlh_0033",
+    "category": "historia_lit",
+    "difficulty": 4,
+    "type": "mcq",
+    "prompt": "Kto napisał „Proces” i „Przemianę”?",
+    "options": [
+      "Franz Kafka",
+      "Thomas Mann",
+      "Hermann Hesse",
+      "Stefan Zweig"
+    ],
+    "answer": 0,
+    "timeLimitSec": 20,
+    "explanation": "Od jego nazwiska pochodzi określenie „kafkowski”."
+  },
+  {
+    "id": "hlh_0034",
+    "category": "historia_lit",
+    "difficulty": 5,
+    "type": "mcq",
+    "prompt": "Kto napisał „Czarodziejską górę” (laureat Nobla z 1929)?",
+    "options": [
+      "Thomas Mann",
+      "Hermann Hesse",
+      "Günter Grass",
+      "Heinrich Böll"
+    ],
+    "answer": 0,
+    "timeLimitSec": 20,
+    "explanation": "Akcja toczy się w szwajcarskim sanatorium w Davos."
+  },
+  {
+    "id": "hlh_0035",
+    "category": "historia_lit",
+    "difficulty": 4,
+    "type": "mcq",
+    "prompt": "Kto napisał „Blaszany bębenek”?",
+    "options": [
+      "Günter Grass",
+      "Thomas Mann",
+      "Erich Maria Remarque",
+      "Bertolt Brecht"
+    ],
+    "answer": 0,
+    "timeLimitSec": 20,
+    "explanation": "Akcja powieści rozgrywa się m.in. w przedwojennym Gdańsku."
+  },
+  {
+    "id": "hlh_0036",
+    "category": "historia_lit",
+    "difficulty": 4,
+    "type": "mcq",
+    "prompt": "Kto napisał „Na Zachodzie bez zmian”?",
+    "options": [
+      "Erich Maria Remarque",
+      "Ernest Hemingway",
+      "George Orwell",
+      "Joseph Heller"
+    ],
+    "answer": 0,
+    "timeLimitSec": 20,
+    "explanation": "Jedna z najsłynniejszych powieści antywojennych."
+  },
+  {
+    "id": "hlh_0037",
+    "category": "historia_lit",
+    "difficulty": 4,
+    "type": "mcq",
+    "prompt": "Kto napisał „Paragraf 22”?",
+    "options": [
+      "Joseph Heller",
+      "Kurt Vonnegut",
+      "J.D. Salinger",
+      "John Steinbeck"
+    ],
+    "answer": 0,
+    "timeLimitSec": 20,
+    "explanation": "Satyryczna powieść o absurdach II wojny światowej."
+  },
+  {
+    "id": "hlh_0038",
+    "category": "historia_lit",
+    "difficulty": 4,
+    "type": "mcq",
+    "prompt": "Kto napisał „Rzeźnię numer pięć”?",
+    "options": [
+      "Kurt Vonnegut",
+      "Ray Bradbury",
+      "Philip K. Dick",
+      "Isaac Asimov"
+    ],
+    "answer": 0,
+    "timeLimitSec": 20,
+    "explanation": "Nawiązuje do bombardowania Drezna w 1945 roku."
+  },
+  {
+    "id": "hlh_0039",
+    "category": "historia_lit",
+    "difficulty": 4,
+    "type": "mcq",
+    "prompt": "Kto napisał „451 stopni Fahrenheita”?",
+    "options": [
+      "Ray Bradbury",
+      "Aldous Huxley",
+      "George Orwell",
+      "Arthur C. Clarke"
+    ],
+    "answer": 0,
+    "timeLimitSec": 20,
+    "explanation": "Dystopia o społeczeństwie palącym książki."
+  },
+  {
+    "id": "hlh_0040",
+    "category": "historia_lit",
+    "difficulty": 4,
+    "type": "mcq",
+    "prompt": "Kto napisał „Nowy wspaniały świat”?",
+    "options": [
+      "Aldous Huxley",
+      "George Orwell",
+      "Margaret Atwood",
+      "Anthony Burgess"
+    ],
+    "answer": 0,
+    "timeLimitSec": 20,
+    "explanation": "Jedna z najsłynniejszych antyutopii XX wieku."
+  },
+  {
+    "id": "hlh_0041",
+    "category": "historia_lit",
+    "difficulty": 4,
+    "type": "mcq",
+    "prompt": "Kto napisał „Imię róży”?",
+    "options": [
+      "Umberto Eco",
+      "Italo Calvino",
+      "Alberto Moravia",
+      "Dino Buzzati"
+    ],
+    "answer": 0,
+    "timeLimitSec": 20,
+    "explanation": "Kryminał historyczny rozgrywający się w średniowiecznym opactwie."
+  },
+  {
+    "id": "hlh_0042",
+    "category": "historia_lit",
+    "difficulty": 4,
+    "type": "mcq",
+    "prompt": "Kto napisał „Opowieść podręcznej”?",
+    "options": [
+      "Margaret Atwood",
+      "Ursula K. Le Guin",
+      "Doris Lessing",
+      "Toni Morrison"
+    ],
+    "answer": 0,
+    "timeLimitSec": 20,
+    "explanation": "Kanadyjska pisarka i poetka."
+  },
+  {
+    "id": "hlh_0043",
+    "category": "historia_lit",
+    "difficulty": 4,
+    "type": "mcq",
+    "prompt": "Kto napisał „Starego człowieka i morze” (Nobel 1954)?",
+    "options": [
+      "Ernest Hemingway",
+      "John Steinbeck",
+      "William Faulkner",
+      "Jack London"
+    ],
+    "answer": 0,
+    "timeLimitSec": 20,
+    "explanation": "Opowieść o walce kubańskiego rybaka Santiago z marlinem."
+  },
+  {
+    "id": "hlh_0044",
+    "category": "historia_lit",
+    "difficulty": 4,
+    "type": "mcq",
+    "prompt": "Kto napisał „Grona gniewu” i „Myszy i ludzie”?",
+    "options": [
+      "John Steinbeck",
+      "Ernest Hemingway",
+      "F. Scott Fitzgerald",
+      "Mark Twain"
+    ],
+    "answer": 0,
+    "timeLimitSec": 20,
+    "explanation": "Otrzymał Nagrodę Nobla w 1962 roku."
+  },
+  {
+    "id": "hlh_0045",
+    "category": "historia_lit",
+    "difficulty": 4,
+    "type": "mcq",
+    "prompt": "Kto napisał „Moby Dicka”?",
+    "options": [
+      "Herman Melville",
+      "Nathaniel Hawthorne",
+      "Edgar Allan Poe",
+      "Mark Twain"
+    ],
+    "answer": 0,
+    "timeLimitSec": 20,
+    "explanation": "Historia kapitana Ahaba ścigającego białego wieloryba."
+  },
+  {
+    "id": "hlh_0046",
+    "category": "historia_lit",
+    "difficulty": 4,
+    "type": "mcq",
+    "prompt": "Kto jest autorem dramatu „Czekając na Godota”?",
+    "options": [
+      "Samuel Beckett",
+      "Eugène Ionesco",
+      "Harold Pinter",
+      "Jean-Paul Sartre"
+    ],
+    "answer": 0,
+    "timeLimitSec": 20,
+    "explanation": "Klasyk teatru absurdu."
+  },
+  {
+    "id": "hlh_0047",
+    "category": "historia_lit",
+    "difficulty": 4,
+    "type": "mcq",
+    "prompt": "Kto napisał „Dżumę” i „Obcego”?",
+    "options": [
+      "Albert Camus",
+      "Jean-Paul Sartre",
+      "André Gide",
+      "Antoine de Saint-Exupéry"
+    ],
+    "answer": 0,
+    "timeLimitSec": 20,
+    "explanation": "Laureat literackiej Nagrody Nobla z 1957 roku."
+  },
+  {
+    "id": "hlh_0048",
+    "category": "historia_lit",
+    "difficulty": 4,
+    "type": "mcq",
+    "prompt": "Który polski pisarz otrzymał Nagrodę Nobla w 1924 roku za powieść „Chłopi”?",
+    "options": [
+      "Władysław Stanisław Reymont",
+      "Stefan Żeromski",
+      "Henryk Sienkiewicz",
+      "Bolesław Prus"
+    ],
+    "answer": 0,
+    "timeLimitSec": 20,
+    "explanation": "Pokonał w głosowaniu m.in. Thomasa Manna."
+  },
+  {
+    "id": "hlh_0049",
+    "category": "historia_lit",
+    "difficulty": 4,
+    "type": "mcq",
+    "prompt": "W którym roku Czesław Miłosz otrzymał literacką Nagrodę Nobla?",
+    "options": [
+      "1980",
+      "1976",
+      "1984",
+      "1996"
+    ],
+    "answer": 0,
+    "timeLimitSec": 20,
+    "explanation": "Wisława Szymborska otrzymała ją 16 lat później (1996)."
+  },
+  {
+    "id": "hlh_0050",
+    "category": "historia_lit",
+    "difficulty": 4,
+    "type": "mcq",
+    "prompt": "Kto napisał polską powieść historyczną „Faraon”?",
+    "options": [
+      "Bolesław Prus",
+      "Henryk Sienkiewicz",
+      "Józef Ignacy Kraszewski",
+      "Eliza Orzeszkowa"
+    ],
+    "answer": 0,
+    "timeLimitSec": 20,
+    "explanation": "Akcja rozgrywa się w starożytnym Egipcie."
+  },
+  {
+    "id": "hlh_0051",
+    "category": "historia_lit",
+    "difficulty": 4,
+    "type": "mcq",
+    "prompt": "Kto napisał powieść „Nad Niemnem”?",
+    "options": [
+      "Eliza Orzeszkowa",
+      "Maria Konopnicka",
+      "Zofia Nałkowska",
+      "Maria Dąbrowska"
+    ],
+    "answer": 0,
+    "timeLimitSec": 20,
+    "explanation": "Jedno z głównych dzieł polskiego pozytywizmu."
+  },
+  {
+    "id": "hlh_0052",
+    "category": "historia_lit",
+    "difficulty": 4,
+    "type": "mcq",
+    "prompt": "Kto napisał powieść „Noce i dnie”?",
+    "options": [
+      "Maria Dąbrowska",
+      "Zofia Nałkowska",
+      "Eliza Orzeszkowa",
+      "Gabriela Zapolska"
+    ],
+    "answer": 0,
+    "timeLimitSec": 20,
+    "explanation": "Monumentalna saga rodziny Niechciców."
+  },
+  {
+    "id": "hlh_0053",
+    "category": "historia_lit",
+    "difficulty": 4,
+    "type": "mcq",
+    "prompt": "Kto napisał „Granicę” i „Medaliony”?",
+    "options": [
+      "Zofia Nałkowska",
+      "Maria Dąbrowska",
+      "Hanna Krall",
+      "Olga Tokarczuk"
+    ],
+    "answer": 0,
+    "timeLimitSec": 20,
+    "explanation": "Ważne dzieła prozy psychologicznej i wojennej."
+  },
+  {
+    "id": "hlh_0054",
+    "category": "historia_lit",
+    "difficulty": 4,
+    "type": "mcq",
+    "prompt": "Kto napisał powieść „Bieguni” i „Księgi Jakubowe”?",
+    "options": [
+      "Olga Tokarczuk",
+      "Dorota Masłowska",
+      "Wiesław Myśliwski",
+      "Szczepan Twardoch"
+    ],
+    "answer": 0,
+    "timeLimitSec": 20,
+    "explanation": "Noblistka za rok 2018."
+  },
+  {
+    "id": "hlh_0055",
+    "category": "historia_lit",
+    "difficulty": 4,
+    "type": "mcq",
+    "prompt": "Kto napisał słynny zbiór wierszy „Traktat moralny” oraz „Zniewolony umysł”?",
+    "options": [
+      "Czesław Miłosz",
+      "Zbigniew Herbert",
+      "Tadeusz Różewicz",
+      "Wisława Szymborska"
+    ],
+    "answer": 0,
+    "timeLimitSec": 20,
+    "explanation": "Jeden z najważniejszych polskich poetów XX wieku."
   }
 ]

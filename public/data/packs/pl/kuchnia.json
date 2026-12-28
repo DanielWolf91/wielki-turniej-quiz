@@ -987,5 +987,405 @@
     "answer": 0,
     "timeLimitSec": 18,
     "explanation": "Podawana często z grzankami i sosem rouille."
+  },
+  {
+    "id": "kuh_0001",
+    "category": "kuchnia",
+    "difficulty": 5,
+    "type": "mcq",
+    "prompt": "Który sos NIE należy do pięciu klasycznych francuskich sosów bazowych (mother sauces) Escoffiera?",
+    "options": [
+      "Pesto",
+      "Beszamel",
+      "Velouté",
+      "Sos holenderski"
+    ],
+    "answer": 0,
+    "timeLimitSec": 20,
+    "explanation": "Pięć bazowych to: beszamel, velouté, espagnole, sos pomidorowy i sos holenderski."
+  },
+  {
+    "id": "kuh_0002",
+    "category": "kuchnia",
+    "difficulty": 4,
+    "type": "mcq",
+    "prompt": "Jak nazywa się technika powolnego gotowania produktów zapakowanych próżniowo w kontrolowanej temperaturze?",
+    "options": [
+      "Sous-vide",
+      "Blanszowanie",
+      "Flambirowanie",
+      "Confit"
+    ],
+    "answer": 0,
+    "timeLimitSec": 20,
+    "explanation": "Po francusku oznacza „w próżni”."
+  },
+  {
+    "id": "kuh_0003",
+    "category": "kuchnia",
+    "difficulty": 4,
+    "type": "mcq",
+    "prompt": "Co oznacza francuski termin kulinarny „julienne”?",
+    "options": [
+      "Krojenie warzyw w cienkie zapałki",
+      "Podpalenie potrawy alkoholem",
+      "Szybkie sparzenie we wrzątku",
+      "Smażenie na głębokim tłuszczu"
+    ],
+    "answer": 0,
+    "timeLimitSec": 20,
+    "explanation": "Klasyczny sposób krojenia marchewki czy selera."
+  },
+  {
+    "id": "kuh_0004",
+    "category": "kuchnia",
+    "difficulty": 4,
+    "type": "mcq",
+    "prompt": "Co oznacza francuski termin kulinarny „flambirowanie”?",
+    "options": [
+      "Polanie potrawy alkoholem i podpalenie",
+      "Pieczenie w kąpieli wodnej",
+      "Duszenie w maśle",
+      "Krojenie w kostkę"
+    ],
+    "answer": 0,
+    "timeLimitSec": 20,
+    "explanation": "Nadaje potrawom charakterystyczny karmelizowany aromat."
+  },
+  {
+    "id": "kuh_0005",
+    "category": "kuchnia",
+    "difficulty": 4,
+    "type": "mcq",
+    "prompt": "Z jakiego mleka tradycyjnie produkuje się oryginalny włoski ser mozzarella di bufala?",
+    "options": [
+      "Z mleka bawolego",
+      "Z mleka koziego",
+      "Z mleka owczego",
+      "Z mleka krowiego"
+    ],
+    "answer": 0,
+    "timeLimitSec": 20,
+    "explanation": "Chroniona nazwa pochodzenia pochodzi głównie z Kampanii."
+  },
+  {
+    "id": "kuh_0006",
+    "category": "kuchnia",
+    "difficulty": 4,
+    "type": "mcq",
+    "prompt": "Z jakiego mleka powstaje oryginalny francuski ser pleśniowy roquefort?",
+    "options": [
+      "Z mleka owczego",
+      "Z mleka krowiego",
+      "Z mleka koziego",
+      "Z mleka bawolego"
+    ],
+    "answer": 0,
+    "timeLimitSec": 20,
+    "explanation": "Dojrzewa w naturalnych wapiennych jaskiniach."
+  },
+  {
+    "id": "kuh_0007",
+    "category": "kuchnia",
+    "difficulty": 5,
+    "type": "mcq",
+    "prompt": "Z jakiego mleka powstaje tradycyjny ser hiszpański manchego?",
+    "options": [
+      "Z mleka owczego",
+      "Z mleka krowiego",
+      "Z mleka koziego",
+      "Z mleka bawolego"
+    ],
+    "answer": 0,
+    "timeLimitSec": 20,
+    "explanation": "Pochodzi z regionu La Mancha."
+  },
+  {
+    "id": "kuh_0008",
+    "category": "kuchnia",
+    "difficulty": 4,
+    "type": "mcq",
+    "prompt": "Który składnik jest bazą japońskiego wywaru dashi?",
+    "options": [
+      "Wodorosty kombu i płatki suszonego bonito",
+      "Mleko kokosowe",
+      "Pasta pomidorowa",
+      "Trawa cytrynowa"
+    ],
+    "answer": 0,
+    "timeLimitSec": 20,
+    "explanation": "Podstawa zupy miso i wielu sosów japońskich."
+  },
+  {
+    "id": "kuh_0009",
+    "category": "kuchnia",
+    "difficulty": 4,
+    "type": "mcq",
+    "prompt": "Jak nazywa się francuska potrawa z wołowiny duszonej w czerwonym winie z grzybami i cebulkami?",
+    "options": [
+      "Boeuf bourguignon",
+      "Ratatouille",
+      "Cassoulet",
+      "Pot-au-feu"
+    ],
+    "answer": 0,
+    "timeLimitSec": 20,
+    "explanation": "Klasyk kuchni burgundzkiej."
+  },
+  {
+    "id": "kuh_0010",
+    "category": "kuchnia",
+    "difficulty": 5,
+    "type": "mcq",
+    "prompt": "Z jakiego regionu Francji pochodzi słynny gulasz z fasoli i mięsa — cassoulet?",
+    "options": [
+      "Langwedocja (Oksytania)",
+      "Bretania",
+      "Alzacja",
+      "Normandia"
+    ],
+    "answer": 0,
+    "timeLimitSec": 20,
+    "explanation": "Tradycyjnie przygotowywany z białą fasolą i kaczką lub kiełbasą."
+  },
+  {
+    "id": "kuh_0011",
+    "category": "kuchnia",
+    "difficulty": 4,
+    "type": "mcq",
+    "prompt": "Jak nazywa się tradycyjny deser z Włoch z gotowanej śmietanki z żelatyną i wanilią?",
+    "options": [
+      "Panna cotta",
+      "Tiramisu",
+      "Zabaglione",
+      "Semifreddo"
+    ],
+    "answer": 0,
+    "timeLimitSec": 20,
+    "explanation": "Dosłownie znaczy „gotowana śmietanka”."
+  },
+  {
+    "id": "kuh_0012",
+    "category": "kuchnia",
+    "difficulty": 5,
+    "type": "mcq",
+    "prompt": "Jak nazywa się włoski deser ze spienionych żółtek, cukru i wina Marsala?",
+    "options": [
+      "Zabaglione (Zabaione)",
+      "Panna cotta",
+      "Cannoli",
+      "Torta caprese"
+    ],
+    "answer": 0,
+    "timeLimitSec": 20,
+    "explanation": "Podawany na ciepło lub na zimno."
+  },
+  {
+    "id": "kuh_0013",
+    "category": "kuchnia",
+    "difficulty": 5,
+    "type": "mcq",
+    "prompt": "Jak nazywa się hiszpańska zupa krem z białych migdałów, czosnku, chleba i oliwy (kuzynka gazpacho)?",
+    "options": [
+      "Ajoblanco",
+      "Salmorejo",
+      "Fabada",
+      "Cocido"
+    ],
+    "answer": 0,
+    "timeLimitSec": 20,
+    "explanation": "Specjalność Andaluzji."
+  },
+  {
+    "id": "kuh_0014",
+    "category": "kuchnia",
+    "difficulty": 4,
+    "type": "mcq",
+    "prompt": "Z jakiego kraju pochodzi pikantna pasta harissa?",
+    "options": [
+      "Tunezja (Maghreb)",
+      "Włochy",
+      "Indie",
+      "Meksyk"
+    ],
+    "answer": 0,
+    "timeLimitSec": 20,
+    "explanation": "Powstaje z papryczek chili, czosnku, kminu i kolendry."
+  },
+  {
+    "id": "kuh_0015",
+    "category": "kuchnia",
+    "difficulty": 4,
+    "type": "mcq",
+    "prompt": "Który składnik jest głównym wyróżnikiem japońskiej pasty miso?",
+    "options": [
+      "Fermentowana soja",
+      "Sezam",
+      "Ciecierzyca",
+      "Orzeszki ziemne"
+    ],
+    "answer": 0,
+    "timeLimitSec": 20,
+    "explanation": "Bogata w smak umami."
+  },
+  {
+    "id": "kuh_0016",
+    "category": "kuchnia",
+    "difficulty": 4,
+    "type": "mcq",
+    "prompt": "Jak nazywa się piąty podstawowy smak obok słodkiego, słonego, kwaśnego i gorzkiego?",
+    "options": [
+      "Umami",
+      "Pikantny",
+      "Cierpki",
+      "Tłusty"
+    ],
+    "answer": 0,
+    "timeLimitSec": 20,
+    "explanation": "Odkryty przez japońskiego chemika Kikunae Ikedę w 1908 r."
+  },
+  {
+    "id": "kuh_0017",
+    "category": "kuchnia",
+    "difficulty": 4,
+    "type": "mcq",
+    "prompt": "Z jakiego kraju pochodzi potrawa ceviche (surowa ryba marynowana w soku z limonki)?",
+    "options": [
+      "Peru",
+      "Japonia",
+      "Tajlandia",
+      "Włochy"
+    ],
+    "answer": 0,
+    "timeLimitSec": 20,
+    "explanation": "Kwas z cytrusów „ścina” białko ryby bez obróbki cieplnej."
+  },
+  {
+    "id": "kuh_0018",
+    "category": "kuchnia",
+    "difficulty": 4,
+    "type": "mcq",
+    "prompt": "Jak nazywa się tradycyjna węgierska przyprawa uzyskana z suszonej i mielonej słodkiej papryki?",
+    "options": [
+      "Papryka słodka (wędzona lub zwykła)",
+      "Szafran",
+      "Sumak",
+      "Za'atar"
+    ],
+    "answer": 0,
+    "timeLimitSec": 20,
+    "explanation": "Węgry słyną zwłaszcza z odmian z Szegedu i Kalocsy."
+  },
+  {
+    "id": "kuh_0019",
+    "category": "kuchnia",
+    "difficulty": 5,
+    "type": "mcq",
+    "prompt": "Z jakiego regionu pochodzi tradycyjny ser oscypek (obok Podhala) — jaki jest minimalny udział mleka owczego?",
+    "options": [
+      "60%",
+      "100%",
+      "30%",
+      "80%"
+    ],
+    "answer": 0,
+    "timeLimitSec": 20,
+    "explanation": "Zgodnie z wymogami UE mleko krowie może stanowić max 40%."
+  },
+  {
+    "id": "kuh_0020",
+    "category": "kuchnia",
+    "difficulty": 4,
+    "type": "mcq",
+    "prompt": "Jak nazywa się gruziński placek z serem w kształcie łódki z jajkiem na środku?",
+    "options": [
+      "Chaczapuri adżarskie",
+      "Chinkali",
+      "Lobio",
+      "Saciwi"
+    ],
+    "answer": 0,
+    "timeLimitSec": 20,
+    "explanation": "Klasyk kuchni gruzińskiej."
+  },
+  {
+    "id": "kuh_0021",
+    "category": "kuchnia",
+    "difficulty": 4,
+    "type": "mcq",
+    "prompt": "Jak nazywa się tradycyjna gruzińska pierożkowa potrawa z bulionem w środku?",
+    "options": [
+      "Chinkali",
+      "Pielmieni",
+      "Wareniki",
+      "Dim sum"
+    ],
+    "answer": 0,
+    "timeLimitSec": 20,
+    "explanation": "Je się je rękami, trzymając za czubek (ogon)."
+  },
+  {
+    "id": "kuh_0022",
+    "category": "kuchnia",
+    "difficulty": 5,
+    "type": "mcq",
+    "prompt": "Z jakiego owocu wytwarza się japońską śliwkową nalewkę umeshu?",
+    "options": [
+      "Z japońskiej moreli/śliwki ume",
+      "Z wiśni sakura",
+      "Z grejpfruta yuzu",
+      "Z granatu"
+    ],
+    "answer": 0,
+    "timeLimitSec": 20,
+    "explanation": "Ume botanicznie jest bliżej spokrewniona z morelą niż ze śliwką."
+  },
+  {
+    "id": "kuh_0023",
+    "category": "kuchnia",
+    "difficulty": 4,
+    "type": "mcq",
+    "prompt": "Co oznacza nazwa „yuzu” w kuchni azjatyckiej?",
+    "options": [
+      "Aromatyczny owoc cytrusowy",
+      "Słodka pasta z fasoli",
+      "Rodzaj wodorostów",
+      "Suszone grzyby"
+    ],
+    "answer": 0,
+    "timeLimitSec": 20,
+    "explanation": "Przypomina połączenie mandarynki, limonki i grejpfruta."
+  },
+  {
+    "id": "kuh_0024",
+    "category": "kuchnia",
+    "difficulty": 5,
+    "type": "mcq",
+    "prompt": "Jak nazywa się tradycyjna arabska mieszanka przypraw z tymiankiem, sezamem i sumakiem?",
+    "options": [
+      "Za'atar",
+      "Garam masala",
+      "Ras el hanout",
+      "Herbes de Provence"
+    ],
+    "answer": 0,
+    "timeLimitSec": 20,
+    "explanation": "Popularna na Bliskim Wschodzie, często z oliwą."
+  },
+  {
+    "id": "kuh_0025",
+    "category": "kuchnia",
+    "difficulty": 4,
+    "type": "mcq",
+    "prompt": "Jak nazywa się aromatyczna mieszanka przypraw charakterystyczna dla kuchni indyjskiej?",
+    "options": [
+      "Garam masala",
+      "Sumak",
+      "Za'atar",
+      "Saffron"
+    ],
+    "answer": 0,
+    "timeLimitSec": 20,
+    "explanation": "Zwykle zawiera cynamon, kardamon, goździki, kmin i kolendrę."
   }
 ]

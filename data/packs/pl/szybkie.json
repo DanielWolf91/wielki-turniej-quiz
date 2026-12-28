@@ -934,5 +934,255 @@
     "explanation": "Poprawna wartość to 7 kręgów.",
     "id": "sz_num_0015",
     "category": "szybkie"
+  },
+  {
+    "id": "szh_0001",
+    "category": "szybkie",
+    "difficulty": 4,
+    "type": "true_false",
+    "prompt": "Australijskie miasto Canberra leży nad samym oceanem.",
+    "answer": false,
+    "timeLimitSec": 15,
+    "explanation": "Canberra leży w głębi lądu, w przeciwieństwie do Sydney czy Melbourne."
+  },
+  {
+    "id": "szh_0002",
+    "category": "szybkie",
+    "difficulty": 4,
+    "type": "true_false",
+    "prompt": "Wenecja jest zbudowana bezpośrednio na litej skale granitowej.",
+    "answer": false,
+    "timeLimitSec": 15,
+    "explanation": "Stoi na milionach drewnianych pali wbitych w muliste dno laguny."
+  },
+  {
+    "id": "szh_0003",
+    "category": "szybkie",
+    "difficulty": 5,
+    "type": "true_false",
+    "prompt": "W Rosji i USA w Cieśninie Beringa znajdują się Wyspy Diomedesa oddalone o niecałe 4 km, między którymi przebiega linia zmiany daty.",
+    "answer": true,
+    "timeLimitSec": 15,
+    "explanation": "Z tego powodu nazywane są „Wyspą Jutra” i „Wyspą Wczoraj”."
+  },
+  {
+    "id": "szh_0004",
+    "category": "szybkie",
+    "difficulty": 4,
+    "type": "true_false",
+    "prompt": "Stolicą Szwajcarii według prawa federalnego jest Zurych.",
+    "answer": false,
+    "timeLimitSec": 15,
+    "explanation": "De facto miastem federalnym (stolicą) jest Berno."
+  },
+  {
+    "id": "szh_0005",
+    "category": "szybkie",
+    "difficulty": 4,
+    "type": "true_false",
+    "prompt": "Stolicą RPA jest tylko jedno miasto — Johannesburg.",
+    "answer": false,
+    "timeLimitSec": 15,
+    "explanation": "RPA ma trzy stolice: Pretorię (rząd), Kapsztad (parlament) i Bloemfontein (sąd najwyższy)."
+  },
+  {
+    "id": "szh_0006",
+    "category": "szybkie",
+    "difficulty": 5,
+    "type": "true_false",
+    "prompt": "Granica Francji z Brazylią jest najdłuższą granicą lądową Francji.",
+    "answer": true,
+    "timeLimitSec": 15,
+    "explanation": "Dzięki departamentowi zamorskiemu Gujana Francuska (ok. 730 km)."
+  },
+  {
+    "id": "szh_0007",
+    "category": "szybkie",
+    "difficulty": 4,
+    "type": "true_false",
+    "prompt": "Włochy graniczą tylko z czterema państwami europejskimi (wliczając Watykan i San Marino).",
+    "answer": false,
+    "timeLimitSec": 15,
+    "explanation": "Graniczą z sześcioma: Francją, Szwajcarią, Austrią, Słowenią, Watykanem i San Marino."
+  },
+  {
+    "id": "szh_0008",
+    "category": "szybkie",
+    "difficulty": 5,
+    "type": "true_false",
+    "prompt": "Najdłuższa wojna w historii (335 lat) między Holandią a wyspami Scilly zakończyła się bez jednej ofiary śmiertelnej.",
+    "answer": true,
+    "timeLimitSec": 15,
+    "explanation": "Trwała od 1651 do 1986 roku i była czysto formalna."
+  },
+  {
+    "id": "szh_0009",
+    "category": "szybkie",
+    "difficulty": 4,
+    "type": "true_false",
+    "prompt": "Cleopatra VII żyła bliżej w czasie do premiery pierwszego iPhone'a niż do budowy Wielkiej Piramidy w Gizie.",
+    "answer": true,
+    "timeLimitSec": 15,
+    "explanation": "Piramida powstała ok. 2560 r. p.n.e., a Kleopatra zmarła w 30 r. p.n.e."
+  },
+  {
+    "id": "szh_0010",
+    "category": "szybkie",
+    "difficulty": 4,
+    "type": "true_false",
+    "prompt": "Uniwersytet Oksfordzki jest starszy niż imperium Azteków.",
+    "answer": true,
+    "timeLimitSec": 15,
+    "explanation": "Nauczanie w Oksfordzie zaczęło się ok. 1096 r., a Tenochtitlán założono w 1325 r."
+  },
+  {
+    "id": "szh_0011",
+    "category": "szybkie",
+    "difficulty": 4,
+    "type": "true_false",
+    "prompt": "Albert Einstein oblał w szkole podstawowej matematykę.",
+    "answer": false,
+    "timeLimitSec": 15,
+    "explanation": "To popularny mit — Einstein zawsze był znakomity z matematyki."
+  },
+  {
+    "id": "szh_0012",
+    "category": "szybkie",
+    "difficulty": 5,
+    "type": "true_false",
+    "prompt": "Woda w próżni (bez ciśnienia) może jednocześnie wrzeć i zamarzać.",
+    "answer": true,
+    "timeLimitSec": 15,
+    "explanation": "W tzw. punkcie potrójnym wody (0,01 °C i 611,65 Pa)."
+  },
+  {
+    "id": "szh_0013",
+    "category": "szybkie",
+    "difficulty": 5,
+    "type": "true_false",
+    "prompt": "Diamenty są całkowicie niepalne nawet w czystym tlenie.",
+    "answer": false,
+    "timeLimitSec": 15,
+    "explanation": "W wysokiej temperaturze w tlenie diament spala się do CO₂."
+  },
+  {
+    "id": "szh_0014",
+    "category": "szybkie",
+    "difficulty": 4,
+    "type": "true_false",
+    "prompt": "Biegun północny geograficzny znajduje się na kontynencie Arktyka.",
+    "answer": false,
+    "timeLimitSec": 15,
+    "explanation": "To środek Oceanu Arktycznego — lód unosi się tam na wodzie."
+  },
+  {
+    "id": "szh_0015",
+    "category": "szybkie",
+    "difficulty": 4,
+    "type": "true_false",
+    "prompt": "Biegun południowy znajduje się na lądzie (na Antarktydzie).",
+    "answer": true,
+    "timeLimitSec": 15,
+    "explanation": "Na wysokości ok. 2835 m n.p.m. na grubym lądolodzie."
+  },
+  {
+    "id": "szh_0016",
+    "category": "szybkie",
+    "difficulty": 4,
+    "type": "true_false",
+    "prompt": "Krew ośmiornicy jest niebieska z powodu białka zawierającego miedź (hemocyjaniny).",
+    "answer": true,
+    "timeLimitSec": 15,
+    "explanation": "Hemoglobina u ludzi zawiera żelazo, dlatego krew jest czerwona."
+  },
+  {
+    "id": "szh_0017",
+    "category": "szybkie",
+    "difficulty": 4,
+    "type": "true_false",
+    "prompt": "Serce płetwala błękitnego waży około 100–180 kg (tyle co mały samochód lub duży człowiek).",
+    "answer": true,
+    "timeLimitSec": 15,
+    "explanation": "To największe serce w świecie zwierząt."
+  },
+  {
+    "id": "szh_0018",
+    "category": "szybkie",
+    "difficulty": 4,
+    "type": "true_false",
+    "prompt": "W języku angielskim słowo „set” ma mniej niż 10 różnych znaczeń.",
+    "answer": false,
+    "timeLimitSec": 15,
+    "explanation": "To jedno z najbardziej wieloznacznych słów w angielskim (ponad 400 definicji)."
+  },
+  {
+    "id": "szh_0019",
+    "category": "szybkie",
+    "difficulty": 4,
+    "type": "true_false",
+    "prompt": "Żadna planeta poza Ziemią nie posiada naturalnego pola magnetycznego.",
+    "answer": false,
+    "timeLimitSec": 15,
+    "explanation": "Silne pola magnetyczne mają m.in. Jowisz, Saturn, Uran i Neptun."
+  },
+  {
+    "id": "szh_0020",
+    "category": "szybkie",
+    "difficulty": 5,
+    "type": "true_false",
+    "prompt": "Wszystkie pierwiastki transuranowe (powyżej atomu uranu nr 92) są radioaktywne.",
+    "answer": true,
+    "timeLimitSec": 15,
+    "explanation": "Nie posiadają trwałych izotopów."
+  },
+  {
+    "id": "szh_0021",
+    "category": "szybkie",
+    "difficulty": 4,
+    "type": "true_false",
+    "prompt": "Złoto jest bardzo kruchym metalem, który rozpada się pod naciskiem palca.",
+    "answer": false,
+    "timeLimitSec": 15,
+    "explanation": "Złoto jest jednym z najbardziej kowalnych i ciągliwych metali świata."
+  },
+  {
+    "id": "szh_0022",
+    "category": "szybkie",
+    "difficulty": 5,
+    "type": "true_false",
+    "prompt": "Słońce obraca się wokół własnej osi z taką samą prędkością na równiku i przy biegunach.",
+    "answer": false,
+    "timeLimitSec": 15,
+    "explanation": "Słońce jest plazmą — na równiku obraca się szybciej (~25 dni) niż przy biegunach (~35 dni)."
+  },
+  {
+    "id": "szh_0023",
+    "category": "szybkie",
+    "difficulty": 5,
+    "type": "true_false",
+    "prompt": "Długość doby na Ziemi stopniowo wydłuża się w skali milionów lat przez oddziaływanie Księżyca.",
+    "answer": true,
+    "timeLimitSec": 15,
+    "explanation": "Pływy morskie powoli hamują ruch obrotowy Ziemi."
+  },
+  {
+    "id": "szh_0024",
+    "category": "szybkie",
+    "difficulty": 5,
+    "type": "true_false",
+    "prompt": "Każdy trójkąt prostokątny o bokach całkowitych ma pole będące liczbą całkowitą.",
+    "answer": true,
+    "timeLimitSec": 15,
+    "explanation": "W trójkącie prostokątnym przynajmniej jedna przyprostokątna jest parzysta."
+  },
+  {
+    "id": "szh_0025",
+    "category": "szybkie",
+    "difficulty": 4,
+    "type": "true_false",
+    "prompt": "Język programowania Java powstał jako uproszczona wersja języka JavaScript.",
+    "answer": false,
+    "timeLimitSec": 15,
+    "explanation": "To dwa całkowicie różne języki — nazwę JavaScript wybrano ze względów marketingowych."
   }
 ]

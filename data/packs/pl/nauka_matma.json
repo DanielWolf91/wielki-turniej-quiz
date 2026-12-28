@@ -2206,5 +2206,805 @@
     "answer": 0,
     "timeLimitSec": 18,
     "explanation": "Składa się z jądra (protony + neutrony) i elektronów."
+  },
+  {
+    "id": "scih_0001",
+    "category": "nauka_matma",
+    "difficulty": 5,
+    "type": "mcq",
+    "prompt": "Jaką wartość ma liczba Avogadra (rząd wielkości)?",
+    "options": [
+      "6,02 × 10²³",
+      "6,02 × 10¹²",
+      "3,00 × 10⁸",
+      "9,81 × 10⁵"
+    ],
+    "answer": 0,
+    "timeLimitSec": 20,
+    "explanation": "Liczba cząstek zawartych w jednym molu substancji."
+  },
+  {
+    "id": "scih_0002",
+    "category": "nauka_matma",
+    "difficulty": 4,
+    "type": "mcq",
+    "prompt": "Który pierwiastek ma najwyższą temperaturę topnienia spośród czystych metali?",
+    "options": [
+      "Wolfram (W)",
+      "Platyna (Pt)",
+      "Tytan (Ti)",
+      "Żelazo (Fe)"
+    ],
+    "answer": 0,
+    "timeLimitSec": 20,
+    "explanation": "Topnieje w temperaturze ok. 3422 °C."
+  },
+  {
+    "id": "scih_0003",
+    "category": "nauka_matma",
+    "difficulty": 5,
+    "type": "mcq",
+    "prompt": "Który pierwiastek jest najcięższym metalem naturalnie występującym (największa gęstość)?",
+    "options": [
+      "Osm (Os)",
+      "Ołów (Pb)",
+      "Złoto (Au)",
+      "Uran (U)"
+    ],
+    "answer": 0,
+    "timeLimitSec": 20,
+    "explanation": "Gęstość osmu to ok. 22,59 g/cm³."
+  },
+  {
+    "id": "scih_0004",
+    "category": "nauka_matma",
+    "difficulty": 4,
+    "type": "mcq",
+    "prompt": "Jaki jest najbardziej elektroujemny pierwiastek w skali Paulinga?",
+    "options": [
+      "Fluor (F)",
+      "Tlen (O)",
+      "Chlor (Cl)",
+      "Azot (N)"
+    ],
+    "answer": 0,
+    "timeLimitSec": 20,
+    "explanation": "Elektroujemność fluoru wynosi 3,98."
+  },
+  {
+    "id": "scih_0005",
+    "category": "nauka_matma",
+    "difficulty": 4,
+    "type": "mcq",
+    "prompt": "Który gaz szlachetny jest najobfitszym w ziemskiej atmosferze?",
+    "options": [
+      "Argon (Ar)",
+      "Hel (He)",
+      "Neon (Ne)",
+      "Ksenon (Xe)"
+    ],
+    "answer": 0,
+    "timeLimitSec": 20,
+    "explanation": "Stanowi około 0,93% składu suchego powietrza."
+  },
+  {
+    "id": "scih_0006",
+    "category": "nauka_matma",
+    "difficulty": 4,
+    "type": "mcq",
+    "prompt": "Który pierwiastek nosi nazwę pochodzącą od łacińskiej nazwy Polski?",
+    "options": [
+      "Polon (Po)",
+      "Pallad (Pd)",
+      "Pluton (Pu)",
+      "Praseodym (Pr)"
+    ],
+    "answer": 0,
+    "timeLimitSec": 20,
+    "explanation": "Odkryty przez Marię Skłodowską-Curie w 1898 roku."
+  },
+  {
+    "id": "scih_0007",
+    "category": "nauka_matma",
+    "difficulty": 5,
+    "type": "mcq",
+    "prompt": "Jaki symbol chemiczny ma antymon?",
+    "options": [
+      "Sb",
+      "At",
+      "Am",
+      "Sn"
+    ],
+    "answer": 0,
+    "timeLimitSec": 20,
+    "explanation": "Od łacińskiej nazwy stibium."
+  },
+  {
+    "id": "scih_0008",
+    "category": "nauka_matma",
+    "difficulty": 4,
+    "type": "mcq",
+    "prompt": "Jaki symbol chemiczny ma wolfram?",
+    "options": [
+      "W",
+      "Wo",
+      "Wf",
+      "V"
+    ],
+    "answer": 0,
+    "timeLimitSec": 20,
+    "explanation": "Od niemieckiego słowa Wolfram."
+  },
+  {
+    "id": "scih_0009",
+    "category": "nauka_matma",
+    "difficulty": 4,
+    "type": "mcq",
+    "prompt": "Jak nazywa się zjawisko utraty oporu elektrycznego przez niektóre materiały w niskich temperaturach?",
+    "options": [
+      "Nadprzewodnictwo",
+      "Ferromagnetyzm",
+      "Piezoelektryczność",
+      "Indukcja"
+    ],
+    "answer": 0,
+    "timeLimitSec": 20,
+    "explanation": "Odkryte przez Heike Kamerlingh Onnesa w 1911 roku."
+  },
+  {
+    "id": "scih_0010",
+    "category": "nauka_matma",
+    "difficulty": 4,
+    "type": "mcq",
+    "prompt": "Które prawo opisuje zależność napięcia, prądu i oporu elektrycznego?",
+    "options": [
+      "Prawo Ohma",
+      "Prawo Faradaya",
+      "Prawo Coulomba",
+      "Prawo Pascala"
+    ],
+    "answer": 0,
+    "timeLimitSec": 20,
+    "explanation": "U = I × R."
+  },
+  {
+    "id": "scih_0011",
+    "category": "nauka_matma",
+    "difficulty": 4,
+    "type": "mcq",
+    "prompt": "Jak nazywa się zjawisko powstawania prądu elektrycznego w obwodzie pod wpływem zmiennego pola magnetycznego?",
+    "options": [
+      "Indukcja elektromagnetyczna",
+      "Efekt Dopplera",
+      "Zjawisko Halla",
+      "Dyfrakcja"
+    ],
+    "answer": 0,
+    "timeLimitSec": 20,
+    "explanation": "Odkryta przez Michaela Faradaya w 1831 roku."
+  },
+  {
+    "id": "scih_0012",
+    "category": "nauka_matma",
+    "difficulty": 4,
+    "type": "mcq",
+    "prompt": "Jak nazywa się zmiana częstotliwości fali, gdy źródło zbliża się lub oddala od obserwatora?",
+    "options": [
+      "Efekt Dopplera",
+      "Zjawisko fotoelektryczne",
+      "Interferencja",
+      "Polaryzacja"
+    ],
+    "answer": 0,
+    "timeLimitSec": 20,
+    "explanation": "Słyszalny np. przy przejeżdżającej karetce na sygnale."
+  },
+  {
+    "id": "scih_0013",
+    "category": "nauka_matma",
+    "difficulty": 5,
+    "type": "mcq",
+    "prompt": "Za wyjaśnienie którego zjawiska Albert Einstein otrzymał Nagrodę Nobla z fizyki (1921)?",
+    "options": [
+      "Zjawisko fotoelektryczne",
+      "Ogólna teoria względności",
+      "Wzór E = mc²",
+      "Fale grawitacyjne"
+    ],
+    "answer": 0,
+    "timeLimitSec": 20,
+    "explanation": "Wbrew popularnemu mitowi Nobel nie był bezpośrednio za teorię względności."
+  },
+  {
+    "id": "scih_0014",
+    "category": "nauka_matma",
+    "difficulty": 4,
+    "type": "mcq",
+    "prompt": "Która cząstka elementarna odpowiada za nadawanie masy innym cząstkom w Modelu Standardowym?",
+    "options": [
+      "Bozon Higgsa",
+      "Neutrino",
+      "Gluon",
+      "Pozyton"
+    ],
+    "answer": 0,
+    "timeLimitSec": 20,
+    "explanation": "Potwierdzona w ośrodku CERN w 2012 roku."
+  },
+  {
+    "id": "scih_0015",
+    "category": "nauka_matma",
+    "difficulty": 4,
+    "type": "mcq",
+    "prompt": "Jak nazywa się odległość od czarnej dziury, zza której nie może uciec nawet światło?",
+    "options": [
+      "Horyzont zdarzeń",
+      "Osobliwość",
+      "Horyzont Hubble'a",
+      "Strefa Roche'a"
+    ],
+    "answer": 0,
+    "timeLimitSec": 20,
+    "explanation": "Wyznacza granicę ucieczki w promieniu Schwarzschilda."
+  },
+  {
+    "id": "scih_0016",
+    "category": "nauka_matma",
+    "difficulty": 4,
+    "type": "mcq",
+    "prompt": "Który teleskop kosmiczny zastąpił w dużej mierze zadania Teleskopu Hubble'a w podczerwieni (wyniesiony w 2021 r.)?",
+    "options": [
+      "Teleskop Jamesa Webba (JWST)",
+      "Teleskop Keplera",
+      "Teleskop Spitzera",
+      "Teleskop Chandra"
+    ],
+    "answer": 0,
+    "timeLimitSec": 20,
+    "explanation": "Umieszczony w punkcie Lagrange'a L2."
+  },
+  {
+    "id": "scih_0017",
+    "category": "nauka_matma",
+    "difficulty": 4,
+    "type": "mcq",
+    "prompt": "Jak nazywa się zjawisko, w którym Księżyc jest w pełni dwa razy w jednym miesiącu kalendarzowym?",
+    "options": [
+      "Niebieski Księżyc (Blue Moon)",
+      "Krwawy Księżyc",
+      "Zaćmienie obrączkowe",
+      "Superksiężyc"
+    ],
+    "answer": 0,
+    "timeLimitSec": 20,
+    "explanation": "Zdarza się średnio co około 2,7 roku."
+  },
+  {
+    "id": "scih_0018",
+    "category": "nauka_matma",
+    "difficulty": 4,
+    "type": "mcq",
+    "prompt": "Która planeta Układu Słonecznego ma najbardziej nachyloną oś obrotu (~98°)?",
+    "options": [
+      "Uran",
+      "Neptun",
+      "Wenus",
+      "Saturn"
+    ],
+    "answer": 0,
+    "timeLimitSec": 20,
+    "explanation": "Praktycznie „toczy się” po swojej orbicie."
+  },
+  {
+    "id": "scih_0019",
+    "category": "nauka_matma",
+    "difficulty": 4,
+    "type": "mcq",
+    "prompt": "Ile wynosi przybliżona odległość 1 jednostki astronomicznej (AU)?",
+    "options": [
+      "150 mln km",
+      "384 tys. km",
+      "1 mld km",
+      "9,46 bln km"
+    ],
+    "answer": 0,
+    "timeLimitSec": 20,
+    "explanation": "Średnia odległość Ziemi od Słońca."
+  },
+  {
+    "id": "scih_0020",
+    "category": "nauka_matma",
+    "difficulty": 4,
+    "type": "mcq",
+    "prompt": "Ile mniej więcej kilometrów wynosi jeden rok świetlny?",
+    "options": [
+      "Około 9,46 biliona km",
+      "Około 150 mln km",
+      "Około 300 tys. km",
+      "Około 1 miliarda km"
+    ],
+    "answer": 0,
+    "timeLimitSec": 20,
+    "explanation": "Odległość, jaką światło pokonuje w próżni w ciągu roku."
+  },
+  {
+    "id": "scih_0021",
+    "category": "nauka_matma",
+    "difficulty": 5,
+    "type": "mcq",
+    "prompt": "Jak nazywa się enzym w ślinie rozkładający skrobię?",
+    "options": [
+      "Amylaza ślinowa",
+      "Pepsyna",
+      "Lipaza",
+      "Trypsyna"
+    ],
+    "answer": 0,
+    "timeLimitSec": 20,
+    "explanation": "Rozpoczyna trawienie węglowodanów już w jamie ustnej."
+  },
+  {
+    "id": "scih_0022",
+    "category": "nauka_matma",
+    "difficulty": 4,
+    "type": "mcq",
+    "prompt": "Które dwa zasady azotowe łączą się ze sobą w DNA (komplementarność)?",
+    "options": [
+      "Adenina z tyminą, cytozyna z guaniną",
+      "Adenina z guaniną, cytozyna z tyminą",
+      "Adenina z uracylem, cytozyna z guaniną",
+      "Adenina z cytozyną, tymina z guaniną"
+    ],
+    "answer": 0,
+    "timeLimitSec": 20,
+    "explanation": "W RNA zamiast tyminy występuje uracyl."
+  },
+  {
+    "id": "scih_0023",
+    "category": "nauka_matma",
+    "difficulty": 4,
+    "type": "mcq",
+    "prompt": "Jak nazywa się białko przenoszące informacje genetyczne z DNA do rybosomów?",
+    "options": [
+      "mRNA (informacyjne RNA)",
+      "tRNA",
+      "rRNA",
+      "ATP"
+    ],
+    "answer": 0,
+    "timeLimitSec": 20,
+    "explanation": "Pełni rolę matrycy podczas syntezy białek."
+  },
+  {
+    "id": "scih_0024",
+    "category": "nauka_matma",
+    "difficulty": 4,
+    "type": "mcq",
+    "prompt": "Który badacz odkrył penicylinę w 1928 roku?",
+    "options": [
+      "Alexander Fleming",
+      "Ludwik Pasteur",
+      "Robert Koch",
+      "Edward Jenner"
+    ],
+    "answer": 0,
+    "timeLimitSec": 20,
+    "explanation": "Przypadkowo zaobserwował działanie pleśni Penicillium notatum."
+  },
+  {
+    "id": "scih_0025",
+    "category": "nauka_matma",
+    "difficulty": 4,
+    "type": "mcq",
+    "prompt": "Który lekarz wynalazł pierwszą szczepionkę przeciwko ospie prawdziwej w 1796 roku?",
+    "options": [
+      "Edward Jenner",
+      "Ludwik Pasteur",
+      "Robert Koch",
+      "Jonas Salk"
+    ],
+    "answer": 0,
+    "timeLimitSec": 20,
+    "explanation": "Wykorzystał wirus ospy krowianki."
+  },
+  {
+    "id": "scih_0026",
+    "category": "nauka_matma",
+    "difficulty": 4,
+    "type": "mcq",
+    "prompt": "Kto opracował szczepionkę przeciwko wściekliźnie i proces pasteryzacji?",
+    "options": [
+      "Ludwik Pasteur",
+      "Robert Koch",
+      "Ignaz Semmelweis",
+      "Alexander Fleming"
+    ],
+    "answer": 0,
+    "timeLimitSec": 20,
+    "explanation": "Jeden z twórców mikrobiologii."
+  },
+  {
+    "id": "scih_0027",
+    "category": "nauka_matma",
+    "difficulty": 5,
+    "type": "mcq",
+    "prompt": "Który niemiecki lekarz odkrył prątki gruźlicy i przecinkowca cholery?",
+    "options": [
+      "Robert Koch",
+      "Ludwik Pasteur",
+      "Rudolf Virchow",
+      "Paul Ehrlich"
+    ],
+    "answer": 0,
+    "timeLimitSec": 20,
+    "explanation": "Laureat Nagrody Nobla z medycyny w 1905 roku."
+  },
+  {
+    "id": "scih_0028",
+    "category": "nauka_matma",
+    "difficulty": 4,
+    "type": "mcq",
+    "prompt": "Która grupa krwi jest uniwersalnym dawcą krwinek czerwonych (w układzie AB0 i Rh)?",
+    "options": [
+      "0 Rh−",
+      "AB Rh+",
+      "0 Rh+",
+      "AB Rh−"
+    ],
+    "answer": 0,
+    "timeLimitSec": 20,
+    "explanation": "Nie zawiera antygenów A, B ani RhD."
+  },
+  {
+    "id": "scih_0029",
+    "category": "nauka_matma",
+    "difficulty": 4,
+    "type": "mcq",
+    "prompt": "Która grupa krwi jest uniwersalnym biorcą krwinek czerwonych?",
+    "options": [
+      "AB Rh+",
+      "0 Rh−",
+      "A Rh+",
+      "B Rh−"
+    ],
+    "answer": 0,
+    "timeLimitSec": 20,
+    "explanation": "Nie posiada przeciwciał anty-A, anty-B ani anty-D."
+  },
+  {
+    "id": "scih_0030",
+    "category": "nauka_matma",
+    "difficulty": 4,
+    "type": "mcq",
+    "prompt": "Jak nazywa się część mózgu odpowiadająca głównie za równowagę i koordynację ruchów?",
+    "options": [
+      "Móżdżek",
+      "Kora wzrokowa",
+      "Hipokamp",
+      "Wzgorze"
+    ],
+    "answer": 0,
+    "timeLimitSec": 20,
+    "explanation": "Położony w tylnej części jamy czaszki."
+  },
+  {
+    "id": "scih_0031",
+    "category": "nauka_matma",
+    "difficulty": 4,
+    "type": "mcq",
+    "prompt": "Która struktura mózgu odpowiada kluczowo za tworzenie pamięci długotrwałej?",
+    "options": [
+      "Hipokamp",
+      "Móżdżek",
+      "Most",
+      "Szyszynka"
+    ],
+    "answer": 0,
+    "timeLimitSec": 20,
+    "explanation": "Uszkodzenie hipokampu utrudnia zapamiętywanie nowych faktów."
+  },
+  {
+    "id": "scih_0032",
+    "category": "nauka_matma",
+    "difficulty": 4,
+    "type": "mcq",
+    "prompt": "Który hormon wydzielany przez szyszynkę reguluje rytm snu i czuwania?",
+    "options": [
+      "Melatonina",
+      "Adrenalina",
+      "Kortyzol",
+      "Insulina"
+    ],
+    "answer": 0,
+    "timeLimitSec": 20,
+    "explanation": "Jej produkcja rośnie po zapadnięciu zmroku."
+  },
+  {
+    "id": "scih_0033",
+    "category": "nauka_matma",
+    "difficulty": 4,
+    "type": "mcq",
+    "prompt": "Która kość jest najdłuższą i najmocniejszą kością w ludzkim ciele?",
+    "options": [
+      "Kość udowa",
+      "Kość piszczelowa",
+      "Kość ramienna",
+      "Mostek"
+    ],
+    "answer": 0,
+    "timeLimitSec": 20,
+    "explanation": "Stanowi około jednej czwartej wzrostu człowieka."
+  },
+  {
+    "id": "scih_0034",
+    "category": "nauka_matma",
+    "difficulty": 4,
+    "type": "mcq",
+    "prompt": "Która kość w ludzkim ciele jest najmniejsza?",
+    "options": [
+      "Strzemiączko (w uchu środkowym)",
+      "Młoteczek",
+      "Kowadełko",
+      "Gnykowa"
+    ],
+    "answer": 0,
+    "timeLimitSec": 20,
+    "explanation": "Mierzy zaledwie około 2,8–3,3 mm."
+  },
+  {
+    "id": "scih_0035",
+    "category": "nauka_matma",
+    "difficulty": 4,
+    "type": "mcq",
+    "prompt": "Który mięsień oddziela klatkę piersiową od jamy brzusznej i uczestniczy w oddychaniu?",
+    "options": [
+      "Przepona",
+      "Mięsień międzyżebrowy",
+      "Mostkowo-obojczykowo-sutkowy",
+      "Czworoboczny"
+    ],
+    "answer": 0,
+    "timeLimitSec": 20,
+    "explanation": "Główny mięsień wdechowy człowieka."
+  },
+  {
+    "id": "scih_0036",
+    "category": "nauka_matma",
+    "difficulty": 4,
+    "type": "mcq",
+    "prompt": "Jak nazywa się największa tętnica w organizmie człowieka?",
+    "options": [
+      "Aorta",
+      "Tętnica szyjna",
+      "Żyła główna dolna",
+      "Tętnica płucna"
+    ],
+    "answer": 0,
+    "timeLimitSec": 20,
+    "explanation": "Wychodzi bezpośrednio z lewej komory serca."
+  },
+  {
+    "id": "scih_0037",
+    "category": "nauka_matma",
+    "difficulty": 4,
+    "type": "mcq",
+    "prompt": "Jak nazywa się warstwa Ziemi znajdująca się bezpośrednio pod skorupą ziemską?",
+    "options": [
+      "Płaszcz Ziemi",
+      "Jądro zewnętrzne",
+      "Jądro wewnętrzne",
+      "Astenosfera (tylko)"
+    ],
+    "answer": 0,
+    "timeLimitSec": 20,
+    "explanation": "Stanowi większość objętości naszej planety."
+  },
+  {
+    "id": "scih_0038",
+    "category": "nauka_matma",
+    "difficulty": 5,
+    "type": "mcq",
+    "prompt": "Jak nazywa się granica oddzielająca skorupę ziemską od płaszcza Ziemi?",
+    "options": [
+      "Nieciągłość Mohorovičicia (Moho)",
+      "Nieciągłość Gutenberga",
+      "Nieciągłość Lehmann",
+      "Litosfera"
+    ],
+    "answer": 0,
+    "timeLimitSec": 20,
+    "explanation": "Odkryta na podstawie analizy fal sejsmicznych."
+  },
+  {
+    "id": "scih_0039",
+    "category": "nauka_matma",
+    "difficulty": 4,
+    "type": "mcq",
+    "prompt": "Która skała jest przykładem skały magmowej głębinowej?",
+    "options": [
+      "Granit",
+      "Bazalt",
+      "Wapień",
+      "Piaskowiec"
+    ],
+    "answer": 0,
+    "timeLimitSec": 20,
+    "explanation": "Bazalt jest skałą magmową wylewną."
+  },
+  {
+    "id": "scih_0040",
+    "category": "nauka_matma",
+    "difficulty": 4,
+    "type": "mcq",
+    "prompt": "W wyniku przeobrażenia (metamorfizmu) jakiej skały powstaje marmur?",
+    "options": [
+      "Wapienia (lub dolomitu)",
+      "Granitu",
+      "Piaskowca",
+      "Bazaltu"
+    ],
+    "answer": 0,
+    "timeLimitSec": 20,
+    "explanation": "Stosowany w rzeźbie i architekturze od starożytności."
+  },
+  {
+    "id": "scih_0041",
+    "category": "nauka_matma",
+    "difficulty": 4,
+    "type": "mcq",
+    "prompt": "Która jednostka mierzy ciśnienie w układzie SI?",
+    "options": [
+      "Paskal (Pa)",
+      "Bar",
+      "Atmosfera",
+      "Tor"
+    ],
+    "answer": 0,
+    "timeLimitSec": 20,
+    "explanation": "1 paskal to 1 niuton na metr kwadratowy."
+  },
+  {
+    "id": "scih_0042",
+    "category": "nauka_matma",
+    "difficulty": 4,
+    "type": "mcq",
+    "prompt": "Która jednostka mierzy energię i pracę w układzie SI?",
+    "options": [
+      "Dżul (J)",
+      "Wat (W)",
+      "Niuton (N)",
+      "Wolt (V)"
+    ],
+    "answer": 0,
+    "timeLimitSec": 20,
+    "explanation": "1 dżul to praca siły 1 N na drodze 1 m."
+  },
+  {
+    "id": "scih_0043",
+    "category": "nauka_matma",
+    "difficulty": 4,
+    "type": "mcq",
+    "prompt": "Która jednostka mierzy ładunek elektryczny w układzie SI?",
+    "options": [
+      "Kulomb (C)",
+      "Amper (A)",
+      "Farad (F)",
+      "Henr (H)"
+    ],
+    "answer": 0,
+    "timeLimitSec": 20,
+    "explanation": "1 C odpowiada przepływowi 1 A w czasie 1 sekundy."
+  },
+  {
+    "id": "scih_0044",
+    "category": "nauka_matma",
+    "difficulty": 5,
+    "type": "mcq",
+    "prompt": "Która jednostka mierzy pojemność elektryczną kondensatora?",
+    "options": [
+      "Farad (F)",
+      "Henr (H)",
+      "Om (Ω)",
+      "Tesla (T)"
+    ],
+    "answer": 0,
+    "timeLimitSec": 20,
+    "explanation": "Nazwana na cześć Michaela Faradaya."
+  },
+  {
+    "id": "scih_0045",
+    "category": "nauka_matma",
+    "difficulty": 5,
+    "type": "mcq",
+    "prompt": "Która jednostka mierzy indukcję magnetyczną w układzie SI?",
+    "options": [
+      "Tesla (T)",
+      "Weber (Wb)",
+      "Henr (H)",
+      "Kandela (cd)"
+    ],
+    "answer": 0,
+    "timeLimitSec": 20,
+    "explanation": "Nazwana na cześć Nikoli Tesli."
+  },
+  {
+    "id": "scih_0046",
+    "category": "nauka_matma",
+    "difficulty": 4,
+    "type": "mcq",
+    "prompt": "Jak nazywa się urządzenie mierzące wilgotność względną powietrza?",
+    "options": [
+      "Higrometr",
+      "Barometr",
+      "Anemometr",
+      "Altimetr"
+    ],
+    "answer": 0,
+    "timeLimitSec": 20,
+    "explanation": "Często łączony z termometrem."
+  },
+  {
+    "id": "scih_0047",
+    "category": "nauka_matma",
+    "difficulty": 5,
+    "type": "mcq",
+    "prompt": "Która zasada mówi, że nie można jednocześnie dokładnie znać położenia i pędu cząstki?",
+    "options": [
+      "Zasada nieoznaczoności Heisenberga",
+      "Zakaz Pauliego",
+      "Zasada zachowania pędu",
+      "Równanie Schrödingera"
+    ],
+    "answer": 0,
+    "timeLimitSec": 20,
+    "explanation": "Jeden z filarów mechaniki kwantowej."
+  },
+  {
+    "id": "scih_0048",
+    "category": "nauka_matma",
+    "difficulty": 4,
+    "type": "mcq",
+    "prompt": "Co oznacza wartość „c” w równaniu Einsteina E = mc²?",
+    "options": [
+      "Prędkość światła w próżni",
+      "Stała Plancka",
+      "Ciepło właściwe",
+      "Stała grawitacji"
+    ],
+    "answer": 0,
+    "timeLimitSec": 20,
+    "explanation": "Wynosi ok. 299 792 458 m/s."
+  },
+  {
+    "id": "scih_0049",
+    "category": "nauka_matma",
+    "difficulty": 4,
+    "type": "mcq",
+    "prompt": "Która skala służy do określania magnitudy (energii) trzęsień ziemi?",
+    "options": [
+      "Skala Richtera (lub momentowa)",
+      "Skala Beauforta",
+      "Skala Mohsa",
+      "Skala Saffira-Simpsona"
+    ],
+    "answer": 0,
+    "timeLimitSec": 20,
+    "explanation": "Skala Beauforta mierzy siłę wiatru."
+  },
+  {
+    "id": "scih_0050",
+    "category": "nauka_matma",
+    "difficulty": 4,
+    "type": "mcq",
+    "prompt": "Która skala określa siłę wiatru w stopniach od 0 do 12?",
+    "options": [
+      "Skala Beauforta",
+      "Skala Richtera",
+      "Skala Fujity",
+      "Skala Kelwina"
+    ],
+    "answer": 0,
+    "timeLimitSec": 20,
+    "explanation": "0 oznacza ciszę, a 12 huragan."
   }
 ]

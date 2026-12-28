@@ -3672,5 +3672,805 @@
     "answer": 0,
     "timeLimitSec": 18,
     "explanation": "Słowo „gejzer” pochodzi od islandzkiego źródła Geysir."
+  },
+  {
+    "id": "swh_0001",
+    "category": "swiat",
+    "difficulty": 5,
+    "type": "mcq",
+    "prompt": "Jaka jest stolica Bhutanu?",
+    "options": [
+      "Thimphu",
+      "Katmandu",
+      "Dhaka",
+      "Naypyidaw"
+    ],
+    "answer": 0,
+    "timeLimitSec": 20,
+    "explanation": "Jedyna stolica świata bez klasycznej sygnalizacji świetlnej na skrzyżowaniach."
+  },
+  {
+    "id": "swh_0002",
+    "category": "swiat",
+    "difficulty": 5,
+    "type": "mcq",
+    "prompt": "Jaka jest stolica Mjanmy (Birmy)?",
+    "options": [
+      "Naypyidaw",
+      "Rangun",
+      "Mandalaj",
+      "Wientian"
+    ],
+    "answer": 0,
+    "timeLimitSec": 20,
+    "explanation": "Przeniesiona z Rangunu w 2005 roku."
+  },
+  {
+    "id": "swh_0003",
+    "category": "swiat",
+    "difficulty": 4,
+    "type": "mcq",
+    "prompt": "Jaka jest stolica Laosu?",
+    "options": [
+      "Wientian",
+      "Phnom Penh",
+      "Hanoi",
+      "Thimphu"
+    ],
+    "answer": 0,
+    "timeLimitSec": 20,
+    "explanation": "Leży nad rzeką Mekong przy granicy z Tajlandią."
+  },
+  {
+    "id": "swh_0004",
+    "category": "swiat",
+    "difficulty": 4,
+    "type": "mcq",
+    "prompt": "Jaka jest stolica Kambodży?",
+    "options": [
+      "Phnom Penh",
+      "Wientian",
+      "Bangkok",
+      "Dili"
+    ],
+    "answer": 0,
+    "timeLimitSec": 20,
+    "explanation": "Miasto położone u zbiegu rzek Mekong i Tonle Sap."
+  },
+  {
+    "id": "swh_0005",
+    "category": "swiat",
+    "difficulty": 5,
+    "type": "mcq",
+    "prompt": "Jaka jest stolica Timoru Wschodniego?",
+    "options": [
+      "Dili",
+      "Bandar Seri Begawan",
+      "Port Moresby",
+      "Apia"
+    ],
+    "answer": 0,
+    "timeLimitSec": 20,
+    "explanation": "Państwo odzyskało niepodległość w 2002 roku."
+  },
+  {
+    "id": "swh_0006",
+    "category": "swiat",
+    "difficulty": 5,
+    "type": "mcq",
+    "prompt": "Jaka jest stolica Papui-Nowej Gwinei?",
+    "options": [
+      "Port Moresby",
+      "Honiara",
+      "Suva",
+      "Port Vila"
+    ],
+    "answer": 0,
+    "timeLimitSec": 20,
+    "explanation": "Leży nad zatoką Papua."
+  },
+  {
+    "id": "swh_0007",
+    "category": "swiat",
+    "difficulty": 5,
+    "type": "mcq",
+    "prompt": "Jaka jest stolica Fidżi?",
+    "options": [
+      "Suva",
+      "Apia",
+      "Nukuʻalofa",
+      "Tarawa"
+    ],
+    "answer": 0,
+    "timeLimitSec": 20,
+    "explanation": "Znajduje się na wyspie Viti Levu."
+  },
+  {
+    "id": "swh_0008",
+    "category": "swiat",
+    "difficulty": 5,
+    "type": "mcq",
+    "prompt": "Jaka jest stolica Brunei?",
+    "options": [
+      "Bandar Seri Begawan",
+      "Kuala Lumpur",
+      "Singapur",
+      "Dżakarta"
+    ],
+    "answer": 0,
+    "timeLimitSec": 20,
+    "explanation": "Sułtanat na północnym wybrzeżu wyspy Borneo."
+  },
+  {
+    "id": "swh_0009",
+    "category": "swiat",
+    "difficulty": 5,
+    "type": "mcq",
+    "prompt": "Jaka jest stolica Surinamu?",
+    "options": [
+      "Paramaribo",
+      "Georgetown",
+      "Kajenna",
+      "Belmopan"
+    ],
+    "answer": 0,
+    "timeLimitSec": 20,
+    "explanation": "Jedyny kraj Ameryki Południowej z językiem urzędowym niderlandzkim."
+  },
+  {
+    "id": "swh_0010",
+    "category": "swiat",
+    "difficulty": 5,
+    "type": "mcq",
+    "prompt": "Jaka jest stolica Gujany?",
+    "options": [
+      "Georgetown",
+      "Paramaribo",
+      "Caracas",
+      "Kingston"
+    ],
+    "answer": 0,
+    "timeLimitSec": 20,
+    "explanation": "Jedno z nielicznych anglojęzycznych państw Ameryki Południowej."
+  },
+  {
+    "id": "swh_0011",
+    "category": "swiat",
+    "difficulty": 5,
+    "type": "mcq",
+    "prompt": "Jaka jest stolica Belize?",
+    "options": [
+      "Belmopan",
+      "Belize City",
+      "Tegucigalpa",
+      "Managua"
+    ],
+    "answer": 0,
+    "timeLimitSec": 20,
+    "explanation": "Stolica przeniesiona w głąb lądu po niszczycielskim huraganie."
+  },
+  {
+    "id": "swh_0012",
+    "category": "swiat",
+    "difficulty": 5,
+    "type": "mcq",
+    "prompt": "Jaka jest stolica Hondurasu?",
+    "options": [
+      "Tegucigalpa",
+      "San Salvador",
+      "Managua",
+      "Gwatemala"
+    ],
+    "answer": 0,
+    "timeLimitSec": 20,
+    "explanation": "Największe miasto tego środkowoamerykańskiego kraju."
+  },
+  {
+    "id": "swh_0013",
+    "category": "swiat",
+    "difficulty": 4,
+    "type": "mcq",
+    "prompt": "Jaka jest stolica Nikaragui?",
+    "options": [
+      "Managua",
+      "San José",
+      "Tegucigalpa",
+      "Panama"
+    ],
+    "answer": 0,
+    "timeLimitSec": 20,
+    "explanation": "Położona nad południowym brzegiem jeziora Managua."
+  },
+  {
+    "id": "swh_0014",
+    "category": "swiat",
+    "difficulty": 4,
+    "type": "mcq",
+    "prompt": "Jaka jest stolica Boliwii według konstytucji (siedziba sądu najwyższego)?",
+    "options": [
+      "Sucre",
+      "La Paz",
+      "Santa Cruz",
+      "Cochabamba"
+    ],
+    "answer": 0,
+    "timeLimitSec": 20,
+    "explanation": "La Paz jest z kolei siedzibą rządu i parlamentu."
+  },
+  {
+    "id": "swh_0015",
+    "category": "swiat",
+    "difficulty": 5,
+    "type": "mcq",
+    "prompt": "Jaka jest stolica Namibii?",
+    "options": [
+      "Windhuk",
+      "Gaborone",
+      "Luanda",
+      "Lusaka"
+    ],
+    "answer": 0,
+    "timeLimitSec": 20,
+    "explanation": "Położona w centralnej wyżynie kraju."
+  },
+  {
+    "id": "swh_0016",
+    "category": "swiat",
+    "difficulty": 5,
+    "type": "mcq",
+    "prompt": "Jaka jest stolica Zambii?",
+    "options": [
+      "Lusaka",
+      "Harare",
+      "Lilongwe",
+      "Maputo"
+    ],
+    "answer": 0,
+    "timeLimitSec": 20,
+    "explanation": "Jedna z najszybciej rozwijających się stolic Afryki."
+  },
+  {
+    "id": "swh_0017",
+    "category": "swiat",
+    "difficulty": 4,
+    "type": "mcq",
+    "prompt": "Jaka jest stolica Zimbabwe?",
+    "options": [
+      "Harare",
+      "Lusaka",
+      "Gaborone",
+      "Kigali"
+    ],
+    "answer": 0,
+    "timeLimitSec": 20,
+    "explanation": "Dawniej znane jako Salisbury."
+  },
+  {
+    "id": "swh_0018",
+    "category": "swiat",
+    "difficulty": 5,
+    "type": "mcq",
+    "prompt": "Jaka jest stolica Mozambiku?",
+    "options": [
+      "Maputo",
+      "Beira",
+      "Luanda",
+      "Mbabane"
+    ],
+    "answer": 0,
+    "timeLimitSec": 20,
+    "explanation": "Leży nad zatoką Maputo przy Oceanie Indyjskim."
+  },
+  {
+    "id": "swh_0019",
+    "category": "swiat",
+    "difficulty": 4,
+    "type": "mcq",
+    "prompt": "Jaka jest stolica Angoli?",
+    "options": [
+      "Luanda",
+      "Kinszasa",
+      "Windhuk",
+      "Libreville"
+    ],
+    "answer": 0,
+    "timeLimitSec": 20,
+    "explanation": "Port nad Oceanem Atlantyckim."
+  },
+  {
+    "id": "swh_0020",
+    "category": "swiat",
+    "difficulty": 4,
+    "type": "mcq",
+    "prompt": "Jaka jest stolica Rwandy?",
+    "options": [
+      "Kigali",
+      "Kampala",
+      "Bużumbura",
+      "Dodoma"
+    ],
+    "answer": 0,
+    "timeLimitSec": 20,
+    "explanation": "Często nazywana jedną z najczystszych stolic Afryki."
+  },
+  {
+    "id": "swh_0021",
+    "category": "swiat",
+    "difficulty": 4,
+    "type": "mcq",
+    "prompt": "Jaka jest stolica Ugandy?",
+    "options": [
+      "Kampala",
+      "Nairobi",
+      "Kigali",
+      "Dżuba"
+    ],
+    "answer": 0,
+    "timeLimitSec": 20,
+    "explanation": "Położona w pobliżu Jeziora Wiktorii."
+  },
+  {
+    "id": "swh_0022",
+    "category": "swiat",
+    "difficulty": 5,
+    "type": "mcq",
+    "prompt": "Jaka jest stolica Mali?",
+    "options": [
+      "Bamako",
+      "Niamey",
+      "Wagadugu",
+      "Konakry"
+    ],
+    "answer": 0,
+    "timeLimitSec": 20,
+    "explanation": "Leży nad rzeką Niger."
+  },
+  {
+    "id": "swh_0023",
+    "category": "swiat",
+    "difficulty": 5,
+    "type": "mcq",
+    "prompt": "Jaka jest stolica Burkiny Faso?",
+    "options": [
+      "Wagadugu",
+      "Bamako",
+      "Akra",
+      "Lomé"
+    ],
+    "answer": 0,
+    "timeLimitSec": 20,
+    "explanation": "Nazwa pochodzi od dawnego królestwa Mossi."
+  },
+  {
+    "id": "swh_0024",
+    "category": "swiat",
+    "difficulty": 4,
+    "type": "mcq",
+    "prompt": "Jaka jest stolica Omanu?",
+    "options": [
+      "Maskat",
+      "Doha",
+      "Sana",
+      "Manama"
+    ],
+    "answer": 0,
+    "timeLimitSec": 20,
+    "explanation": "Stare miasto portowe nad Zatoką Omańską."
+  },
+  {
+    "id": "swh_0025",
+    "category": "swiat",
+    "difficulty": 4,
+    "type": "mcq",
+    "prompt": "Jaka jest stolica Bahrajnu?",
+    "options": [
+      "Manama",
+      "Kuwejt",
+      "Doha",
+      "Abu Zabi"
+    ],
+    "answer": 0,
+    "timeLimitSec": 20,
+    "explanation": "Wyspiarskie państwo w Zatoce Perskiej."
+  },
+  {
+    "id": "swh_0026",
+    "category": "swiat",
+    "difficulty": 4,
+    "type": "mcq",
+    "prompt": "Jaka jest stolica Jemenu?",
+    "options": [
+      "Sana",
+      "Aden",
+      "Maskat",
+      "Amman"
+    ],
+    "answer": 0,
+    "timeLimitSec": 20,
+    "explanation": "Słynie z wielopiętrowych domów z cegły suszonej."
+  },
+  {
+    "id": "swh_0027",
+    "category": "swiat",
+    "difficulty": 5,
+    "type": "mcq",
+    "prompt": "Jaka jest stolica Tadżykistanu?",
+    "options": [
+      "Duszanbe",
+      "Biszkek",
+      "Aszchabad",
+      "Taszkent"
+    ],
+    "answer": 0,
+    "timeLimitSec": 20,
+    "explanation": "Nazwa oznacza po persku „poniedziałek” (od dnia targowego)."
+  },
+  {
+    "id": "swh_0028",
+    "category": "swiat",
+    "difficulty": 5,
+    "type": "mcq",
+    "prompt": "Jaka jest stolica Turkmenistanu?",
+    "options": [
+      "Aszchabad",
+      "Duszanbe",
+      "Biszkek",
+      "Baku"
+    ],
+    "answer": 0,
+    "timeLimitSec": 20,
+    "explanation": "Znana z rekordowej liczby budynków z białego marmuru."
+  },
+  {
+    "id": "swh_0029",
+    "category": "swiat",
+    "difficulty": 5,
+    "type": "mcq",
+    "prompt": "Jaka jest stolica Kirgistanu?",
+    "options": [
+      "Biszkek",
+      "Astana",
+      "Ałmaty",
+      "Taszkent"
+    ],
+    "answer": 0,
+    "timeLimitSec": 20,
+    "explanation": "Położona u podnóża gór Tienszan."
+  },
+  {
+    "id": "swh_0030",
+    "category": "swiat",
+    "difficulty": 4,
+    "type": "mcq",
+    "prompt": "Która cieśnina oddziela Zatokę Perską od Zatoki Omańskiej?",
+    "options": [
+      "Cieśnina Ormuz",
+      "Cieśnina Bab al-Mandab",
+      "Cieśnina Malakka",
+      "Cieśnina Bosfor"
+    ],
+    "answer": 0,
+    "timeLimitSec": 20,
+    "explanation": "Jeden z najważniejszych szlaków transportu ropy na świecie."
+  },
+  {
+    "id": "swh_0031",
+    "category": "swiat",
+    "difficulty": 5,
+    "type": "mcq",
+    "prompt": "Która cieśnina łączy Morze Czerwone z Zatoką Adeńską?",
+    "options": [
+      "Cieśnina Bab al-Mandab",
+      "Cieśnina Ormuz",
+      "Cieśnina Gibraltarska",
+      "Cieśnina Dardanele"
+    ],
+    "answer": 0,
+    "timeLimitSec": 20,
+    "explanation": "Oddziela Półwysep Arabski od Rogu Afryki."
+  },
+  {
+    "id": "swh_0032",
+    "category": "swiat",
+    "difficulty": 4,
+    "type": "mcq",
+    "prompt": "Która cieśnina oddziela Wyspę Północną od Wyspy Południowej w Nowej Zelandii?",
+    "options": [
+      "Cieśnina Cooka",
+      "Cieśnina Bassa",
+      "Cieśnina Torresa",
+      "Cieśnina Magellana"
+    ],
+    "answer": 0,
+    "timeLimitSec": 20,
+    "explanation": "Nazwana na cześć brytyjskiego odkrywcy Jamesa Cooka."
+  },
+  {
+    "id": "swh_0033",
+    "category": "swiat",
+    "difficulty": 5,
+    "type": "mcq",
+    "prompt": "Która cieśnina oddziela Tasmanię od kontynentalnej Australii?",
+    "options": [
+      "Cieśnina Bassa",
+      "Cieśnina Torresa",
+      "Cieśnina Cooka",
+      "Cieśnina Makasarska"
+    ],
+    "answer": 0,
+    "timeLimitSec": 20,
+    "explanation": "Leży między Oceanem Indyjskim a Morzem Tasmana."
+  },
+  {
+    "id": "swh_0034",
+    "category": "swiat",
+    "difficulty": 4,
+    "type": "mcq",
+    "prompt": "Która rzeka jest najdłuższą rzeką Europy?",
+    "options": [
+      "Wołga",
+      "Dunaj",
+      "Dniepr",
+      "Don"
+    ],
+    "answer": 0,
+    "timeLimitSec": 20,
+    "explanation": "Mierzy około 3530 km i uchodzi do Morza Kaspijskiego."
+  },
+  {
+    "id": "swh_0035",
+    "category": "swiat",
+    "difficulty": 5,
+    "type": "mcq",
+    "prompt": "Która rzeka płynie przez stolicę Indii — New Delhi?",
+    "options": [
+      "Jamuna",
+      "Ganges",
+      "Indus",
+      "Brahmaputra"
+    ],
+    "answer": 0,
+    "timeLimitSec": 20,
+    "explanation": "Jamuna jest największym dopływem Gangesu."
+  },
+  {
+    "id": "swh_0036",
+    "category": "swiat",
+    "difficulty": 4,
+    "type": "mcq",
+    "prompt": "Jak nazywa się najwyższy szczyt Kaukazu?",
+    "options": [
+      "Elbrus",
+      "Kazbek",
+      "Ararat",
+      "Damawand"
+    ],
+    "answer": 0,
+    "timeLimitSec": 20,
+    "explanation": "Dwuwierzchołkowy stratowulkan o wysokości 5642 m n.p.m."
+  },
+  {
+    "id": "swh_0037",
+    "category": "swiat",
+    "difficulty": 4,
+    "type": "mcq",
+    "prompt": "Jak nazywa się największa wyspa na Morzu Śródziemnym?",
+    "options": [
+      "Sycylia",
+      "Sardynia",
+      "Cypr",
+      "Kreta"
+    ],
+    "answer": 0,
+    "timeLimitSec": 20,
+    "explanation": "Sardynia jest druga co do wielkości."
+  },
+  {
+    "id": "swh_0038",
+    "category": "swiat",
+    "difficulty": 5,
+    "type": "mcq",
+    "prompt": "Które państwo jako jedyne leży na wszystkich czterech półkulach (N, S, E, W)?",
+    "options": [
+      "Kiribati",
+      "Indonezja",
+      "Brazylia",
+      "Ekwador"
+    ],
+    "answer": 0,
+    "timeLimitSec": 20,
+    "explanation": "Jego wyspy rozciągają się po obu stronach równika i południka 180°."
+  },
+  {
+    "id": "swh_0039",
+    "category": "swiat",
+    "difficulty": 4,
+    "type": "mcq",
+    "prompt": "Jak nazywa się najszersza rzeka świata pod względem przepływu wody?",
+    "options": [
+      "Amazonka",
+      "Kongo",
+      "Jangcy",
+      "Nil"
+    ],
+    "answer": 0,
+    "timeLimitSec": 20,
+    "explanation": "Wprowadza do Atlantyku ok. 20% słodkiej wody z rzek na całej Ziemi."
+  },
+  {
+    "id": "swh_0040",
+    "category": "swiat",
+    "difficulty": 5,
+    "type": "mcq",
+    "prompt": "Która rzeka Afryki dwukrotnie przecina równik?",
+    "options": [
+      "Kongo",
+      "Nil",
+      "Zambezi",
+      "Niger"
+    ],
+    "answer": 0,
+    "timeLimitSec": 20,
+    "explanation": "Najgłębsza rzeka na świecie (ponad 220 m)."
+  },
+  {
+    "id": "swh_0041",
+    "category": "swiat",
+    "difficulty": 4,
+    "type": "mcq",
+    "prompt": "Która rzeka tworzy słynne Wodospady Wiktorii na granicy Zambii i Zimbabwe?",
+    "options": [
+      "Zambezi",
+      "Limpopo",
+      "Oranje",
+      "Okawango"
+    ],
+    "answer": 0,
+    "timeLimitSec": 20,
+    "explanation": "W lokalnym języku nazywają się „Dym, który grzmi”."
+  },
+  {
+    "id": "swh_0042",
+    "category": "swiat",
+    "difficulty": 4,
+    "type": "mcq",
+    "prompt": "Które morze świata nie ma żadnego brzegu lądowego (otaczają je prądy oceaniczne)?",
+    "options": [
+      "Morze Sargassowe",
+      "Morze Beringa",
+      "Morze Tasmana",
+      "Morze Koralowe"
+    ],
+    "answer": 0,
+    "timeLimitSec": 20,
+    "explanation": "Znajduje się na północnym Atlantyku."
+  },
+  {
+    "id": "swh_0043",
+    "category": "swiat",
+    "difficulty": 4,
+    "type": "mcq",
+    "prompt": "W jakim kraju znajduje się największa na świecie solnisko — Salar de Uyuni?",
+    "options": [
+      "Boliwia",
+      "Chile",
+      "Argentyna",
+      "Peru"
+    ],
+    "answer": 0,
+    "timeLimitSec": 20,
+    "explanation": "Ma powierzchnię ponad 10 500 km²."
+  },
+  {
+    "id": "swh_0044",
+    "category": "swiat",
+    "difficulty": 4,
+    "type": "mcq",
+    "prompt": "Jak nazywa się najniżej położony punkt lądowy na Ziemi?",
+    "options": [
+      "Brzeg Morza Martwego",
+      "Dolina Śmierci",
+      "Kotlina Turfańska",
+      "Jezioro Assal"
+    ],
+    "answer": 0,
+    "timeLimitSec": 20,
+    "explanation": "Około 430 m poniżej poziomu morza."
+  },
+  {
+    "id": "swh_0045",
+    "category": "swiat",
+    "difficulty": 4,
+    "type": "mcq",
+    "prompt": "W którym państwie leży wygasły wulkan Ararat, święta góra Ormian?",
+    "options": [
+      "Turcja",
+      "Armenia",
+      "Gruzja",
+      "Iran"
+    ],
+    "answer": 0,
+    "timeLimitSec": 20,
+    "explanation": "Znajduje się we wschodniej Anatolii, tuż przy granicy z Armenią."
+  },
+  {
+    "id": "swh_0046",
+    "category": "swiat",
+    "difficulty": 4,
+    "type": "mcq",
+    "prompt": "Jaka waluta obowiązuje w Korei Południowej?",
+    "options": [
+      "Won południowokoreański",
+      "Jen",
+      "Juan",
+      "Ringgit"
+    ],
+    "answer": 0,
+    "timeLimitSec": 20,
+    "explanation": "Kod waluty to KRW."
+  },
+  {
+    "id": "swh_0047",
+    "category": "swiat",
+    "difficulty": 4,
+    "type": "mcq",
+    "prompt": "Jaka waluta obowiązuje w Tajlandii?",
+    "options": [
+      "Bat (Baht)",
+      "Rupia",
+      "Ringgit",
+      "Dong"
+    ],
+    "answer": 0,
+    "timeLimitSec": 20,
+    "explanation": "Kod waluty to THB."
+  },
+  {
+    "id": "swh_0048",
+    "category": "swiat",
+    "difficulty": 4,
+    "type": "mcq",
+    "prompt": "Jaka waluta obowiązuje w Wietnamie?",
+    "options": [
+      "Dong",
+      "Bat",
+      "Kip",
+      "Riel"
+    ],
+    "answer": 0,
+    "timeLimitSec": 20,
+    "explanation": "Kod waluty to VND."
+  },
+  {
+    "id": "swh_0049",
+    "category": "swiat",
+    "difficulty": 5,
+    "type": "mcq",
+    "prompt": "Jaka waluta obowiązuje w Malezji?",
+    "options": [
+      "Ringgit",
+      "Rupia",
+      "Bat",
+      "Peso"
+    ],
+    "answer": 0,
+    "timeLimitSec": 20,
+    "explanation": "Kod waluty to MYR."
+  },
+  {
+    "id": "swh_0050",
+    "category": "swiat",
+    "difficulty": 5,
+    "type": "mcq",
+    "prompt": "Które dwa państwa świata są podwójnie śródlądowe (otoczone tylko przez inne państwa śródlądowe)?",
+    "options": [
+      "Liechtenstein i Uzbekistan",
+      "Szwajcaria i Nepal",
+      "Austria i Laos",
+      "Andora i Mongolia"
+    ],
+    "answer": 0,
+    "timeLimitSec": 20,
+    "explanation": "Aby dotrzeć do morza, trzeba przekroczyć co najmniej dwie granice."
   }
 ]
