@@ -1,0 +1,26 @@
+{
+  "name": "Wielki Turniej — Quiz Towarzyski",
+  "short_name": "Wielki Turniej",
+  "description": "Teleturnieje na żywo: Wielki Turniej, 1 z 10, Va Banque oraz kontroler na telefon.",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#072213",
+  "theme_color": "#072213",
+  "lang": "pl",
+  "icons": [
+    {
+      "src": "./assets/icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "./assets/icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
