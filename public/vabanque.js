@@ -1,4 +1,4 @@
-import { prepareQuestionForRound, shuffleArray } from './js/quizEngine.js';
+import { prepareQuestionForRound, shuffleArray, evaluateOpenAnswer, getExpectedAnswerText } from './js/quizEngine.js';
 import { loadQuestionBank, CHARACTER_AVATARS, renderAvatarHtml, renderMediaHtml } from './js/dataLoader.js';
 
 const LETTERS = ['A', 'B', 'C', 'D'];
@@ -7,6 +7,7 @@ const BASE_VALUES = [200, 400, 600, 800, 1000];
 let bank = { packs: [], questions: [] };
 let players = [];
 let selectedAvatarId = CHARACTER_AVATARS[0].id;
+let answerMode = 'open'; // 'open' (classic TVP2) | 'mcq'
 let totalRounds = 1;
 let currentRound = 1;
 let boardCats = []; // 6 pack objects
@@ -95,15 +96,16 @@ function buildPlayers() {
 
 function buildBoard(roundNum) {
   const mult = roundNum === 2 ? 2 : 1;
+  const allowed = answerMode === 'open' ? ['mcq', 'true_false', 'open_text', 'numeric'] : ['mcq', 'true_false'];
   const shuffledPacks = shuffleArray(bank.packs.filter((p) =>
-    bank.questions.some((q) => q.category === p.id && (q.type === 'mcq' || q.type === 'true_false'))
+    bank.questions.some((q) => q.category === p.id && allowed.includes(q.type))
   ));
   boardCats = shuffledPacks.slice(0, 6);
   const usedIds = new Set();
 
   boardCells = boardCats.map((cat) => {
     const catQs = shuffleArray(
-      bank.questions.filter((q) => q.category === cat.id && (q.type === 'mcq' || q.type === 'true_false'))
+      bank.questions.filter((q) => q.category === cat.id && allowed.includes(q.type))
     );
     // Pick 5 questions spread across difficulty
     const sorted = catQs.sort((a, b) => (a.difficulty || 2) - (b.difficulty || 2));
@@ -274,8 +276,27 @@ function showClue(cell, isPremia) {
 
   const area = document.getElementById('vb-options');
   let locked = false;
+  const useOpenUi = answerMode === 'open' && q.type !== 'true_false';
 
-  if (q.type === 'mcq') {
+  if (useOpenUi) {
+    area.innerHTML = p.isHuman
+      ? `<form id="vb-open-form" style="display:flex;flex-direction:column;gap:12px;">
+          <input id="vb-open-input" class="input" ${q.type === 'numeric' ? 'inputmode="decimal" placeholder="Wpisz liczbę…"' : 'placeholder="Wpisz odpowiedź (lub powiedz na głos i odkryj poniżej)…"'} autocomplete="off" />
+          <div style="display:flex;gap:10px;flex-wrap:wrap;">
+            <button type="submit" class="btn btn-gold" style="flex:1;min-width:160px;">Sprawdź odpowiedź</button>
+            <button type="button" class="btn btn-secondary" id="vb-btn-oral" style="flex:1;min-width:180px;">👁 Pokaż odpowiedź (ustnie)</button>
+          </div>
+        </form>
+        <div id="vb-oral-judge" class="hidden" style="margin-top:12px;padding:14px;border-radius:14px;background:rgba(255,255,255,0.08);text-align:center;">
+          <div class="muted" style="font-size:0.86rem;margin-bottom:4px;">Poprawna odpowiedź:</div>
+          <div style="font-size:1.35rem;font-weight:900;color:#fde047;margin-bottom:12px;">${escapeHtml(getExpectedAnswerText(q))}</div>
+          <div style="display:flex;gap:10px;justify-content:center;flex-wrap:wrap;">
+            <button type="button" class="btn btn-primary" id="vb-judge-ok">✅ Zaliczone (+${fmtMoney(currentStake)})</button>
+            <button type="button" class="btn btn-danger" id="vb-judge-bad">❌ Błąd (-${fmtMoney(currentStake)})</button>
+          </div>
+        </div>`
+      : `<div class="muted" style="padding:14px;text-align:center;font-weight:700;">🎙️ Pytanie otwarte — ${escapeHtml(p.name)} (AI) odpowiada…</div>`;
+  } else if (q.type === 'mcq') {
     area.innerHTML = `<div class="options-grid">${q.options.map((opt, idx) =>
       `<button type="button" class="option-tile opt-${idx}" data-i="${idx}" ${!p.isHuman ? 'disabled' : ''}>
         <span class="option-letter">${LETTERS[idx]}</span><span>${escapeHtml(opt)}</span>
@@ -288,7 +309,7 @@ function showClue(cell, isPremia) {
     </div>`;
   }
 
-  const finishClue = (outcome) => {
+  const finishClue = (outcome, canOverride = false) => {
     // outcome: 'correct' | 'wrong' | 'pass'
     if (locked) return;
     locked = true;
@@ -297,30 +318,51 @@ function showClue(cell, isPremia) {
     fb.classList.remove('hidden');
     document.getElementById('vb-btn-pass').classList.add('hidden');
 
-    if (q.type === 'mcq') {
-      area.querySelectorAll('[data-i]').forEach((x) => {
-        const xi = Number(x.dataset.i);
-        if (xi === q.answer) x.classList.add('correct');
-        x.disabled = true;
-      });
-    } else {
-      area.querySelectorAll('[data-tf]').forEach((x) => {
-        if ((x.dataset.tf === 'true') === q.answer) x.classList.add('correct');
-        x.disabled = true;
-      });
+    if (!useOpenUi) {
+      if (q.type === 'mcq') {
+        area.querySelectorAll('[data-i]').forEach((x) => {
+          const xi = Number(x.dataset.i);
+          if (xi === q.answer) x.classList.add('correct');
+          x.disabled = true;
+        });
+      } else {
+        area.querySelectorAll('[data-tf]').forEach((x) => {
+          if ((x.dataset.tf === 'true') === q.answer) x.classList.add('correct');
+          x.disabled = true;
+        });
+      }
     }
 
-    const ansText = q.type === 'mcq' ? q.options[q.answer] : (q.answer ? 'Prawda' : 'Fałsz');
+    const ansText = getExpectedAnswerText(q);
+    let currentOutcome = outcome;
     if (outcome === 'correct') {
       p.money += currentStake;
       window.WT_SFX.correct();
-      fb.innerHTML = `<strong>✅ ${escapeHtml(p.name)} odpowiada dobrze! +${fmtMoney(currentStake)}</strong><div style="margin-top:5px;">${escapeHtml(q.explanation || '')}</div>`;
+      fb.innerHTML = `<strong>✅ ${escapeHtml(p.name)} odpowiada dobrze! +${fmtMoney(currentStake)}</strong>
+        <div style="margin-top:5px;">Odpowiedź: <strong>${escapeHtml(ansText)}</strong>. ${escapeHtml(q.explanation || '')}</div>`;
     } else if (outcome === 'pass') {
-      fb.innerHTML = `<strong>⏭ ${escapeHtml(p.name)} pasuje (0 zł).</strong><div style="margin-top:5px;">Poprawna odpowiedź: <strong>${escapeHtml(ansText)}</strong>. ${escapeHtml(q.explanation || '')}</div>`;
+      fb.innerHTML = `<strong>⏭ ${escapeHtml(p.name)} pasuje (0 zł).</strong>
+        <div style="margin-top:5px;">Poprawna odpowiedź: <strong>${escapeHtml(ansText)}</strong>. ${escapeHtml(q.explanation || '')}</div>`;
     } else {
       p.money -= currentStake;
       window.WT_SFX.wrong();
-      fb.innerHTML = `<strong>❌ Błąd! ${escapeHtml(p.name)} traci ${fmtMoney(currentStake)}.</strong><div style="margin-top:5px;">Poprawna odpowiedź: <strong>${escapeHtml(ansText)}</strong>. ${escapeHtml(q.explanation || '')}</div>`;
+      const ovHtml = canOverride
+        ? `<div style="margin-top:10px;"><button type="button" class="btn btn-primary btn-sm" id="vb-btn-override">✅ Jednak zalicz (uznaj odpowiedź)</button></div>`
+        : '';
+      fb.innerHTML = `<strong>❌ Błąd! ${escapeHtml(p.name)} traci ${fmtMoney(currentStake)}.</strong>
+        <div style="margin-top:5px;">Poprawna odpowiedź: <strong>${escapeHtml(ansText)}</strong>. ${escapeHtml(q.explanation || '')}</div>${ovHtml}`;
+    }
+
+    const ovBtn = document.getElementById('vb-btn-override');
+    if (ovBtn) {
+      ovBtn.addEventListener('click', () => {
+        p.money += currentStake * 2;
+        currentOutcome = 'correct';
+        window.WT_SFX.correct();
+        fb.innerHTML = `<strong>✅ ${escapeHtml(p.name)} — odpowiedź uznana! +${fmtMoney(currentStake)}</strong>
+          <div style="margin-top:5px;">${escapeHtml(q.explanation || '')}</div>`;
+        renderPodiums(selectorIdx);
+      });
     }
 
     renderPodiums(selectorIdx);
@@ -331,8 +373,7 @@ function showClue(cell, isPremia) {
       if (isFinaleQuestion) {
         nextFinalePlayer();
       } else {
-        // Rotate selector only on wrong/pass
-        if (outcome !== 'correct') {
+        if (currentOutcome !== 'correct') {
           selectorIdx = (selectorIdx + 1) % players.length;
         }
         if (countRemainingCells() === 0) {
@@ -345,10 +386,10 @@ function showClue(cell, isPremia) {
     };
   };
 
-  document.getElementById('vb-btn-pass').onclick = () => finishClue('pass');
+  document.getElementById('vb-btn-pass').onclick = () => finishClue('pass', false);
 
   if (p.isHuman) {
-    const limit = 15;
+    const limit = useOpenUi ? 22 : 15;
     const endsAt = Date.now() + limit * 1000;
     const tEl = document.getElementById('vb-timer-text');
     const barEl = document.getElementById('vb-timer-bar');
@@ -361,29 +402,57 @@ function showClue(cell, isPremia) {
       tEl.textContent = `${remSec}s`;
       barEl.style.width = `${Math.max(0, Math.min(100, (remMs / (limit * 1000)) * 100))}%`;
       barEl.classList.toggle('urgent', remSec <= 4);
-      if (remMs <= 0) finishClue('wrong');
+      if (remMs <= 0) finishClue('wrong', false);
     }, 100);
 
-    area.querySelectorAll('[data-i]').forEach((b) => {
-      b.addEventListener('click', () => {
-        const pick = Number(b.dataset.i);
-        if (pick !== q.answer) b.classList.add('wrong');
-        finishClue(pick === q.answer ? 'correct' : 'wrong');
+    if (useOpenUi) {
+      const inputEl = document.getElementById('vb-open-input');
+      inputEl?.focus();
+      document.getElementById('vb-open-form').addEventListener('submit', (e) => {
+        e.preventDefault();
+        if (locked) return;
+        const val = inputEl.value.trim();
+        if (!val) return;
+        const res = evaluateOpenAnswer(q, val);
+        area.querySelectorAll('button, input').forEach((el) => { el.disabled = true; });
+        finishClue(res.isCorrect ? 'correct' : 'wrong', !res.isCorrect);
       });
-    });
-    area.querySelectorAll('[data-tf]').forEach((b) => {
-      b.addEventListener('click', () => {
-        const pick = b.dataset.tf === 'true';
-        finishClue(pick === q.answer ? 'correct' : 'wrong');
+      document.getElementById('vb-btn-oral').addEventListener('click', () => {
+        clearTimers();
+        document.getElementById('vb-open-form').classList.add('hidden');
+        document.getElementById('vb-oral-judge').classList.remove('hidden');
+        tEl.textContent = 'Ocena';
       });
-    });
+      document.getElementById('vb-judge-ok').addEventListener('click', () => {
+        document.getElementById('vb-oral-judge').classList.add('hidden');
+        finishClue('correct', false);
+      });
+      document.getElementById('vb-judge-bad').addEventListener('click', () => {
+        document.getElementById('vb-oral-judge').classList.add('hidden');
+        finishClue('wrong', false);
+      });
+    } else {
+      area.querySelectorAll('[data-i]').forEach((b) => {
+        b.addEventListener('click', () => {
+          const pick = Number(b.dataset.i);
+          if (pick !== q.answer) b.classList.add('wrong');
+          finishClue(pick === q.answer ? 'correct' : 'wrong', false);
+        });
+      });
+      area.querySelectorAll('[data-tf]').forEach((b) => {
+        b.addEventListener('click', () => {
+          const pick = b.dataset.tf === 'true';
+          finishClue(pick === q.answer ? 'correct' : 'wrong', false);
+        });
+      });
+    }
   } else {
     document.getElementById('vb-timer-text').textContent = 'AI myśli…';
     document.getElementById('vb-timer-bar').style.width = '50%';
     document.getElementById('vb-timer-bar').classList.remove('urgent');
     aiTimeout = setTimeout(() => {
       const r = Math.random();
-      finishClue(r < 0.62 ? 'correct' : (r < 0.8 ? 'wrong' : 'pass'));
+      finishClue(r < 0.62 ? 'correct' : (r < 0.8 ? 'wrong' : 'pass'), false);
     }, 1300);
   }
 }
@@ -490,6 +559,7 @@ function finishGame() {
 document.getElementById('vb-btn-start').addEventListener('click', () => {
   window.WT_SFX.ensure();
   if (!bank.questions.length) return;
+  answerMode = document.getElementById('vb-ans-mode').value || 'open';
   totalRounds = Number(document.getElementById('vb-length').value) || 1;
   currentRound = 1;
   selectorIdx = 0;

@@ -1,4 +1,4 @@
-import { selectQuestions } from './js/quizEngine.js';
+import { selectQuestions, evaluateOpenAnswer, getExpectedAnswerText } from './js/quizEngine.js';
 import { loadQuestionBank, CHARACTER_AVATARS, renderAvatarHtml, renderMediaHtml } from './js/dataLoader.js';
 
 const LETTERS = ['A', 'B', 'C', 'D'];
@@ -12,6 +12,7 @@ let currentId = 1;
 let lastCorrectId = null;
 let lastTakenSelf = false;
 let timeLimitSec = 12;
+let answerMode = 'open'; // 'open' (classic TVP1) | 'mcq'
 let selectedAvatarId = CHARACTER_AVATARS[0].id;
 let timerId = null;
 let aiTimeout = null;
@@ -79,9 +80,10 @@ function getAlivePlayers() {
 
 function drawQuestion() {
   if (deckIdx >= deck.length) {
+    const allowed = answerMode === 'open' ? ['mcq', 'true_false', 'open_text', 'numeric'] : ['mcq', 'true_false'];
     const picked = selectQuestions(questionBank, {
       count: 60,
-      types: ['mcq', 'true_false'],
+      types: allowed,
       progressiveDifficulty: false,
     });
     deck = picked.questions;
@@ -262,7 +264,7 @@ function openNomination(selectorPlayer) {
   });
 }
 
-function resolveAnswer(player, q, isCorrect, timedOut = false) {
+function resolveAnswer(player, q, isCorrect, timedOut = false, canOverride = false) {
   clearTimers();
   const fb = document.getElementById('z-feedback');
   fb.classList.remove('hidden');
@@ -270,26 +272,48 @@ function resolveAnswer(player, q, isCorrect, timedOut = false) {
   if (stage === 1) player.stage1Asked += 1;
   if (stage === 3) finaleQuestionsAsked += 1;
 
+  const ansText = getExpectedAnswerText(q);
+  let overrideBtnHtml = '';
+
   if (isCorrect) {
     const pts = stage === 3 && lastTakenSelf ? 20 : 10;
     player.score += pts;
     lastCorrectId = player.id;
     window.WT_SFX.correct();
-    fb.innerHTML = `<strong>✅ ${escapeHtml(player.name)} — dobrze! +${pts} pkt</strong><div style="margin-top:5px;">${escapeHtml(q.explanation || '')}</div>`;
+    fb.innerHTML = `<strong>✅ ${escapeHtml(player.name)} — dobrze! +${pts} pkt</strong>
+      <div style="margin-top:5px;">Odpowiedź: <strong>${escapeHtml(ansText)}</strong>. ${escapeHtml(q.explanation || '')}</div>`;
   } else {
     player.chances = Math.max(0, player.chances - 1);
     window.WT_SFX.wrong();
-    const ansText = q.type === 'mcq' ? q.options[q.answer] : (q.answer ? 'Prawda' : 'Fałsz');
     const elimNote = player.chances === 0 ? ' — <strong>odpada z gry!</strong>' : ` (zostało szans: ${player.chances})`;
+    if (canOverride) {
+      overrideBtnHtml = `<div style="margin-top:10px;"><button type="button" class="btn btn-primary btn-sm" id="z-btn-override">✅ Jednak zalicz (uznaj odpowiedź)</button></div>`;
+    }
     fb.innerHTML = `<strong>${timedOut ? '⏰ Czas minął!' : '❌ Błąd!'} ${escapeHtml(player.name)}${elimNote}.</strong>
-      <div style="margin-top:5px;">Poprawna odpowiedź: <strong>${escapeHtml(ansText)}</strong>. ${escapeHtml(q.explanation || '')}</div>`;
+      <div style="margin-top:5px;">Poprawna odpowiedź: <strong>${escapeHtml(ansText)}</strong>. ${escapeHtml(q.explanation || '')}</div>${overrideBtnHtml}`;
+  }
+
+  let currentOutcome = isCorrect;
+  const ovBtn = document.getElementById('z-btn-override');
+  if (ovBtn) {
+    ovBtn.addEventListener('click', () => {
+      const pts = stage === 3 && lastTakenSelf ? 20 : 10;
+      player.chances = Math.min(3, player.chances + 1);
+      player.score += pts;
+      lastCorrectId = player.id;
+      currentOutcome = true;
+      window.WT_SFX.correct();
+      fb.innerHTML = `<strong>✅ ${escapeHtml(player.name)} — odpowiedź uznana! +${pts} pkt</strong>
+        <div style="margin-top:5px;">${escapeHtml(q.explanation || '')}</div>`;
+      renderStands(new Set());
+    });
   }
 
   renderStands(new Set());
   const nextBtn = document.getElementById('z-btn-next');
   nextBtn.classList.remove('hidden');
   nextBtn.textContent = '➡ Dalej';
-  nextBtn.onclick = () => advanceAfterTurn(player, isCorrect);
+  nextBtn.onclick = () => advanceAfterTurn(player, currentOutcome);
 }
 
 function advanceAfterTurn(prevPlayer, wasCorrect) {
@@ -353,8 +377,27 @@ function runTurn() {
 
   const area = document.getElementById('z-area');
   let locked = false;
+  const useOpenUi = answerMode === 'open' && q.type !== 'true_false';
 
-  if (q.type === 'mcq') {
+  if (useOpenUi) {
+    area.innerHTML = player.isHuman
+      ? `<form id="z-open-form" style="display:flex;flex-direction:column;gap:12px;">
+          <input id="z-open-input" class="input" ${q.type === 'numeric' ? 'inputmode="decimal" placeholder="Wpisz liczbę…"' : 'placeholder="Wpisz odpowiedź (lub powiedz na głos i odkryj poniżej)…"'} autocomplete="off" />
+          <div style="display:flex;gap:10px;flex-wrap:wrap;">
+            <button type="submit" class="btn btn-gold" style="flex:1;min-width:160px;">Sprawdź odpowiedź</button>
+            <button type="button" class="btn btn-secondary" id="z-btn-oral" style="flex:1;min-width:180px;">👁 Pokaż odpowiedź (ustnie)</button>
+          </div>
+        </form>
+        <div id="z-oral-judge" class="hidden" style="margin-top:12px;padding:14px;border-radius:14px;background:rgba(255,255,255,0.08);text-align:center;">
+          <div class="muted" style="font-size:0.86rem;margin-bottom:4px;">Poprawna odpowiedź:</div>
+          <div style="font-size:1.35rem;font-weight:900;color:#fde047;margin-bottom:12px;">${escapeHtml(getExpectedAnswerText(q))}</div>
+          <div style="display:flex;gap:10px;justify-content:center;flex-wrap:wrap;">
+            <button type="button" class="btn btn-primary" id="z-judge-ok">✅ Zaliczone</button>
+            <button type="button" class="btn btn-danger" id="z-judge-bad">❌ Błąd</button>
+          </div>
+        </div>`
+      : `<div class="muted" style="padding:14px;text-align:center;font-weight:700;">🎙️ Pytanie otwarte — ${escapeHtml(player.name)} (AI) odpowiada…</div>`;
+  } else if (q.type === 'mcq') {
     area.innerHTML = `<div class="options-grid">${q.options.map((opt, idx) =>
       `<button type="button" class="option-tile opt-${idx}" data-i="${idx}" ${!player.isHuman ? 'disabled' : ''}>
         <span class="option-letter">${LETTERS[idx]}</span><span>${escapeHtml(opt)}</span>
@@ -382,39 +425,72 @@ function runTurn() {
       barEl.classList.toggle('urgent', remSec <= 4);
       if (remMs <= 0 && !locked) {
         locked = true;
-        resolveAnswer(player, q, false, true);
+        resolveAnswer(player, q, false, true, false);
       }
     }, 100);
 
-    area.querySelectorAll('[data-i]').forEach((b) => {
-      b.addEventListener('click', () => {
+    if (useOpenUi) {
+      const inputEl = document.getElementById('z-open-input');
+      inputEl?.focus();
+      document.getElementById('z-open-form').addEventListener('submit', (e) => {
+        e.preventDefault();
+        if (locked) return;
+        const val = inputEl.value.trim();
+        if (!val) return;
+        locked = true;
+        const res = evaluateOpenAnswer(q, val);
+        area.querySelectorAll('button, input').forEach((el) => { el.disabled = true; });
+        resolveAnswer(player, q, res.isCorrect, false, !res.isCorrect);
+      });
+      document.getElementById('z-btn-oral').addEventListener('click', () => {
+        clearTimers();
+        document.getElementById('z-open-form').classList.add('hidden');
+        document.getElementById('z-oral-judge').classList.remove('hidden');
+        tEl.textContent = 'Ocena';
+      });
+      document.getElementById('z-judge-ok').addEventListener('click', () => {
         if (locked) return;
         locked = true;
-        const pick = Number(b.dataset.i);
-        area.querySelectorAll('[data-i]').forEach((x) => {
-          const xi = Number(x.dataset.i);
-          if (xi === q.answer) x.classList.add('correct');
-          else if (xi === pick) x.classList.add('wrong');
-          else x.classList.add('dimmed');
-          x.disabled = true;
-        });
-        resolveAnswer(player, q, pick === q.answer, false);
+        document.getElementById('z-oral-judge').classList.add('hidden');
+        resolveAnswer(player, q, true, false, false);
       });
-    });
-    area.querySelectorAll('[data-tf]').forEach((b) => {
-      b.addEventListener('click', () => {
+      document.getElementById('z-judge-bad').addEventListener('click', () => {
         if (locked) return;
         locked = true;
-        const pick = b.dataset.tf === 'true';
-        area.querySelectorAll('[data-tf]').forEach((x) => {
-          const xv = x.dataset.tf === 'true';
-          if (xv === q.answer) x.classList.add('correct');
-          else x.classList.add('dimmed');
-          x.disabled = true;
-        });
-        resolveAnswer(player, q, pick === q.answer, false);
+        document.getElementById('z-oral-judge').classList.add('hidden');
+        resolveAnswer(player, q, false, false, false);
       });
-    });
+    } else {
+      area.querySelectorAll('[data-i]').forEach((b) => {
+        b.addEventListener('click', () => {
+          if (locked) return;
+          locked = true;
+          const pick = Number(b.dataset.i);
+          area.querySelectorAll('[data-i]').forEach((x) => {
+            const xi = Number(x.dataset.i);
+            if (xi === q.answer) x.classList.add('correct');
+            else if (xi === pick) x.classList.add('wrong');
+            else x.classList.add('dimmed');
+            x.disabled = true;
+          });
+          resolveAnswer(player, q, pick === q.answer, false, false);
+        });
+      });
+      area.querySelectorAll('[data-tf]').forEach((b) => {
+        b.addEventListener('click', () => {
+          if (locked) return;
+          locked = true;
+          const pick = b.dataset.tf === 'true';
+          area.querySelectorAll('[data-tf]').forEach((x) => {
+            const xv = x.dataset.tf === 'true';
+            if (xv === q.answer) x.classList.add('correct');
+            else x.classList.add('dimmed');
+            x.disabled = true;
+          });
+          resolveAnswer(player, q, pick === q.answer, false, false);
+        });
+      });
+    }
   } else {
     // AI contestant turn with realistic delay & accuracy
     document.getElementById('z-timer-text').textContent = 'AI myśli…';
@@ -423,16 +499,18 @@ function runTurn() {
     const acc = stage === 3 ? 0.62 : 0.72;
     const ok = Math.random() < acc;
     aiTimeout = setTimeout(() => {
-      if (q.type === 'mcq') {
-        area.querySelectorAll('[data-i]').forEach((x) => {
-          if (Number(x.dataset.i) === q.answer) x.classList.add('correct');
-        });
-      } else {
-        area.querySelectorAll('[data-tf]').forEach((x) => {
-          if ((x.dataset.tf === 'true') === q.answer) x.classList.add('correct');
-        });
+      if (!useOpenUi) {
+        if (q.type === 'mcq') {
+          area.querySelectorAll('[data-i]').forEach((x) => {
+            if (Number(x.dataset.i) === q.answer) x.classList.add('correct');
+          });
+        } else {
+          area.querySelectorAll('[data-tf]').forEach((x) => {
+            if ((x.dataset.tf === 'true') === q.answer) x.classList.add('correct');
+          });
+        }
       }
-      resolveAnswer(player, q, ok, false);
+      resolveAnswer(player, q, ok, false, false);
     }, 1350);
   }
 }
@@ -440,6 +518,7 @@ function runTurn() {
 document.getElementById('z-btn-start').addEventListener('click', () => {
   window.WT_SFX.ensure();
   if (!questionBank.length) return;
+  answerMode = document.getElementById('z-ans-mode').value || 'open';
   timeLimitSec = Number(document.getElementById('z-timer-sec').value) || 12;
   stage = 1;
   currentId = 1;
@@ -447,9 +526,10 @@ document.getElementById('z-btn-start').addEventListener('click', () => {
   lastTakenSelf = false;
   finaleQuestionsAsked = 0;
   buildPlayers();
+  const allowed = answerMode === 'open' ? ['mcq', 'true_false', 'open_text', 'numeric'] : ['mcq', 'true_false'];
   deck = selectQuestions(questionBank, {
     count: 80,
-    types: ['mcq', 'true_false'],
+    types: allowed,
     progressiveDifficulty: false,
   }).questions;
   deckIdx = 0;

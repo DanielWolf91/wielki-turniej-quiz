@@ -278,6 +278,75 @@ export function evaluateAnswer(question, submittedAnswer) {
   }
 }
 
+export function getExpectedAnswerText(question) {
+  if (!question) return '';
+  if (question.type === 'mcq' && Array.isArray(question.options)) {
+    return String(question.options[question.answer] ?? '');
+  }
+  if (question.type === 'true_false') {
+    return question.answer ? 'Prawda' : 'Fałsz';
+  }
+  if (question.type === 'open_text') {
+    return Array.isArray(question.acceptedAnswers) ? String(question.acceptedAnswers[0] ?? '') : String(question.answer ?? '');
+  }
+  if (question.type === 'numeric') {
+    return `${question.answer}${question.unit ? ` ${question.unit}` : ''}`;
+  }
+  if (question.type === 'order') {
+    return (question.correctOrder || question.options || []).join(' → ');
+  }
+  return String(question.answer ?? '');
+}
+
+/**
+ * Evaluates a free-text (open-ended) answer against ANY question type (including MCQ questions asked without options).
+ */
+export function evaluateOpenAnswer(question, submittedText) {
+  const raw = String(submittedText ?? '').trim();
+  const normUser = normalizeText(raw);
+  if (!normUser) return { isCorrect: false, accuracy: 0 };
+
+  if (question.type === 'true_false') {
+    const isYes = ['prawda', 'tak', 'true', 'p'].includes(normUser);
+    const isNo = ['falsz', 'nie', 'false', 'f'].includes(normUser);
+    if (!isYes && !isNo) return { isCorrect: false, accuracy: 0 };
+    const ok = Boolean(question.answer) === isYes;
+    return { isCorrect: ok, accuracy: ok ? 1 : 0 };
+  }
+
+  if (question.type === 'numeric') {
+    return evaluateAnswer(question, raw);
+  }
+
+  let candidates = [];
+  if (question.type === 'open_text') {
+    candidates = Array.isArray(question.acceptedAnswers)
+      ? question.acceptedAnswers
+      : [String(question.answer ?? '')];
+  } else if (question.type === 'mcq' && Array.isArray(question.options)) {
+    const correct = String(question.options[question.answer] ?? '');
+    candidates = [correct];
+    // Allow answering by surname when correct option is "Imię Nazwisko"
+    const words = correct.split(/\s+/).filter(Boolean);
+    if (words.length >= 2 && words[words.length - 1].length >= 4) {
+      candidates.push(words[words.length - 1]);
+    }
+  } else {
+    candidates = [String(question.answer ?? '')];
+  }
+
+  for (const cand of candidates) {
+    const normCand = normalizeText(cand);
+    if (!normCand) continue;
+    if (normUser === normCand) return { isCorrect: true, accuracy: 1 };
+    const maxDist = normCand.length >= 8 ? 2 : normCand.length >= 4 ? 1 : 0;
+    if (maxDist > 0 && levenshteinDistance(normUser, normCand) <= maxDist) {
+      return { isCorrect: true, accuracy: 0.95 };
+    }
+  }
+  return { isCorrect: false, accuracy: 0 };
+}
+
 /**
  * Calculates fair round score: base difficulty + gentle speed bonus + streak + wheel modifier.
  */
