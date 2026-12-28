@@ -2214,10 +2214,10 @@
     "type": "mcq",
     "prompt": "Jaką wartość ma liczba Avogadra (rząd wielkości)?",
     "options": [
-      "6,02 × 10²³",
-      "6,02 × 10¹²",
-      "3,00 × 10⁸",
-      "9,81 × 10⁵"
+      "6,02 × 10^23",
+      "3,14 × 10^12",
+      "1,60 × 10^8",
+      "9,81 × 10^5"
     ],
     "answer": 0,
     "timeLimitSec": 20,
@@ -2646,10 +2646,10 @@
     "type": "mcq",
     "prompt": "Która grupa krwi jest uniwersalnym dawcą krwinek czerwonych (w układzie AB0 i Rh)?",
     "options": [
-      "0 Rh−",
-      "AB Rh+",
-      "0 Rh+",
-      "AB Rh−"
+      "0 Rh minus",
+      "AB Rh plus",
+      "0 Rh plus",
+      "AB Rh minus"
     ],
     "answer": 0,
     "timeLimitSec": 20,

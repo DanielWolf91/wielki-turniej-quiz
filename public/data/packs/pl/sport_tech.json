@@ -1379,7 +1379,7 @@
     "prompt": "Jaka jest średnia złożoność czasowa algorytmu sortowania QuickSort?",
     "options": [
       "O(n log n)",
-      "O(n²)",
+      "O(n kwadrat)",
       "O(n)",
       "O(log n)"
     ],
