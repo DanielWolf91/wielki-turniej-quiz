@@ -274,6 +274,11 @@ modesEl.innerHTML = GAME_MODES.map((m, i) => `
 `).join('');
 modesEl.querySelectorAll('.mode-card').forEach((card) => {
   card.addEventListener('click', () => {
+    const m = findGameMode(card.dataset.mode);
+    if (m.href) {
+      location.href = m.href;
+      return;
+    }
     modesEl.querySelectorAll('.mode-card').forEach((c) => c.classList.remove('active'));
     card.classList.add('active');
     selectedModeId = card.dataset.mode;

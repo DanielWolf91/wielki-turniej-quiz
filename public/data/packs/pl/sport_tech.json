@@ -810,5 +810,325 @@
     "explanation": "Klasyczna drabinka turniejowa.",
     "id": "sp_ord_0001",
     "category": "sport_tech"
+  },
+  {
+    "id": "sp2_0001",
+    "category": "sport_tech",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Który lekkoatleta z Jamajki ustanowił rekord świata na 100 m (9,58 s)?",
+    "options": [
+      "Usain Bolt",
+      "Carl Lewis",
+      "Yohan Blake",
+      "Tyson Gay"
+    ],
+    "answer": 0,
+    "timeLimitSec": 18,
+    "explanation": "Rekord padł w Berlinie w 2009 roku."
+  },
+  {
+    "id": "sp2_0002",
+    "category": "sport_tech",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Który pływak zdobył rekordową liczbę 23 złotych medali olimpijskich?",
+    "options": [
+      "Michael Phelps",
+      "Mark Spitz",
+      "Ian Thorpe",
+      "Ryan Lochte"
+    ],
+    "answer": 0,
+    "timeLimitSec": 18,
+    "explanation": "Łącznie zdobył 28 medali na igrzyskach."
+  },
+  {
+    "id": "sp2_0003",
+    "category": "sport_tech",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Która polska biegaczka i mistrzyni olimpijska nazywana była „królową sprintu”?",
+    "options": [
+      "Irena Szewińska",
+      "Justyna Święty-Ersetic",
+      "Otylia Jędrzejczak",
+      "Halina Konopacka"
+    ],
+    "answer": 0,
+    "timeLimitSec": 18,
+    "explanation": "Zdobyła łącznie 7 medali olimpijskich."
+  },
+  {
+    "id": "sp2_0004",
+    "category": "sport_tech",
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "Kto zdobył pierwszy w historii złoty medal olimpijski dla Polski (Amsterdam 1928)?",
+    "options": [
+      "Halina Konopacka",
+      "Janusz Kusociński",
+      "Irena Szewińska",
+      "Bronisław Malinowski"
+    ],
+    "answer": 0,
+    "timeLimitSec": 18,
+    "explanation": "Triumfowała w rzucie dyskiem."
+  },
+  {
+    "id": "sp2_0005",
+    "category": "sport_tech",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Ile trwa regulaminowy czas trwania rundy bokserskiej w zawodowym boksie?",
+    "options": [
+      "3 minuty",
+      "2 minuty",
+      "4 minuty",
+      "5 minut"
+    ],
+    "answer": 0,
+    "timeLimitSec": 18,
+    "explanation": "Przerwa między rundami trwa 1 minutę."
+  },
+  {
+    "id": "sp2_0006",
+    "category": "sport_tech",
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "W której dyscyplinie rozgrywany jest Puchar Davisa?",
+    "options": [
+      "Tenis ziemny (mężczyźni)",
+      "Golf",
+      "Piłka ręczna",
+      "Rugby"
+    ],
+    "answer": 0,
+    "timeLimitSec": 18,
+    "explanation": "Odpowiednikiem dla kobiet jest Billie Jean King Cup."
+  },
+  {
+    "id": "sp2_0007",
+    "category": "sport_tech",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Który tenisista jako pierwszy w historii zdobył 20 tytułów wielkoszlemowych (przed Nadalem i Djokoviciem)?",
+    "options": [
+      "Roger Federer",
+      "Pete Sampras",
+      "Andy Murray",
+      "Björn Borg"
+    ],
+    "answer": 0,
+    "timeLimitSec": 18,
+    "explanation": "Szwajcarska legenda kortów trawiastych."
+  },
+  {
+    "id": "sp2_0008",
+    "category": "sport_tech",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "W jakim mieście odbywają się wyścigi kolarskie i meta Tour de France?",
+    "options": [
+      "Paryż",
+      "Lyon",
+      "Marsylia",
+      "Nicea"
+    ],
+    "answer": 0,
+    "timeLimitSec": 18,
+    "explanation": "Tradycyjnie na Polach Elizejskich (wyjątkiem był 2024 r. z powodu igrzysk)."
+  },
+  {
+    "id": "sp2_0009",
+    "category": "sport_tech",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Ile kółek (setów) trwa najkrótszy mecz ping-ponga (tenisa stołowego) na turnieju do 3 wygranych setów?",
+    "options": [
+      "3 sety (do 11 pkt)",
+      "2 sety",
+      "4 sety",
+      "5 setów"
+    ],
+    "answer": 0,
+    "timeLimitSec": 18,
+    "explanation": "Każdy set gra się do 11 punktów z dwupunktową przewagą."
+  },
+  {
+    "id": "sp2_0010",
+    "category": "sport_tech",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "W którym kraju narodziła się gra w golfa?",
+    "options": [
+      "Szkocja",
+      "Anglia",
+      "USA",
+      "Irlandia"
+    ],
+    "answer": 0,
+    "timeLimitSec": 18,
+    "explanation": "Najsłynniejsze historyczne pole to St Andrews."
+  },
+  {
+    "id": "sp2_0011",
+    "category": "sport_tech",
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "Jaki dystans obejmuje pływanie w pełnym triatlonie Ironman?",
+    "options": [
+      "3,8 km",
+      "1,5 km",
+      "5 km",
+      "10 km"
+    ],
+    "answer": 0,
+    "timeLimitSec": 18,
+    "explanation": "Potem jest 180 km na rowerze i maraton (42,195 km)."
+  },
+  {
+    "id": "sp2_0012",
+    "category": "sport_tech",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Który polski żużlowiec zdobył najwięcej indywidualnych tytułów mistrza świata?",
+    "options": [
+      "Bartosz Zmarzlik",
+      "Tomasz Gollob",
+      "Jerzy Szczakiel",
+      "Jarosław Hampel"
+    ],
+    "answer": 0,
+    "timeLimitSec": 18,
+    "explanation": "Dominator współczesnego żużla."
+  },
+  {
+    "id": "sp2_0013",
+    "category": "sport_tech",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Jak nazywa się trofeum wręczane zwycięzcy ligi NHL (hokej)?",
+    "options": [
+      "Puchar Stanleya",
+      "Super Bowl",
+      "Puchar Davisa",
+      "Puchar świata"
+    ],
+    "answer": 0,
+    "timeLimitSec": 18,
+    "explanation": "Jedno z najstarszych trofeów sportowych świata."
+  },
+  {
+    "id": "sp2_0014",
+    "category": "sport_tech",
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "W którym kraju wynaleziono siatkówkę w 1895 roku?",
+    "options": [
+      "USA",
+      "Brazylia",
+      "Polska",
+      "Włochy"
+    ],
+    "answer": 0,
+    "timeLimitSec": 18,
+    "explanation": "Wymyślił ją William G. Morgan w Massachusetts."
+  },
+  {
+    "id": "sp2_0015",
+    "category": "sport_tech",
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "Jak nazywa się najwyższy pas w tradycyjnym judo i karate?",
+    "options": [
+      "Czarny pas",
+      "Czerwony pas",
+      "Złoty pas",
+      "Brązowy pas"
+    ],
+    "answer": 0,
+    "timeLimitSec": 18,
+    "explanation": "Oznacza stopień mistrzowski (dan)."
+  },
+  {
+    "id": "sp2_0016",
+    "category": "sport_tech",
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "Która polska drużyna piłkarska zdobyła Puchar Polski najwięcej razy w historii?",
+    "options": [
+      "Legia Warszawa",
+      "Wisła Kraków",
+      "Lech Poznań",
+      "Górnik Zabrze"
+    ],
+    "answer": 0,
+    "timeLimitSec": 18,
+    "explanation": "Ponad 20 zwycięstw w tych rozgrywkach."
+  },
+  {
+    "id": "sp2_0017",
+    "category": "sport_tech",
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "Ile punktów w piłce nożnej przyznaje się drużynie za zwycięstwo w meczu ligowym?",
+    "options": [
+      "3 punkty",
+      "2 punkty",
+      "1 punkt",
+      "4 punkty"
+    ],
+    "answer": 0,
+    "timeLimitSec": 18,
+    "explanation": "Za remis 1 punkt, za porażkę 0."
+  },
+  {
+    "id": "sp2_0018",
+    "category": "sport_tech",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "W jakiej dyscyplinie sportowej startuje się na skoczniach narciarskich w Planicy i Vikersund?",
+    "options": [
+      "Loty narciarskie (mamucie)",
+      "Kombinacja norweska",
+      "Biathlon",
+      "Freestyle"
+    ],
+    "answer": 0,
+    "timeLimitSec": 18,
+    "explanation": "Oddaje się tam skoki ponad 240–250 metrów."
+  },
+  {
+    "id": "sp2_0019",
+    "category": "sport_tech",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Jak nazywa się słynny tor Formuły 1 we Włoszech koło Mediolanu?",
+    "options": [
+      "Monza",
+      "Silverstone",
+      "Spa-Francorchamps",
+      "Suzuka"
+    ],
+    "answer": 0,
+    "timeLimitSec": 18,
+    "explanation": "Nazywany „Świątynią Prędkości”."
+  },
+  {
+    "id": "sp2_0020",
+    "category": "sport_tech",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "W którym mieście odbył się finał Euro 2012 współorganizowanego przez Polskę i Ukrainę?",
+    "options": [
+      "Kijów",
+      "Warszawa",
+      "Gdańsk",
+      "Lwów"
+    ],
+    "answer": 0,
+    "timeLimitSec": 18,
+    "explanation": "W meczu finałowym Hiszpania pokonała Włochy 4:0."
   }
 ]

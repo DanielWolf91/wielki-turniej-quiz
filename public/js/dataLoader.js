@@ -127,6 +127,22 @@ export const GAME_MODES = [
     useWheelDefault: true,
     survivalLives: 0,
   },
+  {
+    id: '1z10',
+    name: '1 z 10 ↗',
+    icon: '🔟',
+    desc: '10 stanowisk, 3 szanse, nominacje i Wielki Finał (pytania otwarte).',
+    badge: 'Studio TV',
+    href: './1z10.html',
+  },
+  {
+    id: 'vabanque',
+    name: 'Va Banque ↗',
+    icon: '💰',
+    desc: 'Tablica 6×5, Premia ze stawką i Finał Va Banque (pytania otwarte).',
+    badge: 'Studio TV',
+    href: './vabanque.html',
+  },
 ];
 
 export function findGameMode(modeId) {

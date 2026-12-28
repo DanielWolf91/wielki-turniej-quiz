@@ -2044,5 +2044,965 @@
     "explanation": "Klasyczny podział dziejów ludzkości.",
     "id": "hi_ord_0002",
     "category": "historia_lit"
+  },
+  {
+    "id": "mit_0001",
+    "category": "historia_lit",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Który bóg w mitologii greckiej był władcą mórz i oceanów?",
+    "options": [
+      "Posejdon",
+      "Hades",
+      "Ares",
+      "Apollo"
+    ],
+    "answer": 0,
+    "timeLimitSec": 18,
+    "explanation": "Jego atrybutem był trójząb."
+  },
+  {
+    "id": "mit_0002",
+    "category": "historia_lit",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Który grecki bóg był opiekunem umarłych i władcą Podziemia?",
+    "options": [
+      "Hades",
+      "Tanatos",
+      "Hermes",
+      "Kronos"
+    ],
+    "answer": 0,
+    "timeLimitSec": 18,
+    "explanation": "Towarzyszył mu trójgłowy pies Cerber."
+  },
+  {
+    "id": "mit_0003",
+    "category": "historia_lit",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Jak nazywał się trójgłowy pies strzegący wejścia do greckiego Hadesu?",
+    "options": [
+      "Cerber",
+      "Ortos",
+      "Charybda",
+      "Minotaur"
+    ],
+    "answer": 0,
+    "timeLimitSec": 18,
+    "explanation": "Jedną z prac Heraklesa było wyprowadzenie go na powierzchnię."
+  },
+  {
+    "id": "mit_0004",
+    "category": "historia_lit",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Jak nazywał się skrzydlaty koń z mitologii greckiej?",
+    "options": [
+      "Pegaz",
+      "Chiron",
+      "Gryf",
+      "Sleipnir"
+    ],
+    "answer": 0,
+    "timeLimitSec": 18,
+    "explanation": "Narodził się z krwi Meduzy."
+  },
+  {
+    "id": "mit_0005",
+    "category": "historia_lit",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Jak nazywał się rzymski odpowiednik greckiego Zeusa?",
+    "options": [
+      "Jowisz",
+      "Mars",
+      "Saturn",
+      "Neptun"
+    ],
+    "answer": 0,
+    "timeLimitSec": 18,
+    "explanation": "Od jego imienia pochodzi nazwa największej planety Układu Słonecznego."
+  },
+  {
+    "id": "mit_0006",
+    "category": "historia_lit",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Jak nazywała się rzymska odpowiedniczka greckiej Afrodyty?",
+    "options": [
+      "Wenus",
+      "Junona",
+      "Minerwa",
+      "Diana"
+    ],
+    "answer": 0,
+    "timeLimitSec": 18,
+    "explanation": "Bogini miłości i piękna."
+  },
+  {
+    "id": "mit_0007",
+    "category": "historia_lit",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Jak nazywała się grecka bogini mądrości i sprawiedliwej wojny?",
+    "options": [
+      "Atena",
+      "Hera",
+      "Demeter",
+      "Artemida"
+    ],
+    "answer": 0,
+    "timeLimitSec": 18,
+    "explanation": "Jej atrybutem była sowa i drzewo oliwne."
+  },
+  {
+    "id": "mit_0008",
+    "category": "historia_lit",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Jak nazywał się rzymski odpowiednik greckiego Aresa?",
+    "options": [
+      "Mars",
+      "Wulkan",
+      "Merkury",
+      "Pluton"
+    ],
+    "answer": 0,
+    "timeLimitSec": 18,
+    "explanation": "Bóg wojny w mitologii rzymskiej."
+  },
+  {
+    "id": "mit_0009",
+    "category": "historia_lit",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Który grecki heros musiał wykonać dwanaście prac?",
+    "options": [
+      "Herakles",
+      "Tezeusz",
+      "Perseusz",
+      "Achilles"
+    ],
+    "answer": 0,
+    "timeLimitSec": 18,
+    "explanation": "Wśród nich było pokonanie lwa nemejskiego i hydry lernejskiej."
+  },
+  {
+    "id": "mit_0010",
+    "category": "historia_lit",
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "Który bohater grecki pokonał Minotaura w labiryncie na Krecie?",
+    "options": [
+      "Tezeusz",
+      "Jazon",
+      "Odyseusz",
+      "Hektor"
+    ],
+    "answer": 0,
+    "timeLimitSec": 18,
+    "explanation": "Z labiryntu wyszedł dzięki nici Ariadny."
+  },
+  {
+    "id": "mit_0011",
+    "category": "historia_lit",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Kto podarował ludziom ogień, za co został przykuty do skały Kaukazu?",
+    "options": [
+      "Prometeusz",
+      "Syzyf",
+      "Ikar",
+      "Orfeusz"
+    ],
+    "answer": 0,
+    "timeLimitSec": 18,
+    "explanation": "Codziennie przylatywał orzeł i wyjadał mu wątrobę."
+  },
+  {
+    "id": "mit_0012",
+    "category": "historia_lit",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Kto wtaczał głaz na szczyt góry w ramach wiecznej kary?",
+    "options": [
+      "Syzyf",
+      "Tantal",
+      "Midas",
+      "Atlas"
+    ],
+    "answer": 0,
+    "timeLimitSec": 18,
+    "explanation": "Stąd pochodzi określenie „syzyfowa praca”."
+  },
+  {
+    "id": "mit_0013",
+    "category": "historia_lit",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Który król zamieniał w złoto wszystko, czego dotknął?",
+    "options": [
+      "Midas",
+      "Krezus",
+      "Agamemnon",
+      "Minos"
+    ],
+    "answer": 0,
+    "timeLimitSec": 18,
+    "explanation": "Dar ten okazał się przekleństwem, bo nie mógł nawet jeść."
+  },
+  {
+    "id": "mit_0014",
+    "category": "historia_lit",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Kto był posłańcem bogów w mitologii greckiej?",
+    "options": [
+      "Hermes",
+      "Apollo",
+      "Hefajstos",
+      "Dionizos"
+    ],
+    "answer": 0,
+    "timeLimitSec": 18,
+    "explanation": "Noszący skrzydlate sandały i kaduceusz."
+  },
+  {
+    "id": "mit_0015",
+    "category": "historia_lit",
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "Kto był greckim bogiem ognia i kowalstwa?",
+    "options": [
+      "Hefajstos",
+      "Ares",
+      "Helios",
+      "Pan"
+    ],
+    "answer": 0,
+    "timeLimitSec": 18,
+    "explanation": "Wykuwał broń dla bogów, m.in. pioruny Zeusa."
+  },
+  {
+    "id": "mit_0016",
+    "category": "historia_lit",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Który bóg w mitologii greckiej odpowiadał za wino i zabawę?",
+    "options": [
+      "Dionizos",
+      "Eros",
+      "Hypnos",
+      "Morfeusz"
+    ],
+    "answer": 0,
+    "timeLimitSec": 18,
+    "explanation": "W Rzymie znany jako Bachus."
+  },
+  {
+    "id": "mit_0017",
+    "category": "historia_lit",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Kto przewoził dusze zmarłych łodzią przez rzekę Styks?",
+    "options": [
+      "Charon",
+      "Minos",
+      "Hermes",
+      "Thanatos"
+    ],
+    "answer": 0,
+    "timeLimitSec": 18,
+    "explanation": "Zmarłym wkładano pod język obola jako zapłatę."
+  },
+  {
+    "id": "mit_0018",
+    "category": "historia_lit",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Która z Gorgon zamieniała wzrokiem w kamień?",
+    "options": [
+      "Meduza",
+      "Steno",
+      "Euryale",
+      "Scylla"
+    ],
+    "answer": 0,
+    "timeLimitSec": 18,
+    "explanation": "Pokonał ją Perseusz, używając lśniącej tarczy jak lustra."
+  },
+  {
+    "id": "mit_0019",
+    "category": "historia_lit",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Który grecki bohater zginął przez strzałę w piętę?",
+    "options": [
+      "Achilles",
+      "Ajaks",
+      "Patrokles",
+      "Parys"
+    ],
+    "answer": 0,
+    "timeLimitSec": 18,
+    "explanation": "Stąd wyrażenie „pięta achillesowa”."
+  },
+  {
+    "id": "mit_0020",
+    "category": "historia_lit",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Jak nazywał się ojciec Ikara i twórca labiryntu na Krecie?",
+    "options": [
+      "Dedal",
+      "Priam",
+      "Laokoon",
+      "Aeneasz"
+    ],
+    "answer": 0,
+    "timeLimitSec": 18,
+    "explanation": "Skonstruował skrzydła z piór i wosku."
+  },
+  {
+    "id": "mit_0021",
+    "category": "historia_lit",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Który bóg jest najwyższym bogiem w mitologii nordyckiej?",
+    "options": [
+      "Odyn",
+      "Thor",
+      "Loki",
+      "Freyr"
+    ],
+    "answer": 0,
+    "timeLimitSec": 18,
+    "explanation": "Jednooki bóg mądrości, magii i wojny."
+  },
+  {
+    "id": "mit_0022",
+    "category": "historia_lit",
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "Jak nazywa się słynny młot nordyckiego boga Thora?",
+    "options": [
+      "Mjölnir",
+      "Gungnir",
+      "Excalibur",
+      "Gram"
+    ],
+    "answer": 0,
+    "timeLimitSec": 18,
+    "explanation": "Włócznia Odyna nazywała się Gungnir."
+  },
+  {
+    "id": "mit_0023",
+    "category": "historia_lit",
+    "difficulty": 4,
+    "type": "mcq",
+    "prompt": "Jak nazywa się ośmionogi koń boga Odyna?",
+    "options": [
+      "Sleipnir",
+      "Fenrir",
+      "Jörmungandr",
+      "Fafnir"
+    ],
+    "answer": 0,
+    "timeLimitSec": 18,
+    "explanation": "Potrafił galopować po niebie i morzu."
+  },
+  {
+    "id": "mit_0024",
+    "category": "historia_lit",
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "Jak nazywa się wielki koniec świata w mitologii nordyckiej?",
+    "options": [
+      "Ragnarök",
+      "Valhalla",
+      "Asgard",
+      "Midgard"
+    ],
+    "answer": 0,
+    "timeLimitSec": 18,
+    "explanation": "Ostateczna bitwa między bogami a olbrzymami."
+  },
+  {
+    "id": "mit_0025",
+    "category": "historia_lit",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Jak nazywa się kraina poległych wojowników w mitologii nordyckiej?",
+    "options": [
+      "Walhalla",
+      "Helheim",
+      "Niflheim",
+      "Jötunheim"
+    ],
+    "answer": 0,
+    "timeLimitSec": 18,
+    "explanation": "Wojowników zabierały tam Walkirie."
+  },
+  {
+    "id": "mit_0026",
+    "category": "historia_lit",
+    "difficulty": 4,
+    "type": "mcq",
+    "prompt": "Jak nazywa się olbrzymie drzewo łączące dziewięć światów nordyckich?",
+    "options": [
+      "Yggdrasil",
+      "Bifrost",
+      "Mimir",
+      "Skadi"
+    ],
+    "answer": 0,
+    "timeLimitSec": 18,
+    "explanation": "Tęczowy most do Asgardu nazywał się Bifröst."
+  },
+  {
+    "id": "mit_0027",
+    "category": "historia_lit",
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "Który bóg egipski był przedstawiany z głową szakala?",
+    "options": [
+      "Anubis",
+      "Horus",
+      "Set",
+      "Ozyrys"
+    ],
+    "answer": 0,
+    "timeLimitSec": 18,
+    "explanation": "Bóg mumifikacji i opiekun zmarłych."
+  },
+  {
+    "id": "mit_0028",
+    "category": "historia_lit",
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "Który bóg egipski miał głowę sokoła?",
+    "options": [
+      "Horus",
+      "Thot",
+      "Ra",
+      "Sobek"
+    ],
+    "answer": 0,
+    "timeLimitSec": 18,
+    "explanation": "Bóg nieba i opiekun faraonów."
+  },
+  {
+    "id": "mit_0029",
+    "category": "historia_lit",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Jak nazywał się potwór o ciele lwa i głowie człowieka w Grecji i Egipcie?",
+    "options": [
+      "Sfinks",
+      "Chimera",
+      "Mantykora",
+      "Gryf"
+    ],
+    "answer": 0,
+    "timeLimitSec": 18,
+    "explanation": "Słynął z zadawania zagadek wędrowcom pod Tebami."
+  },
+  {
+    "id": "mit_0030",
+    "category": "historia_lit",
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "Kto w mitologii greckiej śpiewał tak pięknie, że zatrzymywał rzeki i wzruszał Hadesa?",
+    "options": [
+      "Orfeusz",
+      "Apollo",
+      "Arion",
+      "Teseusz"
+    ],
+    "answer": 0,
+    "timeLimitSec": 18,
+    "explanation": "Zszedł do Podziemia po swoją ukochaną Eurydykę."
+  },
+  {
+    "id": "hi2_0001",
+    "category": "historia_lit",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Który starożytny wódz macedoński stworzył imperium sięgające od Grecji po Indie?",
+    "options": [
+      "Aleksander Wielki",
+      "Juliusz Cezar",
+      "Hannibal",
+      "Leonidas"
+    ],
+    "answer": 0,
+    "timeLimitSec": 18,
+    "explanation": "Był uczniem filozofa Arystotelesa."
+  },
+  {
+    "id": "hi2_0002",
+    "category": "historia_lit",
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "Który kartagiński wódz przekroczył Alpy ze słoniami bojowymi?",
+    "options": [
+      "Hannibal",
+      "Scypion Afrykański",
+      "Kserkses",
+      "Darius"
+    ],
+    "answer": 0,
+    "timeLimitSec": 18,
+    "explanation": "Podczas II wojny punickiej z Rzymem."
+  },
+  {
+    "id": "hi2_0003",
+    "category": "historia_lit",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Kto powiedział słynne zdanie „Alea iacta est” (Kości zostały rzucone) przed przekroczeniem Rubikonu?",
+    "options": [
+      "Juliusz Cezar",
+      "Oktawian August",
+      "Neron",
+      "Marek Aureliusz"
+    ],
+    "answer": 0,
+    "timeLimitSec": 18,
+    "explanation": "W 49 r. p.n.e., rozpoczynając wojnę domową w Rzymie."
+  },
+  {
+    "id": "hi2_0004",
+    "category": "historia_lit",
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "W jakim starożytnym mieście znajdowały się słynne Wiszące Ogrody Semiramidy?",
+    "options": [
+      "Babilon",
+      "Aleksandria",
+      "Kartagina",
+      "Niniwa"
+    ],
+    "answer": 0,
+    "timeLimitSec": 18,
+    "explanation": "Jeden z siedmiu cudów świata starożytnego."
+  },
+  {
+    "id": "hi2_0005",
+    "category": "historia_lit",
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "Który cud świata starożytnego znajdował się na wyspie Faros?",
+    "options": [
+      "Latarnia morska w Aleksandrii",
+      "Kolos Rodyjski",
+      "Mauzoleum w Halikarnasie",
+      "Świątynia Artemidy"
+    ],
+    "answer": 0,
+    "timeLimitSec": 18,
+    "explanation": "Pomagała statkom wpływać do egipskiego portu."
+  },
+  {
+    "id": "hi2_0006",
+    "category": "historia_lit",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Które starożytne miasto w Jordanii zostało wykute w różowej skale?",
+    "options": [
+      "Petra",
+      "Palmyra",
+      "Pompeje",
+      "Teby"
+    ],
+    "answer": 0,
+    "timeLimitSec": 18,
+    "explanation": "Dawna stolica Nabatejczyków."
+  },
+  {
+    "id": "hi2_0007",
+    "category": "historia_lit",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Który król Polski założył w 1364 roku Akademię Krakowską (dzisiejszy Uniwersytet Jagielloński)?",
+    "options": [
+      "Kazimierz Wielki",
+      "Władysław Jagiełło",
+      "Bolesław Chrobry",
+      "Zygmunt Stary"
+    ],
+    "answer": 0,
+    "timeLimitSec": 18,
+    "explanation": "Najstarsza uczelnia w Polsce."
+  },
+  {
+    "id": "hi2_0008",
+    "category": "historia_lit",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Kto dowodził wojskami polsko-litewskimi w bitwie pod Grunwaldem w 1410 roku?",
+    "options": [
+      "Władysław Jagiełło",
+      "Kazimierz Jagiellończyk",
+      "Jan III Sobieski",
+      "Stefan Batory"
+    ],
+    "answer": 0,
+    "timeLimitSec": 18,
+    "explanation": "Wielkim mistrzem krzyżackim był wtedy Ulrich von Jungingen."
+  },
+  {
+    "id": "hi2_0009",
+    "category": "historia_lit",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Kto stał na czele odsieczy wiedeńskiej w 1683 roku?",
+    "options": [
+      "Jan III Sobieski",
+      "Zygmunt III Waza",
+      "Stanisław Żółkiewski",
+      "Jan Karol Chodkiewicz"
+    ],
+    "answer": 0,
+    "timeLimitSec": 18,
+    "explanation": "Polska husaria odegrała kluczową rolę w przełamaniu oblężenia."
+  },
+  {
+    "id": "hi2_0010",
+    "category": "historia_lit",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "W którym mieście w 1569 roku zawarto unię między Koroną a Wielkim Księstwem Litewskim?",
+    "options": [
+      "Lublin",
+      "Kraków",
+      "Wilno",
+      "Krewo"
+    ],
+    "answer": 0,
+    "timeLimitSec": 18,
+    "explanation": "Powstała wówczas Rzeczpospolita Obojga Narodów."
+  },
+  {
+    "id": "hi2_0011",
+    "category": "historia_lit",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Kto był pierwszym prezydentem Stanów Zjednoczonych?",
+    "options": [
+      "George Washington",
+      "Thomas Jefferson",
+      "Abraham Lincoln",
+      "Benjamin Franklin"
+    ],
+    "answer": 0,
+    "timeLimitSec": 18,
+    "explanation": "Pełnił urząd w latach 1789–1797."
+  },
+  {
+    "id": "hi2_0012",
+    "category": "historia_lit",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Który prezydent USA doprowadził do zniesienia niewolnictwa?",
+    "options": [
+      "Abraham Lincoln",
+      "Andrew Jackson",
+      "Theodore Roosevelt",
+      "Woodrow Wilson"
+    ],
+    "answer": 0,
+    "timeLimitSec": 18,
+    "explanation": "Zginął w zamachu w 1865 roku."
+  },
+  {
+    "id": "hi2_0013",
+    "category": "historia_lit",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "W którym roku zatopił się brytyjski liniowiec RMS Titanic?",
+    "options": [
+      "1912",
+      "1908",
+      "1915",
+      "1921"
+    ],
+    "answer": 0,
+    "timeLimitSec": 18,
+    "explanation": "Zatonął w nocy z 14 na 15 kwietnia po zderzeniu z górą lodową."
+  },
+  {
+    "id": "hi2_0014",
+    "category": "historia_lit",
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "Który rosyjski zakonnik/mnich miał ogromny wpływ na dwór ostatniego cara Mikołaja II?",
+    "options": [
+      "Grigorij Rasputin",
+      "Lew Tołstoj",
+      "Fiodor Jusupow",
+      "Iwan Groźny"
+    ],
+    "answer": 0,
+    "timeLimitSec": 18,
+    "explanation": "Zginął w wyniku spisku w 1916 roku."
+  },
+  {
+    "id": "hi2_0015",
+    "category": "historia_lit",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Jak nazywał się pierwszy człowiek w kosmosie (1961 r.)?",
+    "options": [
+      "Jurij Gagarin",
+      "Neil Armstrong",
+      "Buzz Aldrin",
+      "Mirosław Hermaszewski"
+    ],
+    "answer": 0,
+    "timeLimitSec": 18,
+    "explanation": "Wykonał lot statkiem Wostok 1."
+  },
+  {
+    "id": "hi2_0016",
+    "category": "historia_lit",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Jak nazywał się pierwszy i dotychczas jedyny Polak, który odbył lot kosmiczny w 1978 roku?",
+    "options": [
+      "Mirosław Hermaszewski",
+      "Sławosz Uznański",
+      "Tadeusz Kościuszko",
+      "Władysław Anders"
+    ],
+    "answer": 0,
+    "timeLimitSec": 18,
+    "explanation": "Poleciał w ramach misji Sojuz 30 na stację Salut 6."
+  },
+  {
+    "id": "hi2_0017",
+    "category": "historia_lit",
+    "difficulty": 4,
+    "type": "mcq",
+    "prompt": "Jak nazywał się statek, na którym Karol Darwin odbył przełomową podróż naukową?",
+    "options": [
+      "HMS Beagle",
+      "Santa Maria",
+      "Mayflower",
+      "HMS Victory"
+    ],
+    "answer": 0,
+    "timeLimitSec": 18,
+    "explanation": "Rejs trwał od 1831 do 1836 roku."
+  },
+  {
+    "id": "hi2_0018",
+    "category": "historia_lit",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Który włoski żeglarz jako pierwszy opłynął Ziemię (wyprawę dokończył Juan Sebastián Elcano)?",
+    "options": [
+      "Ferdynand Magellan",
+      "Krzysztof Kolumb",
+      "Vasco da Gama",
+      "Amerigo Vespucci"
+    ],
+    "answer": 0,
+    "timeLimitSec": 18,
+    "explanation": "Wyruszył w 1519 roku pod banderą Hiszpanii."
+  },
+  {
+    "id": "hi2_0019",
+    "category": "historia_lit",
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "Kto jako pierwszy dotarł drogą morską z Europy do Indii wokół Afryki?",
+    "options": [
+      "Vasco da Gama",
+      "Ferdynand Magellan",
+      "Francis Drake",
+      "James Cook"
+    ],
+    "answer": 0,
+    "timeLimitSec": 18,
+    "explanation": "Dopłynął do Kalikatu w 1498 roku."
+  },
+  {
+    "id": "hi2_0020",
+    "category": "historia_lit",
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "Jak nazywał się słynny angielski żeglarz i odkrywca Australii w XVIII wieku?",
+    "options": [
+      "James Cook",
+      "Walter Raleigh",
+      "Ernest Shackleton",
+      "Roald Amundsen"
+    ],
+    "answer": 0,
+    "timeLimitSec": 18,
+    "explanation": "Sporządził pierwsze dokładne mapy Nowej Zelandii i Hawajów."
+  },
+  {
+    "id": "hi2_0021",
+    "category": "historia_lit",
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "Kto jako pierwszy dotarł do bieguna południowego w grudniu 1911 roku?",
+    "options": [
+      "Roald Amundsen",
+      "Robert Falcon Scott",
+      "Ernest Shackleton",
+      "Robert Peary"
+    ],
+    "answer": 0,
+    "timeLimitSec": 18,
+    "explanation": "Norweska wyprawa wyprzedziła Brytyjczyków o ponad miesiąc."
+  },
+  {
+    "id": "hi2_0022",
+    "category": "historia_lit",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Kto wynalazł telefon w 1876 roku?",
+    "options": [
+      "Alexander Graham Bell",
+      "Thomas Edison",
+      "Nikola Tesla",
+      "Guglielmo Marconi"
+    ],
+    "answer": 0,
+    "timeLimitSec": 18,
+    "explanation": "Pierwsza transmisja brzmiała: „Panie Watson, proszę tu przyjść”."
+  },
+  {
+    "id": "hi2_0023",
+    "category": "historia_lit",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Kto opracował nowoczesną żarówkę komercyjną i fonograf?",
+    "options": [
+      "Thomas Edison",
+      "Nikola Tesla",
+      "Michael Faraday",
+      "James Watt"
+    ],
+    "answer": 0,
+    "timeLimitSec": 18,
+    "explanation": "Posiadał ponad tysiąc patentów."
+  },
+  {
+    "id": "hi2_0024",
+    "category": "historia_lit",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Kto jest uważany za pioniera prądu przemiennego (AC) i radia?",
+    "options": [
+      "Nikola Tesla",
+      "Alessandro Volta",
+      "André-Marie Ampère",
+      "Isaac Newton"
+    ],
+    "answer": 0,
+    "timeLimitSec": 18,
+    "explanation": "Urodzony w dzisiejszej Chorwacji serbski wynalazca."
+  },
+  {
+    "id": "hi2_0025",
+    "category": "historia_lit",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Który polski wynalazca skonstruował lampę naftową?",
+    "options": [
+      "Ignacy Łukasiewicz",
+      "Stefan Banach",
+      "Marian Rejewski",
+      "Kazimierz Prószyński"
+    ],
+    "answer": 0,
+    "timeLimitSec": 18,
+    "explanation": "Oświetliła pierwszą operację chirurgiczną we Lwowie w 1853 roku."
+  },
+  {
+    "id": "hi2_0026",
+    "category": "historia_lit",
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "Który polski matematyk współtworzył złamanie szyfru Enigmy?",
+    "options": [
+      "Marian Rejewski",
+      "Hugo Steinhaus",
+      "Alfred Tarski",
+      "Wacław Sierpiński"
+    ],
+    "answer": 0,
+    "timeLimitSec": 18,
+    "explanation": "Pracował razem z Jerzym Różyckim i Henrykiem Zygalskim."
+  },
+  {
+    "id": "hi2_0027",
+    "category": "historia_lit",
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "W jakim mieście odbyła się pierwsza wielka konferencja „Wielkiej Trójki” w 1943 roku?",
+    "options": [
+      "Teheran",
+      "Jałta",
+      "Poczdam",
+      "Genewa"
+    ],
+    "answer": 0,
+    "timeLimitSec": 18,
+    "explanation": "Spotkali się tam Roosevelt, Churchill i Stalin."
+  },
+  {
+    "id": "hi2_0028",
+    "category": "historia_lit",
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "Gdzie podpisano traktat pokojowy kończący oficjalnie I wojnę światową z Niemcami?",
+    "options": [
+      "Wersal",
+      "Wiedeń",
+      "Genewa",
+      "Rzym"
+    ],
+    "answer": 0,
+    "timeLimitSec": 18,
+    "explanation": "28 czerwca 1919 roku w Sali Lustrzanej."
+  },
+  {
+    "id": "hi2_0029",
+    "category": "historia_lit",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "W którym roku runął mur berliński?",
+    "options": [
+      "1989",
+      "1985",
+      "1991",
+      "1987"
+    ],
+    "answer": 0,
+    "timeLimitSec": 18,
+    "explanation": "Stało się to w nocy z 9 na 10 listopada 1989 roku."
+  },
+  {
+    "id": "hi2_0030",
+    "category": "historia_lit",
+    "difficulty": 4,
+    "type": "mcq",
+    "prompt": "Jak nazywa się słynna średniowieczna księga z 1215 roku ograniczająca władzę króla Anglii?",
+    "options": [
+      "Magna Carta",
+      "Złota Bulla",
+      "Księga Domesday",
+      "Edykt Nantejski"
+    ],
+    "answer": 0,
+    "timeLimitSec": 18,
+    "explanation": "Wielka Karta Swobód podpisana przez króla Jana bez Ziemi."
   }
 ]

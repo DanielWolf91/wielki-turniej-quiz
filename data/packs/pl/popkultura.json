@@ -636,5 +636,565 @@
     "explanation": "Wersja z 1994 roku zdobyła dwa Oscary.",
     "id": "po_ex_0020",
     "category": "popkultura"
+  },
+  {
+    "id": "pop2_0001",
+    "category": "popkultura",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Kto wyreżyserował filmy „Lista Schindlera”, „Szeregowiec Ryan” i „E.T.”?",
+    "options": [
+      "Steven Spielberg",
+      "Martin Scorsese",
+      "George Lucas",
+      "James Cameron"
+    ],
+    "answer": 0,
+    "timeLimitSec": 18,
+    "explanation": "Zdobył trzy Oscary — dwa za reżyserię i jeden za najlepszy film."
+  },
+  {
+    "id": "pop2_0002",
+    "category": "popkultura",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Kto wyreżyserował „Avatar”, „Terminator 2” i „Titanic”?",
+    "options": [
+      "James Cameron",
+      "Ridley Scott",
+      "Christopher Nolan",
+      "Denis Villeneuve"
+    ],
+    "answer": 0,
+    "timeLimitSec": 18,
+    "explanation": "Specjalizuje się w wielkich produkcjach technologicznych."
+  },
+  {
+    "id": "pop2_0003",
+    "category": "popkultura",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Kto wyreżyserował „Oppenheimera”, „Incepcję” i „Mrocznego Rycerza”?",
+    "options": [
+      "Christopher Nolan",
+      "Quentin Tarantino",
+      "David Fincher",
+      "Stanley Kubrick"
+    ],
+    "answer": 0,
+    "timeLimitSec": 18,
+    "explanation": "Za „Oppenheimera” zdobył swojego pierwszego Oscara za reżyserię."
+  },
+  {
+    "id": "pop2_0004",
+    "category": "popkultura",
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "Kto wyreżyserował „Lśnienie”, „Mechaniczną pomarańczę” i „2001: Odyseję kosmiczną”?",
+    "options": [
+      "Stanley Kubrick",
+      "Alfred Hitchcock",
+      "Francis Ford Coppola",
+      "Sergio Leone"
+    ],
+    "answer": 0,
+    "timeLimitSec": 18,
+    "explanation": "Uważany za jednego z najbardziej perfekcjonistycznych reżyserów."
+  },
+  {
+    "id": "pop2_0005",
+    "category": "popkultura",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Kto wyreżyserował kultowy film „Ojciec chrzestny”?",
+    "options": [
+      "Francis Ford Coppola",
+      "Martin Scorsese",
+      "Brian De Palma",
+      "Clint Eastwood"
+    ],
+    "answer": 0,
+    "timeLimitSec": 18,
+    "explanation": "W roli Vito Corleone wystąpił Marlon Brando."
+  },
+  {
+    "id": "pop2_0006",
+    "category": "popkultura",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Kto zagrał główną rolę w filmie „Forrest Gump”?",
+    "options": [
+      "Tom Hanks",
+      "Robin Williams",
+      "Kevin Costner",
+      "Harrison Ford"
+    ],
+    "answer": 0,
+    "timeLimitSec": 18,
+    "explanation": "Zdobył za nią Oscara w 1995 roku."
+  },
+  {
+    "id": "pop2_0007",
+    "category": "popkultura",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Kto zagrał Jokera w filmie „Mroczny Rycerz” z 2008 roku?",
+    "options": [
+      "Heath Ledger",
+      "Joaquin Phoenix",
+      "Jared Leto",
+      "Jack Nicholson"
+    ],
+    "answer": 0,
+    "timeLimitSec": 18,
+    "explanation": "Otrzymał za tę rolę pośmiertnego Oscara."
+  },
+  {
+    "id": "pop2_0008",
+    "category": "popkultura",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Kto zagrał rolę Hana Solo i Indiany Jonesa?",
+    "options": [
+      "Harrison Ford",
+      "Mark Hamill",
+      "Mel Gibson",
+      "Bruce Willis"
+    ],
+    "answer": 0,
+    "timeLimitSec": 18,
+    "explanation": "Jedna z największych ikon kina przygodowego."
+  },
+  {
+    "id": "pop2_0009",
+    "category": "popkultura",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Który polski film Pawła Pawlikowskiego zdobył Oscara dla najlepszego filmu nieanglojęzycznego?",
+    "options": [
+      "Ida",
+      "Zimna wojna",
+      "Boże Ciało",
+      "Katyń"
+    ],
+    "answer": 0,
+    "timeLimitSec": 18,
+    "explanation": "Zwyciężył na gali Oscarów w 2015 roku."
+  },
+  {
+    "id": "pop2_0010",
+    "category": "popkultura",
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "Kto wyreżyserował polską trylogię „Kiler” i „Chłopaki nie płaczą”? (Kiler)",
+    "options": [
+      "Juliusz Machulski",
+      "Olaf Lubaszenko",
+      "Władysław Pasikowski",
+      "Patryk Vega"
+    ],
+    "answer": 0,
+    "timeLimitSec": 18,
+    "explanation": "Juliusz Machulski stworzył też „Vabank” i „Seksmisję”."
+  },
+  {
+    "id": "pop2_0011",
+    "category": "popkultura",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Który aktor wcielił się w rolę Jerzego Kilera w filmie „Kiler”?",
+    "options": [
+      "Cezary Pazura",
+      "Janusz Rewiński",
+      "Jerzy Stuhr",
+      "Marek Kondrat"
+    ],
+    "answer": 0,
+    "timeLimitSec": 18,
+    "explanation": "„Wąski” i „Siara” to kultowe postacie z tego filmu."
+  },
+  {
+    "id": "pop2_0012",
+    "category": "popkultura",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Kto wyreżyserował „Dzień świra”?",
+    "options": [
+      "Marek Koterski",
+      "Wojciech Smarzowski",
+      "Jan Jakub Kolski",
+      "Krzysztof Kieślowski"
+    ],
+    "answer": 0,
+    "timeLimitSec": 18,
+    "explanation": "Główną rolę Adasia Miauczyńskiego zagrał Marek Kondrat."
+  },
+  {
+    "id": "pop2_0013",
+    "category": "popkultura",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Kto zagrał główną rolę Waltera White'a w serialu „Breaking Bad”?",
+    "options": [
+      "Bryan Cranston",
+      "Aaron Paul",
+      "Bob Odenkirk",
+      "Giancarlo Esposito"
+    ],
+    "answer": 0,
+    "timeLimitSec": 18,
+    "explanation": "Nauczyciel chemii z Albuquerque."
+  },
+  {
+    "id": "pop2_0014",
+    "category": "popkultura",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Jak nazywa się fikcyjny kontynent, na którym rozgrywa się akcja „Gry o tron”?",
+    "options": [
+      "Westeros",
+      "Śródziemie",
+      "Tamriel",
+      "Narnia"
+    ],
+    "answer": 0,
+    "timeLimitSec": 18,
+    "explanation": "Domy Starków, Lannisterów i Targaryenów."
+  },
+  {
+    "id": "pop2_0015",
+    "category": "popkultura",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Jak nazywa się małe miasteczko, w którym rozgrywa się serial „Stranger Things”?",
+    "options": [
+      "Hawkins",
+      "Twin Peaks",
+      "Derry",
+      "Gravity Falls"
+    ],
+    "answer": 0,
+    "timeLimitSec": 18,
+    "explanation": "Akcja toczy się w latach 80. w stanie Indiana."
+  },
+  {
+    "id": "pop2_0016",
+    "category": "popkultura",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Który zespół nagrał płytę „The Dark Side of the Moon”?",
+    "options": [
+      "Pink Floyd",
+      "Led Zeppelin",
+      "Deep Purple",
+      "The Doors"
+    ],
+    "answer": 0,
+    "timeLimitSec": 18,
+    "explanation": "Okładka z pryzmatem jest jedną z najsłynniejszych w historii."
+  },
+  {
+    "id": "pop2_0017",
+    "category": "popkultura",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Który zespół nagrał utwór „Stairway to Heaven”?",
+    "options": [
+      "Led Zeppelin",
+      "Black Sabbath",
+      "Queen",
+      "Aerosmith"
+    ],
+    "answer": 0,
+    "timeLimitSec": 18,
+    "explanation": "Klasyk rocka z 1971 roku."
+  },
+  {
+    "id": "pop2_0018",
+    "category": "popkultura",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Który zespół z Liverpoolu wydał albumy „Abbey Road” i „Revolver”?",
+    "options": [
+      "The Beatles",
+      "The Rolling Stones",
+      "The Who",
+      "Oasis"
+    ],
+    "answer": 0,
+    "timeLimitSec": 18,
+    "explanation": "John, Paul, George i Ringo."
+  },
+  {
+    "id": "pop2_0019",
+    "category": "popkultura",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Kto jest liderem i wokalistą zespołu The Rolling Stones?",
+    "options": [
+      "Mick Jagger",
+      "Keith Richards",
+      "David Bowie",
+      "Rod Stewart"
+    ],
+    "answer": 0,
+    "timeLimitSec": 18,
+    "explanation": "Zespół działa nieprzerwanie od lat 60."
+  },
+  {
+    "id": "pop2_0020",
+    "category": "popkultura",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Która piosenkarka wydała albumy „21” i „25” z hitem „Rolling in the Deep”?",
+    "options": [
+      "Adele",
+      "Amy Winehouse",
+      "Beyoncé",
+      "Rihanna"
+    ],
+    "answer": 0,
+    "timeLimitSec": 18,
+    "explanation": "Brytyjska wokalistka z rekordową liczbą nagród Grammy."
+  },
+  {
+    "id": "pop2_0021",
+    "category": "popkultura",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Jak nazywa się słynny polski zespół z wokalem Kory Jackowskiej?",
+    "options": [
+      "Maanam",
+      "Hey",
+      "Lombard",
+      "Bajm"
+    ],
+    "answer": 0,
+    "timeLimitSec": 18,
+    "explanation": "Wylansował m.in. „Cykady na Cykladach” i „Krakowski spleen”."
+  },
+  {
+    "id": "pop2_0022",
+    "category": "popkultura",
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "Który zespół śpiewał „Mój jest ten kawałek podłogi”?",
+    "options": [
+      "Mr. Zoob",
+      "T.Love",
+      "Big Cyc",
+      "Elektryczne Gitary"
+    ],
+    "answer": 0,
+    "timeLimitSec": 18,
+    "explanation": "Kultowy hit polskiego rocka z lat 80."
+  },
+  {
+    "id": "pop2_0023",
+    "category": "popkultura",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Kto śpiewał utwór „Dni, których nie znamy”?",
+    "options": [
+      "Marek Grechuta",
+      "Czesław Niemen",
+      "Zbigniew Wodecki",
+      "Krzysztof Krawczyk"
+    ],
+    "answer": 0,
+    "timeLimitSec": 18,
+    "explanation": "Jeden z najbardziej rozpoznawalnych polskich utworów poetyckich."
+  },
+  {
+    "id": "pop2_0024",
+    "category": "popkultura",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Kto wykonał kultowy utwór „Dziwny jest ten świat” w Opolu?",
+    "options": [
+      "Czesław Niemen",
+      "Stan Borys",
+      "Andrzej Zaucha",
+      "Czerwone Gitary"
+    ],
+    "answer": 0,
+    "timeLimitSec": 18,
+    "explanation": "Przełomowe wykonanie na festiwalu w 1967 roku."
+  },
+  {
+    "id": "pop2_0025",
+    "category": "popkultura",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "W której grze główny bohater szuka swojej córki Ciri?",
+    "options": [
+      "Wiedźmin 3: Dziki Gon",
+      "Skyrim",
+      "Gothic",
+      "Elden Ring"
+    ],
+    "answer": 0,
+    "timeLimitSec": 18,
+    "explanation": "Arcydzieło CD Projekt Red."
+  },
+  {
+    "id": "pop2_0026",
+    "category": "popkultura",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Jak nazywa się główny bohater kultowej serii gier „Gothic”?",
+    "options": [
+      "Bezimienny",
+      "Geralt",
+      "Arthas",
+      "Shepard"
+    ],
+    "answer": 0,
+    "timeLimitSec": 18,
+    "explanation": "Nigdy nie poznajemy jego prawdziwego imienia."
+  },
+  {
+    "id": "pop2_0027",
+    "category": "popkultura",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Jak nazywa się fikcyjne miasto z gry „Grand Theft Auto V”?",
+    "options": [
+      "Los Santos",
+      "Liberty City",
+      "Vice City",
+      "Raccoon City"
+    ],
+    "answer": 0,
+    "timeLimitSec": 18,
+    "explanation": "Wzorowane na Los Angeles."
+  },
+  {
+    "id": "pop2_0028",
+    "category": "popkultura",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Która seria gier wyścigowych jest symbolem konsol Xbox?",
+    "options": [
+      "Forza",
+      "Gran Turismo",
+      "Need for Speed",
+      "Wipeout"
+    ],
+    "answer": 0,
+    "timeLimitSec": 18,
+    "explanation": "Gran Turismo jest z kolei flagową serią PlayStation."
+  },
+  {
+    "id": "pop2_0029",
+    "category": "popkultura",
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "Który twórca gier stworzył serię „Dark Souls” i „Elden Ring”?",
+    "options": [
+      "Hidetaka Miyazaki",
+      "Hideo Kojima",
+      "Shigeru Miyamoto",
+      "Todd Howard"
+    ],
+    "answer": 0,
+    "timeLimitSec": 18,
+    "explanation": "Szef japońskiego studia FromSoftware."
+  },
+  {
+    "id": "pop2_0030",
+    "category": "popkultura",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Kto skomponował muzykę do serii „Gwiezdne Wojny” i „Harry Potter”?",
+    "options": [
+      "John Williams",
+      "Hans Zimmer",
+      "Danny Elfman",
+      "James Horner"
+    ],
+    "answer": 0,
+    "timeLimitSec": 18,
+    "explanation": "Zdobywca pięciu Oscarów i ponad pięćdziesięciu nominacji."
+  },
+  {
+    "id": "pop2_0031",
+    "category": "popkultura",
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "Który włoski kompozytor stworzył muzykę do „Dobrego, złego i brzydkiego”?",
+    "options": [
+      "Ennio Morricone",
+      "Nino Rota",
+      "Ludovico Einaudi",
+      "Vangelis"
+    ],
+    "answer": 0,
+    "timeLimitSec": 18,
+    "explanation": "Mistrz muzyki do spaghetti westernów."
+  },
+  {
+    "id": "pop2_0032",
+    "category": "popkultura",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "W którym mieście odbywa się słynny europejski festiwal filmowy ze Złotą Palmą?",
+    "options": [
+      "Cannes",
+      "Wenecja",
+      "Berlin",
+      "Karlowe Wary"
+    ],
+    "answer": 0,
+    "timeLimitSec": 18,
+    "explanation": "Złote Lwy przyznaje się w Wenecji, a Złote Niedźwiedzie w Berlinie."
+  },
+  {
+    "id": "pop2_0033",
+    "category": "popkultura",
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "Jak nazywa się główna nagroda na festiwalu filmowym w Wenecji?",
+    "options": [
+      "Złoty Lew",
+      "Złota Palma",
+      "Złoty Niedźwiedź",
+      "Złoty Glob"
+    ],
+    "answer": 0,
+    "timeLimitSec": 18,
+    "explanation": "Jeden z najstarszych festiwali filmowych na świecie."
+  },
+  {
+    "id": "pop2_0034",
+    "category": "popkultura",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Który serial animowany dla dorosłych przedstawia rodzinę z miasta Springfield?",
+    "options": [
+      "Simpsonowie",
+      "Family Guy",
+      "South Park",
+      "Futurama"
+    ],
+    "answer": 0,
+    "timeLimitSec": 18,
+    "explanation": "Najdłużej emitowany amerykański serial animowany."
+  },
+  {
+    "id": "pop2_0035",
+    "category": "popkultura",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Jak nazywa się słynny zespół z Polski, którego liderem był Kazik Staszewski?",
+    "options": [
+      "Kult",
+      "Dezerter",
+      "Armia",
+      "Myslovitz"
+    ],
+    "answer": 0,
+    "timeLimitSec": 18,
+    "explanation": "Znany m.in. z utworów „Arahja” i „Polska”."
   }
 ]

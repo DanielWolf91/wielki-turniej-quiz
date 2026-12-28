@@ -3304,5 +3304,373 @@
     "explanation": "Pacyfik zajmuje około 1/3 powierzchni Ziemi.",
     "id": "sw_ord_0002",
     "category": "swiat"
+  },
+  {
+    "id": "geo2_0001",
+    "category": "swiat",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Która cieśnina oddziela Europę od Afryki na zachodzie Morza Śródziemnego?",
+    "options": [
+      "Cieśnina Gibraltarska",
+      "Cieśnina Bosfor",
+      "Cieśnina Ormuz",
+      "Cieśnina Malakka"
+    ],
+    "answer": 0,
+    "timeLimitSec": 18,
+    "explanation": "Ma szerokość zaledwie około 14 km w najwęższym miejscu."
+  },
+  {
+    "id": "geo2_0002",
+    "category": "swiat",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Która cieśnina oddziela Azję od Ameryki Północnej?",
+    "options": [
+      "Cieśnina Beringa",
+      "Cieśnina Magellana",
+      "Cieśnina Drake'a",
+      "Cieśnina Davisa"
+    ],
+    "answer": 0,
+    "timeLimitSec": 18,
+    "explanation": "Łączy Morze Beringa z Morzem Czukockim."
+  },
+  {
+    "id": "geo2_0003",
+    "category": "swiat",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Który kanał łączy Morze Śródziemne z Morzem Czerwonym?",
+    "options": [
+      "Kanał Sueski",
+      "Kanał Panamski",
+      "Kanał Koryncki",
+      "Kanał Kiloński"
+    ],
+    "answer": 0,
+    "timeLimitSec": 18,
+    "explanation": "Otwarty w 1869 roku w Egipcie."
+  },
+  {
+    "id": "geo2_0004",
+    "category": "swiat",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Który kanał łączy Ocean Atlantycki z Oceanem Spokojnym w Ameryce Środkowej?",
+    "options": [
+      "Kanał Panamski",
+      "Kanał Sueski",
+      "Kanał Eriego",
+      "Kanał Białomorski"
+    ],
+    "answer": 0,
+    "timeLimitSec": 18,
+    "explanation": "Znacznie skrócił drogę morską wokół Ameryki Południowej."
+  },
+  {
+    "id": "geo2_0005",
+    "category": "swiat",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Jak nazywa się największa wyspa świata (niebędąca kontynentem)?",
+    "options": [
+      "Grenlandia",
+      "Madagaskar",
+      "Borneo",
+      "Nowa Gwinea"
+    ],
+    "answer": 0,
+    "timeLimitSec": 18,
+    "explanation": "Jest terytorium autonomicznym Danii."
+  },
+  {
+    "id": "geo2_0006",
+    "category": "swiat",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Które jezioro jest najgłębszym jeziorem świata?",
+    "options": [
+      "Bajkał",
+      "Tanganika",
+      "Wiktoria",
+      "Jezioro Górne"
+    ],
+    "answer": 0,
+    "timeLimitSec": 18,
+    "explanation": "Położone na Syberii, osiąga głębokość 1642 m."
+  },
+  {
+    "id": "geo2_0007",
+    "category": "swiat",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Które jezioro jest największym słonym zbiornikiem śródlądowym świata?",
+    "options": [
+      "Morze Kaspijskie",
+      "Morze Martwe",
+      "Morze Aralskie",
+      "Jezioro Eyre"
+    ],
+    "answer": 0,
+    "timeLimitSec": 18,
+    "explanation": "Mimo nazwy jest największym jeziorem na Ziemi."
+  },
+  {
+    "id": "geo2_0008",
+    "category": "swiat",
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "W którym kraju leży pustynia Atakama — jedno z najsuchszych miejsc na Ziemi?",
+    "options": [
+      "Chile",
+      "Egipt",
+      "Australia",
+      "Mongolia"
+    ],
+    "answer": 0,
+    "timeLimitSec": 18,
+    "explanation": "W niektórych jej częściach deszcz nie padał przez dekady."
+  },
+  {
+    "id": "geo2_0009",
+    "category": "swiat",
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "Jak nazywa się najwyższy wodospad na świecie (979 m)?",
+    "options": [
+      "Salto Ángel",
+      "Wodospad Niagara",
+      "Wodospady Wiktorii",
+      "Iguazú"
+    ],
+    "answer": 0,
+    "timeLimitSec": 18,
+    "explanation": "Znajduje się w Wenezueli."
+  },
+  {
+    "id": "geo2_0010",
+    "category": "swiat",
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "Która rzeka przepływa przez najwięcej krajów świata (10 państw)?",
+    "options": [
+      "Dunaj",
+      "Ren",
+      "Amazonka",
+      "Mekong"
+    ],
+    "answer": 0,
+    "timeLimitSec": 18,
+    "explanation": "Płynie od Niemiec aż po ujście do Morza Czarnego w Rumunii i na Ukrainie."
+  },
+  {
+    "id": "geo2_0011",
+    "category": "swiat",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Jak nazywa się najwyższy szczyt Afryki?",
+    "options": [
+      "Kilimandżaro",
+      "Mount Kenya",
+      "Tubkal",
+      "Ruwenzori"
+    ],
+    "answer": 0,
+    "timeLimitSec": 18,
+    "explanation": "Wulkan w Tanzanii wznoszący się na 5895 m n.p.m."
+  },
+  {
+    "id": "geo2_0012",
+    "category": "swiat",
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "Jak nazywa się najwyższy szczyt Ameryki Południowej?",
+    "options": [
+      "Aconcagua",
+      "Chimborazo",
+      "Huascarán",
+      "Cotopaxi"
+    ],
+    "answer": 0,
+    "timeLimitSec": 18,
+    "explanation": "Położony w Andach na terenie Argentyny (6961 m n.p.m.)."
+  },
+  {
+    "id": "geo2_0013",
+    "category": "swiat",
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "Jak nazywa się najwyższy szczyt Ameryki Północnej?",
+    "options": [
+      "Denali",
+      "Mount Whitney",
+      "Mount Rainier",
+      "Popocatépetl"
+    ],
+    "answer": 0,
+    "timeLimitSec": 18,
+    "explanation": "Na Alasce, dawniej znany jako Mount McKinley (6190 m)."
+  },
+  {
+    "id": "geo2_0014",
+    "category": "swiat",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Jak nazywa się najwyższy szczyt Europy w granicach Alp?",
+    "options": [
+      "Mont Blanc",
+      "Matterhorn",
+      "Monte Rosa",
+      "Elbrus"
+    ],
+    "answer": 0,
+    "timeLimitSec": 18,
+    "explanation": "Wznosi się na 4805 m n.p.m. na granicy Francji i Włoch."
+  },
+  {
+    "id": "geo2_0015",
+    "category": "swiat",
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "Na jakiej wyspie leży państwo Haiti i Dominikana?",
+    "options": [
+      "Haiti (Hispaniola)",
+      "Kuba",
+      "Jamajka",
+      "Portoryko"
+    ],
+    "answer": 0,
+    "timeLimitSec": 18,
+    "explanation": "Wyspa na Morzu Karaibskim."
+  },
+  {
+    "id": "geo2_0016",
+    "category": "swiat",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Które miasto nazywane jest „Wiecznym Miastem”?",
+    "options": [
+      "Rzym",
+      "Ateny",
+      "Jerozolima",
+      "Florencja"
+    ],
+    "answer": 0,
+    "timeLimitSec": 18,
+    "explanation": "Stolica Włoch i dawne centrum Imperium Rzymskiego."
+  },
+  {
+    "id": "geo2_0017",
+    "category": "swiat",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Które państwo w Ameryce Środkowej słynie ze strategicznego kanału łączącego Atlantyk i Pacyfik?",
+    "options": [
+      "Panama",
+      "Nikaragua",
+      "Ekwador",
+      "Belize"
+    ],
+    "answer": 0,
+    "timeLimitSec": 18,
+    "explanation": "Przez środek kraju przebiega słynny Kanał Panamski."
+  },
+  {
+    "id": "geo2_0018",
+    "category": "swiat",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Jak nazywa się słynny aktywny wulkan na Sycylii?",
+    "options": [
+      "Etna",
+      "Wezuwiusz",
+      "Stromboli",
+      "Hekla"
+    ],
+    "answer": 0,
+    "timeLimitSec": 18,
+    "explanation": "Najwyższy aktywny wulkan w Europie."
+  },
+  {
+    "id": "geo2_0019",
+    "category": "swiat",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "W pobliżu którego włoskiego miasta znajduje się wulkan Wezuwiusz?",
+    "options": [
+      "Neapol",
+      "Mediolan",
+      "Turyn",
+      "Bari"
+    ],
+    "answer": 0,
+    "timeLimitSec": 18,
+    "explanation": "W 79 r. n.e. zniszczył Pompeje i Herkulanum."
+  },
+  {
+    "id": "geo2_0020",
+    "category": "swiat",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Które pasmo górskie oddziela Francję od Hiszpanii?",
+    "options": [
+      "Pireneje",
+      "Alpy",
+      "Apeniny",
+      "Karpaty"
+    ],
+    "answer": 0,
+    "timeLimitSec": 18,
+    "explanation": "Na ich terenie leży także księstwo Andora."
+  },
+  {
+    "id": "geo2_0021",
+    "category": "swiat",
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "Jak nazywa się największa pustynia Azji (na terenie Mongolii i Chin)?",
+    "options": [
+      "Gobi",
+      "Takla Makan",
+      "Karakum",
+      "Thar"
+    ],
+    "answer": 0,
+    "timeLimitSec": 18,
+    "explanation": "Znana z niezwykle zimnych nocy i skamieniałości dinozaurów."
+  },
+  {
+    "id": "geo2_0022",
+    "category": "swiat",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Który archipelag na Oceanie Spokojnym słynie z teorii ewolucji Darwina?",
+    "options": [
+      "Galapagos",
+      "Hawaje",
+      "Malediwy",
+      "Azory"
+    ],
+    "answer": 0,
+    "timeLimitSec": 18,
+    "explanation": "Należy do Ekwadoru i zamieszkują go unikalne żółwie olbrzymie."
+  },
+  {
+    "id": "geo2_0023",
+    "category": "swiat",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Jak nazywa się słynny gejzerowy region północno-zachodniej Europy na wyspie wulkanicznej?",
+    "options": [
+      "Islandia",
+      "Irlandia",
+      "Szkocja",
+      "Grenlandia"
+    ],
+    "answer": 0,
+    "timeLimitSec": 18,
+    "explanation": "Słowo „gejzer” pochodzi od islandzkiego źródła Geysir."
   }
 ]

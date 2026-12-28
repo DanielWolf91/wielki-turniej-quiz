@@ -1726,5 +1726,485 @@
     "explanation": "Rośliny pobierają CO₂ i oddają tlen.",
     "id": "na_ex_0020",
     "category": "nauka_matma"
+  },
+  {
+    "id": "sci2_0001",
+    "category": "nauka_matma",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Który gaz odpowiada za efekt cieplarniany w największej skali na Wenus i Ziemi?",
+    "options": [
+      "Dwutlenek węgla (CO₂)",
+      "Azot",
+      "Argon",
+      "Neon"
+    ],
+    "answer": 0,
+    "timeLimitSec": 18,
+    "explanation": "Na Wenus stanowi ponad 96% atmosfery."
+  },
+  {
+    "id": "sci2_0002",
+    "category": "nauka_matma",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Jak nazywa się zjawisko ugięcia i rozszczepienia światła białego w kroplach deszczu?",
+    "options": [
+      "Tęcza",
+      "Miraż",
+      "Aurora",
+      "Zaćmienie"
+    ],
+    "answer": 0,
+    "timeLimitSec": 18,
+    "explanation": "Krople wody działają jak małe pryzmaty."
+  },
+  {
+    "id": "sci2_0003",
+    "category": "nauka_matma",
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "Które promieniowanie elektromagnetyczne ma krótszą falę niż światło widzialne?",
+    "options": [
+      "Ultrafiolet (UV)",
+      "Podczerwień (IR)",
+      "Fale radiowe",
+      "Mikrofale"
+    ],
+    "answer": 0,
+    "timeLimitSec": 18,
+    "explanation": "Jest odpowiedzialne m.in. za opalanie się skóry."
+  },
+  {
+    "id": "sci2_0004",
+    "category": "nauka_matma",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Kto sformułował trzy zasady dynamiki i prawo powszechnego ciążenia?",
+    "options": [
+      "Isaac Newton",
+      "Albert Einstein",
+      "Galileusz",
+      "Johannes Kepler"
+    ],
+    "answer": 0,
+    "timeLimitSec": 18,
+    "explanation": "Opisane w dziele „Principia Mathematica” w 1687 roku."
+  },
+  {
+    "id": "sci2_0005",
+    "category": "nauka_matma",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Kto jest twórcą szczególnej i ogólnej teorii względności?",
+    "options": [
+      "Albert Einstein",
+      "Niels Bohr",
+      "Max Planck",
+      "Werner Heisenberg"
+    ],
+    "answer": 0,
+    "timeLimitSec": 18,
+    "explanation": "Słynny wzór E = mc²."
+  },
+  {
+    "id": "sci2_0006",
+    "category": "nauka_matma",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Jak nazywa się teoria opisująca początek i ekspansję Wszechświata?",
+    "options": [
+      "Wielki Wybuch (Big Bang)",
+      "Teoria strun",
+      "Teoria względności",
+      "Panspermia"
+    ],
+    "answer": 0,
+    "timeLimitSec": 18,
+    "explanation": "Wszechświat liczy około 13,8 miliarda lat."
+  },
+  {
+    "id": "sci2_0007",
+    "category": "nauka_matma",
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "Jak nazywa się największy księżyc Saturna posiadający gęstą atmosferę?",
+    "options": [
+      "Tytan",
+      "Europa",
+      "Ganimedes",
+      "Fobos"
+    ],
+    "answer": 0,
+    "timeLimitSec": 18,
+    "explanation": "Na jego powierzchni występują jeziora ciekłego metanu."
+  },
+  {
+    "id": "sci2_0008",
+    "category": "nauka_matma",
+    "difficulty": 4,
+    "type": "mcq",
+    "prompt": "Jak nazywa się największy księżyc Jowisza (i całego Układu Słonecznego)?",
+    "options": [
+      "Ganimedes",
+      "Kallisto",
+      "Io",
+      "Tytan"
+    ],
+    "answer": 0,
+    "timeLimitSec": 18,
+    "explanation": "Jest większy nawet od planety Merkury."
+  },
+  {
+    "id": "sci2_0009",
+    "category": "nauka_matma",
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "Jak nazywa się najbliższa Ziemi gwiazda poza Słońcem?",
+    "options": [
+      "Proxima Centauri",
+      "Syriusz",
+      "Betelgeza",
+      "Wega"
+    ],
+    "answer": 0,
+    "timeLimitSec": 18,
+    "explanation": "Odległa o około 4,24 roku świetlnego."
+  },
+  {
+    "id": "sci2_0010",
+    "category": "nauka_matma",
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "Jak nazywa się najjaśniejsza gwiazda nocnego nieba?",
+    "options": [
+      "Syriusz",
+      "Gwiazda Polarna",
+      "Arktur",
+      "Rigel"
+    ],
+    "answer": 0,
+    "timeLimitSec": 18,
+    "explanation": "Położona w gwiazdozbiorze Wielkiego Psa."
+  },
+  {
+    "id": "sci2_0011",
+    "category": "nauka_matma",
+    "difficulty": 4,
+    "type": "mcq",
+    "prompt": "Jak nazywa się pierwsza faza podziału jądra komórkowego w biologii?",
+    "options": [
+      "Profaza",
+      "Anafaza",
+      "Metafaza",
+      "Telofaza"
+    ],
+    "answer": 0,
+    "timeLimitSec": 18,
+    "explanation": "Kolejność w mitozie: profaza, metafaza, anafaza, telofaza."
+  },
+  {
+    "id": "sci2_0012",
+    "category": "nauka_matma",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Jak nazywa się „elektrownia komórki” produkująca energię ATP?",
+    "options": [
+      "Mitochondrium",
+      "Rybosom",
+      "Lizosom",
+      "Aparat Golgiego"
+    ],
+    "answer": 0,
+    "timeLimitSec": 18,
+    "explanation": "Posiada własne DNA mitochondrialne."
+  },
+  {
+    "id": "sci2_0013",
+    "category": "nauka_matma",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Jak nazywa się zielony barwnik roślin umożliwiający fotosyntezę?",
+    "options": [
+      "Chlorofil",
+      "Karoten",
+      "Hemoglobina",
+      "Melanina"
+    ],
+    "answer": 0,
+    "timeLimitSec": 18,
+    "explanation": "Pochłania głównie światło czerwone i niebieskie."
+  },
+  {
+    "id": "sci2_0014",
+    "category": "nauka_matma",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Który organ ludzkiego ciała filtruje krew i produkuje żółć?",
+    "options": [
+      "Wątroba",
+      "Śledziona",
+      "Nerka",
+      "Trzustka"
+    ],
+    "answer": 0,
+    "timeLimitSec": 18,
+    "explanation": "Ma też niezwykłą zdolność regeneracji."
+  },
+  {
+    "id": "sci2_0015",
+    "category": "nauka_matma",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Które krwinki odpowiadają głównie za odporność organizmu?",
+    "options": [
+      "Leukocyty (białe krwinki)",
+      "Erytrocyty",
+      "Trombocyty",
+      "Płytki krwi"
+    ],
+    "answer": 0,
+    "timeLimitSec": 18,
+    "explanation": "Trombocyty odpowiadają za krzepnięcie krwi."
+  },
+  {
+    "id": "sci2_0016",
+    "category": "nauka_matma",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Jak nazywa się najtwardsza substancja w ludzkim ciele?",
+    "options": [
+      "Szkliwo zębów",
+      "Kość udowa",
+      "Chrząstka",
+      "Paznokieć"
+    ],
+    "answer": 0,
+    "timeLimitSec": 18,
+    "explanation": "Składa się głównie z hydroksyapatytu."
+  },
+  {
+    "id": "sci2_0017",
+    "category": "nauka_matma",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Jaka jest wartość pH czystej, obojętnej wody w 25 °C?",
+    "options": [
+      "7",
+      "5",
+      "9",
+      "0"
+    ],
+    "answer": 0,
+    "timeLimitSec": 18,
+    "explanation": "Poniżej 7 to odczyn kwaśny, powyżej 7 — zasadowy."
+  },
+  {
+    "id": "sci2_0018",
+    "category": "nauka_matma",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Który kwas znajduje się naturalnie w soku żołądkowym człowieka?",
+    "options": [
+      "Kwas solny (HCl)",
+      "Kwas siarkowy",
+      "Kwas octowy",
+      "Kwas mlekowy"
+    ],
+    "answer": 0,
+    "timeLimitSec": 18,
+    "explanation": "Pomaga trawić białka i zabijać bakterie."
+  },
+  {
+    "id": "sci2_0019",
+    "category": "nauka_matma",
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "Który gaz ma charakterystyczny zapach zgniłych jaj?",
+    "options": [
+      "Siarkowodór (H₂S)",
+      "Metan",
+      "Amoniak",
+      "Dwutlenek węgla"
+    ],
+    "answer": 0,
+    "timeLimitSec": 18,
+    "explanation": "Jest trujący nawet w niewielkich stężeniach."
+  },
+  {
+    "id": "sci2_0020",
+    "category": "nauka_matma",
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "Który gaz rozweselający stosowany jest czasem w stomatologii?",
+    "options": [
+      "Podtlenek azotu (N₂O)",
+      "Hel",
+      "Azot",
+      "Tlenek węgla"
+    ],
+    "answer": 0,
+    "timeLimitSec": 18,
+    "explanation": "Działa przeciwbólowo i uspokajająco."
+  },
+  {
+    "id": "sci2_0021",
+    "category": "nauka_matma",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Jak nazywa się stop miedzi i cyny używany już w starożytności?",
+    "options": [
+      "Brąz",
+      "Mosiądz",
+      "Stal",
+      "Duraluminium"
+    ],
+    "answer": 0,
+    "timeLimitSec": 18,
+    "explanation": "Mosiądz to stop miedzi i cynku."
+  },
+  {
+    "id": "sci2_0022",
+    "category": "nauka_matma",
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "Jak nazywa się stop miedzi i cynku?",
+    "options": [
+      "Mosiądz",
+      "Brąz",
+      "Żeliwo",
+      "Amalgamat"
+    ],
+    "answer": 0,
+    "timeLimitSec": 18,
+    "explanation": "Często używany do wyrobu instrumentów dętych."
+  },
+  {
+    "id": "sci2_0023",
+    "category": "nauka_matma",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Jak nazywa się najtwardszy naturalnie występujący minerał w skali Mohsa?",
+    "options": [
+      "Diament (10)",
+      "Korund (9)",
+      "Kwarc (7)",
+      "Topaz (8)"
+    ],
+    "answer": 0,
+    "timeLimitSec": 18,
+    "explanation": "Węgiel w układzie regularnym."
+  },
+  {
+    "id": "sci2_0024",
+    "category": "nauka_matma",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Który naukowiec opracował układ okresowy pierwiastków?",
+    "options": [
+      "Dmitrij Mendelejew",
+      "Antoine Lavoisier",
+      "Robert Boyle",
+      "Alfred Nobel"
+    ],
+    "answer": 0,
+    "timeLimitSec": 18,
+    "explanation": "Przewidział nawet istnienie nieodkrytych wtedy pierwiastków."
+  },
+  {
+    "id": "sci2_0025",
+    "category": "nauka_matma",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Jak nazywa się zjawisko odbijania fal dźwiękowych od przeszkody?",
+    "options": [
+      "Echo",
+      "Rezonans",
+      "Dyfrakcja",
+      "Interferencja"
+    ],
+    "answer": 0,
+    "timeLimitSec": 18,
+    "explanation": "Aby ucho usłyszało wyraźne echo, przeszkoda musi być min. ok. 17 m dalej."
+  },
+  {
+    "id": "sci2_0026",
+    "category": "nauka_matma",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Co mierzy sejsmograf?",
+    "options": [
+      "Drgania skorupy ziemskiej",
+      "Ciśnienie powietrza",
+      "Wilgotność gleby",
+      "Natężenie dźwięku"
+    ],
+    "answer": 0,
+    "timeLimitSec": 18,
+    "explanation": "Używany do wykrywania trzęsień ziemi."
+  },
+  {
+    "id": "sci2_0027",
+    "category": "nauka_matma",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Co mierzy barometr?",
+    "options": [
+      "Ciśnienie atmosferyczne",
+      "Prędkość wiatru",
+      "Temperaturę",
+      "Głębokość oceanu"
+    ],
+    "answer": 0,
+    "timeLimitSec": 18,
+    "explanation": "Wiatr mierzy anemometr."
+  },
+  {
+    "id": "sci2_0028",
+    "category": "nauka_matma",
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "Co mierzy anemometr?",
+    "options": [
+      "Prędkość wiatru",
+      "Ciśnienie",
+      "Wilgotność",
+      "Promieniowanie"
+    ],
+    "answer": 0,
+    "timeLimitSec": 18,
+    "explanation": "Podstawowe narzędzie stacji meteorologicznych."
+  },
+  {
+    "id": "sci2_0029",
+    "category": "nauka_matma",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Jak nazywa się zjawisko fizyczne powodujące pływanie statku na wodzie?",
+    "options": [
+      "Siła wyporu (prawo Archimedesa)",
+      "Siła tarcia",
+      "Grawitacja",
+      "Ciśnienie osmotyczne"
+    ],
+    "answer": 0,
+    "timeLimitSec": 18,
+    "explanation": "Ciało traci na wadze tyle, ile waży wyparta ciecz."
+  },
+  {
+    "id": "sci2_0030",
+    "category": "nauka_matma",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Jak nazywa się najmniejsza cząstka pierwiastka zachowująca jego właściwości chemiczne?",
+    "options": [
+      "Atom",
+      "Elektron",
+      "Kwark",
+      "Foton"
+    ],
+    "answer": 0,
+    "timeLimitSec": 18,
+    "explanation": "Składa się z jądra (protony + neutrony) i elektronów."
   }
 ]

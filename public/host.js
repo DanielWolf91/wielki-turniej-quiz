@@ -751,10 +751,14 @@ async function init() {
       `).join('');
       modesEl.querySelectorAll('.mode-card').forEach((card) => {
         card.addEventListener('click', () => {
+          const m = findGameMode(card.dataset.mode);
+          if (m.href) {
+            location.href = m.href;
+            return;
+          }
           modesEl.querySelectorAll('.mode-card').forEach((c) => c.classList.remove('active'));
           card.classList.add('active');
           selectedModeId = card.dataset.mode;
-          const m = findGameMode(selectedModeId);
           document.getElementById('cfg-wheel').checked = Boolean(m.useWheelDefault);
           if (room) room.settings = readSettings();
         });

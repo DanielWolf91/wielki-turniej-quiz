@@ -1242,5 +1242,197 @@
     "explanation": "Warszawa > Kraków > Wrocław > Gdańsk.",
     "id": "po_ord_0001",
     "category": "polska"
+  },
+  {
+    "id": "geo2_0024",
+    "category": "polska",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Jakie miasto w Polsce jest siedzibą słynnej Bazyliki Mariackiej z ołtarzem Wita Stwosza?",
+    "options": [
+      "Kraków",
+      "Gdańsk",
+      "Warszawa",
+      "Poznań"
+    ],
+    "answer": 0,
+    "timeLimitSec": 18,
+    "explanation": "Ołtarz powstawał w latach 1477–1489."
+  },
+  {
+    "id": "geo2_0025",
+    "category": "polska",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Które polskie jezioro jest najgłębsze?",
+    "options": [
+      "Hańcza",
+      "Śniardwy",
+      "Mamry",
+      "Morskie Oko"
+    ],
+    "answer": 0,
+    "timeLimitSec": 18,
+    "explanation": "Osiąga głębokość 108,5 m na Suwalszczyźnie."
+  },
+  {
+    "id": "geo2_0026",
+    "category": "polska",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Jak nazywa się najwyższy szczyt Bieszczadów po polskiej stronie?",
+    "options": [
+      "Tarnica",
+      "Połonina Wetlińska",
+      "Halicz",
+      "Wielka Rawka"
+    ],
+    "answer": 0,
+    "timeLimitSec": 18,
+    "explanation": "Wznosi się na 1346 m n.p.m."
+  },
+  {
+    "id": "geo2_0027",
+    "category": "polska",
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "Jak nazywa się najwyższy szczyt Beskidu Żywieckiego?",
+    "options": [
+      "Babia Góra",
+      "Pilsko",
+      "Skrzyczne",
+      "Turbacz"
+    ],
+    "answer": 0,
+    "timeLimitSec": 18,
+    "explanation": "Nazywana także Diablakiem (1725 m n.p.m.)."
+  },
+  {
+    "id": "geo2_0028",
+    "category": "polska",
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "Jak nazywa się najwyższy szczyt Gór Świętokrzyskich?",
+    "options": [
+      "Łysica",
+      "Łysa Góra",
+      "Ślęża",
+      "Śnieżnik"
+    ],
+    "answer": 0,
+    "timeLimitSec": 18,
+    "explanation": "Mierzy 614 m n.p.m. i należy do Korony Gór Polski."
+  },
+  {
+    "id": "geo2_0029",
+    "category": "polska",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Które polskie miasto jest nazywane „polskim Manchesterem” ze względu na historię włókiennictwa?",
+    "options": [
+      "Łódź",
+      "Bielsko-Biała",
+      "Żyrardów",
+      "Radom"
+    ],
+    "answer": 0,
+    "timeLimitSec": 18,
+    "explanation": "Słynęła z wielkich fabryk tekstylnych, m.in. Izraela Poznańskiego."
+  },
+  {
+    "id": "geo2_0030",
+    "category": "polska",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "W którym mieście odbywa się co roku Krajowy Festiwal Piosenki Polskiej?",
+    "options": [
+      "Opole",
+      "Sopot",
+      "Kołobrzeg",
+      "Jarocin"
+    ],
+    "answer": 0,
+    "timeLimitSec": 18,
+    "explanation": "Od 1963 roku w słynnym Amfiteatrze Tysiąclecia."
+  },
+  {
+    "id": "geo2_0031",
+    "category": "polska",
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "Które polskie miasto leży na 44 wyspach przy ujściu Świny?",
+    "options": [
+      "Świnoujście",
+      "Kołobrzeg",
+      "Ustka",
+      "Gdynia"
+    ],
+    "answer": 0,
+    "timeLimitSec": 18,
+    "explanation": "Leży m.in. na wyspach Uznam, Wolin i Karsibór."
+  },
+  {
+    "id": "geo2_0032",
+    "category": "polska",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Gdzie znajduje się największa pustynia (piaskowy obszar) w Polsce?",
+    "options": [
+      "Pustynia Błędowska",
+      "Pustynia Siedlecka",
+      "Mierzeja Helska",
+      "Knieja Knyszyńska"
+    ],
+    "answer": 0,
+    "timeLimitSec": 18,
+    "explanation": "Położona na pograniczu województw śląskiego i małopolskiego."
+  },
+  {
+    "id": "geo2_0033",
+    "category": "polska",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Które polskie pasmo górskie leży przy granicy z Czechami i słynie z Karpacza oraz Szklarskiej Poręby?",
+    "options": [
+      "Karkonosze",
+      "Góry Sowie",
+      "Góry Stołowe",
+      "Bieszczady"
+    ],
+    "answer": 0,
+    "timeLimitSec": 18,
+    "explanation": "Ich najwyższym szczytem jest Śnieżka (1603 m n.p.m.)."
+  },
+  {
+    "id": "geo2_0034",
+    "category": "polska",
+    "difficulty": 4,
+    "type": "mcq",
+    "prompt": "W jakiej miejscowości na Jurze Krakowsko-Częstochowskiej wznoszą się ruiny Zamku Ogrodzieniec?",
+    "options": [
+      "Podzamcze",
+      "Ojców",
+      "Pieskowa Skała",
+      "Bobolice"
+    ],
+    "answer": 0,
+    "timeLimitSec": 18,
+    "explanation": "Największe ruiny na Szlaku Orlich Gniazd."
+  },
+  {
+    "id": "geo2_0035",
+    "category": "polska",
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "Które polskie miasto jest znane z renesansowego Rynku Wielkiego i określane jako „Padwa Północy”?",
+    "options": [
+      "Zamość",
+      "Sandomierz",
+      "Kazimierz Dolny",
+      "Jarosław"
+    ],
+    "answer": 0,
+    "timeLimitSec": 18,
+    "explanation": "Stare Miasto w Zamościu znajduje się na liście UNESCO."
   }
 ]

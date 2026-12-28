@@ -587,5 +587,405 @@
     "explanation": "Włoski deser łączący gorące espresso z gałką lodów.",
     "id": "ku_ex_0020",
     "category": "kuchnia"
+  },
+  {
+    "id": "ku2_0001",
+    "category": "kuchnia",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Z jakiego kraju pochodzi deser bakława?",
+    "options": [
+      "Turcja / Bliski Wschód",
+      "Włochy",
+      "Hiszpania",
+      "Japonia"
+    ],
+    "answer": 0,
+    "timeLimitSec": 18,
+    "explanation": "Warstwowe ciasto filo z orzechami i miodem."
+  },
+  {
+    "id": "ku2_0002",
+    "category": "kuchnia",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Z jakiego kraju pochodzi chłodnik gazpacho?",
+    "options": [
+      "Hiszpania",
+      "Grecja",
+      "Portugalia",
+      "Maroko"
+    ],
+    "answer": 0,
+    "timeLimitSec": 18,
+    "explanation": "Pomidorowa zupa podawana na zimno, typowa dla Andaluzji."
+  },
+  {
+    "id": "ku2_0003",
+    "category": "kuchnia",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Jak nazywa się włoska przystawka z opiekanego pieczywa, oliwy, czosnku i pomidorów?",
+    "options": [
+      "Bruschetta",
+      "Carpaccio",
+      "Gnocchi",
+      "Risotto"
+    ],
+    "answer": 0,
+    "timeLimitSec": 18,
+    "explanation": "Klasyk kuchni włoskiej."
+  },
+  {
+    "id": "ku2_0004",
+    "category": "kuchnia",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Z jakiego kraju pochodzi słynny ser parmezan (Parmigiano Reggiano)?",
+    "options": [
+      "Włochy",
+      "Francja",
+      "Szwajcaria",
+      "Hiszpania"
+    ],
+    "answer": 0,
+    "timeLimitSec": 18,
+    "explanation": "Dojrzewa nawet przez 24–36 miesięcy."
+  },
+  {
+    "id": "ku2_0005",
+    "category": "kuchnia",
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "Z jakiego kraju pochodzi ser gruyère używany do fondue?",
+    "options": [
+      "Szwajcaria",
+      "Belgia",
+      "Holandia",
+      "Austria"
+    ],
+    "answer": 0,
+    "timeLimitSec": 18,
+    "explanation": "Nazwa pochodzi od miasteczka Gruyères."
+  },
+  {
+    "id": "ku2_0006",
+    "category": "kuchnia",
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "Jak nazywa się słynna pikantno-kwaśna zupa z Tajlandii z trawą cytrynową i krewetkami?",
+    "options": [
+      "Tom Yum",
+      "Pho",
+      "Ramen",
+      "Gazpacho"
+    ],
+    "answer": 0,
+    "timeLimitSec": 18,
+    "explanation": "Charakterystyczne połączenie ostrego, kwaśnego i aromatycznego smaku."
+  },
+  {
+    "id": "ku2_0007",
+    "category": "kuchnia",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Z jakiego kraju pochodzi tradycyjna zupa pho?",
+    "options": [
+      "Wietnam",
+      "Japonia",
+      "Chiny",
+      "Korea Południowa"
+    ],
+    "answer": 0,
+    "timeLimitSec": 18,
+    "explanation": "Aromatyczny bulion z makaronem ryżowym i ziołami."
+  },
+  {
+    "id": "ku2_0008",
+    "category": "kuchnia",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Jak nazywa się słynny indyjski sos/danie z pieczonym kurczakiem w pomidorach i śmietance?",
+    "options": [
+      "Butter Chicken / Tikka Masala",
+      "Pad Thai",
+      "Bibimbap",
+      "Paella"
+    ],
+    "answer": 0,
+    "timeLimitSec": 18,
+    "explanation": "Jedno z najpopularniejszych dań kuchni indyjskiej na świecie."
+  },
+  {
+    "id": "ku2_0009",
+    "category": "kuchnia",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Jak nazywa się hiszpańska przekąska w formie małych porcji podawanych do napojów?",
+    "options": [
+      "Tapas",
+      "Mezze",
+      "Antipasti",
+      "Dim sum"
+    ],
+    "answer": 0,
+    "timeLimitSec": 18,
+    "explanation": "Popularne zwłaszcza w Andaluzji."
+  },
+  {
+    "id": "ku2_0010",
+    "category": "kuchnia",
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "Jak nazywa się włoskie danie z cienko krojonej surowej wołowiny?",
+    "options": [
+      "Carpaccio",
+      "Vitello tonnato",
+      "Frittata",
+      "Arancini"
+    ],
+    "answer": 0,
+    "timeLimitSec": 18,
+    "explanation": "Nazwane na cześć malarza Vittore Carpaccio."
+  },
+  {
+    "id": "ku2_0011",
+    "category": "kuchnia",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Jak nazywa się japońska sztuka przygotowywania zielonej herbaty w proszku?",
+    "options": [
+      "Matcha",
+      "Oolong",
+      "Yerba",
+      "Sencha"
+    ],
+    "answer": 0,
+    "timeLimitSec": 18,
+    "explanation": "Używana podczas tradycyjnej ceremonii herbacianej."
+  },
+  {
+    "id": "ku2_0012",
+    "category": "kuchnia",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Z czego wytwarza się tradycyjny napój yerba mate?",
+    "options": [
+      "Z liści ostrokrzewu paragwajskiego",
+      "Z ziaren kawowca",
+      "Z korzenia imbiru",
+      "Z kwiatów hibiskusa"
+    ],
+    "answer": 0,
+    "timeLimitSec": 18,
+    "explanation": "Popularny zwłaszcza w Argentynie, Urugwaju i Paragwaju."
+  },
+  {
+    "id": "ku2_0013",
+    "category": "kuchnia",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Jak nazywa się polski placek ziemniaczany podawany z gulaszem mięsnym?",
+    "options": [
+      "Placek po węgiersku (zbójnicki)",
+      "Kartacz",
+      "Kopytka",
+      "Pampuch"
+    ],
+    "answer": 0,
+    "timeLimitSec": 18,
+    "explanation": "Klasyk polskich karczm i restauracji."
+  },
+  {
+    "id": "ku2_0014",
+    "category": "kuchnia",
+    "difficulty": 4,
+    "type": "mcq",
+    "prompt": "Z jakiego regionu Polski wywodzą się tradycyjnie pierogi biłgorajskie?",
+    "options": [
+      "Lubelszczyzna",
+      "Śląsk",
+      "Kaszuby",
+      "Podhale"
+    ],
+    "answer": 0,
+    "timeLimitSec": 18,
+    "explanation": "Wypełniane m.in. kaszą gryczaną, ziemniakami i twarogiem."
+  },
+  {
+    "id": "ku2_0015",
+    "category": "kuchnia",
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "Z jakiego owocu wytwarza się tradycyjny ocet balsamiczny z Modeny?",
+    "options": [
+      "Z winogron (moszczu winogronowego)",
+      "Z jabłek",
+      "Z wiśni",
+      "Ze śliwek"
+    ],
+    "answer": 0,
+    "timeLimitSec": 18,
+    "explanation": "Prawdziwy tradycyjny ocet dojrzewa latami w drewnianych beczkach."
+  },
+  {
+    "id": "ku2_0016",
+    "category": "kuchnia",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Która przyprawa nadaje żółty kolor mieszance curry?",
+    "options": [
+      "Kurkuma",
+      "Kardamon",
+      "Kminek",
+      "Ziele angielskie"
+    ],
+    "answer": 0,
+    "timeLimitSec": 18,
+    "explanation": "Zawiera kurkuminę — silny naturalny barwnik."
+  },
+  {
+    "id": "ku2_0017",
+    "category": "kuchnia",
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "Z jakiego kraju pochodzi deser Pavlova (beza z owocami)?",
+    "options": [
+      "Australia / Nowa Zelandia",
+      "Rosja",
+      "Francja",
+      "Austria"
+    ],
+    "answer": 0,
+    "timeLimitSec": 18,
+    "explanation": "Nazwany na cześć słynnej baleriny Anny Pawłowej."
+  },
+  {
+    "id": "ku2_0018",
+    "category": "kuchnia",
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "Jak nazywa się klasyczne wiedeńskie ciasto czekoladowe z konfiturą morelową?",
+    "options": [
+      "Tort Sachera",
+      "Szarlotka",
+      "Kremówka",
+      "Tiramisu"
+    ],
+    "answer": 0,
+    "timeLimitSec": 18,
+    "explanation": "Stworzony w Wiedniu przez Franza Sachera w 1832 roku."
+  },
+  {
+    "id": "ku2_0019",
+    "category": "kuchnia",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Który region Polski słynie z rogala świętomarcińskiego wypełnionego białym makiem?",
+    "options": [
+      "Wielkopolska",
+      "Mazowsze",
+      "Małopolska",
+      "Pomorze"
+    ],
+    "answer": 0,
+    "timeLimitSec": 18,
+    "explanation": "Wypiekany tradycyjnie w Poznaniu na 11 listopada."
+  },
+  {
+    "id": "ku2_0020",
+    "category": "kuchnia",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Który rodzaj makaronu ma kształt małych nadziewanych „kapeluszy” lub pierożków z Włoch?",
+    "options": [
+      "Tortellini",
+      "Spaghetti",
+      "Tagliatelle",
+      "Fusilli"
+    ],
+    "answer": 0,
+    "timeLimitSec": 18,
+    "explanation": "Pochodzi z regionu Emilia-Romania."
+  },
+  {
+    "id": "ku2_0021",
+    "category": "kuchnia",
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "Jak nazywa się włoski ser z zewnątrz przypominający mozzarellę, a w środku wypełniony kremową śmietanką?",
+    "options": [
+      "Burrata",
+      "Parmezan",
+      "Pecorino",
+      "Cheddar"
+    ],
+    "answer": 0,
+    "timeLimitSec": 18,
+    "explanation": "Z zewnątrz przypomina mozzarellę, w środku ma śmietankową stracciatellę."
+  },
+  {
+    "id": "ku2_0022",
+    "category": "kuchnia",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Z jakiego kraju pochodzi potrawa kimchi?",
+    "options": [
+      "Korea Południowa",
+      "Chiny",
+      "Tajlandia",
+      "Japonia"
+    ],
+    "answer": 0,
+    "timeLimitSec": 18,
+    "explanation": "Kiszona kapusta pekińska z chili i imbirem."
+  },
+  {
+    "id": "ku2_0023",
+    "category": "kuchnia",
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "Z jakiego kraju wywodzi się sos sojowy?",
+    "options": [
+      "Chiny",
+      "Włochy",
+      "Indie",
+      "Turcja"
+    ],
+    "answer": 0,
+    "timeLimitSec": 18,
+    "explanation": "Znany od ponad dwóch tysięcy lat."
+  },
+  {
+    "id": "ku2_0024",
+    "category": "kuchnia",
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "Jak nazywa się popularna włoska zupa warzywna z fasolą i makaronem?",
+    "options": [
+      "Minestrone",
+      "Ramen",
+      "Bouillabaisse",
+      "Gazpacho"
+    ],
+    "answer": 0,
+    "timeLimitSec": 18,
+    "explanation": "Tradycyjnie przygotowywana z sezonowych warzyw."
+  },
+  {
+    "id": "ku2_0025",
+    "category": "kuchnia",
+    "difficulty": 4,
+    "type": "mcq",
+    "prompt": "Jak nazywa się słynna francuska zupa rybna z Marsylii?",
+    "options": [
+      "Bouillabaisse",
+      "Ratatouille",
+      "Vichyssoise",
+      "Pot-au-feu"
+    ],
+    "answer": 0,
+    "timeLimitSec": 18,
+    "explanation": "Podawana często z grzankami i sosem rouille."
   }
 ]
