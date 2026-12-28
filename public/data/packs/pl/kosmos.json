@@ -1,0 +1,562 @@
+[
+  {
+    "id": "kos_0001",
+    "category": "kosmos",
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "Która misja kosmiczna jako pierwsza wylądowała z ludźmi na Księżycu w 1969 roku?",
+    "options": [
+      "Apollo 11",
+      "Apollo 13",
+      "Gemini 4",
+      "Mercury 7"
+    ],
+    "answer": 0,
+    "timeLimitSec": 18,
+    "explanation": "Neil Armstrong i Buzz Aldrin spacerowali po Morzu Spokoju."
+  },
+  {
+    "id": "kos_0002",
+    "category": "kosmos",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Który astronauta jako drugi postawił stopę na Księżycu?",
+    "options": [
+      "Buzz Aldrin",
+      "Michael Collins",
+      "Alan Shepard",
+      "Pete Conrad"
+    ],
+    "answer": 0,
+    "timeLimitSec": 18,
+    "explanation": "Michael Collins pozostawał wtedy w module dowodzenia na orbicie."
+  },
+  {
+    "id": "kos_0003",
+    "category": "kosmos",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Która sonda NASA wystrzelona w 1977 roku stała się najdalszym obiektem stworzonym przez człowieka?",
+    "options": [
+      "Voyager 1",
+      "Pioneer 10",
+      "New Horizons",
+      "Cassini"
+    ],
+    "answer": 0,
+    "timeLimitSec": 18,
+    "explanation": "Weszła już w przestrzeń międzygwiazdową."
+  },
+  {
+    "id": "kos_0004",
+    "category": "kosmos",
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "Która sonda NASA dostarczyła w 2015 roku pierwsze dokładne zdjęcia Plutona?",
+    "options": [
+      "New Horizons",
+      "Voyager 2",
+      "Juno",
+      "Galileo"
+    ],
+    "answer": 0,
+    "timeLimitSec": 18,
+    "explanation": "Przeleciała także obok obiektu Arrokoth w Pasie Kuipera."
+  },
+  {
+    "id": "kos_0005",
+    "category": "kosmos",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Jak nazywa się najsłynniejszy łazik NASA na Marsie pracujący od 2012 roku (zasilany plutonem)?",
+    "options": [
+      "Curiosity",
+      "Spirit",
+      "Opportunity",
+      "Sojourner"
+    ],
+    "answer": 0,
+    "timeLimitSec": 18,
+    "explanation": "Od 2021 roku towarzystwo dotrzymuje mu łazik Perseverance."
+  },
+  {
+    "id": "kos_0006",
+    "category": "kosmos",
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "Jak nazywał się mały śmigłowiec, który wykonał pierwsze kontrolowane loty na Marsie?",
+    "options": [
+      "Ingenuity",
+      "Perseverance",
+      "Dragonfly",
+      "Pathfinder"
+    ],
+    "answer": 0,
+    "timeLimitSec": 18,
+    "explanation": "Wykonał aż 72 loty zamiast planowanych pięciu."
+  },
+  {
+    "id": "kos_0007",
+    "category": "kosmos",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Jak nazywa się międzynarodowy program powrotu człowieka na Księżyc prowadzony przez NASA?",
+    "options": [
+      "Artemis",
+      "Orion",
+      "Gateway",
+      "Gemini"
+    ],
+    "answer": 0,
+    "timeLimitSec": 18,
+    "explanation": "Nazwany na cześć bogini Artemidy — siostry Apolla."
+  },
+  {
+    "id": "kos_0008",
+    "category": "kosmos",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Jak nazywa się wspólna stacja orbitalna krążąca nad Ziemią od 1998 roku?",
+    "options": [
+      "ISS (Międzynarodowa Stacja Kosmiczna)",
+      "Mir",
+      "Skylab",
+      "Tiangong"
+    ],
+    "answer": 0,
+    "timeLimitSec": 18,
+    "explanation": "Okrąża Ziemię co około 90 minut."
+  },
+  {
+    "id": "kos_0009",
+    "category": "kosmos",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Jak nazywa się najpotężniejsza rakieta nośna w pełni wielokrotnego użytku rozwijana przez SpaceX?",
+    "options": [
+      "Starship",
+      "Falcon 9",
+      "Saturn V",
+      "Ariane 6"
+    ],
+    "answer": 0,
+    "timeLimitSec": 18,
+    "explanation": "Składa się z boostera Super Heavy i statku Starship."
+  },
+  {
+    "id": "kos_0010",
+    "category": "kosmos",
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "Jak nazywa się największa rakieta użyta w programie Apollo?",
+    "options": [
+      "Saturn V",
+      "Delta IV",
+      "Atlas V",
+      "Wostok"
+    ],
+    "answer": 0,
+    "timeLimitSec": 18,
+    "explanation": "Mierzyła 110 metrów wysokości."
+  },
+  {
+    "id": "kos_0011",
+    "category": "kosmos",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Która agencja kosmiczna zrzesza kraje europejskie (w tym Polskę)?",
+    "options": [
+      "ESA",
+      "NASA",
+      "JAXA",
+      "Roskosmos"
+    ],
+    "answer": 0,
+    "timeLimitSec": 18,
+    "explanation": "Polska jest członkiem ESA od 2012 roku."
+  },
+  {
+    "id": "kos_0012",
+    "category": "kosmos",
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "Jak nazywa się polski naukowiec z NASA/ESA i astronauta wybrany do misji na ISS (Axiom-4)?",
+    "options": [
+      "Sławosz Uznański-Wiśniewski",
+      "Mirosław Hermaszewski",
+      "Aleksander Wolszczan",
+      "Bohdan Paczyński"
+    ],
+    "answer": 0,
+    "timeLimitSec": 18,
+    "explanation": "Drugi Polak w historii wyznaczony do lotu w kosmos."
+  },
+  {
+    "id": "kos_0013",
+    "category": "kosmos",
+    "difficulty": 4,
+    "type": "mcq",
+    "prompt": "Który polski astronom odkrył w 1992 roku pierwsze potwierdzone planety poza Układem Słonecznym (wokół pulsara)?",
+    "options": [
+      "Aleksander Wolszczan",
+      "Mikołaj Kopernik",
+      "Jan Heweliusz",
+      "Tadeusz Banachiewicz"
+    ],
+    "answer": 0,
+    "timeLimitSec": 18,
+    "explanation": "Przełomowe odkrycie współczesnej astronomii."
+  },
+  {
+    "id": "kos_0014",
+    "category": "kosmos",
+    "difficulty": 4,
+    "type": "mcq",
+    "prompt": "Który gdański astronom z XVII wieku tworzył słynne mapy Księżyca i obserwatorium Stellaeburgum?",
+    "options": [
+      "Jan Heweliusz",
+      "Mikołaj Kopernik",
+      "Johannes Kepler",
+      "Tycho Brahe"
+    ],
+    "answer": 0,
+    "timeLimitSec": 18,
+    "explanation": "Był też burmistrzem i browarnikiem w Gdańsku."
+  },
+  {
+    "id": "kos_0015",
+    "category": "kosmos",
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "Który astronom sformułował trzy prawa ruchu planet po eliptycznych orbitach?",
+    "options": [
+      "Johannes Kepler",
+      "Galileusz",
+      "Izaak Newton",
+      "Edwin Hubble"
+    ],
+    "answer": 0,
+    "timeLimitSec": 18,
+    "explanation": "Opisał ruch planet na podstawie obserwacji Tycho Brahego."
+  },
+  {
+    "id": "kos_0016",
+    "category": "kosmos",
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "Który astronom udowodnił, że inne galaktyki oddalają się od siebie (rozszerzanie Wszechświata)?",
+    "options": [
+      "Edwin Hubble",
+      "Carl Sagan",
+      "Stephen Hawking",
+      "Georges Lemaître"
+    ],
+    "answer": 0,
+    "timeLimitSec": 18,
+    "explanation": "Od jego nazwiska pochodzi Kosmiczny Teleskop Hubble'a."
+  },
+  {
+    "id": "kos_0017",
+    "category": "kosmos",
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "Jak nazywa się najwyższy wulkan w całym Układzie Słonecznym (na Marsie)?",
+    "options": [
+      "Olympus Mons",
+      "Mauna Kea",
+      "Maxwell Montes",
+      "Tharsis"
+    ],
+    "answer": 0,
+    "timeLimitSec": 18,
+    "explanation": "Wznosi się na ponad 21 km wysokości."
+  },
+  {
+    "id": "kos_0018",
+    "category": "kosmos",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Jak nazywa się gigantyczny antycyklon na Jowiszu widoczny od setek lat?",
+    "options": [
+      "Wielka Czerwona Plama",
+      "Ciemna Plama Neptuna",
+      "Pierścień F",
+      "Morze Deszczów"
+    ],
+    "answer": 0,
+    "timeLimitSec": 18,
+    "explanation": "Jest większa niż cała planeta Ziemia."
+  },
+  {
+    "id": "kos_0019",
+    "category": "kosmos",
+    "difficulty": 4,
+    "type": "mcq",
+    "prompt": "Która planeta ma największą liczbę znanych księżyców (ponad 140)?",
+    "options": [
+      "Saturn",
+      "Jowisz",
+      "Uran",
+      "Neptun"
+    ],
+    "answer": 0,
+    "timeLimitSec": 18,
+    "explanation": "Saturn wyprzedził Jowisza dzięki nowym odkryciom małych satelitów."
+  },
+  {
+    "id": "kos_0020",
+    "category": "kosmos",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Jak nazywa się pas małych ciał skalistych krążących między Marsem a Jowiszem?",
+    "options": [
+      "Pas planetoid (asteroid)",
+      "Pas Kuipera",
+      "Obłok Oorta",
+      "Pierścień Saturna"
+    ],
+    "answer": 0,
+    "timeLimitSec": 18,
+    "explanation": "Znajduje się tam m.in. planeta karłowata Ceres."
+  },
+  {
+    "id": "kos_0021",
+    "category": "kosmos",
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "Jak nazywa się strefa lodowych obiektów położona za orbitą Neptuna?",
+    "options": [
+      "Pas Kuipera",
+      "Pas planetoid",
+      "Pas Van Allena",
+      "Heliopauza"
+    ],
+    "answer": 0,
+    "timeLimitSec": 18,
+    "explanation": "Należy do niej m.in. Pluton i Eris."
+  },
+  {
+    "id": "kos_0022",
+    "category": "kosmos",
+    "difficulty": 4,
+    "type": "mcq",
+    "prompt": "Jak nazywa się najdalszy, sferyczny rezerwuar komet otaczający Układ Słoneczny?",
+    "options": [
+      "Obłok Oorta",
+      "Pas Kuipera",
+      "Dysk rozproszony",
+      "Galaktyka lokalna"
+    ],
+    "answer": 0,
+    "timeLimitSec": 18,
+    "explanation": "Sięga nawet kilkudziesięciu tysięcy AU od Słońca."
+  },
+  {
+    "id": "kos_0023",
+    "category": "kosmos",
+    "difficulty": 4,
+    "type": "mcq",
+    "prompt": "Jak nazywa się supermasywna czarna dziura w centrum naszej galaktyki?",
+    "options": [
+      "Sagittarius A*",
+      "M87*",
+      "Cygnus X-1",
+      "TON 618"
+    ],
+    "answer": 0,
+    "timeLimitSec": 18,
+    "explanation": "Sfocona przez Teleskop Horyzontu Zdarzeń w 2022 roku."
+  },
+  {
+    "id": "kos_0024",
+    "category": "kosmos",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Jak nazywa się gwiazdozbiór z trzema charakterystycznymi gwiazdami w jednej linii (pas)?",
+    "options": [
+      "Orion",
+      "Wielka Niedźwiedzica",
+      "Kasjopeja",
+      "Łabędź"
+    ],
+    "answer": 0,
+    "timeLimitSec": 18,
+    "explanation": "Jedna z najbardziej rozpoznawalnych konstelacji zimowego nieba."
+  },
+  {
+    "id": "kos_0025",
+    "category": "kosmos",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "W jakim gwiazdozbiorze znajduje się Gwiazda Polarna?",
+    "options": [
+      "Mała Niedźwiedzica (Mały Wóz)",
+      "Wielka Niedźwiedzica",
+      "Smok",
+      "Kasjopeja"
+    ],
+    "answer": 0,
+    "timeLimitSec": 18,
+    "explanation": "Wyznacza kierunek północy na niebie północnym."
+  },
+  {
+    "id": "kos_0026",
+    "category": "kosmos",
+    "difficulty": 4,
+    "type": "mcq",
+    "prompt": "Jak nazywa się słynna mgławica — pozostałość po wybuchu supernowej z 1054 roku?",
+    "options": [
+      "Mgławica Kraba",
+      "Mgławica Oriona",
+      "Mgławica Koński Łeb",
+      "Filary Stworzenia"
+    ],
+    "answer": 0,
+    "timeLimitSec": 18,
+    "explanation": "W jej centrum znajduje się szybko wirujący pulsar."
+  },
+  {
+    "id": "kos_0027",
+    "category": "kosmos",
+    "difficulty": 4,
+    "type": "mcq",
+    "prompt": "Który teleskop odkrył tysiące egzoplanet metodą tranzytu (spadek jasności gwiazdy)?",
+    "options": [
+      "Teleskop Keplera",
+      "Teleskop Webba",
+      "Teleskop Spitzer",
+      "Teleskop Galileo"
+    ],
+    "answer": 0,
+    "timeLimitSec": 18,
+    "explanation": "Działał w latach 2009–2018."
+  },
+  {
+    "id": "kos_0028",
+    "category": "kosmos",
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "Jak nazywa się granica atmosfery Ziemi i kosmosu (umowna wysokość 100 km)?",
+    "options": [
+      "Linia Kármána",
+      "Linia Roche'a",
+      "Strefa Goldilocksa",
+      "Tropopauza"
+    ],
+    "answer": 0,
+    "timeLimitSec": 18,
+    "explanation": "Nazwana na cześć fizyka Theodore'a von Kármána."
+  },
+  {
+    "id": "kos_0029",
+    "category": "kosmos",
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "Jak nazywa się teoria, że Ziemia może kiedyś krążyć w strefie wokół gwiazdy umożliwiającej istnienie ciekłej wody?",
+    "options": [
+      "Ekosfera (strefa Złotowłosej)",
+      "Magnetosfera",
+      "Heliosfera",
+      "Joznosfera"
+    ],
+    "answer": 0,
+    "timeLimitSec": 18,
+    "explanation": "Kluczowy parametr w poszukiwaniu życia pozaziemskiego."
+  },
+  {
+    "id": "kos_0030",
+    "category": "kosmos",
+    "difficulty": 4,
+    "type": "mcq",
+    "prompt": "Ile wynosi przybliżona prędkość ucieczki z powierzchni Ziemi?",
+    "options": [
+      "11,2 km/s",
+      "7,9 km/s",
+      "16,7 km/s",
+      "3,0 km/s"
+    ],
+    "answer": 0,
+    "timeLimitSec": 18,
+    "explanation": "Pierwsza prędkość kosmiczna to ok. 7,9 km/s."
+  },
+  {
+    "id": "kos_0031",
+    "category": "kosmos",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Jak nazywa się pierwszy sztuczny satelita Ziemi wystrzelony w 1957 roku?",
+    "options": [
+      "Sputnik 1",
+      "Explorer 1",
+      "Wostok 1",
+      "Apollo 1"
+    ],
+    "answer": 0,
+    "timeLimitSec": 18,
+    "explanation": "Rozpoczął erę wyścigu kosmicznego."
+  },
+  {
+    "id": "kos_0032",
+    "category": "kosmos",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Jak nazywał się pierwszy pies wysłany na orbitę okołoziemską (1957)?",
+    "options": [
+      "Łajka",
+      "Biełka",
+      "Striełka",
+      "Toby"
+    ],
+    "answer": 0,
+    "timeLimitSec": 18,
+    "explanation": "Poleciała na pokładzie statku Sputnik 2."
+  },
+  {
+    "id": "kos_0033",
+    "category": "kosmos",
+    "difficulty": 4,
+    "type": "mcq",
+    "prompt": "Jak nazywa się misja ESA badająca lodowe księżyce Jowisza (Europa, Ganimedes, Kallisto)?",
+    "options": [
+      "JUICE",
+      "Rosetta",
+      "Gaia",
+      "Euclid"
+    ],
+    "answer": 0,
+    "timeLimitSec": 18,
+    "explanation": "Wystrzelona w 2023 roku."
+  },
+  {
+    "id": "kos_0034",
+    "category": "kosmos",
+    "difficulty": 4,
+    "type": "mcq",
+    "prompt": "Która sonda ESA wylądowała (lądownikiem Philae) na komecie 67P w 2014 roku?",
+    "options": [
+      "Rosetta",
+      "BepiColombo",
+      "Cassini",
+      "Juno"
+    ],
+    "answer": 0,
+    "timeLimitSec": 18,
+    "explanation": "Historyczne pierwsze lądowanie na jądrze komety."
+  },
+  {
+    "id": "kos_0035",
+    "category": "kosmos",
+    "difficulty": 4,
+    "type": "mcq",
+    "prompt": "Jak nazywa się polski duet pierwszych satelitów naukowych (część konstelacji BRITE)?",
+    "options": [
+      "Lem i Heweliusz",
+      "Kopernik i Curie",
+      "Orzeł i Sokół",
+      "Wars i Sawa"
+    ],
+    "answer": 0,
+    "timeLimitSec": 18,
+    "explanation": "Badają jasność masywnych gwiazd."
+  }
+]

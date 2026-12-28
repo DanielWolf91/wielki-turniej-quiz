@@ -1,0 +1,562 @@
+[
+  {
+    "id": "kpl_0001",
+    "category": "kultura_pl",
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "Kto założył słynny krakowski kabaret literacki „Piwnica pod Baranami”?",
+    "options": [
+      "Piotr Skrzynecki",
+      "Zenon Laskowik",
+      "Jonasz Kofta",
+      "Jacek Fedorowicz"
+    ],
+    "answer": 0,
+    "timeLimitSec": 18,
+    "explanation": "Działa w Krakowie nieprzerwanie od 1956 roku."
+  },
+  {
+    "id": "kpl_0002",
+    "category": "kultura_pl",
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "Który polski kabaret zasłynął kultowymi skeczami z „Z tyłu sklepu” (Zenon Laskowik, Bohdan Smoleń)?",
+    "options": [
+      "Kabaret Tey",
+      "Kabaret Dudek",
+      "Kabaret Starszych Panów",
+      "Kabaret Ani Mru-Mru"
+    ],
+    "answer": 0,
+    "timeLimitSec": 18,
+    "explanation": "Powstał w Poznaniu w latach 70."
+  },
+  {
+    "id": "kpl_0003",
+    "category": "kultura_pl",
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "Kto tworzył legendarny „Kabaret Starszych Panów”?",
+    "options": [
+      "Jeremi Przybora i Jerzy Wasowski",
+      "Wojciech Młynarski i Jonasz Kofta",
+      "Edward Dziewoński i Wiesław Gołas",
+      "Stanisław Tym i Jerzy Dobrowolski"
+    ],
+    "answer": 0,
+    "timeLimitSec": 18,
+    "explanation": "Kwintesencja inteligentnego humoru w TVP."
+  },
+  {
+    "id": "kpl_0004",
+    "category": "kultura_pl",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Który aktor założył warszawski Teatr Polonia i Och-Teatr?",
+    "options": [
+      "Krystyna Janda",
+      "Anna Dymna",
+      "Krystyna Feldman",
+      "Maja Ostaszewska"
+    ],
+    "answer": 0,
+    "timeLimitSec": 18,
+    "explanation": "Ikona polskiego kina i teatru."
+  },
+  {
+    "id": "kpl_0005",
+    "category": "kultura_pl",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Który aktor zagrał słynną rolę Prezesa Ryszarda Ochódzkiego w filmie „Miś”?",
+    "options": [
+      "Stanisław Tym",
+      "Bronisław Pawlik",
+      "Wojciech Pokora",
+      "Krzysztof Kowalewski"
+    ],
+    "answer": 0,
+    "timeLimitSec": 18,
+    "explanation": "Był też współscenarzystą filmu."
+  },
+  {
+    "id": "kpl_0006",
+    "category": "kultura_pl",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Kto zagrał słynną rolę inżyniera Stefana Karwowskiego w serialu „Czterdziestolatek”?",
+    "options": [
+      "Andrzej Kopiczyński",
+      "Roman Wilhelmi",
+      "Leonard Pietraszak",
+      "Jan Kobuszewski"
+    ],
+    "answer": 0,
+    "timeLimitSec": 18,
+    "explanation": "Wyreżyserowany przez Jerzego Gruzę."
+  },
+  {
+    "id": "kpl_0007",
+    "category": "kultura_pl",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Który aktor zagrał kultową rolę Stanisława Anioła w serialu „Alternatywy 4”?",
+    "options": [
+      "Roman Wilhelmi",
+      "Bronisław Pawlik",
+      "Janusz Gajos",
+      "Piotr Fronczewski"
+    ],
+    "answer": 0,
+    "timeLimitSec": 18,
+    "explanation": "Wyreżyserowany przez Stanisława Bareję."
+  },
+  {
+    "id": "kpl_0008",
+    "category": "kultura_pl",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Który polski aktor zasłynął jako Janek Kos w serialu „Czterej pancerni i pies”?",
+    "options": [
+      "Janusz Gajos",
+      "Franciszek Pieczka",
+      "Włodzimierz Press",
+      "Roman Wilhelmi"
+    ],
+    "answer": 0,
+    "timeLimitSec": 18,
+    "explanation": "W roli Gustlika wystąpił Franciszek Pieczka."
+  },
+  {
+    "id": "kpl_0009",
+    "category": "kultura_pl",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Który polski aktor zagrał kapitana Hansa Klossa w serialu „Stawka większa niż życie”?",
+    "options": [
+      "Stanisław Mikulski",
+      "Emil Karewicz",
+      "Janusz Gajos",
+      "Daniel Olbrychski"
+    ],
+    "answer": 0,
+    "timeLimitSec": 18,
+    "explanation": "Emil Karewicz zagrał Hermanna Brunnera."
+  },
+  {
+    "id": "kpl_0010",
+    "category": "kultura_pl",
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "Który polski satyryk jest autorem piosenek „Jesteśmy na wczasach” i „Róbmy swoje”?",
+    "options": [
+      "Wojciech Młynarski",
+      "Jonasz Kofta",
+      "Agnieszka Osiecka",
+      "Jacek Cygan"
+    ],
+    "answer": 0,
+    "timeLimitSec": 18,
+    "explanation": "Wybitny autor tekstów piosenek i tłumacz."
+  },
+  {
+    "id": "kpl_0011",
+    "category": "kultura_pl",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Która polska poetka i autorka tekstów napisała „Niech żyje bal” i „Okularników”?",
+    "options": [
+      "Agnieszka Osiecka",
+      "Maria Pawlikowska-Jasnorzewska",
+      "Magda Czapińska",
+      "Justyna Holm"
+    ],
+    "answer": 0,
+    "timeLimitSec": 18,
+    "explanation": "Napisała ponad 2000 tekstów piosenek."
+  },
+  {
+    "id": "kpl_0012",
+    "category": "kultura_pl",
+    "difficulty": 4,
+    "type": "mcq",
+    "prompt": "Jak nazywa się słynny teatr muzyczny i dramatyczny w Warszawie założony w 1919 r. przez Arnolda Szyfmana?",
+    "options": [
+      "Teatr Polski",
+      "Teatr Ateneum",
+      "Teatr Dramatyczny",
+      "Teatr Kwadrat"
+    ],
+    "answer": 0,
+    "timeLimitSec": 18,
+    "explanation": "Jeden z najważniejszych teatrów repertuarowych w Polsce."
+  },
+  {
+    "id": "kpl_0013",
+    "category": "kultura_pl",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "W jakim mieście odbywa się słynny Międzynarodowy Konkurs Pianistyczny im. Fryderyka Chopina?",
+    "options": [
+      "Warszawa",
+      "Kraków",
+      "Poznań",
+      "Gdańsk"
+    ],
+    "answer": 0,
+    "timeLimitSec": 18,
+    "explanation": "Organizowany co 5 lat w Filharmonii Narodowej."
+  },
+  {
+    "id": "kpl_0014",
+    "category": "kultura_pl",
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "W jakim mieście odbywa się Międzynarodowy Konkurs Skrzypcowy im. Henryka Wieniawskiego?",
+    "options": [
+      "Poznań",
+      "Warszawa",
+      "Łódź",
+      "Toruń"
+    ],
+    "answer": 0,
+    "timeLimitSec": 18,
+    "explanation": "Najstarszy konkurs skrzypcowy na świecie (od 1935 r.)."
+  },
+  {
+    "id": "kpl_0015",
+    "category": "kultura_pl",
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "Jak nazywa się największa polska charytatywna akcja muzyczna organizowana w styczniu od 1993 roku?",
+    "options": [
+      "Wielka Orkiestra Świątecznej Pomocy (WOŚP)",
+      "Pol'and'Rock",
+      "Open'er",
+      "Caritas"
+    ],
+    "answer": 0,
+    "timeLimitSec": 18,
+    "explanation": "Wspiera przede wszystkim sprzęt medyczny dla szpitali."
+  },
+  {
+    "id": "kpl_0016",
+    "category": "kultura_pl",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Jak nazywa się znany festiwal muzyki współczesnej organizowany co roku w Gdyni na lotnisku?",
+    "options": [
+      "Open'er Festival",
+      "OFF Festival",
+      "Męskie Granie",
+      "Festiwal w Opolu"
+    ],
+    "answer": 0,
+    "timeLimitSec": 18,
+    "explanation": "Jedno z największych wydarzeń muzycznych w Europie Środkowej."
+  },
+  {
+    "id": "kpl_0017",
+    "category": "kultura_pl",
+    "difficulty": 4,
+    "type": "mcq",
+    "prompt": "Który polski reżyser teatralny zdobył sławę na świecie jako twórca „Umarłej klasy” (Teatr Cricot 2)?",
+    "options": [
+      "Tadeusz Kantor",
+      "Jerzy Grotowski",
+      "Konrad Swinarski",
+      "Krystian Lupa"
+    ],
+    "answer": 0,
+    "timeLimitSec": 18,
+    "explanation": "Kluczowa postać awangardy teatralnej XX wieku."
+  },
+  {
+    "id": "kpl_0018",
+    "category": "kultura_pl",
+    "difficulty": 4,
+    "type": "mcq",
+    "prompt": "Który polski reżyser teatralny stworzył słynną ideę „teatru ubogiego”?",
+    "options": [
+      "Jerzy Grotowski",
+      "Tadeusz Kantor",
+      "Adam Hanuszkiewicz",
+      "Jan Klata"
+    ],
+    "answer": 0,
+    "timeLimitSec": 18,
+    "explanation": "Działał m.in. w Opolu i Wrocławiu."
+  },
+  {
+    "id": "kpl_0019",
+    "category": "kultura_pl",
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "Który polski pisarz i dramaturg napisał „Tango” i „Emigrantów”?",
+    "options": [
+      "Sławomir Mrożek",
+      "Tadeusz Różewicz",
+      "Witold Gombrowicz",
+      "Stanisław Lem"
+    ],
+    "answer": 0,
+    "timeLimitSec": 18,
+    "explanation": "Mistrz groteski i absurdu."
+  },
+  {
+    "id": "kpl_0020",
+    "category": "kultura_pl",
+    "difficulty": 4,
+    "type": "mcq",
+    "prompt": "Kto napisał dramat „Kartoteka”?",
+    "options": [
+      "Tadeusz Różewicz",
+      "Sławomir Mrożek",
+      "Miron Białoszewski",
+      "Zbigniew Herbert"
+    ],
+    "answer": 0,
+    "timeLimitSec": 18,
+    "explanation": "Jeden z najważniejszych polskich dramatów powojennych."
+  },
+  {
+    "id": "kpl_0021",
+    "category": "kultura_pl",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Kto napisał „Moralność pani Dulskiej”?",
+    "options": [
+      "Gabriela Zapolska",
+      "Eliza Orzeszkowa",
+      "Maria Konopnicka",
+      "Zofia Nałkowska"
+    ],
+    "answer": 0,
+    "timeLimitSec": 18,
+    "explanation": "Słynna tragifarsa kołtuńska."
+  },
+  {
+    "id": "kpl_0022",
+    "category": "kultura_pl",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Kto napisał sztukę „Śluby panieńskie” i „Zemstę”?",
+    "options": [
+      "Aleksander Fredro",
+      "Juliusz Słowacki",
+      "Adam Mickiewicz",
+      "Stanisław Wyspiański"
+    ],
+    "answer": 0,
+    "timeLimitSec": 18,
+    "explanation": "Najwybitniejszy polski komediopisarz."
+  },
+  {
+    "id": "kpl_0023",
+    "category": "kultura_pl",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Jak nazywa się słynna polska grupa kabaretowa znana z postaci „Królowej Polski” i skeczu „Chińska restauracja” (Michał Wójcik, Marcin Wójcik)?",
+    "options": [
+      "Kabaret Ani Mru-Mru",
+      "Kabaret Moralnego Niepokoju",
+      "Kabaret Hrabi",
+      "Neo-Nówka"
+    ],
+    "answer": 0,
+    "timeLimitSec": 18,
+    "explanation": "Pochodzą z Lublina."
+  },
+  {
+    "id": "kpl_0024",
+    "category": "kultura_pl",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Który kabaret współtworzy Joanna Kołaczkowska?",
+    "options": [
+      "Kabaret Hrabi",
+      "Kabaret Ani Mru-Mru",
+      "Paranienormalni",
+      "Kabaret Smile"
+    ],
+    "answer": 0,
+    "timeLimitSec": 18,
+    "explanation": "Jeden z najbardziej lubianych polskich kabaretów współczesnych."
+  },
+  {
+    "id": "kpl_0025",
+    "category": "kultura_pl",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Który satyryk jest liderem Kabaretu Moralnego Niepokoju?",
+    "options": [
+      "Robert Górski",
+      "Tomasz Jachimek",
+      "Abelard Giza",
+      "Igor Kwiatkowski"
+    ],
+    "answer": 0,
+    "timeLimitSec": 18,
+    "explanation": "Znany też z serialu satyrycznego „Ucho Prezesa”."
+  },
+  {
+    "id": "kpl_0026",
+    "category": "kultura_pl",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Który polski aktor i muzyk zasłynął z brawurowej roli Pana Kleksa w filmach z lat 80.?",
+    "options": [
+      "Piotr Fronczewski",
+      "Tomasz Kot",
+      "Jerzy Stuhr",
+      "Marek Kondrat"
+    ],
+    "answer": 0,
+    "timeLimitSec": 18,
+    "explanation": "Stworzył też postać Franka Kimono."
+  },
+  {
+    "id": "kpl_0027",
+    "category": "kultura_pl",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Kto zagrał główną rolę profesora Zbigniewa Religi w filmie „Bogowie”?",
+    "options": [
+      "Tomasz Kot",
+      "Dawid Ogrodnik",
+      "Marcin Dorociński",
+      "Jakub Gierszał"
+    ],
+    "answer": 0,
+    "timeLimitSec": 18,
+    "explanation": "Film wyreżyserował Łukasz Palkowski."
+  },
+  {
+    "id": "kpl_0028",
+    "category": "kultura_pl",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Kto zagrał rolę wirtuoza pianistyki Władysława Szpilmana w filmie „Pianista” Romana Polańskiego?",
+    "options": [
+      "Adrien Brody",
+      "Joaquin Phoenix",
+      "Ralph Fiennes",
+      "Christian Bale"
+    ],
+    "answer": 0,
+    "timeLimitSec": 18,
+    "explanation": "Zdobył za tę rolę Oscara w 2003 roku."
+  },
+  {
+    "id": "kpl_0029",
+    "category": "kultura_pl",
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "Który polski pisarz i podróżnik napisał serię reportaży „Cesarz” i „Heban”?",
+    "options": [
+      "Ryszard Kapuściński",
+      "Wojciech Tochman",
+      "Mariusz Szczygieł",
+      "Marek Hłasko"
+    ],
+    "answer": 0,
+    "timeLimitSec": 18,
+    "explanation": "Jeden z najczęściej tłumaczonych polskich autorów."
+  },
+  {
+    "id": "kpl_0030",
+    "category": "kultura_pl",
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "Który polski poeta stworzył cykl wierszy o „Panu Cogito”?",
+    "options": [
+      "Zbigniew Herbert",
+      "Czesław Miłosz",
+      "Tadeusz Różewicz",
+      "Julian Tuwim"
+    ],
+    "answer": 0,
+    "timeLimitSec": 18,
+    "explanation": "Symbol niezależnej myśli moralnej."
+  },
+  {
+    "id": "kpl_0031",
+    "category": "kultura_pl",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Która polska aktorka wcieliła się w rolę „Kobiety Pracującej” w serialu „Czterdziestolatek”?",
+    "options": [
+      "Irena Kwiatkowska",
+      "Krystyna Sienkiewicz",
+      "Kalina Jędrusik",
+      "Barbara Krafftówna"
+    ],
+    "answer": 0,
+    "timeLimitSec": 18,
+    "explanation": "Mówiła: „Ja jestem kobieta pracująca, żadnej pracy się nie boję!”."
+  },
+  {
+    "id": "kpl_0032",
+    "category": "kultura_pl",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Kto wyreżyserował kultowy film „Seksmisja” (1984)?",
+    "options": [
+      "Juliusz Machulski",
+      "Stanisław Bareja",
+      "Sylwester Chęciński",
+      "Marek Piwowski"
+    ],
+    "answer": 0,
+    "timeLimitSec": 18,
+    "explanation": "Z Jerzym Stuhrem i Olgierdem Łukaszewiczem."
+  },
+  {
+    "id": "kpl_0033",
+    "category": "kultura_pl",
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "Kto wyreżyserował kultową komedię „Rejs” (1970)?",
+    "options": [
+      "Marek Piwowski",
+      "Stanisław Bareja",
+      "Andrzej Wajda",
+      "Janusz Morgenstern"
+    ],
+    "answer": 0,
+    "timeLimitSec": 18,
+    "explanation": "Z niezapomnianym Janem Himilsbachem i Zdzisławem Maklakiewiczem."
+  },
+  {
+    "id": "kpl_0034",
+    "category": "kultura_pl",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Który polski film wojenny Andrzeja Wajdy przedstawia tragedię oficerów zamordowanych w 1940 roku?",
+    "options": [
+      "Katyń",
+      "Kanał",
+      "Popiół i diament",
+      "Pokolenie"
+    ],
+    "answer": 0,
+    "timeLimitSec": 18,
+    "explanation": "Nominowany do Oscara za najlepszy film nieanglojęzyczny."
+  },
+  {
+    "id": "kpl_0035",
+    "category": "kultura_pl",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Który polski serial opowiada o losach rodziny Lubiczów i jest najdłuższym serialem w Polsce?",
+    "options": [
+      "Klan",
+      "M jak miłość",
+      "Na Wspólnej",
+      "Pierwsza miłość"
+    ],
+    "answer": 0,
+    "timeLimitSec": 18,
+    "explanation": "Emitowany w TVP1 od 1997 roku."
+  }
+]

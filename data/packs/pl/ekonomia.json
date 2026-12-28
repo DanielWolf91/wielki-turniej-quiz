@@ -1,0 +1,562 @@
+[
+  {
+    "id": "eko_0001",
+    "category": "ekonomia",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Co oznacza skrót PKB w ekonomii?",
+    "options": [
+      "Produkt Krajowy Brutto",
+      "Państwowy Koszt Budżetowy",
+      "Plan Krajowy Banków",
+      "Podatek Kapitałowy Brutto"
+    ],
+    "answer": 0,
+    "timeLimitSec": 18,
+    "explanation": "Mierzy wartość dóbr i usług wytworzonych na terenie kraju."
+  },
+  {
+    "id": "eko_0002",
+    "category": "ekonomia",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Co oznacza zjawisko inflacji?",
+    "options": [
+      "Wzrost ogólnego poziomu cen i spadek siły nabywczej pieniądza",
+      "Spadek cen w sklepach",
+      "Wzrost bezrobocia",
+      "Wzrost eksportu"
+    ],
+    "answer": 0,
+    "timeLimitSec": 18,
+    "explanation": "Przeciwieństwem inflacji jest deflacja."
+  },
+  {
+    "id": "eko_0003",
+    "category": "ekonomia",
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "Jak nazywa się ogólny spadek poziomu cen w gospodarce?",
+    "options": [
+      "Deflacja",
+      "Stagflacja",
+      "Hiperinflacja",
+      "Recesja"
+    ],
+    "answer": 0,
+    "timeLimitSec": 18,
+    "explanation": "Bywa groźna, bo skłania konsumentów do odkładania zakupów."
+  },
+  {
+    "id": "eko_0004",
+    "category": "ekonomia",
+    "difficulty": 4,
+    "type": "mcq",
+    "prompt": "Jak nazywa się sytuacja łącząca wysoką inflację ze stagnacją gospodarczą i bezrobociem?",
+    "options": [
+      "Stagflacja",
+      "Deflacja",
+      "Boom gospodarczy",
+      "Liberalizacja"
+    ],
+    "answer": 0,
+    "timeLimitSec": 18,
+    "explanation": "Wystąpiła np. w USA w latach 70."
+  },
+  {
+    "id": "eko_0005",
+    "category": "ekonomia",
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "Kto jest autorem klasycznego dzieła ekonomii „Bogactwo narodów” (1776)?",
+    "options": [
+      "Adam Smith",
+      "John Maynard Keynes",
+      "Karol Marks",
+      "Milton Friedman"
+    ],
+    "answer": 0,
+    "timeLimitSec": 18,
+    "explanation": "Uważany za ojca nowoczesnej ekonomii."
+  },
+  {
+    "id": "eko_0006",
+    "category": "ekonomia",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Co oznacza skrót VAT w systemie podatkowym?",
+    "options": [
+      "Value Added Tax (podatek od towarów i usług)",
+      "Verified Annual Tax",
+      "Value Asset Transfer",
+      "Vehicle Area Tax"
+    ],
+    "answer": 0,
+    "timeLimitSec": 18,
+    "explanation": "Podatek pośredni płacony na każdym etapie obrotu."
+  },
+  {
+    "id": "eko_0007",
+    "category": "ekonomia",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Która instytucja w Polsce odpowiada za politykę pieniężną i emisję złotego?",
+    "options": [
+      "Narodowy Bank Polski (NBP)",
+      "Ministerstwo Finansów",
+      "GPW",
+      "KNF"
+    ],
+    "answer": 0,
+    "timeLimitSec": 18,
+    "explanation": "Na czele NBP stoi prezes i Rada Polityki Pieniężnej."
+  },
+  {
+    "id": "eko_0008",
+    "category": "ekonomia",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Co oznacza skrót GPW w Polsce?",
+    "options": [
+      "Giełda Papierów Wartościowych w Warszawie",
+      "Główny Podatek Własności",
+      "Grupa Polskich Wydawców",
+      "Gwarancja Płynności Walut"
+    ],
+    "answer": 0,
+    "timeLimitSec": 18,
+    "explanation": "Siedziba znajduje się w Warszawie przy ul. Książęcej."
+  },
+  {
+    "id": "eko_0009",
+    "category": "ekonomia",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Jak nazywa się najstarsza i największa giełda papierów wartościowych w Nowym Jorku?",
+    "options": [
+      "NYSE (New York Stock Exchange)",
+      "NASDAQ",
+      "LSE",
+      "Euronext"
+    ],
+    "answer": 0,
+    "timeLimitSec": 18,
+    "explanation": "Mieszcząca się na Wall Street."
+  },
+  {
+    "id": "eko_0010",
+    "category": "ekonomia",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Jak nazywa się sytuacja na giełdzie charakteryzująca się długotrwałymi wzrostami cen akcji?",
+    "options": [
+      "Hossa (rynek byka)",
+      "Bessa (rynek niedźwiedzia)",
+      "Korekta",
+      "Arbitraż"
+    ],
+    "answer": 0,
+    "timeLimitSec": 18,
+    "explanation": "Niedźwiedź symbolizuje spadki — bessę."
+  },
+  {
+    "id": "eko_0011",
+    "category": "ekonomia",
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "Jak nazywa się firma działająca na giełdzie i sprzedająca swoje akcje po raz pierwszy (debiut giełdowy)?",
+    "options": [
+      "IPO (Initial Public Offering)",
+      "B2B",
+      "ROI",
+      "CEO"
+    ],
+    "answer": 0,
+    "timeLimitSec": 18,
+    "explanation": "Pierwsza oferta publiczna."
+  },
+  {
+    "id": "eko_0012",
+    "category": "ekonomia",
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "Co oznacza skrót ROI w biznesie?",
+    "options": [
+      "Return on Investment (zwrot z inwestycji)",
+      "Rate of Inflation",
+      "Risk of Income",
+      "Retail Order Index"
+    ],
+    "answer": 0,
+    "timeLimitSec": 18,
+    "explanation": "Mierzy opłacalność wydanych środków."
+  },
+  {
+    "id": "eko_0013",
+    "category": "ekonomia",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Co oznacza zasada „domniemania niewinności” w prawie karnym?",
+    "options": [
+      "Każdego uważa się za niewinnego, dopóki wina nie zostanie udowodniona prawomocnym wyrokiem",
+      "Oskarżony musi udowodnić niewinność",
+      "Kara dotyczy całej rodziny",
+      "Sąd wydaje wyrok bez rozprawy"
+    ],
+    "answer": 0,
+    "timeLimitSec": 18,
+    "explanation": "Jeden z fundamentów nowoczesnego prawa."
+  },
+  {
+    "id": "eko_0014",
+    "category": "ekonomia",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Ile trwa w Polsce kadencja Sejmu i Senatu?",
+    "options": [
+      "4 lata",
+      "5 lat",
+      "3 lata",
+      "6 lat"
+    ],
+    "answer": 0,
+    "timeLimitSec": 18,
+    "explanation": "Kadencja Prezydenta RP trwa 5 lat."
+  },
+  {
+    "id": "eko_0015",
+    "category": "ekonomia",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Ile trwa kadencja Prezydenta Rzeczypospolitej Polskiej?",
+    "options": [
+      "5 lat",
+      "4 lata",
+      "6 lat",
+      "7 lat"
+    ],
+    "answer": 0,
+    "timeLimitSec": 18,
+    "explanation": "Ta sama osoba może pełnić urząd najwyżej przez dwie kadencje."
+  },
+  {
+    "id": "eko_0016",
+    "category": "ekonomia",
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "Jak nazywa się najwyższy akt prawny w Polsce?",
+    "options": [
+      "Konstytucja RP",
+      "Ustawa budżetowa",
+      "Rozporządzenie",
+      "Kodeks cywilny"
+    ],
+    "answer": 0,
+    "timeLimitSec": 18,
+    "explanation": "Obecna obowiązuje od 1997 roku."
+  },
+  {
+    "id": "eko_0017",
+    "category": "ekonomia",
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "Z jakiego kraju pochodzi sieć sklepów meblowych IKEA?",
+    "options": [
+      "Szwecja",
+      "Dania",
+      "Norwegia",
+      "Holandia"
+    ],
+    "answer": 0,
+    "timeLimitSec": 18,
+    "explanation": "Założona w 1943 roku przez Ingvara Kamprada."
+  },
+  {
+    "id": "eko_0018",
+    "category": "ekonomia",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Z jakiego kraju pochodzi marka sportowa Adidas oraz Puma?",
+    "options": [
+      "Niemcy",
+      "USA",
+      "Francja",
+      "Włochy"
+    ],
+    "answer": 0,
+    "timeLimitSec": 18,
+    "explanation": "Założone przez dwóch braci — Adolfa i Rudolfa Dasslerów."
+  },
+  {
+    "id": "eko_0019",
+    "category": "ekonomia",
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "Z jakiego kraju pochodzi firma produkująca klocki LEGO?",
+    "options": [
+      "Dania",
+      "Szwecja",
+      "Niemcy",
+      "Finlandia"
+    ],
+    "answer": 0,
+    "timeLimitSec": 18,
+    "explanation": "Nazwa pochodzi od słów „leg godt” (baw się dobrze)."
+  },
+  {
+    "id": "eko_0020",
+    "category": "ekonomia",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Z jakiego kraju pochodzi sieć kawiarni Starbucks?",
+    "options": [
+      "USA (Seattle)",
+      "Włochy",
+      "Kanada",
+      "Wielka Brytania"
+    ],
+    "answer": 0,
+    "timeLimitSec": 18,
+    "explanation": "Pierwszy lokal otwarto w 1971 roku."
+  },
+  {
+    "id": "eko_0021",
+    "category": "ekonomia",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Z jakiego kraju pochodzi marka elektroniczna Samsung?",
+    "options": [
+      "Korea Południowa",
+      "Japonia",
+      "Chiny",
+      "Tajwan"
+    ],
+    "answer": 0,
+    "timeLimitSec": 18,
+    "explanation": "Zaczynała w 1938 roku jako firma handlowa m.in. z makaronem i suszonymi rybami."
+  },
+  {
+    "id": "eko_0022",
+    "category": "ekonomia",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Z jakiego kraju pochodzi marka odzieżowa Zara?",
+    "options": [
+      "Hiszpania",
+      "Włochy",
+      "Francja",
+      "Portugalia"
+    ],
+    "answer": 0,
+    "timeLimitSec": 18,
+    "explanation": "Należy do hiszpańskiej grupy Inditex."
+  },
+  {
+    "id": "eko_0023",
+    "category": "ekonomia",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Który bank centralny emituje wspólną walutę euro?",
+    "options": [
+      "Europejski Bank Centralny (EBC)",
+      "Bank Światowy",
+      "MFW",
+      "Bank Anglii"
+    ],
+    "answer": 0,
+    "timeLimitSec": 18,
+    "explanation": "Siedziba EBC mieści się we Frankfurcie nad Menem."
+  },
+  {
+    "id": "eko_0024",
+    "category": "ekonomia",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Jak nazywa się międzynarodowy kod waluty polskiego złotego?",
+    "options": [
+      "PLN",
+      "PLZ",
+      "ZLT",
+      "POL"
+    ],
+    "answer": 0,
+    "timeLimitSec": 18,
+    "explanation": "PLZ obowiązywał przed denominacją w 1995 roku."
+  },
+  {
+    "id": "eko_0025",
+    "category": "ekonomia",
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "W którym roku przeprowadzono ostatnią denominację złotego (obcięcie czterech zer)?",
+    "options": [
+      "1995",
+      "1990",
+      "1999",
+      "2001"
+    ],
+    "answer": 0,
+    "timeLimitSec": 18,
+    "explanation": "10 000 starych złotych zamieniono na 1 nowego złotego."
+  },
+  {
+    "id": "eko_0026",
+    "category": "ekonomia",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Jak nazywa się model biznesowy, w którym firma sprzedaje usługi innym firmom?",
+    "options": [
+      "B2B (Business-to-Business)",
+      "B2C",
+      "C2C",
+      "D2C"
+    ],
+    "answer": 0,
+    "timeLimitSec": 18,
+    "explanation": "B2C oznacza sprzedaż do konsumenta indywidualnego."
+  },
+  {
+    "id": "eko_0027",
+    "category": "ekonomia",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Jak nazywa się opłata uiszczana przez firmę za prawo do używania znanej marki i gotowego modelu sklepu?",
+    "options": [
+      "Franczyza",
+      "Licencja wolna",
+      "Leasing",
+      "Faktoring"
+    ],
+    "answer": 0,
+    "timeLimitSec": 18,
+    "explanation": "Na tym modelu działa wiele popularnych sieci kawiarni i sklepów spożywczych."
+  },
+  {
+    "id": "eko_0028",
+    "category": "ekonomia",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Jak nazywa się umowa, na mocy której przedsiębiorca płaci raty za używanie np. auta, zamiast kupować je od razu?",
+    "options": [
+      "Leasing",
+      "Kredyt hipoteczny",
+      "Hipoteka",
+      "Lokata"
+    ],
+    "answer": 0,
+    "timeLimitSec": 18,
+    "explanation": "Popularna forma finansowania w firmach."
+  },
+  {
+    "id": "eko_0029",
+    "category": "ekonomia",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Co oznacza termin „monopol”?",
+    "options": [
+      "Sytuacja, gdy na rynku działa tylko jeden dostawca danego towaru lub usługi",
+      "Podział rynku na dwie firmy",
+      "Zakaz handlu zagranicznego",
+      "Stała obniżka cen"
+    ],
+    "answer": 0,
+    "timeLimitSec": 18,
+    "explanation": "Przeciwieństwem jest doskonała konkurencja."
+  },
+  {
+    "id": "eko_0030",
+    "category": "ekonomia",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Jak nazywa się firma technologiczna założona w garażu przez Jeffa Bezosa jako księgarnia internetowa?",
+    "options": [
+      "Amazon",
+      "Google",
+      "Apple",
+      "eBay"
+    ],
+    "answer": 0,
+    "timeLimitSec": 18,
+    "explanation": "Startowała w 1994 roku w Seattle."
+  },
+  {
+    "id": "eko_0031",
+    "category": "ekonomia",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Jak nazywa się europejska waluta wspólna wprowadzona do obiegu gotówkowego w 2002 roku?",
+    "options": [
+      "Euro",
+      "ECU",
+      "Frank europejski",
+      "Marka"
+    ],
+    "answer": 0,
+    "timeLimitSec": 18,
+    "explanation": "Używana w ponad 20 państwach Europy."
+  },
+  {
+    "id": "eko_0032",
+    "category": "ekonomia",
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "Który organ Unii Europejskiej odpowiada za ochronę konkurencji i nakłada wysokie kary na monopole?",
+    "options": [
+      "Komisja Europejska",
+      "Parlament Europejski",
+      "Trybunał Obrachunkowy",
+      "Komitet Regionów"
+    ],
+    "answer": 0,
+    "timeLimitSec": 18,
+    "explanation": "Ma siedzibę w Brukseli."
+  },
+  {
+    "id": "eko_0033",
+    "category": "ekonomia",
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "Co oznacza zasada „zeroemisyjności netto” w biznesie i polityce klimatycznej?",
+    "options": [
+      "Równoważenie emisji CO₂ jej pochłanianiem lub kompensacją",
+      "Zakaz używania prądu",
+      "Całkowite zamknięcie fabryk",
+      "Podwojenie podatków"
+    ],
+    "answer": 0,
+    "timeLimitSec": 18,
+    "explanation": "Cel UE zakłada neutralność klimatyczną do 2050 roku."
+  },
+  {
+    "id": "eko_0034",
+    "category": "ekonomia",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Jak nazywa się najwyższy sąd w Polsce sprawujący nadzór nad orzecznictwem sądów powszechnych?",
+    "options": [
+      "Sąd Najwyższy",
+      "Trybunał Stanu",
+      "Naczelny Sąd Administracyjny",
+      "Rzecznik Praw Obywatelskich"
+    ],
+    "answer": 0,
+    "timeLimitSec": 18,
+    "explanation": "Siedziba znajduje się w Warszawie na placu Krasińskich."
+  },
+  {
+    "id": "eko_0035",
+    "category": "ekonomia",
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "Czym jest „dywidenda” wypłacana przez spółkę giełdową?",
+    "options": [
+      "Częścią zysku netto wypłacaną akcjonariuszom",
+      "Podatkiem od sprzedaży",
+      "Kosztem reklamy",
+      "Karą umowną"
+    ],
+    "answer": 0,
+    "timeLimitSec": 18,
+    "explanation": "Nie każda spółka wypłaca dywidendę — niektóre reinwestują cały zysk."
+  }
+]

@@ -65,6 +65,69 @@
       "icon": "⚡",
       "file": "szybkie.json",
       "color": "#F06449"
+    },
+    {
+      "id": "sztuka",
+      "name": "Sztuka i Architektura",
+      "icon": "🎨",
+      "file": "sztuka.json",
+      "color": "#E879F9"
+    },
+    {
+      "id": "jezyk",
+      "name": "Język, Przysłowia i Logika",
+      "icon": "🗣️",
+      "file": "jezyk.json",
+      "color": "#38BDF8"
+    },
+    {
+      "id": "motoryzacja",
+      "name": "Motoryzacja i Transport",
+      "icon": "🚗",
+      "file": "motoryzacja.json",
+      "color": "#FB923C"
+    },
+    {
+      "id": "przyroda",
+      "name": "Przyroda i Zwierzęta",
+      "icon": "🐾",
+      "file": "przyroda.json",
+      "color": "#4ADE80"
+    },
+    {
+      "id": "kosmos",
+      "name": "Kosmos i Astronautyka",
+      "icon": "🚀",
+      "file": "kosmos.json",
+      "color": "#818CF8"
+    },
+    {
+      "id": "ekonomia",
+      "name": "Ekonomia, Prawo i Marki",
+      "icon": "💰",
+      "file": "ekonomia.json",
+      "color": "#FACC15"
+    },
+    {
+      "id": "kultura_pl",
+      "name": "Teatr, Kabaret i Kultura PL",
+      "icon": "🎭",
+      "file": "kultura_pl.json",
+      "color": "#F43F5E"
+    },
+    {
+      "id": "militaria",
+      "name": "Militaria i Tajemnice",
+      "icon": "⚔️",
+      "file": "militaria.json",
+      "color": "#94A3B8"
+    },
+    {
+      "id": "mitologia",
+      "name": "Mitologia i Wierzenia",
+      "icon": "🏛️",
+      "file": "mitologia.json",
+      "color": "#C084FC"
     }
   ]
 }

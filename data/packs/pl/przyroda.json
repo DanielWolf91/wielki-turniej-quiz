@@ -1,0 +1,562 @@
+[
+  {
+    "id": "prz_0001",
+    "category": "przyroda",
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "Które zwierzę lądowe jest najszybsze na świecie?",
+    "options": [
+      "Gepard",
+      "Lew",
+      "Antylopa widłoroga",
+      "Struś"
+    ],
+    "answer": 0,
+    "timeLimitSec": 18,
+    "explanation": "Osiąga chwilowo ponad 100 km/h."
+  },
+  {
+    "id": "prz_0002",
+    "category": "przyroda",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Który ptak potrafi latać do tyłu?",
+    "options": [
+      "Koliber",
+      "Jerzyk",
+      "Sokół wędrowny",
+      "Jaskółka"
+    ],
+    "answer": 0,
+    "timeLimitSec": 18,
+    "explanation": "Uderza skrzydłami nawet kilkadziesiąt razy na sekundę."
+  },
+  {
+    "id": "prz_0003",
+    "category": "przyroda",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Który ptak jest najszybszy w locie nurkowym (ponad 300 km/h)?",
+    "options": [
+      "Sokół wędrowny",
+      "Orzeł przedni",
+      "Albatros",
+      "Bocian"
+    ],
+    "answer": 0,
+    "timeLimitSec": 18,
+    "explanation": "Podczas ataku pikuje z zawrotną prędkością."
+  },
+  {
+    "id": "prz_0004",
+    "category": "przyroda",
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "Który ptak ma największą rozpiętość skrzydeł wśród żyjących gatunków?",
+    "options": [
+      "Albatros wędrowny",
+      "Kondor wielki",
+      "Pelikan",
+      "Łabędź"
+    ],
+    "answer": 0,
+    "timeLimitSec": 18,
+    "explanation": "Może osiągać do 3,5 metra rozpiętości."
+  },
+  {
+    "id": "prz_0005",
+    "category": "przyroda",
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "Jak nazywa się największy obecnie żyjący gad na Ziemi?",
+    "options": [
+      "Krokodyl różańcowy",
+      "Waran z Komodo",
+      "Anakonda zielona",
+      "Pyton siatkowy"
+    ],
+    "answer": 0,
+    "timeLimitSec": 18,
+    "explanation": "Osiąga nawet ponad 6 metrów długości."
+  },
+  {
+    "id": "prz_0006",
+    "category": "przyroda",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Która jaszczurka jest największą i najcięższą jaszczurką świata?",
+    "options": [
+      "Waran z Komodo",
+      "Legwan zielony",
+      "Gekon",
+      "Kameleon"
+    ],
+    "answer": 0,
+    "timeLimitSec": 18,
+    "explanation": "Żyje na kilku wyspach w Indonezji."
+  },
+  {
+    "id": "prz_0007",
+    "category": "przyroda",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Który ssak składa jaja zamiast rodzić żywe młode (stekowiec)?",
+    "options": [
+      "Dziobak (i kolczatka)",
+      "Koala",
+      "Kangur",
+      "Wombat"
+    ],
+    "answer": 0,
+    "timeLimitSec": 18,
+    "explanation": "Występuje w Australii i na Tasmanii."
+  },
+  {
+    "id": "prz_0008",
+    "category": "przyroda",
+    "difficulty": 4,
+    "type": "mcq",
+    "prompt": "Ile komór serca ma żaba (płaz)?",
+    "options": [
+      "3 (dwa przedsionki i jedna komora)",
+      "2",
+      "4",
+      "1"
+    ],
+    "answer": 0,
+    "timeLimitSec": 18,
+    "explanation": "Ssaki i ptaki mają serce czterojamowe."
+  },
+  {
+    "id": "prz_0009",
+    "category": "przyroda",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Ile par odnóży mają owady?",
+    "options": [
+      "3 pary (6 nóg)",
+      "4 pary (8 nóg)",
+      "2 pary (4 nogi)",
+      "5 par"
+    ],
+    "answer": 0,
+    "timeLimitSec": 18,
+    "explanation": "Pajęczaki mają 4 pary odnóży."
+  },
+  {
+    "id": "prz_0010",
+    "category": "przyroda",
+    "difficulty": 4,
+    "type": "mcq",
+    "prompt": "Który gatunek zwierząt żyje najdłużej wśród kręgowców (nawet ponad 250–400 lat)?",
+    "options": [
+      "Rekin polarny",
+      "Żółw olbrzymi",
+      "Słoń indyjski",
+      "Wroniec"
+    ],
+    "answer": 0,
+    "timeLimitSec": 18,
+    "explanation": "Żyje w zimnych wodach północnego Atlantyku i Arktyki."
+  },
+  {
+    "id": "prz_0011",
+    "category": "przyroda",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Jak nazywa się największe drapieżne zwierzę lądowe świata?",
+    "options": [
+      "Niedźwiedź polarny",
+      "Tygrys syberyjski",
+      "Lew afrykański",
+      "Hiena"
+    ],
+    "answer": 0,
+    "timeLimitSec": 18,
+    "explanation": "Samce mogą ważyć ponad 600–700 kg."
+  },
+  {
+    "id": "prz_0012",
+    "category": "przyroda",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Które zwierzę ma najdłuższą ciążę wśród ssaków (ok. 22 miesiące)?",
+    "options": [
+      "Słoń afrykański",
+      "Żyrafa",
+      "Nosorożec",
+      "Kaszałot"
+    ],
+    "answer": 0,
+    "timeLimitSec": 18,
+    "explanation": "Prawie dwa lata!"
+  },
+  {
+    "id": "prz_0013",
+    "category": "przyroda",
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "Jak nazywa się największy ptak żyjący na Ziemi (nielot)?",
+    "options": [
+      "Struś afrykański",
+      "Emu",
+      "Kazuar",
+      "Nandu"
+    ],
+    "answer": 0,
+    "timeLimitSec": 18,
+    "explanation": "Ma też największe oczy wśród kręgowców lądowych."
+  },
+  {
+    "id": "prz_0014",
+    "category": "przyroda",
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "Który owad potrafi podnieść ciężar wielokrotnie większy od własnego ciała i tworzy złożone kolonie?",
+    "options": [
+      "Mrówka",
+      "Komar",
+      "Mucha",
+      "Ważka"
+    ],
+    "answer": 0,
+    "timeLimitSec": 18,
+    "explanation": "Żyją w społecznościach z podziałem na kasty."
+  },
+  {
+    "id": "prz_0015",
+    "category": "przyroda",
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "Które drzewo jest najwyższym gatunkiem drzewa na Ziemi?",
+    "options": [
+      "Sekwoja wieczniezielona",
+      "Baobab",
+      "Dąb szypułkowy",
+      "Modrzew"
+    ],
+    "answer": 0,
+    "timeLimitSec": 18,
+    "explanation": "Najwyższy okaz (Hyperion) mierzy ponad 115 m."
+  },
+  {
+    "id": "prz_0016",
+    "category": "przyroda",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Które drzewo w Polsce słynie z potężnego pnia i długowieczności (np. Bartek)?",
+    "options": [
+      "Dąb szypułkowy",
+      "Brzoza brodawkowata",
+      "Sosna zwyczajna",
+      "Wierzba"
+    ],
+    "answer": 0,
+    "timeLimitSec": 18,
+    "explanation": "Dąb Bartek rośnie w województwie świętokrzyskim."
+  },
+  {
+    "id": "prz_0017",
+    "category": "przyroda",
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "Jak nazywa się symboliczne zwierzę Puszczy Białowieskiej (największy ssak Europy)?",
+    "options": [
+      "Żubr",
+      "Łoś",
+      "Jeleń",
+      "Bóbr"
+    ],
+    "answer": 0,
+    "timeLimitSec": 18,
+    "explanation": "W XX wieku został uratowany przed całkowitym wyginięciem."
+  },
+  {
+    "id": "prz_0018",
+    "category": "przyroda",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Który drapieżny kot żyje naturalnie na wolności w Polsce (m.in. w Bieszczadach i Puszczy)?",
+    "options": [
+      "Ryś euroazjatycki",
+      "Żbik (to nie ryś)",
+      "Puma",
+      "Tygrys"
+    ],
+    "answer": 0,
+    "timeLimitSec": 18,
+    "explanation": "W Polsce żyje również mały drapieżnik żbik, ale ryś jest największym kotowatym."
+  },
+  {
+    "id": "prz_0019",
+    "category": "przyroda",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Jak nazywa się największy gryzoń Polski (i Europy), który buduje tamy i żeremia?",
+    "options": [
+      "Bóbr europejski",
+      "Piżmak",
+      "Wydra",
+      "Świstak"
+    ],
+    "answer": 0,
+    "timeLimitSec": 18,
+    "explanation": "Wydra jest łasicowatym, nie gryzoniem."
+  },
+  {
+    "id": "prz_0020",
+    "category": "przyroda",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Jak nazywa się największy gryzoń świata pochodzący z Ameryki Południowej?",
+    "options": [
+      "Kapibara",
+      "Bóbr",
+      "Szynszyla",
+      "Świnka morska"
+    ],
+    "answer": 0,
+    "timeLimitSec": 18,
+    "explanation": "Świetnie pływa i żyje w stadach."
+  },
+  {
+    "id": "prz_0021",
+    "category": "przyroda",
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "Które zwierzę afrykańskie jest najsilniej związane z rzekami i statystycznie najgroźniejsze dla ludzi wśród dużych ssaków?",
+    "options": [
+      "Hipopotam",
+      "Żyrafa",
+      "Zebra",
+      "Gepard"
+    ],
+    "answer": 0,
+    "timeLimitSec": 18,
+    "explanation": "Jest bardzo terytorialny i biega szybciej od człowieka."
+  },
+  {
+    "id": "prz_0022",
+    "category": "przyroda",
+    "difficulty": 4,
+    "type": "mcq",
+    "prompt": "Jak nazywa się jedyny ssak okryty rogowymi łuskami (często przemycany)?",
+    "options": [
+      "Łuskowiec (pangolin)",
+      "Pancernik",
+      "Mrówkojad",
+      "Tarsjusz"
+    ],
+    "answer": 0,
+    "timeLimitSec": 18,
+    "explanation": "Łuski zbudowane są z keratyny."
+  },
+  {
+    "id": "prz_0023",
+    "category": "przyroda",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Jak nazywa się zjawisko zimowego snu niedźwiedzi lub jeży?",
+    "options": [
+      "Hibernacja (lub sen zimowy)",
+      "Estywacja",
+      "Migracja",
+      "Mimikra"
+    ],
+    "answer": 0,
+    "timeLimitSec": 18,
+    "explanation": "Estywacja to z kolei sen letni w czasie upałów i suszy."
+  },
+  {
+    "id": "prz_0024",
+    "category": "przyroda",
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "Jak nazywa się zdolność bezbronnych zwierząt do upodabniania się do groźnych gatunków lub otoczenia?",
+    "options": [
+      "Mimikra",
+      "Echolokacja",
+      "Symbioza",
+      "Metamorfoza"
+    ],
+    "answer": 0,
+    "timeLimitSec": 18,
+    "explanation": "Np. motyle przypominające liście."
+  },
+  {
+    "id": "prz_0025",
+    "category": "przyroda",
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "Jak nazywa się wzajemnie korzystne współżycie dwóch różnych gatunków (np. błazenka i ukwiała)?",
+    "options": [
+      "Symbioza (mutualizm)",
+      "Pasożytnictwo",
+      "Konkurencja",
+      "Drapieżnictwo"
+    ],
+    "answer": 0,
+    "timeLimitSec": 18,
+    "explanation": "Oba organizmy odnoszą korzyść."
+  },
+  {
+    "id": "prz_0026",
+    "category": "przyroda",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Które z poniższych zwierząt potrafi używać echolokacji w ciemności?",
+    "options": [
+      "Delfin i nietoperz",
+      "Orzeł i sowa",
+      "Kameleon i żaba",
+      "Wilk i lis"
+    ],
+    "answer": 0,
+    "timeLimitSec": 18,
+    "explanation": "Wysyłają ultradźwięki i odbierają echo od przeszkód."
+  },
+  {
+    "id": "prz_0027",
+    "category": "przyroda",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Jak nazywa się największa rafa koralowa na świecie?",
+    "options": [
+      "Wielka Rafa Koralowa (Australia)",
+      "Rafa Morza Czerwonego",
+      "Rafa Belize",
+      "Rafa Malediwska"
+    ],
+    "answer": 0,
+    "timeLimitSec": 18,
+    "explanation": "Widoczna nawet z orbity okołoziemskiej."
+  },
+  {
+    "id": "prz_0028",
+    "category": "przyroda",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Które zwierzę ma najdłuższy język proporcjonalnie do ciała do łapania owadów?",
+    "options": [
+      "Kameleon",
+      "Żaba",
+      "Dzięcioł",
+      "Mrówkojad"
+    ],
+    "answer": 0,
+    "timeLimitSec": 18,
+    "explanation": "Wystrzeliwuje go z ogromnym przyspieszeniem."
+  },
+  {
+    "id": "prz_0029",
+    "category": "przyroda",
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "Z jakiego zwierzęcia pozyskuje się tradycyjnie naturalny jedwab?",
+    "options": [
+      "Z kokonów jedwabnika morwowego",
+      "Z pająków krzyżaków",
+      "Z pszczół",
+      "Z motyli monarchów"
+    ],
+    "answer": 0,
+    "timeLimitSec": 18,
+    "explanation": "Hodowlę rozpoczęto w starożytnych Chinach."
+  },
+  {
+    "id": "prz_0030",
+    "category": "przyroda",
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "Ile kończyn ma ośmiornica?",
+    "options": [
+      "8 ramion",
+      "10 ramion",
+      "6 ramion",
+      "12 ramion"
+    ],
+    "answer": 0,
+    "timeLimitSec": 18,
+    "explanation": "Kałamarnice mają z kolei 8 ramion i 2 dłuższe macki (razem 10)."
+  },
+  {
+    "id": "prz_0031",
+    "category": "przyroda",
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "Który największy polski ptak drapieżny jest pierwowzorem białego orła na godle Polski?",
+    "options": [
+      "Bielik",
+      "Sokół wędrowny",
+      "Jastrząb",
+      "Pustułka"
+    ],
+    "answer": 0,
+    "timeLimitSec": 18,
+    "explanation": "Bielik nie jest orłem właściwym, lecz orłanem."
+  },
+  {
+    "id": "prz_0032",
+    "category": "przyroda",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Jak nazywa się gatunek grzyba jadalnego z białym trzonem i brązowym kapeluszem uważany za „króla lasu”?",
+    "options": [
+      "Borowik szlachetny (prawdziwek)",
+      "Kurka",
+      "Maślak",
+      "Koźlarz"
+    ],
+    "answer": 0,
+    "timeLimitSec": 18,
+    "explanation": "Jeden z najbardziej cenionych grzybów w Polsce."
+  },
+  {
+    "id": "prz_0033",
+    "category": "przyroda",
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "Która roślina owadożerna występuje naturalnie na torfowiskach w Polsce?",
+    "options": [
+      "Rosiczka",
+      "Muchołówka amerykańska",
+      "Dzbanecznik",
+      "Raflezja"
+    ],
+    "answer": 0,
+    "timeLimitSec": 18,
+    "explanation": "Łapie drobne owady lepkimi kropelkami na liściach."
+  },
+  {
+    "id": "prz_0034",
+    "category": "przyroda",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Który las tropikalny wytwarza ogromną część wilgoci i tlenu na Ziemi i leży głównie w Brazylii?",
+    "options": [
+      "Puszcza Amazońska",
+      "Tajga",
+      "Las Kongijski",
+      "Pampa"
+    ],
+    "answer": 0,
+    "timeLimitSec": 18,
+    "explanation": "Największy las równikowy świata."
+  },
+  {
+    "id": "prz_0035",
+    "category": "przyroda",
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "Ile żołądków (przedżołądków/komór) ma krowa jako przeżuwacz?",
+    "options": [
+      "4",
+      "2",
+      "3",
+      "6"
+    ],
+    "answer": 0,
+    "timeLimitSec": 18,
+    "explanation": "Żwacz, czepiec, księgi i trawieniec."
+  }
+]

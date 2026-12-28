@@ -1,0 +1,562 @@
+[
+  {
+    "id": "mil_0001",
+    "category": "militaria",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Jak nazywała się niemiecka elektromechaniczna maszyna szyfrująca z czasów II wojny światowej?",
+    "options": [
+      "Enigma",
+      "Lorenz",
+      "Colossus",
+      "SIGABA"
+    ],
+    "answer": 0,
+    "timeLimitSec": 18,
+    "explanation": "Jej szyfr złamali polscy matematycy Rejewski, Różycki i Zygalski."
+  },
+  {
+    "id": "mil_0002",
+    "category": "militaria",
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "Jak nazywał się brytyjski ośrodek kryptologiczny, w którym pracował Alan Turing?",
+    "options": [
+      "Bletchley Park",
+      "MI6 Vauxhall",
+      "Pentagon",
+      "Fort Meade"
+    ],
+    "answer": 0,
+    "timeLimitSec": 18,
+    "explanation": "Odegrał kluczową rolę w skróceniu II wojny światowej."
+  },
+  {
+    "id": "mil_0003",
+    "category": "militaria",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Jak nazywała się słynna brytyjska agencja wywiadu zagranicznego (znana m.in. z filmów o Jamesie Bondzie)?",
+    "options": [
+      "MI6 (SIS)",
+      "CIA",
+      "FSB",
+      "Mossad"
+    ],
+    "answer": 0,
+    "timeLimitSec": 18,
+    "explanation": "MI5 zajmuje się kontrwywiadem wewnątrz kraju."
+  },
+  {
+    "id": "mil_0004",
+    "category": "militaria",
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "Jak nazywa się główna amerykańska agencja wywiadowcza (Central Intelligence Agency)?",
+    "options": [
+      "CIA",
+      "FBI",
+      "NSA",
+      "DEA"
+    ],
+    "answer": 0,
+    "timeLimitSec": 18,
+    "explanation": "FBI zajmuje się przestępczością federalną i kontrwywiadem w USA."
+  },
+  {
+    "id": "mil_0005",
+    "category": "militaria",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Jak nazywa się słynna agencja wywiadowcza Izraela?",
+    "options": [
+      "Mossad",
+      "CIA",
+      "MI6",
+      "BND"
+    ],
+    "answer": 0,
+    "timeLimitSec": 18,
+    "explanation": "Założona w 1949 roku."
+  },
+  {
+    "id": "mil_0006",
+    "category": "militaria",
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "Jak nazywał się najsłynniejszy średniowieczny zakon rycerski powstały do ochrony pielgrzymów do Jerozolimy (rozwiązany w 1312 r.)?",
+    "options": [
+      "Templariusze",
+      "Krzyżacy",
+      "Joannici",
+      "Bożogrobcy"
+    ],
+    "answer": 0,
+    "timeLimitSec": 18,
+    "explanation": "Wokół ich skarbu narosło mnóstwo legend."
+  },
+  {
+    "id": "mil_0007",
+    "category": "militaria",
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "Jak nazywał się słynny grecki oddział piechoty walczący w zwartym szyku z długimi włóczniami?",
+    "options": [
+      "Falanga",
+      "Legion",
+      "Huzaria",
+      "Szarża"
+    ],
+    "answer": 0,
+    "timeLimitSec": 18,
+    "explanation": "Wyposażeni w długie włócznie (sarisy) i ciężkie tarcze."
+  },
+  {
+    "id": "mil_0008",
+    "category": "militaria",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Jak nazywała się ciężka polska jazda z charakterystycznymi skrzydłami na zbrojach lub siodłach?",
+    "options": [
+      "Husaria",
+      "Pancerni",
+      "Lisowczycy",
+      "Piechota wybraniecka"
+    ],
+    "answer": 0,
+    "timeLimitSec": 18,
+    "explanation": "Uważana za jedną z najskuteczniejszych formacji kawalerii w historii."
+  },
+  {
+    "id": "mil_0009",
+    "category": "militaria",
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "Jak nazywał się słynny polski samolot bombowy sprzed II wojny światowej?",
+    "options": [
+      "PZL.37 Łoś",
+      "PZL P.11",
+      "Spitfire",
+      "Ił-2"
+    ],
+    "answer": 0,
+    "timeLimitSec": 18,
+    "explanation": "Jeden z najnowocześniejszych bombowców swojej epoki."
+  },
+  {
+    "id": "mil_0010",
+    "category": "militaria",
+    "difficulty": 4,
+    "type": "mcq",
+    "prompt": "Jak nazywał się słynny polski myśliwiec walczący we wrześniu 1939 roku?",
+    "options": [
+      "PZL P.11",
+      "PZL.37 Łoś",
+      "Hurricane",
+      "Messerschmitt Bf 109"
+    ],
+    "answer": 0,
+    "timeLimitSec": 18,
+    "explanation": "Charakterystyczne skrzydło Puławskiego."
+  },
+  {
+    "id": "mil_0011",
+    "category": "militaria",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Który dywizjon myśliwski RAF złożony z polskich pilotów był najskuteczniejszą jednostką Bitwy o Anglię?",
+    "options": [
+      "Dywizjon 303",
+      "Dywizjon 302",
+      "Dywizjon 308",
+      "Dywizjon 300"
+    ],
+    "answer": 0,
+    "timeLimitSec": 18,
+    "explanation": "Zestrzelił oficjalnie 126 niemieckich samolotów."
+  },
+  {
+    "id": "mil_0012",
+    "category": "militaria",
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "Jak nazywała się niemiecka operacja ataku na ZSRR rozpoczęta 22 czerwca 1941 roku?",
+    "options": [
+      "Operacja Barbarossa",
+      "Operacja Overlord",
+      "Operacja Market Garden",
+      "Operacja Sea Lion"
+    ],
+    "answer": 0,
+    "timeLimitSec": 18,
+    "explanation": "Największa operacja lądowa w historii wojen."
+  },
+  {
+    "id": "mil_0013",
+    "category": "militaria",
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "Jak nazywała się słynna operacja powietrznodesantowa aliantów w Holandii w 1944 roku (z udziałem polskiej brygady gen. Sosabowskiego)?",
+    "options": [
+      "Operacja Market Garden",
+      "Operacja Torch",
+      "Operacja Dragoon",
+      "Operacja Husky"
+    ],
+    "answer": 0,
+    "timeLimitSec": 18,
+    "explanation": "Przedstawiona w filmie „O jeden most za daleko”."
+  },
+  {
+    "id": "mil_0014",
+    "category": "militaria",
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "Jak nazywała się największa bitwa pancerna w historii (1943)?",
+    "options": [
+      "Bitwa na Łuku Kurskim",
+      "Bitwa pod El-Alamein",
+      "Bitwa w Ardenach",
+      "Bitwa pod Gazalą"
+    ],
+    "answer": 0,
+    "timeLimitSec": 18,
+    "explanation": "Starcia pancerne pod Prochorowką przeszły do historii."
+  },
+  {
+    "id": "mil_0015",
+    "category": "militaria",
+    "difficulty": 4,
+    "type": "mcq",
+    "prompt": "Jak nazywał się największy japoński pancernik II wojny światowej (zatopiony w 1945 r.)?",
+    "options": [
+      "Yamato",
+      "Bismarck",
+      "Tirpitz",
+      "Missouri"
+    ],
+    "answer": 0,
+    "timeLimitSec": 18,
+    "explanation": "Posiadał działa głównego kalibru aż 460 mm."
+  },
+  {
+    "id": "mil_0016",
+    "category": "militaria",
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "Jak nazywał się słynny niemiecki pancernik zatopiony przez Royal Navy na Atlantyku w maju 1941 r.?",
+    "options": [
+      "Bismarck",
+      "Graf Spee",
+      "Scharnhorst",
+      "Gneisenau"
+    ],
+    "answer": 0,
+    "timeLimitSec": 18,
+    "explanation": "W pościgu uczestniczył m.in. polski niszczyciel ORP Piorun."
+  },
+  {
+    "id": "mil_0017",
+    "category": "militaria",
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "Jak nazywał się tajemniczy niezidentyfikowany rękopis z XV wieku pełen nieznanego pisma i dziwnych roślin?",
+    "options": [
+      "Manuskrypt Voynicha",
+      "Kodeks Gigas",
+      "Zwoje znad Morza Martwego",
+      "Kamień z Rosetty"
+    ],
+    "answer": 0,
+    "timeLimitSec": 18,
+    "explanation": "Do dziś nie udało się go wiarygodnie odszyfrować."
+  },
+  {
+    "id": "mil_0018",
+    "category": "militaria",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Jak nazywa się słynna płyta z trzema wersjami tego samego dekretu, dzięki której odczytano egipskie hieroglify?",
+    "options": [
+      "Kamień z Rosetty",
+      "Stele Hammurabiego",
+      "Tabliczka z Pylos",
+      "Dysk z Fajstos"
+    ],
+    "answer": 0,
+    "timeLimitSec": 18,
+    "explanation": "Odczytany przez Jeana-François Champolliona w 1822 r."
+  },
+  {
+    "id": "mil_0019",
+    "category": "militaria",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Jak nazywa się słynna gigantyczna „armia” z wypalonej gliny strzegąca grobowca pierwszego cesarza Chin?",
+    "options": [
+      "Armia Terakotowa",
+      "Gwardia Cesarska",
+      "Kamienni Rycerze",
+      "Armia Jadeitowa"
+    ],
+    "answer": 0,
+    "timeLimitSec": 18,
+    "explanation": "Ponad 8000 figur żołnierzy, koni i rydwanów w Xi'an."
+  },
+  {
+    "id": "mil_0020",
+    "category": "militaria",
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "Jak nazywa się tajemnicza linia fortyfikacji zbudowana przez Francję przed II wojną światową?",
+    "options": [
+      "Linia Maginota",
+      "Linia Zygfryda",
+      "Wał Atlantycki",
+      "Linia Gustawa"
+    ],
+    "answer": 0,
+    "timeLimitSec": 18,
+    "explanation": "Niemcy ominęli ją w 1940 roku przez Ardeny."
+  },
+  {
+    "id": "mil_0021",
+    "category": "militaria",
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "Jak nazywał się słynny średniowieczny system fortyfikacji obronnych chroniący południową granicę Polski (Kazimierz Wielki)?",
+    "options": [
+      "Szlak Orlich Gniazd",
+      "Wał Pomorski",
+      "Linia Mołotowa",
+      "Twierdza Modlin"
+    ],
+    "answer": 0,
+    "timeLimitSec": 18,
+    "explanation": "M.in. Ogrodzieniec, Bobolice, Olsztyn i Mirów."
+  },
+  {
+    "id": "mil_0022",
+    "category": "militaria",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Jak nazywał się słynny polski oficer wywiadu AK, który dobrowolnie wszedł do KL Auschwitz, aby napisać raport?",
+    "options": [
+      "Witold Pilecki",
+      "Jan Karski",
+      "Stefan Rowecki",
+      "Tadeusz Bór-Komorowski"
+    ],
+    "answer": 0,
+    "timeLimitSec": 18,
+    "explanation": "Autor pierwszych raportów o Holokauście."
+  },
+  {
+    "id": "mil_0023",
+    "category": "militaria",
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "Jak nazywał się polski kurier Podziemia, który osobiście poinformował prezydenta USA Roosevelta o zagładzie Żydów?",
+    "options": [
+      "Jan Karski",
+      "Witold Pilecki",
+      "Marian Rejewski",
+      "Józef Beck"
+    ],
+    "answer": 0,
+    "timeLimitSec": 18,
+    "explanation": "Słynny emisariusz Polskiego Państwa Podziemnego."
+  },
+  {
+    "id": "mil_0024",
+    "category": "militaria",
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "Jak nazywał się legendarny japoński miecz używany przez samurajów?",
+    "options": [
+      "Katana",
+      "Wakizashi",
+      "Gladius",
+      "Klejmor"
+    ],
+    "answer": 0,
+    "timeLimitSec": 18,
+    "explanation": "Charakterystycznie zakrzywiona jednosieczna głownia."
+  },
+  {
+    "id": "mil_0025",
+    "category": "militaria",
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "Jak nazywał się klasyczny krótki miecz rzymskich legionistów?",
+    "options": [
+      "Gladius",
+      "Katana",
+      "Szabla",
+      "Rapier"
+    ],
+    "answer": 0,
+    "timeLimitSec": 18,
+    "explanation": "Idealny do pchnięć w zwartym szyku."
+  },
+  {
+    "id": "mil_0026",
+    "category": "militaria",
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "Jak nazywa się wielka średniowieczna machina oblężnicza wyrzucająca kamienie za pomocą przeciwwagi?",
+    "options": [
+      "Trebusz",
+      "Balista",
+      "Taran",
+      "Katapulta torsyjna"
+    ],
+    "answer": 0,
+    "timeLimitSec": 18,
+    "explanation": "Najpotężniejsza broń oblężnicza przed upowszechnieniem armat."
+  },
+  {
+    "id": "mil_0027",
+    "category": "militaria",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "W jakim amerykańskim stanie leży słynna tajna baza wojskowa „Strefa 51” (Area 51)?",
+    "options": [
+      "Nevada",
+      "Arizona",
+      "Nowy Meksyk",
+      "Kalifornia"
+    ],
+    "answer": 0,
+    "timeLimitSec": 18,
+    "explanation": "Obok wyschniętego jeziora Groom Lake."
+  },
+  {
+    "id": "mil_0028",
+    "category": "militaria",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Jak nazywa się słynny szyfr podstawieniowy przesuwający litery alfabetu o stałą liczbę pozycji?",
+    "options": [
+      "Szyfr Cezara",
+      "Szyfr Vigenère'a",
+      "RSA",
+      "AES"
+    ],
+    "answer": 0,
+    "timeLimitSec": 18,
+    "explanation": "Używany przez Juliusza Cezara w korespondencji wojskowej."
+  },
+  {
+    "id": "mil_0029",
+    "category": "militaria",
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "Jak nazywa się najstarszy sojusz wojskowy w Europie Północnej i Atlantyku utworzony w 1949 roku?",
+    "options": [
+      "NATO",
+      "ONZ",
+      "OBWE",
+      "UE"
+    ],
+    "answer": 0,
+    "timeLimitSec": 18,
+    "explanation": "Organizacja Traktatu Północnoatlantyckiego."
+  },
+  {
+    "id": "mil_0030",
+    "category": "militaria",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "W którym roku Polska przystąpiła do sojuszu NATO?",
+    "options": [
+      "1999",
+      "2004",
+      "1995",
+      "1991"
+    ],
+    "answer": 0,
+    "timeLimitSec": 18,
+    "explanation": "12 marca 1999 roku razem z Czechami i Węgrami."
+  },
+  {
+    "id": "mil_0031",
+    "category": "militaria",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Jak nazywała się starożytna biblioteka w Egipcie, która spłonęła i była największą skarbnicą wiedzy antyku?",
+    "options": [
+      "Biblioteka Aleksandryjska",
+      "Biblioteka w Pergamonie",
+      "Biblioteka w Niniwie",
+      "Biblioteka Celsusa"
+    ],
+    "answer": 0,
+    "timeLimitSec": 18,
+    "explanation": "Założona w III wieku p.n.e."
+  },
+  {
+    "id": "mil_0032",
+    "category": "militaria",
+    "difficulty": 5,
+    "type": "mcq",
+    "prompt": "Jak nazywa się najsłynniejsza średniowieczna twierdza krzyżowców na Bliskim Wschodzie (w Syrii)?",
+    "options": [
+      "Krak des Chevaliers",
+      "Malbork",
+      "Masada",
+      "Acre"
+    ],
+    "answer": 0,
+    "timeLimitSec": 18,
+    "explanation": "Uznawana za najlepiej zachowany zamek krzyżowców."
+  },
+  {
+    "id": "mil_0033",
+    "category": "militaria",
+    "difficulty": 4,
+    "type": "mcq",
+    "prompt": "Jak nazywa się żydowska twierdza na pustyni Judzkiej oblegana przez Rzymian w 73 r. n.e.?",
+    "options": [
+      "Masada",
+      "Jerycho",
+      "Krak des Chevaliers",
+      "Akkal"
+    ],
+    "answer": 0,
+    "timeLimitSec": 18,
+    "explanation": "Wpisana na listę UNESCO."
+  },
+  {
+    "id": "mil_0034",
+    "category": "militaria",
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "Który system satelitarny jest europejską alternatywą dla amerykańskiego GPS?",
+    "options": [
+      "Galileo",
+      "GLONASS",
+      "BeiDou",
+      "Starlink"
+    ],
+    "answer": 0,
+    "timeLimitSec": 18,
+    "explanation": "GLONASS jest rosyjski, a BeiDou chiński."
+  },
+  {
+    "id": "mil_0035",
+    "category": "militaria",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Jak nazywa się tajemnicza struktura z ogromnych głazów w południowej Anglii sprzed ok. 4500 lat?",
+    "options": [
+      "Stonehenge",
+      "Carnac",
+      "Newgrange",
+      "Avebury"
+    ],
+    "answer": 0,
+    "timeLimitSec": 18,
+    "explanation": "Prawdopodobnie pełniła funkcję obserwatorium astronomicznego i miejsca kultu."
+  }
+]

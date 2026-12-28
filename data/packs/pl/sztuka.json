@@ -1,0 +1,578 @@
+[
+  {
+    "id": "art_0001",
+    "category": "sztuka",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Kto namalował obraz „Mona Lisa” oraz „Ostatnia Wieczerza”?",
+    "options": [
+      "Leonardo da Vinci",
+      "Michał Anioł",
+      "Rafael Santi",
+      "Botticelli"
+    ],
+    "answer": 0,
+    "timeLimitSec": 18,
+    "explanation": "Mona Lisa znajduje się w paryskim Luwrze."
+  },
+  {
+    "id": "art_0002",
+    "category": "sztuka",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Kto namalował freski na sklepieniu Kaplicy Sykstyńskiej w Watykanie?",
+    "options": [
+      "Michał Anioł",
+      "Rafael Santi",
+      "Leonardo da Vinci",
+      "Caravaggio"
+    ],
+    "answer": 0,
+    "timeLimitSec": 18,
+    "explanation": "Prace trwały w latach 1508–1512."
+  },
+  {
+    "id": "art_0003",
+    "category": "sztuka",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Kto wyrzeźbił słynną marmurową „Pietę” oraz „Dawida”?",
+    "options": [
+      "Michał Anioł",
+      "Donatello",
+      "Gian Lorenzo Bernini",
+      "Antonio Canova"
+    ],
+    "answer": 0,
+    "timeLimitSec": 18,
+    "explanation": "Marmurowy Dawid stoi we Florencji."
+  },
+  {
+    "id": "art_0004",
+    "category": "sztuka",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Kto namalował „Gwiaździstą noc” i „Słoneczniki”?",
+    "options": [
+      "Vincent van Gogh",
+      "Claude Monet",
+      "Paul Gauguin",
+      "Paul Cézanne"
+    ],
+    "answer": 0,
+    "timeLimitSec": 18,
+    "explanation": "Ikona postimpresjonizmu."
+  },
+  {
+    "id": "art_0005",
+    "category": "sztuka",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Kto namalował „Krzyk” (1893)?",
+    "options": [
+      "Edvard Munch",
+      "Gustav Klimt",
+      "Egon Schiele",
+      "Wassily Kandinsky"
+    ],
+    "answer": 0,
+    "timeLimitSec": 18,
+    "explanation": "Norweski malarz ekspresjonista."
+  },
+  {
+    "id": "art_0006",
+    "category": "sztuka",
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "Kto jest autorem obrazu „Pocałunek” (1908) z wykorzystaniem płatków złota?",
+    "options": [
+      "Gustav Klimt",
+      "Alfons Mucha",
+      "Henri Matisse",
+      "Pablo Picasso"
+    ],
+    "answer": 0,
+    "timeLimitSec": 18,
+    "explanation": "Czołowe dzieło wiedeńskiej secesji."
+  },
+  {
+    "id": "art_0007",
+    "category": "sztuka",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Kto namalował „Trwałość pamięci” z miękkimi, rozpływającymi się zegarami?",
+    "options": [
+      "Salvador Dalí",
+      "René Magritte",
+      "Joan Miró",
+      "Max Ernst"
+    ],
+    "answer": 0,
+    "timeLimitSec": 18,
+    "explanation": "Słynne dzieło surrealizmu."
+  },
+  {
+    "id": "art_0008",
+    "category": "sztuka",
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "Kto namalował „Guernicę” — protest przeciwko wojnie domowej w Hiszpanii?",
+    "options": [
+      "Pablo Picasso",
+      "Francisco Goya",
+      "Diego Velázquez",
+      "El Greco"
+    ],
+    "answer": 0,
+    "timeLimitSec": 18,
+    "explanation": "Powstała w 1937 roku."
+  },
+  {
+    "id": "art_0009",
+    "category": "sztuka",
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "Kto namalował „Dziewczynę z perłą”?",
+    "options": [
+      "Johannes Vermeer",
+      "Rembrandt",
+      "Frans Hals",
+      "Jan Steen"
+    ],
+    "answer": 0,
+    "timeLimitSec": 18,
+    "explanation": "Obraz znajduje się w muzeum Mauritshuis w Hadze."
+  },
+  {
+    "id": "art_0010",
+    "category": "sztuka",
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "Kto jest autorem obrazu „Straż nocna”?",
+    "options": [
+      "Rembrandt van Rijn",
+      "Peter Paul Rubens",
+      "Johannes Vermeer",
+      "Hieronim Bosch"
+    ],
+    "answer": 0,
+    "timeLimitSec": 18,
+    "explanation": "Jedno z najsłynniejszych dzieł holenderskiego Złotego Wieku."
+  },
+  {
+    "id": "art_0011",
+    "category": "sztuka",
+    "difficulty": 4,
+    "type": "mcq",
+    "prompt": "Kto namalował „Ogród rozkoszy ziemskich”?",
+    "options": [
+      "Hieronim Bosch",
+      "Pieter Bruegel",
+      "Albrecht Dürer",
+      "Lucas Cranach"
+    ],
+    "answer": 0,
+    "timeLimitSec": 18,
+    "explanation": "Niezwykły tryptyk pełen fantastycznych symboli."
+  },
+  {
+    "id": "art_0012",
+    "category": "sztuka",
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "Kto namalował „Narodziny Wenus”?",
+    "options": [
+      "Sandro Botticelli",
+      "Tycjan",
+      "Andrea Mantegna",
+      "Fra Angelico"
+    ],
+    "answer": 0,
+    "timeLimitSec": 18,
+    "explanation": "Obraz znajduje się w Galerii Uffizi we Florencji."
+  },
+  {
+    "id": "art_0013",
+    "category": "sztuka",
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "Kto namalował „Impresja, wschód słońca”, od którego wzięła nazwę cała epoka?",
+    "options": [
+      "Claude Monet",
+      "Pierre-Auguste Renoir",
+      "Edgar Degas",
+      "Édouard Manet"
+    ],
+    "answer": 0,
+    "timeLimitSec": 18,
+    "explanation": "Namalowany w 1872 roku w Hawrze."
+  },
+  {
+    "id": "art_0014",
+    "category": "sztuka",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Kto namalował „Dama z gronostajem” (znajdujący się w Krakowie)?",
+    "options": [
+      "Leonardo da Vinci",
+      "Rafael Santi",
+      "Tycjan",
+      "Caravaggio"
+    ],
+    "answer": 0,
+    "timeLimitSec": 18,
+    "explanation": "Najcenniejszy obraz w polskich zbiorach (Muzeum Czartoryskich)."
+  },
+  {
+    "id": "art_0015",
+    "category": "sztuka",
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "W jakim mieście znajduje się muzeum Prado?",
+    "options": [
+      "Madryt",
+      "Barcelona",
+      "Sewilla",
+      "Lizbona"
+    ],
+    "answer": 0,
+    "timeLimitSec": 18,
+    "explanation": "Jedno z najważniejszych muzeów malarstwa na świecie."
+  },
+  {
+    "id": "art_0016",
+    "category": "sztuka",
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "W jakim mieście znajduje się muzeum Ermitaż?",
+    "options": [
+      "Petersburg",
+      "Moskwa",
+      "Kijów",
+      "Ryga"
+    ],
+    "answer": 0,
+    "timeLimitSec": 18,
+    "explanation": "Mieszczący się m.in. w dawnym Pałacu Zimowym."
+  },
+  {
+    "id": "art_0017",
+    "category": "sztuka",
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "W jakim mieście znajduje się muzeum Uffizi?",
+    "options": [
+      "Florencja",
+      "Rzym",
+      "Wenecja",
+      "Mediolan"
+    ],
+    "answer": 0,
+    "timeLimitSec": 18,
+    "explanation": "Słynie z arcydzieł włoskiego renesansu."
+  },
+  {
+    "id": "art_0018",
+    "category": "sztuka",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Który architekt zaprojektował niedokończoną bazylikę Sagrada Família w Barcelonie?",
+    "options": [
+      "Antoni Gaudí",
+      "Santiago Calatrava",
+      "Renzo Piano",
+      "Frank Gehry"
+    ],
+    "answer": 0,
+    "timeLimitSec": 18,
+    "explanation": "Budowa trwa od 1882 roku."
+  },
+  {
+    "id": "art_0019",
+    "category": "sztuka",
+    "difficulty": 4,
+    "type": "mcq",
+    "prompt": "Kto zaprojektował futurystyczne Muzeum Guggenheima w Bilbao?",
+    "options": [
+      "Frank Gehry",
+      "Zaha Hadid",
+      "Norman Foster",
+      "Le Corbusier"
+    ],
+    "answer": 0,
+    "timeLimitSec": 18,
+    "explanation": "Okryte falującymi płytami z tytanu."
+  },
+  {
+    "id": "art_0020",
+    "category": "sztuka",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Jak nazywa się styl architektoniczny z wysokimi ostrołukami, witrażami i przyporami?",
+    "options": [
+      "Gotyk",
+      "Romanizm",
+      "Barok",
+      "Klasycyzm"
+    ],
+    "answer": 0,
+    "timeLimitSec": 18,
+    "explanation": "Przykładem jest katedra Notre-Dame w Paryżu."
+  },
+  {
+    "id": "art_0021",
+    "category": "sztuka",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Który styl architektoniczny charakteryzują bogate złocenia, dynamika i liczne rzeźby?",
+    "options": [
+      "Barok",
+      "Renesans",
+      "Minimalizm",
+      "Bauhaus"
+    ],
+    "answer": 0,
+    "timeLimitSec": 18,
+    "explanation": "Dominował w Europie od końca XVI do XVIII wieku."
+  },
+  {
+    "id": "art_0022",
+    "category": "sztuka",
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "Jak nazywa się rzymska świątynia wszystkich bogów ze słynną betonową kopułą z okulusem?",
+    "options": [
+      "Panteon",
+      "Koloseum",
+      "Partenon",
+      "Forum Romanum"
+    ],
+    "answer": 0,
+    "timeLimitSec": 18,
+    "explanation": "Partenon znajduje się w Atenach."
+  },
+  {
+    "id": "art_0023",
+    "category": "sztuka",
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "Jak nazywa się świątynia Ateny na ateńskim Akropolu?",
+    "options": [
+      "Partenon",
+      "Panteon",
+      "Erechtejon",
+      "Propyleje"
+    ],
+    "answer": 0,
+    "timeLimitSec": 18,
+    "explanation": "Zbudowany w V wieku p.n.e."
+  },
+  {
+    "id": "art_0024",
+    "category": "sztuka",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "W jakim mieście znajduje się Tadź Mahal?",
+    "options": [
+      "Agra (Indie)",
+      "New Delhi",
+      "Jaipur",
+      "Mumbaj"
+    ],
+    "answer": 0,
+    "timeLimitSec": 18,
+    "explanation": "Mauzoleum z białego marmuru zbudowane przez Szahdżahana."
+  },
+  {
+    "id": "art_0025",
+    "category": "sztuka",
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "Który nurt artystyczny początku XX wieku reprezentują obrazy z rozbitymi na sześciany formami (Picasso, Braque)?",
+    "options": [
+      "Kubizm",
+      "Fowizm",
+      "Surrealizm",
+      "Pop-art"
+    ],
+    "answer": 0,
+    "timeLimitSec": 18,
+    "explanation": "Zrewolucjonizował spojrzenie na perspektywę."
+  },
+  {
+    "id": "art_0026",
+    "category": "sztuka",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Kto jest czołowym przedstawicielem pop-artu (puszki zupy Campbell, portrety Marilyn Monroe)?",
+    "options": [
+      "Andy Warhol",
+      "Roy Lichtenstein",
+      "Jackson Pollock",
+      "Banksy"
+    ],
+    "answer": 0,
+    "timeLimitSec": 18,
+    "explanation": "Tworzył metodą serigrafii."
+  },
+  {
+    "id": "art_0027",
+    "category": "sztuka",
+    "difficulty": 4,
+    "type": "mcq",
+    "prompt": "Który amerykański malarz zasłynął techniką rozchlapywania farby (action painting)?",
+    "options": [
+      "Jackson Pollock",
+      "Mark Rothko",
+      "Edward Hopper",
+      "Jasper Johns"
+    ],
+    "answer": 0,
+    "timeLimitSec": 18,
+    "explanation": "Klasyk ekspresjonizmu abstrakcyjnego."
+  },
+  {
+    "id": "art_0028",
+    "category": "sztuka",
+    "difficulty": 4,
+    "type": "mcq",
+    "prompt": "Kto namalował „Nocne marki” (Nighthawks) — scenę w nocnej amerykańskiej restauracji?",
+    "options": [
+      "Edward Hopper",
+      "Norman Rockwell",
+      "Grant Wood",
+      "Andrew Wyeth"
+    ],
+    "answer": 0,
+    "timeLimitSec": 18,
+    "explanation": "Ikona amerykańskiego realizmu z 1942 roku."
+  },
+  {
+    "id": "art_0029",
+    "category": "sztuka",
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "Który malarz stworzył słynną serię drzeworytów z „Wielką falą w Kanagawie”?",
+    "options": [
+      "Katsushika Hokusai",
+      "Utagawa Hiroshige",
+      "Kitagawa Utamaro",
+      "Takashi Murakami"
+    ],
+    "answer": 0,
+    "timeLimitSec": 18,
+    "explanation": "Arcydzieło japońskiej sztuki ukiyo-e."
+  },
+  {
+    "id": "art_0030",
+    "category": "sztuka",
+    "difficulty": 4,
+    "type": "mcq",
+    "prompt": "Jak nazywa się niemiecka szkoła projektowania założona przez Waltera Gropiusa w 1919 roku?",
+    "options": [
+      "Bauhaus",
+      "De Stijl",
+      "Secesja",
+      "Art Déco"
+    ],
+    "answer": 0,
+    "timeLimitSec": 18,
+    "explanation": "Fundamentalny wpływ na współczesną architekturę i design."
+  },
+  {
+    "id": "art_0031",
+    "category": "sztuka",
+    "difficulty": 4,
+    "type": "mcq",
+    "prompt": "Jak nazywa się słynny polski rzeźbiarz tworzący monumentalne brązowe głowy i torsy na całym świecie?",
+    "options": [
+      "Igor Mitoraj",
+      "Katarzyna Kobro",
+      "Magdalena Abakanowicz",
+      "Xawery Dunikowski"
+    ],
+    "answer": 0,
+    "timeLimitSec": 18,
+    "explanation": "Jego monumentalne brązy zdobią m.in. Kraków i Paryż."
+  },
+  {
+    "id": "art_0032",
+    "category": "sztuka",
+    "difficulty": 4,
+    "type": "mcq",
+    "prompt": "Która polska rzeźbiarka zasłynęła z wielkoformatowych kompozycji z tkaniny zwanych abakanami?",
+    "options": [
+      "Magdalena Abakanowicz",
+      "Alina Szapocznikow",
+      "Tamara Łempicka",
+      "Olga Boznańska"
+    ],
+    "answer": 0,
+    "timeLimitSec": 18,
+    "explanation": "Współtworzyła światową awangardę sztuki współczesnej."
+  },
+  {
+    "id": "art_0033",
+    "category": "sztuka",
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "Która polska malarka była ikoną stylu art déco i malowała zgeometryzowane portrety arystokracji?",
+    "options": [
+      "Tamara Łempicka",
+      "Zofia Stryjeńska",
+      "Olga Boznańska",
+      "Anna Bilińska"
+    ],
+    "answer": 0,
+    "timeLimitSec": 18,
+    "explanation": "Jej obrazy osiągają na aukcjach ceny milionów dolarów."
+  },
+  {
+    "id": "art_0034",
+    "category": "sztuka",
+    "difficulty": 4,
+    "type": "mcq",
+    "prompt": "Kto namalował słynne „Rozstrzelanie powstańców madryckich 3 maja 1808 roku”?",
+    "options": [
+      "Francisco Goya",
+      "Diego Velázquez",
+      "El Greco",
+      "Bartolomé Esteban Murillo"
+    ],
+    "answer": 0,
+    "timeLimitSec": 18,
+    "explanation": "Jedno z najsilniejszych antywojennych dzieł malarstwa."
+  },
+  {
+    "id": "art_0035",
+    "category": "sztuka",
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "Kto namalował „Syn człowieczy” — mężczyznę w meloniku z zielonym jabłkiem przed twarzą?",
+    "options": [
+      "René Magritte",
+      "Salvador Dalí",
+      "Giorgio de Chirico",
+      "Marcel Duchamp"
+    ],
+    "answer": 0,
+    "timeLimitSec": 18,
+    "explanation": "Belgijski malarz surrealista."
+  },
+  {
+    "id": "art_0036",
+    "category": "sztuka",
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "W jakim mieście stoi rzeźba „Myśliciel” Auguste'a Rodina (główne muzeum artysty)?",
+    "options": [
+      "Paryż",
+      "Lyon",
+      "Bruksela",
+      "Genewa"
+    ],
+    "answer": 0,
+    "timeLimitSec": 18,
+    "explanation": "Pierwotnie była częścią projektu „Bram Piekieł”."
+  }
+]

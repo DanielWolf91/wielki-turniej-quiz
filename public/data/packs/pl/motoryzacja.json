@@ -1,0 +1,562 @@
+[
+  {
+    "id": "mot_0001",
+    "category": "motoryzacja",
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "Z którego kraju pochodzi marka samochodów Ferrari?",
+    "options": [
+      "Włochy",
+      "Niemcy",
+      "Francja",
+      "Hiszpania"
+    ],
+    "answer": 0,
+    "timeLimitSec": 18,
+    "explanation": "Siedziba firmy mieści się w Maranello."
+  },
+  {
+    "id": "mot_0002",
+    "category": "motoryzacja",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Z którego kraju pochodzi marka Volvo?",
+    "options": [
+      "Szwecja",
+      "Norwegia",
+      "Dania",
+      "Finlandia"
+    ],
+    "answer": 0,
+    "timeLimitSec": 18,
+    "explanation": "Słynie z innowacji w dziedzinie bezpieczeństwa, m.in. pasów trzypunktowych."
+  },
+  {
+    "id": "mot_0003",
+    "category": "motoryzacja",
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "Z którego kraju pochodzi marka Škoda?",
+    "options": [
+      "Czechy",
+      "Słowacja",
+      "Polska",
+      "Niemcy"
+    ],
+    "answer": 0,
+    "timeLimitSec": 18,
+    "explanation": "Jedna z najstarszych marek motoryzacyjnych na świecie (od 1895 r.)."
+  },
+  {
+    "id": "mot_0004",
+    "category": "motoryzacja",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Z którego kraju pochodzi marka Subaru?",
+    "options": [
+      "Japonia",
+      "Korea Południowa",
+      "Chiny",
+      "USA"
+    ],
+    "answer": 0,
+    "timeLimitSec": 18,
+    "explanation": "Słynie z silników typu bokser i napędu AWD."
+  },
+  {
+    "id": "mot_0005",
+    "category": "motoryzacja",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Z którego kraju pochodzi marka Kia oraz Hyundai?",
+    "options": [
+      "Korea Południowa",
+      "Japonia",
+      "Chiny",
+      "Tajwan"
+    ],
+    "answer": 0,
+    "timeLimitSec": 18,
+    "explanation": "Obie należą do tej samej grupy motoryzacyjnej."
+  },
+  {
+    "id": "mot_0006",
+    "category": "motoryzacja",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Z którego kraju pochodzi marka Porsche?",
+    "options": [
+      "Niemcy",
+      "Austria",
+      "Szwajcaria",
+      "Włochy"
+    ],
+    "answer": 0,
+    "timeLimitSec": 18,
+    "explanation": "Główna siedziba znajduje się w Stuttgarcie."
+  },
+  {
+    "id": "mot_0007",
+    "category": "motoryzacja",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Z którego kraju pochodzi marka Lamborghini?",
+    "options": [
+      "Włochy",
+      "Hiszpania",
+      "Francja",
+      "Szwajcaria"
+    ],
+    "answer": 0,
+    "timeLimitSec": 18,
+    "explanation": "Początkowo firma produkowała traktory."
+  },
+  {
+    "id": "mot_0008",
+    "category": "motoryzacja",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Z którego kraju pochodzi marka Rolls-Royce?",
+    "options": [
+      "Wielka Brytania",
+      "USA",
+      "Niemcy",
+      "Francja"
+    ],
+    "answer": 0,
+    "timeLimitSec": 18,
+    "explanation": "Ikona brytyjskiej motoryzacji luksusowej (obecnie własność BMW)."
+  },
+  {
+    "id": "mot_0009",
+    "category": "motoryzacja",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Która marka ma w logo trójramienną gwiazdę symbolizującą ląd, wodę i powietrze?",
+    "options": [
+      "Mercedes-Benz",
+      "BMW",
+      "Audi",
+      "Lexus"
+    ],
+    "answer": 0,
+    "timeLimitSec": 18,
+    "explanation": "Tradycyjnie jedna z najstarszych marek świata."
+  },
+  {
+    "id": "mot_0010",
+    "category": "motoryzacja",
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "Co oznaczają cztery splecione pierścienie w logo Audi?",
+    "options": [
+      "Połączenie czterech firm w Auto Union (1932)",
+      "Cztery cylindry silnika",
+      "Cztery koła napędowe",
+      "Cztery etapy produkcji"
+    ],
+    "answer": 0,
+    "timeLimitSec": 18,
+    "explanation": "Audi, DKW, Horch i Wanderer."
+  },
+  {
+    "id": "mot_0011",
+    "category": "motoryzacja",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Jaką nazwę nosi pierwszy samochód elektryczny produkowany masowo przez markę Tesla (sedan z 2012 r.)?",
+    "options": [
+      "Model S",
+      "Model 3",
+      "Model X",
+      "Cybertruck"
+    ],
+    "answer": 0,
+    "timeLimitSec": 18,
+    "explanation": "Zdefiniował nowoczesny rynek aut elektrycznych."
+  },
+  {
+    "id": "mot_0012",
+    "category": "motoryzacja",
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "Jaki był pierwszy polski popularny samochód osobowy produkowany masowo na licencji Fiata w latach 70.?",
+    "options": [
+      "Fiat 126p (Maluch)",
+      "Polonez",
+      "Syrena",
+      "Warszawa"
+    ],
+    "answer": 0,
+    "timeLimitSec": 18,
+    "explanation": "Zmotoryzował Polskę — wyprodukowano ponad 3,3 mln sztuk."
+  },
+  {
+    "id": "mot_0013",
+    "category": "motoryzacja",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "W jakim polskim mieście produkowano samochody Polonez i FSO 125p?",
+    "options": [
+      "Warszawa (Żerań)",
+      "Bielsko-Biała",
+      "Tychy",
+      "Poznań"
+    ],
+    "answer": 0,
+    "timeLimitSec": 18,
+    "explanation": "Fabryka Samochodów Osobowych działała od 1951 roku."
+  },
+  {
+    "id": "mot_0014",
+    "category": "motoryzacja",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Jak nazywa się najsłynniejszy 24-godzinny wyścig wytrzymałościowy we Francji?",
+    "options": [
+      "24h Le Mans",
+      "Grand Prix Monako",
+      "Rajd Dakar",
+      "Indy 500"
+    ],
+    "answer": 0,
+    "timeLimitSec": 18,
+    "explanation": "Rozgrywany na torze Circuit de la Sarthe."
+  },
+  {
+    "id": "mot_0015",
+    "category": "motoryzacja",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Jak nazywa się najsłynniejszy rajd terenowy na świecie (dawniej Paryż–Dakar)?",
+    "options": [
+      "Rajd Dakar",
+      "Rajd Monte Carlo",
+      "Rajd Polski",
+      "WRC Safari"
+    ],
+    "answer": 0,
+    "timeLimitSec": 18,
+    "explanation": "Obecnie odbywa się w Arabii Saudyjskiej."
+  },
+  {
+    "id": "mot_0016",
+    "category": "motoryzacja",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Jak nazywa się jednostka mocy silnika często używana obok kilowatów (kW)?",
+    "options": [
+      "Koń mechaniczny (KM)",
+      "Niutonometr (Nm)",
+      "Decybel (dB)",
+      "Wolt (V)"
+    ],
+    "answer": 0,
+    "timeLimitSec": 18,
+    "explanation": "1 kW to około 1,36 KM."
+  },
+  {
+    "id": "mot_0017",
+    "category": "motoryzacja",
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "Jak nazywa się miara siły obrotowej silnika?",
+    "options": [
+      "Moment obrotowy (Nm)",
+      "Pojemność skokowa",
+      "Stopień sprężania",
+      "Ciśnienie oleju"
+    ],
+    "answer": 0,
+    "timeLimitSec": 18,
+    "explanation": "Wyrażany w niutonometrach."
+  },
+  {
+    "id": "mot_0018",
+    "category": "motoryzacja",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Który silnik spalinowy nie posiada świec zapłonowych (zapłon samoczynny)?",
+    "options": [
+      "Silnik Diesla",
+      "Silnik benzynowy",
+      "Silnik Wankla",
+      "Silnik dwusuwowy benzynowy"
+    ],
+    "answer": 0,
+    "timeLimitSec": 18,
+    "explanation": "Zapłon następuje wskutek wysokiego ciśnienia i temperatury sprężonego powietrza."
+  },
+  {
+    "id": "mot_0019",
+    "category": "motoryzacja",
+    "difficulty": 4,
+    "type": "mcq",
+    "prompt": "Jak nazywa się silnik z obrotowym tłokiem zamiast klasycznych cylindrów?",
+    "options": [
+      "Silnik Wankla",
+      "Silnik bokser",
+      "Silnik rzędowy",
+      "Silnik widlasty"
+    ],
+    "answer": 0,
+    "timeLimitSec": 18,
+    "explanation": "Stosowany m.in. w sportowych modelach Mazdy (RX-7, RX-8)."
+  },
+  {
+    "id": "mot_0020",
+    "category": "motoryzacja",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Co oznacza skrót ABS w samochodach?",
+    "options": [
+      "Anti-lock Braking System",
+      "Automatic Brake Sensor",
+      "Air Bag System",
+      "Active Balance Steering"
+    ],
+    "answer": 0,
+    "timeLimitSec": 18,
+    "explanation": "Zapobiega blokowaniu kół podczas gwałtownego hamowania."
+  },
+  {
+    "id": "mot_0021",
+    "category": "motoryzacja",
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "Co oznacza skrót ESP w systemach bezpieczeństwa auta?",
+    "options": [
+      "Electronic Stability Program",
+      "Engine Speed Protection",
+      "Emergency Stop Power",
+      "External Sensor Pack"
+    ],
+    "answer": 0,
+    "timeLimitSec": 18,
+    "explanation": "Pomaga utrzymać tor jazdy podczas poślizgu."
+  },
+  {
+    "id": "mot_0022",
+    "category": "motoryzacja",
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "Który system służy do ochrony przed obrażeniami przez wypełnienie poduszki gazem podczas zderzenia?",
+    "options": [
+      "Airbag (poduszka powietrzna)",
+      "ABS",
+      "ISOFIX",
+      "TPMS"
+    ],
+    "answer": 0,
+    "timeLimitSec": 18,
+    "explanation": "Aktywuje się w ułamku sekundy."
+  },
+  {
+    "id": "mot_0023",
+    "category": "motoryzacja",
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "Jaki jest najszybszy rodzaj pociągu na świecie (unoszony magnetycznie)?",
+    "options": [
+      "Maglev",
+      "TGV",
+      "Shinkansen",
+      "ICE"
+    ],
+    "answer": 0,
+    "timeLimitSec": 18,
+    "explanation": "Japoński SCMaglev przekroczył na testach 600 km/h."
+  },
+  {
+    "id": "mot_0024",
+    "category": "motoryzacja",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "W którym kraju kursują słynne szybkie pociągi Shinkansen?",
+    "options": [
+      "Japonia",
+      "Francja",
+      "Niemcy",
+      "Chiny"
+    ],
+    "answer": 0,
+    "timeLimitSec": 18,
+    "explanation": "Uruchomione w 1964 roku na igrzyska w Tokio."
+  },
+  {
+    "id": "mot_0025",
+    "category": "motoryzacja",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Który europejski pociąg dużych prędkości łączy m.in. Paryż i Lyon?",
+    "options": [
+      "TGV",
+      "Pendolino",
+      "Eurostar",
+      "AVE"
+    ],
+    "answer": 0,
+    "timeLimitSec": 18,
+    "explanation": "Train à Grande Vitesse."
+  },
+  {
+    "id": "mot_0026",
+    "category": "motoryzacja",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Jak nazywa się tunel kolejowy pod kanałem La Manche łączący Francję i Wielką Brytanię?",
+    "options": [
+      "Eurotunel",
+      "Tunel Świętego Gotarda",
+      "Tunel Seikan",
+      "Tunel Brenner"
+    ],
+    "answer": 0,
+    "timeLimitSec": 18,
+    "explanation": "Otwarty w 1994 roku."
+  },
+  {
+    "id": "mot_0027",
+    "category": "motoryzacja",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Jak nazywał się jedyny szeroko używany naddźwiękowy samolot pasażerski Europy?",
+    "options": [
+      "Concorde",
+      "Boeing 747",
+      "Airbus A380",
+      "Dreamliner"
+    ],
+    "answer": 0,
+    "timeLimitSec": 18,
+    "explanation": "Pokonywał trasę Paryż–Nowy Jork w ok. 3,5 godziny."
+  },
+  {
+    "id": "mot_0028",
+    "category": "motoryzacja",
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "Który samolot pasażerski jest największym na świecie pod względem liczby miejsc (dwupokładowy)?",
+    "options": [
+      "Airbus A380",
+      "Boeing 737",
+      "Boeing 787",
+      "Embraer 195"
+    ],
+    "answer": 0,
+    "timeLimitSec": 18,
+    "explanation": "Ma cztery silniki i mieści nawet ponad 800 pasażerów."
+  },
+  {
+    "id": "mot_0029",
+    "category": "motoryzacja",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Które dwie firmy dominują na światowym rynku dużych samolotów pasażerskich?",
+    "options": [
+      "Boeing i Airbus",
+      "Lockheed i Cessna",
+      "Embraer i Bombardier",
+      "Rolls-Royce i Saab"
+    ],
+    "answer": 0,
+    "timeLimitSec": 18,
+    "explanation": "Airbus to europejskie konsorcjum, Boeing to firma z USA."
+  },
+  {
+    "id": "mot_0030",
+    "category": "motoryzacja",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Jak nazywa się słynny port lotniczy w Londynie (największy w Europie pod względem ruchu)?",
+    "options": [
+      "Heathrow",
+      "Gatwick",
+      "Stansted",
+      "Luton"
+    ],
+    "answer": 0,
+    "timeLimitSec": 18,
+    "explanation": "Kod IATA lotniska to LHR."
+  },
+  {
+    "id": "mot_0031",
+    "category": "motoryzacja",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Jaki jest 3-literowy kod IATA Lotniska Chopina w Warszawie?",
+    "options": [
+      "WAW",
+      "KRK",
+      "GDN",
+      "WMI"
+    ],
+    "answer": 0,
+    "timeLimitSec": 18,
+    "explanation": "WMI to lotnisko Warszawa-Modlin."
+  },
+  {
+    "id": "mot_0032",
+    "category": "motoryzacja",
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "Które państwo ma największą na świecie sieć kolei dużych prędkości?",
+    "options": [
+      "Chiny",
+      "Japonia",
+      "Francja",
+      "Hiszpania"
+    ],
+    "answer": 0,
+    "timeLimitSec": 18,
+    "explanation": "Ponad 40 tysięcy kilometrów linii."
+  },
+  {
+    "id": "mot_0033",
+    "category": "motoryzacja",
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "Z którego kraju pochodzi firma samochodowa Bugatti (obecna siedziba)?",
+    "options": [
+      "Francja",
+      "Włochy",
+      "Niemcy",
+      "Szwajcaria"
+    ],
+    "answer": 0,
+    "timeLimitSec": 18,
+    "explanation": "Założona w Molsheim w Alzacji."
+  },
+  {
+    "id": "mot_0034",
+    "category": "motoryzacja",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Który kierowca wygrał słynne Grand Prix Kanady F1 w 2008 roku jako jedyny dotychczas Polak w F1?",
+    "options": [
+      "Robert Kubica",
+      "Miko Marczyk",
+      "Krzysztof Hołowczyc",
+      "Rafał Sonik"
+    ],
+    "answer": 0,
+    "timeLimitSec": 18,
+    "explanation": "Triumfował za kierownicą BMW Sauber."
+  },
+  {
+    "id": "mot_0035",
+    "category": "motoryzacja",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Jak nazywa się największy producent motocykli z USA znany z ciężkich chopperów?",
+    "options": [
+      "Harley-Davidson",
+      "Ducati",
+      "Kawasaki",
+      "Triumph"
+    ],
+    "answer": 0,
+    "timeLimitSec": 18,
+    "explanation": "Założony w Milwaukee w 1903 roku."
+  }
+]

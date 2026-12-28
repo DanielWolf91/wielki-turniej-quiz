@@ -1,0 +1,578 @@
+[
+  {
+    "id": "jez_0001",
+    "category": "jezyk",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Co oznacza związek frazeologiczny „syzyfowa praca”?",
+    "options": [
+      "Ciężki, niekończący się i bezskuteczny trud",
+      "Praca wykonana w pośpiechu",
+      "Łatwe i szybkie zadanie",
+      "Działanie nielegalne"
+    ],
+    "answer": 0,
+    "timeLimitSec": 18,
+    "explanation": "Nawiązuje do mitu o królu Syzyfie."
+  },
+  {
+    "id": "jez_0002",
+    "category": "jezyk",
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "Co oznacza określenie „pyrrusowe zwycięstwo”?",
+    "options": [
+      "Zwycięstwo okupione ogromnymi, nieopłacalnymi stratami",
+      "Szybki triumf bez walki",
+      "Wygrana dzięki podstępowi",
+      "Zwycięstwo przez walkower"
+    ],
+    "answer": 0,
+    "timeLimitSec": 18,
+    "explanation": "Od króla Epiru Pyrrusa walczącego z Rzymem."
+  },
+  {
+    "id": "jez_0003",
+    "category": "jezyk",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Co oznacza powiedzenie „przekroczyć Rubikon”?",
+    "options": [
+      "Podjąć nieodwołalną, ryzykowną decyzję",
+      "Zmienić zdanie w ostatniej chwili",
+      "Podróżować bez celu",
+      "Popełnić błąd ortograficzny"
+    ],
+    "answer": 0,
+    "timeLimitSec": 18,
+    "explanation": "Nawiązuje do decyzji Juliusza Cezara z 49 r. p.n.e."
+  },
+  {
+    "id": "jez_0004",
+    "category": "jezyk",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Co oznacza zwrot „koń trojański”?",
+    "options": [
+      "Podstępne zagrożenie ukryte pod pozorem prezentu",
+      "Niezawodny sojusznik",
+      "Bardzo szybki posłaniec",
+      "Twardy opór"
+    ],
+    "answer": 0,
+    "timeLimitSec": 18,
+    "explanation": "Nawiązuje do legendy o zdobyciu Troi."
+  },
+  {
+    "id": "jez_0005",
+    "category": "jezyk",
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "Co oznacza określenie „szara eminencja”?",
+    "options": [
+      "Osoba mająca realną władzę zza kulis",
+      "Starszy, doświadczony lekarz",
+      "Nauczyciel akademicki",
+      "Osoba unikająca odpowiedzialności"
+    ],
+    "answer": 0,
+    "timeLimitSec": 18,
+    "explanation": "Pierwotnie przydomek doradcy kardynała Richelieu."
+  },
+  {
+    "id": "jez_0006",
+    "category": "jezyk",
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "Co oznacza powiedzenie „przeciąć węzeł gordyjski”?",
+    "options": [
+      "Rozwiązać skomplikowany problem w prosty, zdecydowany sposób",
+      "Zerwać przyjaźń",
+      "Odłożyć decyzję na później",
+      "Zaplątać się w kłamstwach"
+    ],
+    "answer": 0,
+    "timeLimitSec": 18,
+    "explanation": "Przypisywane Aleksandrowi Wielkiemu."
+  },
+  {
+    "id": "jez_0007",
+    "category": "jezyk",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Co oznacza określenie „białe kruki”?",
+    "options": [
+      "Bardzo rzadkie, cenne książki lub przedmioty",
+      "Ludzie o wyjątkowej uczciwości",
+      "Zimowe ptaki wędrowne",
+      "Błędy w druku"
+    ],
+    "answer": 0,
+    "timeLimitSec": 18,
+    "explanation": "Używane zwłaszcza w antykwariatach."
+  },
+  {
+    "id": "jez_0008",
+    "category": "jezyk",
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "Co oznacza wyraz obcy „oksymoron”?",
+    "options": [
+      "Zestawienie dwóch sprzecznych ze sobą pojęć (np. żywy trup)",
+      "Powtórzenie tych samych słów",
+      "Przesadnia w opisie",
+      "Zdrobnienie nazwy"
+    ],
+    "answer": 0,
+    "timeLimitSec": 18,
+    "explanation": "Częsty środek stylistyczny w poezji."
+  },
+  {
+    "id": "jez_0009",
+    "category": "jezyk",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Co oznacza wyraz „palindrom”?",
+    "options": [
+      "Wyraz lub zdanie brzmiące tak samo od przodu i od tyłu",
+      "Wyraz o dwóch znaczeniach",
+      "Rym na końcu wersu",
+      "Skrótowiec z pierwszych liter"
+    ],
+    "answer": 0,
+    "timeLimitSec": 18,
+    "explanation": "Przykładem jest „kajak” lub „radar”."
+  },
+  {
+    "id": "jez_0010",
+    "category": "jezyk",
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "Co oznacza wyraz „anagram”?",
+    "options": [
+      "Słowo powstałe przez przestawienie liter innego słowa",
+      "Słowo o przeciwnym znaczeniu",
+      "Zapożyczenie z łaciny",
+      "Słowo dźwiękonaśladowcze"
+    ],
+    "answer": 0,
+    "timeLimitSec": 18,
+    "explanation": "Np. „kasa” → „saka” lub „trama” → „marta”."
+  },
+  {
+    "id": "jez_0011",
+    "category": "jezyk",
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "Co oznacza słowo „pleonazm”?",
+    "options": [
+      "Zbędne powtórzenie tej samej treści (np. masło maślane)",
+      "Zgrabne porównanie",
+      "Gra słów",
+      "Skrót myślowy"
+    ],
+    "answer": 0,
+    "timeLimitSec": 18,
+    "explanation": "W mowie potocznej często mówi się np. „cofać się do tyłu”."
+  },
+  {
+    "id": "jez_0012",
+    "category": "jezyk",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Co oznacza łacińska sentencja „Carpe diem”?",
+    "options": [
+      "Chwytaj dzień (korzystaj z chwili obecnej)",
+      "Pamiętaj o śmierci",
+      "Kości zostały rzucone",
+      "W zdrowym ciele zdrowy duch"
+    ],
+    "answer": 0,
+    "timeLimitSec": 18,
+    "explanation": "Pochodzi z pieśni rzymskiego poety Horacego."
+  },
+  {
+    "id": "jez_0013",
+    "category": "jezyk",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Co oznacza łacińska sentencja „Memento mori”?",
+    "options": [
+      "Pamiętaj o śmierci",
+      "Wiem, że nic nie wiem",
+      "Chwytaj dzień",
+      "Czas leczy rany"
+    ],
+    "answer": 0,
+    "timeLimitSec": 18,
+    "explanation": "Popularne motto w sztuce średniowiecza i baroku."
+  },
+  {
+    "id": "jez_0014",
+    "category": "jezyk",
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "Co oznacza łacińskie wyrażenie „tabula rasa”?",
+    "options": [
+      "Czysta tablica (niezapisany umysł)",
+      "Błąd w sztuce",
+      "Twarde prawo",
+      "Na własne ryzyko"
+    ],
+    "answer": 0,
+    "timeLimitSec": 18,
+    "explanation": "Używane w filozofii Johna Locke'a."
+  },
+  {
+    "id": "jez_0015",
+    "category": "jezyk",
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "Co oznacza łacińskie wyrażenie „persona non grata”?",
+    "options": [
+      "Osoba niepożądana",
+      "Osoba godna zaufania",
+      "Główny świadek",
+      "Nieznany autor"
+    ],
+    "answer": 0,
+    "timeLimitSec": 18,
+    "explanation": "Częsty termin w dyplomacji."
+  },
+  {
+    "id": "jez_0016",
+    "category": "jezyk",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Co oznacza słowo „elokwentny”?",
+    "options": [
+      "Mówiący płynnie, pięknie i przekonywająco",
+      "Bardzo skromny",
+      "Skryty i małomówny",
+      "Łatwowierny"
+    ],
+    "answer": 0,
+    "timeLimitSec": 18,
+    "explanation": "Od łacińskiego słowa oznaczającego wymowę."
+  },
+  {
+    "id": "jez_0017",
+    "category": "jezyk",
+    "difficulty": 4,
+    "type": "mcq",
+    "prompt": "Co oznacza słowo „efemeryczny”?",
+    "options": [
+      "Krótkotrwały, ulotny, przemijający",
+      "Niezwykle trwały",
+      "Tajemniczy i mroczny",
+      "Głośny"
+    ],
+    "answer": 0,
+    "timeLimitSec": 18,
+    "explanation": "Np. efemeryczna sława."
+  },
+  {
+    "id": "jez_0018",
+    "category": "jezyk",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Co oznacza słowo „prokrastynacja”?",
+    "options": [
+      "Chroniczne odkładanie obowiązków na później",
+      "Nadmierna dokładność",
+      "Wczesne wstawanie",
+      "Szybkie podejmowanie decyzji"
+    ],
+    "answer": 0,
+    "timeLimitSec": 18,
+    "explanation": "Częste zjawisko w psychologii pracy i nauki."
+  },
+  {
+    "id": "jez_0019",
+    "category": "jezyk",
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "Która forma jest poprawna w języku polskim?",
+    "options": [
+      "Wziąć",
+      "Wziąść",
+      "Wziónć",
+      "Wzięć"
+    ],
+    "answer": 0,
+    "timeLimitSec": 18,
+    "explanation": "Czasownik „wziąć” nigdy nie ma „ś” w bezokoliczniku."
+  },
+  {
+    "id": "jez_0020",
+    "category": "jezyk",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Która forma jest poprawna?",
+    "options": [
+      "W każdym razie",
+      "W każdym bądź razie",
+      "W każdym bądz razie",
+      "W każdym raz"
+    ],
+    "answer": 0,
+    "timeLimitSec": 18,
+    "explanation": "„W każdym bądź razie” jest niepoprawnym połączeniem dwóch zwrotów."
+  },
+  {
+    "id": "jez_0021",
+    "category": "jezyk",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Które zdanie jest poprawne?",
+    "options": [
+      "Wyszłam po bułki",
+      "Wyszłam za bułkami",
+      "Wyszłam na bułki",
+      "Wyszłam do bułek"
+    ],
+    "answer": 0,
+    "timeLimitSec": 18,
+    "explanation": "Idziemy „po” coś (w celu kupienia/przyniesienia)."
+  },
+  {
+    "id": "jez_0022",
+    "category": "jezyk",
+    "difficulty": 4,
+    "type": "mcq",
+    "prompt": "Jak brzmi poprawna forma dopełniacza liczby mnogiej słowa „pomarańcza”?",
+    "options": [
+      "Pomarańczy",
+      "Pomarańczów",
+      "Pomarańcz",
+      "Pomarańczi"
+    ],
+    "answer": 0,
+    "timeLimitSec": 18,
+    "explanation": "Zgodnie z regułą dla rzeczowników rodzaju żeńskiego zakończonych na miękką spółgłoskę."
+  },
+  {
+    "id": "jez_0023",
+    "category": "jezyk",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Który znak interpunkcyjny służy do wprowadzania wyliczenia lub cytatu?",
+    "options": [
+      "Dwukropek",
+      "Średnik",
+      "Myślnik",
+      "Nawias"
+    ],
+    "answer": 0,
+    "timeLimitSec": 18,
+    "explanation": "Np. Kupiłem: chleb, masło i ser."
+  },
+  {
+    "id": "jez_0024",
+    "category": "jezyk",
+    "difficulty": 4,
+    "type": "mcq",
+    "prompt": "Co oznacza słowo „dychotomia”?",
+    "options": [
+      "Podział na dwie wzajemnie wykluczające się części",
+      "Chaos i nieporządek",
+      "Trójstopniowa hierarchia",
+      "Współpraca grupowa"
+    ],
+    "answer": 0,
+    "timeLimitSec": 18,
+    "explanation": "Często używane w filozofii i logice."
+  },
+  {
+    "id": "jez_0025",
+    "category": "jezyk",
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "Jak w logice nazywa się błąd polegający na atakowaniu osoby zamiast jej argumentów?",
+    "options": [
+      "Argumentum ad hominem",
+      "Argumentum ad populum",
+      "Fałszywa dylemat",
+      "Równia pochyła"
+    ],
+    "answer": 0,
+    "timeLimitSec": 18,
+    "explanation": "Jedna z najczęstszych sztuczek erystycznych."
+  },
+  {
+    "id": "jez_0026",
+    "category": "jezyk",
+    "difficulty": 4,
+    "type": "mcq",
+    "prompt": "Na czym polega błąd logiczny „fałszywa przyczynowość” (post hoc)?",
+    "options": [
+      "Uznanie, że jeśli A wydarzyło się przed B, to A wywołało B",
+      "Powtarzanie tezy w dowodzie",
+      "Nadmierne uogólnienie",
+      "Powołanie się na autorytet"
+    ],
+    "answer": 0,
+    "timeLimitSec": 18,
+    "explanation": "Korelacja nie oznacza jeszcze przyczynowości."
+  },
+  {
+    "id": "jez_0027",
+    "category": "jezyk",
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "W pokoju są 3 lampy, a na zewnątrz 3 włączniki. Możesz wejść do pokoju tylko raz. Jak sprawdzić, który włącznik pasuje do której lampy?",
+    "options": [
+      "Włączyć 1., po chwili wyłączyć i włączyć 2. (ciepło żarówki)",
+      "Nie da się tego zrobić",
+      "Włączyć wszystkie trzy naraz",
+      "Włączyć tylko 1. i 3."
+    ],
+    "answer": 0,
+    "timeLimitSec": 18,
+    "explanation": "Klasyczna zagadka logiczna wykorzystująca temperaturę żarówki."
+  },
+  {
+    "id": "jez_0028",
+    "category": "jezyk",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Wyprzedzasz biegacza, który zajmuje 2. miejsce w wyścigu. Na którym miejscu jesteś?",
+    "options": [
+      "Na 2. miejscu",
+      "Na 1. miejscu",
+      "Na 3. miejscu",
+      "Na ostatnim"
+    ],
+    "answer": 0,
+    "timeLimitSec": 18,
+    "explanation": "Nie wyprzedziłeś lidera, tylko drugiego zawodnika!"
+  },
+  {
+    "id": "jez_0029",
+    "category": "jezyk",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Ile razy można odjąć liczbę 5 od liczby 25?",
+    "options": [
+      "Tylko 1 raz (potem odejmujesz od 20)",
+      "5 razy",
+      "4 razy",
+      "6 razy"
+    ],
+    "answer": 0,
+    "timeLimitSec": 18,
+    "explanation": "Klasyczna pułapka językowa."
+  },
+  {
+    "id": "jez_0030",
+    "category": "jezyk",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Ojciec Kasi ma 5 córek: Nana, Nene, Nini, Nono. Jak ma na imię piąta córka?",
+    "options": [
+      "Kasia",
+      "Nunu",
+      "Nana",
+      "Nie wiadomo"
+    ],
+    "answer": 0,
+    "timeLimitSec": 18,
+    "explanation": "Odpowiedź ukryta jest w pierwszym zdaniu pytania."
+  },
+  {
+    "id": "jez_0031",
+    "category": "jezyk",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Co oznacza idiom „kura znosząca złote jaja”?",
+    "options": [
+      "Źródło stałych i dużych korzyści",
+      "Bardzo chciwa osoba",
+      "Rzadki gatunek ptaka",
+      "Nieudana inwestycja"
+    ],
+    "answer": 0,
+    "timeLimitSec": 18,
+    "explanation": "Od bajki Ezopa."
+  },
+  {
+    "id": "jez_0032",
+    "category": "jezyk",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Co oznacza określenie „pięta achillesowa”?",
+    "options": [
+      "Najsłabszy, wrażliwy punkt",
+      "Niezwykła odwaga",
+      "Przewaga taktyczna",
+      "Wielka duma"
+    ],
+    "answer": 0,
+    "timeLimitSec": 18,
+    "explanation": "Nawiązuje do mitu o Achillesie."
+  },
+  {
+    "id": "jez_0033",
+    "category": "jezyk",
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "Który język należy do rodziny ugrofińskiej (nie indoeuropejskiej) w Europie?",
+    "options": [
+      "Węgierski",
+      "Rumuński",
+      "Czeski",
+      "Grecki"
+    ],
+    "answer": 0,
+    "timeLimitSec": 18,
+    "explanation": "Do tej rodziny należą także fiński i estoński."
+  },
+  {
+    "id": "jez_0034",
+    "category": "jezyk",
+    "difficulty": 4,
+    "type": "mcq",
+    "prompt": "Który język w Europie nie ma znanych żyjących krewnych (jest językiem izolowanym)?",
+    "options": [
+      "Baskijski",
+      "Kataloński",
+      "Islandzki",
+      "Słoweński"
+    ],
+    "answer": 0,
+    "timeLimitSec": 18,
+    "explanation": "Używany w Kraju Basków w Hiszpanii i Francji."
+  },
+  {
+    "id": "jez_0035",
+    "category": "jezyk",
+    "difficulty": 4,
+    "type": "mcq",
+    "prompt": "Co oznacza skrót „ibid.” w przypisach naukowych?",
+    "options": [
+      "W tym samym miejscu (cytowanym poprzednio)",
+      "Porównaj z innym źródłem",
+      "I inni autorzy",
+      "Bez roku wydania"
+    ],
+    "answer": 0,
+    "timeLimitSec": 18,
+    "explanation": "Od łacińskiego ibidem."
+  },
+  {
+    "id": "jez_0036",
+    "category": "jezyk",
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "Co oznacza skrót „et al.” w bibliografii?",
+    "options": [
+      "I inni (pozostali autorzy)",
+      "W tym samym dziele",
+      "Zob. wyżej",
+      "Rok nieznany"
+    ],
+    "answer": 0,
+    "timeLimitSec": 18,
+    "explanation": "Od łacińskiego et alii."
+  }
+]
