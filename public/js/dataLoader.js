@@ -68,7 +68,7 @@ export function getAvatarColor(avatar, fallbackIndex = 0) {
 export const GAME_MODES = [
   {
     id: 'classic',
-    name: 'Wielki Turniej',
+    name: 'ŻABQUIZ',
     icon: '🏆',
     desc: 'Klasyczny turniej z Kołem Fortuny i rosnącą trudnością.',
     badge: 'Klasyk',

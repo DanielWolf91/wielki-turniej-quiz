@@ -1,7 +1,7 @@
 {
-  "name": "Wielki Turniej — Quiz Towarzyski",
-  "short_name": "Wielki Turniej",
-  "description": "Teleturnieje na żywo: Wielki Turniej, 1 z 10, Va Banque oraz kontroler na telefon.",
+  "name": "ŻABQUIZ — Quiz Towarzyski",
+  "short_name": "ŻABQUIZ",
+  "description": "Teleturnieje na żywo: ŻABQUIZ, 1 z 10, Va Banque oraz kontroler na telefon.",
   "start_url": "./index.html",
   "scope": "./",
   "display": "standalone",
