@@ -90,9 +90,18 @@ function getJoinUrl(code) {
   return `${base}/join.html?code=${encodeURIComponent(code)}`;
 }
 
+let currentQrDataUrl = null;
+let currentJoinUrl = '';
+
 async function renderQr(code) {
   const url = getJoinUrl(code);
+  currentJoinUrl = url;
   document.getElementById('lobby-url').textContent = url;
+  const qrLink = document.getElementById('lobby-qr-link');
+  const openBtn = document.getElementById('btn-open-room');
+  if (qrLink) qrLink.href = url;
+  if (openBtn) openBtn.href = url;
+
   const img = document.getElementById('lobby-qr');
   try {
     const qrApi = window.WT_QR || window.QRCode;
@@ -104,6 +113,7 @@ async function renderQr(code) {
       width: 280,
       color: { dark: '#0B2413', light: '#FFFFFF' },
     });
+    currentQrDataUrl = dataUrl;
     img.src = dataUrl;
     img.style.display = 'block';
   } catch (err) {
@@ -111,6 +121,45 @@ async function renderQr(code) {
     img.alt = 'Nie udało się wygenerować kodu QR';
   }
 }
+
+function flashBtnLabel(btn, tempText, origText) {
+  btn.textContent = tempText;
+  clearTimeout(btn._ft);
+  btn._ft = setTimeout(() => { btn.textContent = origText; }, 1800);
+}
+
+document.getElementById('btn-copy-link')?.addEventListener('click', async (e) => {
+  const btn = e.currentTarget;
+  const orig = '🔗 Kopiuj link';
+  try {
+    await navigator.clipboard.writeText(currentJoinUrl);
+    flashBtnLabel(btn, '✅ Skopiowano link!', orig);
+  } catch {
+    prompt('Skopiuj link do pokoju:', currentJoinUrl);
+  }
+});
+
+document.getElementById('btn-copy-qr')?.addEventListener('click', async (e) => {
+  const btn = e.currentTarget;
+  const orig = '📋 Kopiuj QR';
+  try {
+    if (currentQrDataUrl && window.ClipboardItem && navigator.clipboard?.write) {
+      const blob = await (await fetch(currentQrDataUrl)).blob();
+      await navigator.clipboard.write([new window.ClipboardItem({ 'image/png': blob })]);
+      flashBtnLabel(btn, '✅ Skopiowano QR!', orig);
+      return;
+    }
+    throw new Error('ClipboardItem unavailable');
+  } catch {
+    // Graceful fallback: copy the room join link
+    try {
+      await navigator.clipboard.writeText(currentJoinUrl);
+      flashBtnLabel(btn, '✅ Skopiowano link!', orig);
+    } catch {
+      prompt('Skopiuj link do pokoju:', currentJoinUrl);
+    }
+  }
+});
 
 function makePublicSnapshot() {
   const players = Array.from(room.players.values())

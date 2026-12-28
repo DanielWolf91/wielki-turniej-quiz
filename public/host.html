@@ -34,13 +34,19 @@
       <aside class="card" style="text-align:center;">
         <div class="muted" style="font-weight:800;font-size:0.9rem;text-transform:uppercase;">Zeskanuj telefonem lub wpisz kod</div>
         <div class="room-code-display" id="lobby-code">...</div>
-        <div class="qr-box" style="margin:10px auto 14px;">
+        <a id="lobby-qr-link" class="qr-box" href="#" target="_blank" rel="noopener" style="margin:10px auto 12px;cursor:pointer;" title="Kliknij, aby otworzyć pokój w nowym oknie">
           <img id="lobby-qr" alt="Kod QR do dołączenia" />
+        </a>
+        <div class="muted" style="font-size:0.78rem;margin-bottom:6px;">Kliknij kod QR, aby od razu otworzyć pokój ↗</div>
+        <div class="muted" id="lobby-url" style="font-size:0.82rem;word-break:break-all;margin-bottom:10px;"></div>
+        <div style="display:flex;gap:8px;flex-wrap:wrap;justify-content:center;margin-bottom:12px;">
+          <button type="button" class="btn btn-secondary btn-sm" id="btn-copy-qr">📋 Kopiuj QR</button>
+          <button type="button" class="btn btn-secondary btn-sm" id="btn-copy-link">🔗 Kopiuj link</button>
+          <a class="btn btn-gold btn-sm" id="btn-open-room" href="#" target="_blank" rel="noopener">↗ Otwórz pokój</a>
         </div>
-        <div class="muted" id="lobby-url" style="font-size:0.84rem;word-break:break-all;margin-bottom:10px;"></div>
         <div class="badge badge-lime" id="lobby-conn-status" style="margin-bottom:14px;">Łączenie pokoju…</div>
         <button class="btn btn-primary" style="width:100%;" id="btn-start" disabled>🎬 Start Turnieju</button>
-        <div class="muted" style="font-size:0.82rem;margin-top:10px;">Gracze łączą się prosto z przeglądarki telefonu — bez instalacji!</div>
+        <div class="muted" style="font-size:0.82rem;margin-top:10px;">Gracze łączą się prosto z przeglądarki — na telefonie lub komputerze!</div>
       </aside>
 
       <div style="display:flex;flex-direction:column;gap:18px;">
