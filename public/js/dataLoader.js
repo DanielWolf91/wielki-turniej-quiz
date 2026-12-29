@@ -39,7 +39,7 @@ export async function loadQuestionBank() {
 
 export const CHARACTER_AVATARS = [
   { id: 'char:janusz', name: 'Janusz', img: './assets/avatars/janusz.png', color: '#7ED321', frames: ['idle', 'blink', 'think', 'cheer', 'sad'] },
-  { id: 'char:grazyna', name: 'Grażyna', img: './assets/avatars/grazyna.png', color: '#EC4899', frames: ['idle', 'blink', 'think', 'cheer'] },
+  { id: 'char:grazyna', name: 'Grażyna', img: './assets/avatars/grazyna.png', color: '#EC4899', frames: ['idle', 'blink', 'think', 'cheer', 'sad'] },
   { id: 'char:sebek', name: 'Sebek', img: './assets/avatars/sebek.png', color: '#3B82F6' },
   { id: 'char:bartosz', name: 'Bartosz', img: './assets/avatars/bartosz.png', color: '#22C55E' },
   { id: 'char:jakub', name: 'Jakub', img: './assets/avatars/jakub.png', color: '#F59E0B' },
