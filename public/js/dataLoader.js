@@ -165,7 +165,17 @@ export function renderMediaHtml(media) {
 export function renderAvatarHtml(avatar, size = 56, extraClass = '') {
   const ch = findCharacterAvatar(avatar);
   if (ch) {
-    return `<img src="${ch.img}" alt="${ch.name}" class="avatar-img ${extraClass}" style="width:${size}px;height:${size}px;border-color:${ch.color};" />`;
+    const idx = CHARACTER_AVATARS.findIndex((c) => c.id === ch.id);
+    const delay = ((idx >= 0 ? idx : 0) * -0.57).toFixed(2);
+    return `<span class="wt-avatar-stage ${extraClass}" style="--av-size:${size}px;--av-color:${ch.color};--av-delay:${delay}s;">
+      <span class="wt-avatar-ring" aria-hidden="true"></span>
+      <span class="wt-avatar-crop">
+        <img src="${ch.img}" alt="${ch.name}" class="avatar-img" />
+        <span class="wt-avatar-sheen" aria-hidden="true"></span>
+      </span>
+      <span class="wt-av-spark s1" aria-hidden="true">✦</span>
+      <span class="wt-av-spark s2" aria-hidden="true">✦</span>
+    </span>`;
   }
   const safe = String(avatar ?? '🐸').replace(/[&<>"']/g, '');
   return `<span class="avatar-emoji ${extraClass}" style="font-size:${Math.round(size * 0.62)}px;line-height:1;">${safe}</span>`;

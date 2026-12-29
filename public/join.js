@@ -55,7 +55,7 @@ function clearAvatarActive() {
 
 charPicker.innerHTML = CHARACTER_AVATARS.map((ch, idx) =>
   `<button type="button" class="char-avatar-btn ${idx === 0 ? 'active' : ''}" data-av="${ch.id}" style="--char-color:${ch.color}">
-    <img src="${ch.img}" alt="${ch.name}" />
+    ${renderAvatarHtml(ch.id, 68)}
     <span>${ch.name}</span>
   </button>`
 ).join('');
