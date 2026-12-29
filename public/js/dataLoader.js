@@ -38,8 +38,8 @@ export async function loadQuestionBank() {
 }
 
 export const CHARACTER_AVATARS = [
-  { id: 'char:janusz', name: 'Janusz', img: './assets/avatars/janusz.png', color: '#7ED321' },
-  { id: 'char:grazyna', name: 'Grażyna', img: './assets/avatars/grazyna.png', color: '#EC4899' },
+  { id: 'char:janusz', name: 'Janusz', img: './assets/avatars/janusz.png', color: '#7ED321', frames: ['idle', 'blink', 'think', 'cheer', 'sad'] },
+  { id: 'char:grazyna', name: 'Grażyna', img: './assets/avatars/grazyna.png', color: '#EC4899', frames: ['idle', 'blink', 'think', 'cheer'] },
   { id: 'char:sebek', name: 'Sebek', img: './assets/avatars/sebek.png', color: '#3B82F6' },
   { id: 'char:bartosz', name: 'Bartosz', img: './assets/avatars/bartosz.png', color: '#22C55E' },
   { id: 'char:jakub', name: 'Jakub', img: './assets/avatars/jakub.png', color: '#F59E0B' },
@@ -167,10 +167,21 @@ export function renderAvatarHtml(avatar, size = 56, extraClass = '') {
   if (ch) {
     const idx = CHARACTER_AVATARS.findIndex((c) => c.id === ch.id);
     const delay = ((idx >= 0 ? idx : 0) * -0.57).toFixed(2);
-    return `<span class="wt-avatar-stage ${extraClass}" style="--av-size:${size}px;--av-color:${ch.color};--av-delay:${delay}s;">
+    const slug = ch.id.replace(/^char:/, '');
+    const hasFrames = Array.isArray(ch.frames) && ch.frames.length > 0;
+    const frameSet = new Set(hasFrames ? ch.frames : []);
+    const inner = hasFrames
+      ? `<img src="./assets/avatars/frames/${slug}/idle.webp" alt="${ch.name}" class="avatar-img av-frame av-idle" />
+        ${frameSet.has('blink') ? `<img src="./assets/avatars/frames/${slug}/blink.webp" alt="" aria-hidden="true" class="avatar-img av-frame av-blink" />` : ''}
+        ${frameSet.has('think') ? `<img src="./assets/avatars/frames/${slug}/think.webp" alt="" aria-hidden="true" class="avatar-img av-frame av-think" />` : ''}
+        ${frameSet.has('cheer') ? `<img src="./assets/avatars/frames/${slug}/cheer.webp" alt="" aria-hidden="true" class="avatar-img av-frame av-cheer" />` : ''}
+        ${frameSet.has('sad') ? `<img src="./assets/avatars/frames/${slug}/sad.webp" alt="" aria-hidden="true" class="avatar-img av-frame av-sad" />` : ''}`
+      : `<img src="${ch.img}" alt="${ch.name}" class="avatar-img" />`;
+    const cls = hasFrames ? `has-frames ${frameSet.has('sad') ? 'has-sad' : ''} ${extraClass}` : extraClass;
+    return `<span class="wt-avatar-stage ${cls}" style="--av-size:${size}px;--av-color:${ch.color};--av-delay:${delay}s;">
       <span class="wt-avatar-ring" aria-hidden="true"></span>
       <span class="wt-avatar-crop">
-        <img src="${ch.img}" alt="${ch.name}" class="avatar-img" />
+        ${inner}
         <span class="wt-avatar-sheen" aria-hidden="true"></span>
       </span>
       <span class="wt-av-spark s1" aria-hidden="true">✦</span>
