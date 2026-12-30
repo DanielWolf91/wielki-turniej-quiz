@@ -2074,5 +2074,101 @@
     "answer": 0,
     "timeLimitSec": 20,
     "explanation": "Ojcowski PN zajmuje tylko nieco ponad 21 km²."
+  },
+  {
+    "id": "plh2_0001",
+    "category": "polska",
+    "difficulty": 5,
+    "type": "mcq",
+    "prompt": "Jak nazywa się najgłębsze jezioro na Pojezierzu Kaszubskim, osiągające około 43 m głębokości?",
+    "options": [
+      "Wdzydze",
+      "Raduńskie Dolne",
+      "Ostrzyckie",
+      "Charzykowskie"
+    ],
+    "answer": 0,
+    "timeLimitSec": 20,
+    "explanation": "Jezioro Wdzydze nazywane jest potocznie Kaszubskim Morzem."
+  },
+  {
+    "id": "plh2_0002",
+    "category": "polska",
+    "difficulty": 4,
+    "type": "mcq",
+    "prompt": "Które polskie miasto było w latach 1920–1922 stolicą tzw. Litwy Środkowej?",
+    "options": [
+      "Wilno",
+      "Grodno",
+      "Kowno",
+      "Suwałki"
+    ],
+    "answer": 0,
+    "timeLimitSec": 20,
+    "explanation": "Litwa Środkowa została utworzona po buncie generała Lucjana Żeligowskiego."
+  },
+  {
+    "id": "plh2_0003",
+    "category": "polska",
+    "difficulty": 4,
+    "type": "mcq",
+    "prompt": "Który polski matematyk z tzw. szkoły lwowskiej sformułował słynne twierdzenie o punkcie stałym?",
+    "options": [
+      "Stefan Banach",
+      "Hugo Steinhaus",
+      "Wacław Sierpiński",
+      "Stanisław Ulam"
+    ],
+    "answer": 0,
+    "timeLimitSec": 20,
+    "explanation": "Twierdzenie Banacha o kontrakcji jest fundamentem analizy funkcjonalnej."
+  },
+  {
+    "id": "plh2_0004",
+    "category": "polska",
+    "difficulty": 5,
+    "type": "mcq",
+    "prompt": "Która rzeka przepływa przez Zamość i wpada do Wieprza?",
+    "options": [
+      "Łabuńka",
+      "Tanew",
+      "Huczwa",
+      "Bystrzyca"
+    ],
+    "answer": 0,
+    "timeLimitSec": 20,
+    "explanation": "Łabuńka przepływa przez południową część Zamościa."
+  },
+  {
+    "id": "plh2_0005",
+    "category": "polska",
+    "difficulty": 4,
+    "type": "mcq",
+    "prompt": "W którym województwie leży rezerwat przyrody Błędne Skały?",
+    "options": [
+      "Dolnośląskim",
+      "Opolskim",
+      "Śląskim",
+      "Małopolskim"
+    ],
+    "answer": 0,
+    "timeLimitSec": 20,
+    "explanation": "Błędne Skały znajdują się w Parku Narodowym Gór Stołowych na Dolnym Śląsku."
+  },
+  {
+    "id": "plh2_0006",
+    "category": "polska",
+    "difficulty": 5,
+    "type": "mcq",
+    "prompt": "Kto zaprojektował renesansowy ratusz w Poznaniu ze słynnymi koziołkami?",
+    "options": [
+      "Giovanni Battista di Quadro",
+      "Bartolomeo Berrecci",
+      "Santi Gucci",
+      "Bernardo Morando"
+    ],
+    "answer": 0,
+    "timeLimitSec": 20,
+    "explanation": "Włoski architekt przebudował poznański ratusz w latach 1550–1560."
   }
 ]

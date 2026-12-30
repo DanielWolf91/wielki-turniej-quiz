@@ -558,5 +558,101 @@
     "answer": 0,
     "timeLimitSec": 18,
     "explanation": "Prawdopodobnie pełniła funkcję obserwatorium astronomicznego i miejsca kultu."
+  },
+  {
+    "id": "milh2_0001",
+    "category": "militaria",
+    "difficulty": 5,
+    "type": "mcq",
+    "prompt": "Jaką nazwę nosiła niemiecka operacja desantowa na Kretę w maju 1941 roku, będąca pierwszą wielką operacją powietrznodesantową?",
+    "options": [
+      "Operacja Merkury",
+      "Operacja Lew Morski",
+      "Operacja Market Garden",
+      "Operacja Cytadela"
+    ],
+    "answer": 0,
+    "timeLimitSec": 20,
+    "explanation": "Mimo zdobycia wyspy niemieckie straty wśród spadochroniarzy były tak wysokie, że Hitler zakazał podobnych akcji."
+  },
+  {
+    "id": "milh2_0002",
+    "category": "militaria",
+    "difficulty": 4,
+    "type": "mcq",
+    "prompt": "Który polski oficer wywiadu i matematyk kierował zespołem, który złamał kod niemieckiej Enigmy (wspólnie z Różyckim i Zygalskim)?",
+    "options": [
+      "Marian Rejewski",
+      "Jan Kowalewski",
+      "Stefan Banach",
+      "Witold Pilecki"
+    ],
+    "answer": 0,
+    "timeLimitSec": 20,
+    "explanation": "Rejewski zastosował teorię permutacji i cykli do odtworzenia okablowania wirników Enigmy już w 1932 roku."
+  },
+  {
+    "id": "milh2_0003",
+    "category": "militaria",
+    "difficulty": 4,
+    "type": "mcq",
+    "prompt": "Jak nazywał się pierwszy w historii okręt podwodny o napędzie jądrowym, zwodowany przez USA w 1954 roku?",
+    "options": [
+      "USS Nautilus",
+      "USS Seawolf",
+      "USS Enterprise",
+      "K-3 Leninskij Komsomoł"
+    ],
+    "answer": 0,
+    "timeLimitSec": 20,
+    "explanation": "W 1958 roku USS Nautilus jako pierwszy przepłynął pod biegunem północnym."
+  },
+  {
+    "id": "milh2_0004",
+    "category": "militaria",
+    "difficulty": 4,
+    "type": "mcq",
+    "prompt": "Która bitwa morska z czerwca 1942 roku była punktem zwrotnym wojny na Pacyfiku, gdzie Japonia straciła cztery lotniskowce?",
+    "options": [
+      "Bitwa o Midway",
+      "Bitwa na Morzu Koralowym",
+      "Bitwa w zatoce Leyte",
+      "Bitwa o Guadalcanal"
+    ],
+    "answer": 0,
+    "timeLimitSec": 20,
+    "explanation": "Amerykanie złamali japoński szyfr JN-25, co pozwoliło zastawić pułapkę."
+  },
+  {
+    "id": "milh2_0005",
+    "category": "militaria",
+    "difficulty": 4,
+    "type": "mcq",
+    "prompt": "Jak nazywał się słynny manuskrypt z XV wieku zapisany nieznanym dotąd pismem i pełen rysunków nieistniejących roślin?",
+    "options": [
+      "Manuskrypt Voynicha",
+      "Kodeks Gigas",
+      "Tablica z Fajstos",
+      "Kodeks Rohonczi"
+    ],
+    "answer": 0,
+    "timeLimitSec": 20,
+    "explanation": "Przechowywany w bibliotece Uniwersytetu Yale, do dziś pozostaje nieodszyfrowany."
+  },
+  {
+    "id": "milh2_0006",
+    "category": "militaria",
+    "difficulty": 4,
+    "type": "mcq",
+    "prompt": "Które polskie zgrupowanie pod dowództwem gen. Stanisława Maczka wyzwoliło w 1944 roku m.in. Bredę i walczyło pod Falaise?",
+    "options": [
+      "1. Dywizja Pancerna",
+      "2. Korpus Polski",
+      "1. Samodzielna Brygada Spadochronowa",
+      "Armia Poznań"
+    ],
+    "answer": 0,
+    "timeLimitSec": 20,
+    "explanation": "1. Dywizja Pancerna walczyła na froncie zachodnim w składzie 1. Armii Kanadyjskiej."
   }
 ]

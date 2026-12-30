@@ -558,5 +558,101 @@
     "answer": 0,
     "timeLimitSec": 18,
     "explanation": "Nie każda spółka wypłaca dywidendę — niektóre reinwestują cały zysk."
+  },
+  {
+    "id": "ekoh2_0001",
+    "category": "ekonomia",
+    "difficulty": 4,
+    "type": "mcq",
+    "prompt": "Jak w ekonomii nazywa się jednoczesne występowanie wysokiej inflacji i stagnacji gospodarczej (braku wzrostu PKB)?",
+    "options": [
+      "Stagflacja",
+      "Deflacja",
+      "Dezinflacja",
+      "Recesja techniczna"
+    ],
+    "answer": 0,
+    "timeLimitSec": 20,
+    "explanation": "Klasycznym przykładem stagflacji był kryzys naftowy w latach 70. XX wieku."
+  },
+  {
+    "id": "ekoh2_0002",
+    "category": "ekonomia",
+    "difficulty": 4,
+    "type": "mcq",
+    "prompt": "Która zasada prawa rzymskiego oznacza, że prawo nie działa wstecz?",
+    "options": [
+      "Lex retro non agit",
+      "Pacta sunt servanda",
+      "Dura lex, sed lex",
+      "In dubio pro reo"
+    ],
+    "answer": 0,
+    "timeLimitSec": 20,
+    "explanation": "Zasada niedziałania prawa wstecz jest fundamentem bezpieczeństwa prawnego."
+  },
+  {
+    "id": "ekoh2_0003",
+    "category": "ekonomia",
+    "difficulty": 5,
+    "type": "mcq",
+    "prompt": "Jak nazywa się współczynnik statystyczny (od 0 do 1) mierzący nierówności w rozkładzie dochodów społeczeństwa?",
+    "options": [
+      "Współczynnik Giniego",
+      "Indeks Big Maca",
+      "Wskaźnik Shannona",
+      "Krzywa Laffera"
+    ],
+    "answer": 0,
+    "timeLimitSec": 20,
+    "explanation": "Im wyższa wartość współczynnika Giniego, tym większe rozwarstwienie dochodowe."
+  },
+  {
+    "id": "ekoh2_0004",
+    "category": "ekonomia",
+    "difficulty": 4,
+    "type": "mcq",
+    "prompt": "Które miasto jest siedzibą Europejskiego Banku Centralnego (EBC)?",
+    "options": [
+      "Frankfurt nad Menem",
+      "Bruksela",
+      "Luksemburg",
+      "Zurych"
+    ],
+    "answer": 0,
+    "timeLimitSec": 20,
+    "explanation": "EBC zarządza polityką pieniężną strefy euro."
+  },
+  {
+    "id": "ekoh2_0005",
+    "category": "ekonomia",
+    "difficulty": 5,
+    "type": "mcq",
+    "prompt": "Jak nazywa się rynek, na którym działa tylko jeden nabywca dominujący nad wieloma sprzedawcami?",
+    "options": [
+      "Monopson",
+      "Monopol",
+      "Oligopol",
+      "Duopol"
+    ],
+    "answer": 0,
+    "timeLimitSec": 20,
+    "explanation": "Monopol to jeden sprzedawca, natomiast monopson to jeden główny kupujący."
+  },
+  {
+    "id": "ekoh2_0006",
+    "category": "ekonomia",
+    "difficulty": 4,
+    "type": "mcq",
+    "prompt": "Co w prawie karnym oznacza łacińska paremia „Nullum crimen sine lege”?",
+    "options": [
+      "Nie ma przestępstwa bez ustawy",
+      "Niewinny aż do udowodnienia winy",
+      "Nieznajomość prawa szkodzi",
+      "Nikt nie może być sędzią we własnej sprawie"
+    ],
+    "answer": 0,
+    "timeLimitSec": 20,
+    "explanation": "Czyn musi być wyraźnie zakazany przez ustawę w chwili jego popełnienia."
   }
 ]

@@ -1387,5 +1387,69 @@
     "answer": 0,
     "timeLimitSec": 20,
     "explanation": "Zwykle zawiera cynamon, kardamon, goździki, kmin i kolendrę."
+  },
+  {
+    "id": "kch2_0001",
+    "category": "kuchnia",
+    "difficulty": 4,
+    "type": "mcq",
+    "prompt": "Z mleka jakiego zwierzęcia tradycyjnie wytwarza się oryginalny włoski ser Mozzarella di Bufala Campana?",
+    "options": [
+      "Bawolicy wodnej",
+      "Krowy rasy Chianina",
+      "Kozy górskiej",
+      "Owcy sardyńskiej"
+    ],
+    "answer": 0,
+    "timeLimitSec": 20,
+    "explanation": "Mleko bawolic ma znacznie wyższą zawartość tłuszczu i białka niż krowie."
+  },
+  {
+    "id": "kch2_0002",
+    "category": "kuchnia",
+    "difficulty": 4,
+    "type": "mcq",
+    "prompt": "Który związek chemiczny odpowiada za charakterystyczną ostrość papryczek chili mierzoną w skali Scoville'a?",
+    "options": [
+      "Kapsaicyna",
+      "Piperyna",
+      "Allicyna",
+      "Kurkumina"
+    ],
+    "answer": 0,
+    "timeLimitSec": 20,
+    "explanation": "Piperyna odpowiada za ostrość pieprzu, a allicyna za aromat czosnku."
+  },
+  {
+    "id": "kch2_0003",
+    "category": "kuchnia",
+    "difficulty": 5,
+    "type": "mcq",
+    "prompt": "Jak nazywa się francuski sos bazowy przygotowywany z żółtek, masła klarowanego i redukcji z octu oraz estragonu?",
+    "options": [
+      "Sos bearneński",
+      "Sos beszamelowy",
+      "Sos velouté",
+      "Sos espagnole"
+    ],
+    "answer": 0,
+    "timeLimitSec": 20,
+    "explanation": "Sos bearneński (béarnaise) jest pochodną sosu holenderskiego i podaje się go często do steków."
+  },
+  {
+    "id": "kch2_0004",
+    "category": "kuchnia",
+    "difficulty": 4,
+    "type": "mcq",
+    "prompt": "Która przyprawa uzyskiwana jest ze znamion słupków krokusa uprawnego i uchodzi za najdroższą na świecie?",
+    "options": [
+      "Szafran",
+      "Kardamon",
+      "Wanilia",
+      "Anyż gwiaździsty"
+    ],
+    "answer": 0,
+    "timeLimitSec": 20,
+    "explanation": "Na jeden kilogram szafranu potrzeba około 150 tysięcy ręcznie zbieranych kwiatów."
   }
 ]

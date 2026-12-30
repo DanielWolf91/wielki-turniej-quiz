@@ -574,5 +574,117 @@
     "answer": 0,
     "timeLimitSec": 18,
     "explanation": "Pierwotnie była częścią projektu „Bram Piekieł”."
+  },
+  {
+    "id": "szth2_0001",
+    "category": "sztuka",
+    "difficulty": 5,
+    "type": "mcq",
+    "prompt": "Jak nazywa się technika malarska polegająca na ostrym kontrastowaniu silnego światła i głębokiego cienia, charakterystyczna dla Caravaggia?",
+    "options": [
+      "Tenebryzm",
+      "Sfumato",
+      "Pointylizm",
+      "Impast"
+    ],
+    "answer": 0,
+    "timeLimitSec": 20,
+    "explanation": "Tenebryzm to skrajna odmiana światłocienia (chiaroscuro)."
+  },
+  {
+    "id": "szth2_0002",
+    "category": "sztuka",
+    "difficulty": 4,
+    "type": "mcq",
+    "prompt": "Który architekt zaprojektował słynny budynek Muzeum Guggenheima w Bilbao pokryty płytami tytanowymi?",
+    "options": [
+      "Frank Gehry",
+      "Norman Foster",
+      "Renzo Piano",
+      "Santiago Calatrava"
+    ],
+    "answer": 0,
+    "timeLimitSec": 20,
+    "explanation": "Otwarte w 1997 roku muzeum stało się ikoną dekonstruktywizmu."
+  },
+  {
+    "id": "szth2_0003",
+    "category": "sztuka",
+    "difficulty": 4,
+    "type": "mcq",
+    "prompt": "Kto jest autorem obrazu „Rozstrzelanie powstańców madryckich” (Trzeci maja 1808)?",
+    "options": [
+      "Francisco Goya",
+      "Diego Velázquez",
+      "El Greco",
+      "Bartolomé Esteban Murillo"
+    ],
+    "answer": 0,
+    "timeLimitSec": 20,
+    "explanation": "Obraz znajduje się w zbiorach Muzeum Prado w Madrycie."
+  },
+  {
+    "id": "szth2_0004",
+    "category": "sztuka",
+    "difficulty": 4,
+    "type": "mcq",
+    "prompt": "Jak nazywa się trójkątne zwieńczenie fasady świątyni greckiej umieszczone nad belkowaniem?",
+    "options": [
+      "Tympanon",
+      "Fryz",
+      "Architraw",
+      "Kapitel"
+    ],
+    "answer": 0,
+    "timeLimitSec": 20,
+    "explanation": "Wewnątrz tympanonu często umieszczano dekoracje rzeźbiarskie."
+  },
+  {
+    "id": "szth2_0005",
+    "category": "sztuka",
+    "difficulty": 4,
+    "type": "mcq",
+    "prompt": "Który niderlandzki mistrz namalował słynny tryptyk „Ogród rozkoszy ziemskich”?",
+    "options": [
+      "Hieronim Bosch",
+      "Pieter Bruegel Starszy",
+      "Jan van Eyck",
+      "Rogier van der Weyden"
+    ],
+    "answer": 0,
+    "timeLimitSec": 20,
+    "explanation": "Dzieło powstało ok. 1500 roku i jest wystawione w Muzeum Prado."
+  },
+  {
+    "id": "szth2_0006",
+    "category": "sztuka",
+    "difficulty": 5,
+    "type": "mcq",
+    "prompt": "Jak nazywa się charakterystyczny dla architektury gotyckiej zewnętrzny łuk przenoszący ciężar sklepienia na przypory?",
+    "options": [
+      "Łuk oporowy",
+      "Łuk tęczowy",
+      "Łuk triumfalny",
+      "Łuk podkowy"
+    ],
+    "answer": 0,
+    "timeLimitSec": 20,
+    "explanation": "Łuki oporowe pozwoliły na odciążenie ścian i wstawienie wielkich witraży."
+  },
+  {
+    "id": "szth2_0007",
+    "category": "sztuka",
+    "difficulty": 4,
+    "type": "mcq",
+    "prompt": "Który polski malarz młodopolski był autorem słynnego obrazu „Szał uniesień”?",
+    "options": [
+      "Władysław Podkowiński",
+      "Jacek Malczewski",
+      "Józef Chełmoński",
+      "Stanisław Wyspiański"
+    ],
+    "answer": 0,
+    "timeLimitSec": 20,
+    "explanation": "Podkowiński sam pociął nożem płótno pod koniec wystawy w Zachęcie w 1894 roku."
   }
 ]

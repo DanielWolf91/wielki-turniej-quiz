@@ -33,7 +33,7 @@
     <section id="view-lobby" class="lobby-grid">
       <aside class="card" style="text-align:center;">
         <div class="muted" style="font-weight:800;font-size:0.9rem;text-transform:uppercase;">Zeskanuj telefonem lub wpisz kod</div>
-        <div class="room-code-display" id="lobby-code">...</div>
+        <div class="room-code-display" id="lobby-code" style="cursor:pointer;" title="Kliknij, aby skopiować kod pokoju">...</div>
         <a id="lobby-qr-link" class="qr-box" href="#" target="_blank" rel="noopener" style="margin:10px auto 12px;cursor:pointer;" title="Kliknij, aby otworzyć pokój w nowym oknie">
           <img id="lobby-qr" alt="Kod QR do dołączenia" />
         </a>
@@ -42,6 +42,7 @@
         <div style="display:flex;gap:8px;flex-wrap:wrap;justify-content:center;margin-bottom:12px;">
           <button type="button" class="btn btn-secondary btn-sm" id="btn-copy-qr">📋 Kopiuj QR</button>
           <button type="button" class="btn btn-secondary btn-sm" id="btn-copy-link">🔗 Kopiuj link</button>
+          <button type="button" class="btn btn-secondary btn-sm" id="btn-new-code" title="Wygeneruj nowy kod pokoju bez odświeżania strony">🔄 Nowy kod</button>
           <a class="btn btn-gold btn-sm" id="btn-open-room" href="#" target="_blank" rel="noopener">↗ Otwórz pokój</a>
         </div>
         <div class="badge badge-lime" id="lobby-conn-status" style="margin-bottom:14px;">Łączenie pokoju…</div>

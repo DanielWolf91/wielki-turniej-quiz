@@ -1610,5 +1610,101 @@
     "answer": 0,
     "timeLimitSec": 20,
     "explanation": "Stworzył go w 2005 roku na potrzeby rozwoju jądra Linux."
+  },
+  {
+    "id": "sth2_0001",
+    "category": "sport_tech",
+    "difficulty": 4,
+    "type": "mcq",
+    "prompt": "Który polski lekkoatleta zdobył złoty medal olimpijski w trójskoku na igrzyskach w Rzymie (1960) i Tokio (1964)?",
+    "options": [
+      "Józef Szmidt",
+      "Zdzisław Krzyszkowiak",
+      "Jerzy Chromik",
+      "Tadeusz Rut"
+    ],
+    "answer": 0,
+    "timeLimitSec": 20,
+    "explanation": "Szmidt był także pierwszym człowiekiem, który w trójskoku przekroczył granicę 17 metrów."
+  },
+  {
+    "id": "sth2_0002",
+    "category": "sport_tech",
+    "difficulty": 4,
+    "type": "mcq",
+    "prompt": "Jak nazywa się protokół sieciowy z warstwy łącza danych służący do tłumaczenia adresu IPv4 na fizyczny adres MAC?",
+    "options": [
+      "ARP",
+      "DNS",
+      "BGP",
+      "ICMP"
+    ],
+    "answer": 0,
+    "timeLimitSec": 20,
+    "explanation": "Address Resolution Protocol pozwala urządzeniom w sieci lokalnej odnaleźć adres sprzętowy."
+  },
+  {
+    "id": "sth2_0003",
+    "category": "sport_tech",
+    "difficulty": 5,
+    "type": "mcq",
+    "prompt": "Który tenisista jako pierwszy w erze Open wygrał wszystkie cztery turnieje Wielkiego Szlema w jednym roku kalendarzowym (1969)?",
+    "options": [
+      "Rod Laver",
+      "Björn Borg",
+      "Jimmy Connors",
+      "Pete Sampras"
+    ],
+    "answer": 0,
+    "timeLimitSec": 20,
+    "explanation": "Australijczyk Rod Laver dokonał tego wcześniej także w 1962 roku przed erą Open."
+  },
+  {
+    "id": "sth2_0004",
+    "category": "sport_tech",
+    "difficulty": 4,
+    "type": "mcq",
+    "prompt": "Kto był twórcą języka programowania C, powstałego w laboratoriach Bell Labs na początku lat 70.?",
+    "options": [
+      "Dennis Ritchie",
+      "Ken Thompson",
+      "Bjarne Stroustrup",
+      "Brian Kernighan"
+    ],
+    "answer": 0,
+    "timeLimitSec": 20,
+    "explanation": "Ritchie współtworzył również system operacyjny Unix."
+  },
+  {
+    "id": "sth2_0005",
+    "category": "sport_tech",
+    "difficulty": 4,
+    "type": "mcq",
+    "prompt": "Jaką nazwę nosi algorytm wyznaczania najkrótszej ścieżki w grafie o nieujemnych wagach krawędzi?",
+    "options": [
+      "Algorytm Dijkstry",
+      "Algorytm Kruskala",
+      "Algorytm Prima",
+      "Algorytm Huffmana"
+    ],
+    "answer": 0,
+    "timeLimitSec": 20,
+    "explanation": "Holenderski informatyk Edsger Dijkstra opublikował go w 1959 roku."
+  },
+  {
+    "id": "sth2_0006",
+    "category": "sport_tech",
+    "difficulty": 5,
+    "type": "mcq",
+    "prompt": "Który kolarz wygrał Tour de France pięciokrotnie jako pierwszy w historii (1957, 1961–1964)?",
+    "options": [
+      "Jacques Anquetil",
+      "Eddy Merckx",
+      "Bernard Hinault",
+      "Miguel Induráin"
+    ],
+    "answer": 0,
+    "timeLimitSec": 20,
+    "explanation": "Francuz był mistrzem jazdy indywidualnej na czas."
   }
 ]

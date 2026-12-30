@@ -1756,5 +1756,101 @@
     "answer": 0,
     "timeLimitSec": 20,
     "explanation": "Wyreżyserowana przez Sylwestra Chęcińskiego."
+  },
+  {
+    "id": "pph2_0001",
+    "category": "popkultura",
+    "difficulty": 4,
+    "type": "mcq",
+    "prompt": "Kto skomponował muzykę do filmów „Misja”, „Dawno temu w Ameryce” oraz „Dobry, zły i brzydki”?",
+    "options": [
+      "Ennio Morricone",
+      "Nino Rota",
+      "Vangelis",
+      "Hans Zimmer"
+    ],
+    "answer": 0,
+    "timeLimitSec": 20,
+    "explanation": "Włoski kompozytor napisał muzykę do ponad 500 filmów i seriali."
+  },
+  {
+    "id": "pph2_0002",
+    "category": "popkultura",
+    "difficulty": 4,
+    "type": "mcq",
+    "prompt": "Który reżyser nakręcił słynną „Trylogię kolorów”: „Niebieski”, „Biały” i „Czerwony”?",
+    "options": [
+      "Krzysztof Kieślowski",
+      "Andrzej Wajda",
+      "Roman Polański",
+      "Agnieszka Holland"
+    ],
+    "answer": 0,
+    "timeLimitSec": 20,
+    "explanation": "Filmy powstały w latach 1993–1994 ze ścieżką dźwiękową Zbigniewa Preisnera."
+  },
+  {
+    "id": "pph2_0003",
+    "category": "popkultura",
+    "difficulty": 5,
+    "type": "mcq",
+    "prompt": "Jak nazywał się pierwszy w pełni komercyjny syntezator polifoniczny z pamięcią programowalnych brzmień z 1978 roku?",
+    "options": [
+      "Prophet-5",
+      "Minimoog",
+      "Yamaha DX7",
+      "Roland Juno-106"
+    ],
+    "answer": 0,
+    "timeLimitSec": 20,
+    "explanation": "Stworzony przez Dave'a Smitha z Sequential Circuits zrewolucjonizował muzykę lat 80."
+  },
+  {
+    "id": "pph2_0004",
+    "category": "popkultura",
+    "difficulty": 4,
+    "type": "mcq",
+    "prompt": "Które studio gier stworzyło kultową serię „Metal Gear” kierowaną przez Hideo Kojimę?",
+    "options": [
+      "Konami",
+      "Capcom",
+      "Square Enix",
+      "Sega"
+    ],
+    "answer": 0,
+    "timeLimitSec": 20,
+    "explanation": "Pierwsza część Metal Gear ukazała się w 1987 roku na komputer MSX2."
+  },
+  {
+    "id": "pph2_0005",
+    "category": "popkultura",
+    "difficulty": 4,
+    "type": "mcq",
+    "prompt": "Który film z 1994 roku zdobył Złotą Palmę w Cannes, wyprzedzając „Trzy kolory: Czerwony” Kieślowskiego?",
+    "options": [
+      "Pulp Fiction",
+      "Forrest Gump",
+      "Skazani na Shawshank",
+      "Leon zawodowiec"
+    ],
+    "answer": 0,
+    "timeLimitSec": 20,
+    "explanation": "Film Quentina Tarantino odmienił amerykańskie kino niezależne."
+  },
+  {
+    "id": "pph2_0006",
+    "category": "popkultura",
+    "difficulty": 5,
+    "type": "mcq",
+    "prompt": "Jak nazywa się islandzki zespół post-rockowy znany z używania fikcyjnego języka „hopelandic” (vonlenska)?",
+    "options": [
+      "Sigur Rós",
+      "Björk",
+      "Múm",
+      "Of Monsters and Men"
+    ],
+    "answer": 0,
+    "timeLimitSec": 20,
+    "explanation": "Wokalista Jónsi śpiewa również charakterystycznym falsetem, grając na gitarze smyczkiem."
   }
 ]

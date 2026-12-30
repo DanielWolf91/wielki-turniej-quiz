@@ -558,5 +558,101 @@
     "answer": 0,
     "timeLimitSec": 18,
     "explanation": "Żwacz, czepiec, księgi i trawieniec."
+  },
+  {
+    "id": "przh2_0001",
+    "category": "przyroda",
+    "difficulty": 4,
+    "type": "mcq",
+    "prompt": "Który ssak jajorodny z rzędu stekowców potrafi wykrywać słabe pola elektryczne swoich ofiar w wodzie dzięki elektrorecepcji?",
+    "options": [
+      "Dziobak",
+      "Kolczatka australijska",
+      "Wombat",
+      "Koala"
+    ],
+    "answer": 0,
+    "timeLimitSec": 20,
+    "explanation": "Elektroreceptory dziobaka mieszczą się w skórze jego charakterystycznego dzioba."
+  },
+  {
+    "id": "przh2_0002",
+    "category": "przyroda",
+    "difficulty": 5,
+    "type": "mcq",
+    "prompt": "Jak nazywa się gatunek głębinowej meduzy znany ze zdolności biologicznego odwracania cyklu życiowego (tzw. nieśmiertelna meduza)?",
+    "options": [
+      "Turritopsis dohrnii",
+      "Physalia physalis",
+      "Chironex fleckeri",
+      "Aurelia aurita"
+    ],
+    "answer": 0,
+    "timeLimitSec": 20,
+    "explanation": "W obliczu stresu lub urazu potrafi powrócić ze stadium meduzy do stadium polipa."
+  },
+  {
+    "id": "przh2_0003",
+    "category": "przyroda",
+    "difficulty": 4,
+    "type": "mcq",
+    "prompt": "Które drzewo jest jedynym żyjącym przedstawicielem całej gromady miłorzębowych, nazywanym żywą skamieniałością?",
+    "options": [
+      "Miłorząb dwuklapowy",
+      "Sekwoja wieczniezielona",
+      "Cis pospolity",
+      "Metasekwoja chińska"
+    ],
+    "answer": 0,
+    "timeLimitSec": 20,
+    "explanation": "Ginkgo biloba przetrwał niemal niezmieniony od ery mezozoicznej."
+  },
+  {
+    "id": "przh2_0004",
+    "category": "przyroda",
+    "difficulty": 4,
+    "type": "mcq",
+    "prompt": "Ile serc posiada ośmiornica?",
+    "options": [
+      "Trzy",
+      "Jedno",
+      "Dwa",
+      "Cztery"
+    ],
+    "answer": 0,
+    "timeLimitSec": 20,
+    "explanation": "Dwa serca skrzelowe pompują krew przez skrzela, a jedno główne rozprowadza ją po całym ciele."
+  },
+  {
+    "id": "przh2_0005",
+    "category": "przyroda",
+    "difficulty": 4,
+    "type": "mcq",
+    "prompt": "Jak nazywa się proces zrzucania i ponownego wytwarzania oskórka przez stawonogi w trakcie wzrostu?",
+    "options": [
+      "Linienie",
+      "Przepoczwarczenie",
+      "Autotomia",
+      "Diapauza"
+    ],
+    "answer": 0,
+    "timeLimitSec": 20,
+    "explanation": "Hormonem sterującym linieniem owadów jest ekdyzon."
+  },
+  {
+    "id": "przh2_0006",
+    "category": "przyroda",
+    "difficulty": 4,
+    "type": "mcq",
+    "prompt": "Który ptak potrafi latać do tyłu dzięki wyjątkowej budowie stawu barkowego i ruchowi skrzydeł po torze ósemki?",
+    "options": [
+      "Koliber",
+      "Jerzyk",
+      "Zimorodek",
+      "Sokół wędrowny"
+    ],
+    "answer": 0,
+    "timeLimitSec": 20,
+    "explanation": "Skrzydła małych kolibrów wykonują nawet 50–80 uderzeń na sekundę."
   }
 ]

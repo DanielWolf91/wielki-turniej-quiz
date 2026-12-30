@@ -3006,5 +3006,133 @@
     "answer": 0,
     "timeLimitSec": 20,
     "explanation": "0 oznacza ciszę, a 12 huragan."
+  },
+  {
+    "id": "nmh2_0001",
+    "category": "nauka_matma",
+    "difficulty": 4,
+    "type": "mcq",
+    "prompt": "Jak nazywa się zjawisko spontanicznego przechodzenia ciała stałego bezpośrednio w gaz z pominięciem fazy ciekłej?",
+    "options": [
+      "Sublimacja",
+      "Resublimacja",
+      "Kondensacja",
+      "Krystalizacja"
+    ],
+    "answer": 0,
+    "timeLimitSec": 20,
+    "explanation": "Przykładem sublimacji jest parowanie suchego lodu (stałego CO₂)."
+  },
+  {
+    "id": "nmh2_0002",
+    "category": "nauka_matma",
+    "difficulty": 4,
+    "type": "mcq",
+    "prompt": "Który pierwiastek chemiczny o liczbie atomowej 74 ma najwyższą temperaturę topnienia spośród wszystkich metali?",
+    "options": [
+      "Wolfram",
+      "Osm",
+      "Ren",
+      "Tantal"
+    ],
+    "answer": 0,
+    "timeLimitSec": 20,
+    "explanation": "Wolfram topi się dopiero w temperaturze ok. 3422 °C."
+  },
+  {
+    "id": "nmh2_0003",
+    "category": "nauka_matma",
+    "difficulty": 4,
+    "type": "mcq",
+    "prompt": "Które prawo fizyki mówi, że siła elektromotoryczna indukcji przeciwdziała przyczynie, która ją wywołała?",
+    "options": [
+      "Reguła Lenza",
+      "Prawo Biota-Savarta",
+      "Prawo Gaussa",
+      "Prawo Ohma"
+    ],
+    "answer": 0,
+    "timeLimitSec": 20,
+    "explanation": "Heinrich Lenz sformułował tę zasadę w 1834 roku."
+  },
+  {
+    "id": "nmh2_0004",
+    "category": "nauka_matma",
+    "difficulty": 5,
+    "type": "mcq",
+    "prompt": "Jak nazywa się cząsteczka RNA zdolna do pełnienia funkcji katalizatora reakcji biochemicznych?",
+    "options": [
+      "Rybozym",
+      "Rybosom",
+      "Plazmid",
+      "Intron"
+    ],
+    "answer": 0,
+    "timeLimitSec": 20,
+    "explanation": "Odkrycie rybozymów przyniosło Thomasowi Cechowi i Sidneyowi Altmanowi Nobla w 1989 roku."
+  },
+  {
+    "id": "nmh2_0005",
+    "category": "nauka_matma",
+    "difficulty": 4,
+    "type": "mcq",
+    "prompt": "Który gaz szlachetny jest najcięższym naturalnie występującym radioaktywnym pierwiastkiem w grupie helowców?",
+    "options": [
+      "Radon",
+      "Ksenon",
+      "Krypton",
+      "Oganeson"
+    ],
+    "answer": 0,
+    "timeLimitSec": 20,
+    "explanation": "Radon powstaje w szeregu promieniotwórczym uranu i gromadzi się w piwnicach."
+  },
+  {
+    "id": "nmh2_0006",
+    "category": "nauka_matma",
+    "difficulty": 5,
+    "type": "mcq",
+    "prompt": "Jak nazywa się stała matematyczna równa granicy różnicy między n-tą liczbą harmoniczną a logarytmem naturalnym z n?",
+    "options": [
+      "Stała Eulera-Mascheroniego",
+      "Stała Catalana",
+      "Stała Feigenbauma",
+      "Stała Apéry'ego"
+    ],
+    "answer": 0,
+    "timeLimitSec": 20,
+    "explanation": "Oznaczana grecką literą gamma (γ ≈ 0,57721)."
+  },
+  {
+    "id": "nmh2_0007",
+    "category": "nauka_matma",
+    "difficulty": 4,
+    "type": "mcq",
+    "prompt": "Która witamina jest rozpuszczalna w tłuszczach i odpowiada za syntezę czynników krzepnięcia krwi w wątrobie?",
+    "options": [
+      "Witamina K",
+      "Witamina B12",
+      "Witamina C",
+      "Witamina B6"
+    ],
+    "answer": 0,
+    "timeLimitSec": 20,
+    "explanation": "Nazwa pochodzi od niemieckiego słowa Koagulation (krzepnięcie)."
+  },
+  {
+    "id": "nmh2_0008",
+    "category": "nauka_matma",
+    "difficulty": 4,
+    "type": "mcq",
+    "prompt": "Jaką nazwę nosi jednostka indukcji magnetycznej w układzie SI?",
+    "options": [
+      "Tesla",
+      "Weber",
+      "Henr",
+      "Gaus"
+    ],
+    "answer": 0,
+    "timeLimitSec": 20,
+    "explanation": "Jedna tesla to jeden weber na metr kwadratowy (1 T = 1 Wb/m²)."
   }
 ]

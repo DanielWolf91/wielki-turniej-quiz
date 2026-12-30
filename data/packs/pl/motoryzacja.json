@@ -558,5 +558,101 @@
     "answer": 0,
     "timeLimitSec": 18,
     "explanation": "Założony w Milwaukee w 1903 roku."
+  },
+  {
+    "id": "moth2_0001",
+    "category": "motoryzacja",
+    "difficulty": 4,
+    "type": "mcq",
+    "prompt": "Jak nazywa się silnik spalinowy z wirującym tłokiem w kształcie trójkąta Reuleaux, stosowany m.in. w Mazdzie RX-7?",
+    "options": [
+      "Silnik Wankla",
+      "Silnik Stirlinga",
+      "Silnik Atkinsona",
+      "Silnik Millera"
+    ],
+    "answer": 0,
+    "timeLimitSec": 20,
+    "explanation": "Felix Wankel opatentował konstrukcję, którą Mazda dopracowała w modelach sportowych."
+  },
+  {
+    "id": "moth2_0002",
+    "category": "motoryzacja",
+    "difficulty": 4,
+    "type": "mcq",
+    "prompt": "Która niemiecka marka wyprodukowała w 1954 roku słynny sportowy model 300 SL z drzwiami unoszonymi do góry (Gullwing)?",
+    "options": [
+      "Mercedes-Benz",
+      "Porsche",
+      "BMW",
+      "Auto Union"
+    ],
+    "answer": 0,
+    "timeLimitSec": 20,
+    "explanation": "Był to również pierwszy seryjny samochód z bezpośrednim wtryskiem paliwa."
+  },
+  {
+    "id": "moth2_0003",
+    "category": "motoryzacja",
+    "difficulty": 4,
+    "type": "mcq",
+    "prompt": "Jaki jest międzynarodowy standardowy rozstaw szyn kolejowych używany m.in. w Polsce i większości Europy?",
+    "options": [
+      "1435 mm",
+      "1520 mm",
+      "1668 mm",
+      "1000 mm"
+    ],
+    "answer": 0,
+    "timeLimitSec": 20,
+    "explanation": "Rozstaw normalnotorowy 1435 mm (4 stopy i 8,5 cala) wprowadził George Stephenson."
+  },
+  {
+    "id": "moth2_0004",
+    "category": "motoryzacja",
+    "difficulty": 4,
+    "type": "mcq",
+    "prompt": "Jak nazywa się układ mechaniczny w samochodzie pozwalający kołom tej samej osi obracać się z różną prędkością na zakręcie?",
+    "options": [
+      "Mechanizm różnicowy",
+      "Sprzęgło hydrokinetyczne",
+      "Wał Kardana",
+      "Koło zamachowe"
+    ],
+    "answer": 0,
+    "timeLimitSec": 20,
+    "explanation": "Potocznie nazywany dyferencjałem."
+  },
+  {
+    "id": "moth2_0005",
+    "category": "motoryzacja",
+    "difficulty": 4,
+    "type": "mcq",
+    "prompt": "Który francuski samolot pasażerski wspólnie z Wielką Brytanią wykonywał regularne loty naddźwiękowe w latach 1976–2003?",
+    "options": [
+      "Concorde",
+      "Caravelle",
+      "Tu-144",
+      "Mirage IV"
+    ],
+    "answer": 0,
+    "timeLimitSec": 20,
+    "explanation": "Concorde osiągał prędkość przelotową ponad Mach 2 (ok. 2179 km/h)."
+  },
+  {
+    "id": "moth2_0006",
+    "category": "motoryzacja",
+    "difficulty": 5,
+    "type": "mcq",
+    "prompt": "Jak nazywa się najdłuższy tunel kolejowy na świecie (ok. 57 km), otwarty w 2016 roku w Szwajcarii?",
+    "options": [
+      "Tunel bazowy Świętego Gotarda",
+      "Tunel Seikan",
+      "Eurotunel",
+      "Tunel Lötschberg"
+    ],
+    "answer": 0,
+    "timeLimitSec": 20,
+    "explanation": "Przebiega pod masywem Gottharda, łącząc północną i południową Szwajcarię."
   }
 ]

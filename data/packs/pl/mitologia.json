@@ -718,5 +718,101 @@
     "answer": 0,
     "timeLimitSec": 18,
     "explanation": "Bogowie związali go magiczną wstęgą Gleipnir."
+  },
+  {
+    "id": "mith2_0001",
+    "category": "mitologia",
+    "difficulty": 4,
+    "type": "mcq",
+    "prompt": "Jak w mitologii nordyckiej nazywa się gigantyczny wąż oplatający cały świat Midgard i będący śmiertelnym wrogiem Thora?",
+    "options": [
+      "Jörmungandr",
+      "Fenrir",
+      "Níðhöggr",
+      "Sleipnir"
+    ],
+    "answer": 0,
+    "timeLimitSec": 20,
+    "explanation": "Wąż Midgardu jest jednym z dzieci Lokiego i podczas Ragnaröku zabija Thora, sam ginąc od jego młota."
+  },
+  {
+    "id": "mith2_0002",
+    "category": "mitologia",
+    "difficulty": 4,
+    "type": "mcq",
+    "prompt": "Która rzeka w greckim Hadesie była rzeką zapomnienia, z której dusze piły przed ponownymi narodzinami?",
+    "options": [
+      "Lete",
+      "Styks",
+      "Acheron",
+      "Flegeton"
+    ],
+    "answer": 0,
+    "timeLimitSec": 20,
+    "explanation": "Stąd pochodzi określenie „pogrążyć się w letejskim zapomnieniu”."
+  },
+  {
+    "id": "mith2_0003",
+    "category": "mitologia",
+    "difficulty": 4,
+    "type": "mcq",
+    "prompt": "Jak w mitologii egipskiej nazywał się bóg mądrości, pisma i księżyca, przedstawiany z głową ibisa lub pawiana?",
+    "options": [
+      "Thot",
+      "Anubis",
+      "Horus",
+      "Ptah"
+    ],
+    "answer": 0,
+    "timeLimitSec": 20,
+    "explanation": "Thot zapisywał wynik ważenia serca zmarłego na sądzie Ozyrysa."
+  },
+  {
+    "id": "mith2_0004",
+    "category": "mitologia",
+    "difficulty": 4,
+    "type": "mcq",
+    "prompt": "Który bohater sumeryjskiego eposu wyruszył na poszukiwanie nieśmiertelności po śmierci przyjaciela Enkidu?",
+    "options": [
+      "Gilgamesz",
+      "Sargon",
+      "Hammurabi",
+      "Marduk"
+    ],
+    "answer": 0,
+    "timeLimitSec": 20,
+    "explanation": "Epos o Gilgameszu jest jednym z najstarszych zachowanych dzieł literackich ludzkości."
+  },
+  {
+    "id": "mith2_0005",
+    "category": "mitologia",
+    "difficulty": 4,
+    "type": "mcq",
+    "prompt": "Jak nazywał się w mitologii słowiańskiej trójgłowy lub czterogłowy bóg czczony szczególnie na Pomorzu (w Szczecinie i na Rugii)?",
+    "options": [
+      "Świętowit",
+      "Weles",
+      "Swaróg",
+      "Mokosz"
+    ],
+    "answer": 0,
+    "timeLimitSec": 20,
+    "explanation": "Posąg Świętowita z czterema twarzami stał w słynnej świątyni w Arkonie na Rugii."
+  },
+  {
+    "id": "mith2_0006",
+    "category": "mitologia",
+    "difficulty": 5,
+    "type": "mcq",
+    "prompt": "Kto w mitologii greckiej był boginią sprawiedliwej zemsty i nieuchronnego losu karzącego za pychę (hybris)?",
+    "options": [
+      "Nemezis",
+      "Tyche",
+      "Eris",
+      "Hekate"
+    ],
+    "answer": 0,
+    "timeLimitSec": 20,
+    "explanation": "Od jej imienia pochodzi określenie nieubłaganego przeciwnika."
   }
 ]

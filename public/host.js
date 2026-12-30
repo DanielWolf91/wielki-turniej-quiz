@@ -140,6 +140,30 @@ document.getElementById('btn-copy-link')?.addEventListener('click', async (e) =>
   }
 });
 
+document.getElementById('lobby-code')?.addEventListener('click', async () => {
+  if (!room?.code) return;
+  const code = room.code;
+  const el = document.getElementById('lobby-code');
+  try {
+    await navigator.clipboard.writeText(code);
+    el.textContent = 'SKOPIOWANO!';
+    clearTimeout(el._ct);
+    el._ct = setTimeout(() => { if (room?.code) el.textContent = room.code; }, 1200);
+  } catch {
+    prompt('Skopiuj kod pokoju:', code);
+  }
+});
+
+document.getElementById('btn-new-code')?.addEventListener('click', (e) => {
+  const btn = e.currentTarget;
+  const connectedCount = room ? Array.from(room.players.values()).filter((p) => p.connected).length : 0;
+  if (connectedCount > 0 && !confirm(`W pokoju jest ${connectedCount} graczy. Wygenerować nowy kod pokoju? Obecni gracze będą musieli dołączyć ponownie.`)) {
+    return;
+  }
+  createHostPeer();
+  flashBtnLabel(btn, '✅ Nowy kod!', '🔄 Nowy kod');
+});
+
 document.getElementById('btn-copy-qr')?.addEventListener('click', async (e) => {
   const btn = e.currentTarget;
   const orig = '📋 Kopiuj QR';
@@ -744,6 +768,23 @@ function readSettings() {
 }
 
 function createHostPeer() {
+  clearRoomTimer();
+  const prevSeen = room?.seenMap || {};
+  for (const conn of playerConns.values()) {
+    try { conn.close(); } catch { /* ignore */ }
+  }
+  playerConns.clear();
+  if (peer) {
+    try { peer.destroy(); } catch { /* ignore */ }
+    peer = null;
+  }
+
+  els.btnStart.disabled = true;
+  els.connStatus.textContent = 'Łączenie pokoju…';
+  els.connStatus.classList.remove('badge-coral');
+  els.connStatus.classList.add('badge-lime');
+  els.errBox.classList.add('hidden');
+
   const code = generateRoomCode(5);
   room = {
     code,
@@ -751,7 +792,7 @@ function createHostPeer() {
     roundIndex: -1,
     questions: [],
     settings: readSettings(),
-    seenMap: {},
+    seenMap: prevSeen,
     currentWheel: WHEEL_SEGMENTS[0],
     currentWheelIndex: 0,
     endsAt: null,
@@ -764,31 +805,38 @@ function createHostPeer() {
   renderRoom(makePublicSnapshot());
   renderQr(code);
 
-  peer = new window.Peer(`wt-turniej-${code}`, createPeerOptions());
+  const currentPeer = new window.Peer(`wt-turniej-${code}`, createPeerOptions());
+  peer = currentPeer;
 
-  peer.on('open', () => {
+  currentPeer.on('open', () => {
+    if (peer !== currentPeer) return;
     els.connStatus.textContent = '✓ Pokój otwarty — czekamy na graczy';
     els.connStatus.classList.remove('badge-coral');
     els.connStatus.classList.add('badge-lime');
     els.btnStart.disabled = false;
   });
 
-  peer.on('connection', handlePlayerConnection);
+  currentPeer.on('connection', (conn) => {
+    if (peer !== currentPeer) return;
+    handlePlayerConnection(conn);
+  });
 
-  peer.on('disconnected', () => {
+  currentPeer.on('disconnected', () => {
+    if (peer !== currentPeer) return;
     els.connStatus.textContent = '↻ Przywracanie połączenia…';
     els.connStatus.classList.remove('badge-lime');
     els.connStatus.classList.add('badge-coral');
     setTimeout(() => {
-      if (peer && !peer.destroyed && peer.disconnected) {
-        try { peer.reconnect(); } catch { /* ignore */ }
+      if (peer === currentPeer && !currentPeer.destroyed && currentPeer.disconnected) {
+        try { currentPeer.reconnect(); } catch { /* ignore */ }
       }
     }, 1500);
   });
 
-  peer.on('error', (err) => {
+  currentPeer.on('error', (err) => {
+    if (peer !== currentPeer) return;
     if (err?.type === 'unavailable-id') {
-      peer.destroy();
+      currentPeer.destroy();
       createHostPeer();
       return;
     }

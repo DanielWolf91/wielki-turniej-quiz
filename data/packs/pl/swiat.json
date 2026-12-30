@@ -4472,5 +4472,101 @@
     "answer": 0,
     "timeLimitSec": 20,
     "explanation": "Aby dotrzeć do morza, trzeba przekroczyć co najmniej dwie granice."
+  },
+  {
+    "id": "swh2_0001",
+    "category": "swiat",
+    "difficulty": 4,
+    "type": "mcq",
+    "prompt": "Która cieśnina oddziela australijską Tasmanię od kontynentalnej części Australii?",
+    "options": [
+      "Cieśnina Bassa",
+      "Cieśnina Torresa",
+      "Cieśnina Cooka",
+      "Cieśnina Makasarska"
+    ],
+    "answer": 0,
+    "timeLimitSec": 20,
+    "explanation": "Cieśnina Bassa została nazwana na cześć brytyjskiego badacza George'a Bassa."
+  },
+  {
+    "id": "swh2_0002",
+    "category": "swiat",
+    "difficulty": 4,
+    "type": "mcq",
+    "prompt": "Jaką nazwę nosi najwyższy czynny wulkan w Europie kontynentalnej poza Sycylią?",
+    "options": [
+      "Wezuwiusz",
+      "Stromboli",
+      "Santoryn",
+      "Teide"
+    ],
+    "answer": 0,
+    "timeLimitSec": 20,
+    "explanation": "Etna i Stromboli leżą na wyspach, natomiast Wezuwiusz znajduje się na Półwyspie Apenińskim."
+  },
+  {
+    "id": "swh2_0003",
+    "category": "swiat",
+    "difficulty": 5,
+    "type": "mcq",
+    "prompt": "Które państwo ma swoją wyłączną strefę czasową przesuniętą o +5:45 względem UTC?",
+    "options": [
+      "Nepal",
+      "Bhutan",
+      "Mjanma",
+      "Sri Lanka"
+    ],
+    "answer": 0,
+    "timeLimitSec": 20,
+    "explanation": "Czas nepalski (UTC+5:45) jest jednym z nielicznych z przesunięciem o 45 minut."
+  },
+  {
+    "id": "swh2_0004",
+    "category": "swiat",
+    "difficulty": 4,
+    "type": "mcq",
+    "prompt": "Nad jaką rzeką leży stolica Laosu — Wientian?",
+    "options": [
+      "Mekong",
+      "Irawadi",
+      "Saluin",
+      "Menam"
+    ],
+    "answer": 0,
+    "timeLimitSec": 20,
+    "explanation": "Mekong wyznacza w rejonie Wientianu granicę między Laosem a Tajlandią."
+  },
+  {
+    "id": "swh2_0005",
+    "category": "swiat",
+    "difficulty": 5,
+    "type": "mcq",
+    "prompt": "Jak nazywa się najdłuższy łańcuch górski świata biegnący pod powierzchnią oceanów?",
+    "options": [
+      "Grzbiet Śródoceaniczny",
+      "Grzbiet Łomonosowa",
+      "Rów Mariański",
+      "Grzbiet Wschodnioindyjski"
+    ],
+    "answer": 0,
+    "timeLimitSec": 20,
+    "explanation": "System grzbietów śródoceanicznych ma łączną długość ponad 65 tys. km."
+  },
+  {
+    "id": "swh2_0006",
+    "category": "swiat",
+    "difficulty": 4,
+    "type": "mcq",
+    "prompt": "Które z poniższych państw jest enklawą całkowicie otoczoną przez Republikę Południowej Afryki?",
+    "options": [
+      "Lesotho",
+      "Eswatini",
+      "Botswana",
+      "Malawi"
+    ],
+    "answer": 0,
+    "timeLimitSec": 20,
+    "explanation": "Eswatini graniczy również z Mozambikiem, natomiast Lesotho leży wyłącznie wewnątrz RPA."
   }
 ]

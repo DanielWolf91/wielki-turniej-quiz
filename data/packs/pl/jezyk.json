@@ -574,5 +574,117 @@
     "answer": 0,
     "timeLimitSec": 18,
     "explanation": "Od łacińskiego et alii."
+  },
+  {
+    "id": "jezh2_0001",
+    "category": "jezyk",
+    "difficulty": 4,
+    "type": "mcq",
+    "prompt": "Jak nazywa się figura stylistyczna polegająca na zestawieniu dwóch wyrazów o przeciwstawnym znaczeniu, np. „gorący lód”?",
+    "options": [
+      "Oksymoron",
+      "Pleonazm",
+      "Anafora",
+      "Synekdocha"
+    ],
+    "answer": 0,
+    "timeLimitSec": 20,
+    "explanation": "Oksymoron to inaczej epitet sprzeczny."
+  },
+  {
+    "id": "jezh2_0002",
+    "category": "jezyk",
+    "difficulty": 4,
+    "type": "mcq",
+    "prompt": "Jak w językoznawstwie nazywa się wyraz złożony z co najmniej dwóch części o identycznym znaczeniu, np. „cofnąć się do tyłu”?",
+    "options": [
+      "Pleonazm",
+      "Homofon",
+      "Eufemizm",
+      "Kontaminacja"
+    ],
+    "answer": 0,
+    "timeLimitSec": 20,
+    "explanation": "Potocznie pleonazm nazywany jest „masłem maślanym”."
+  },
+  {
+    "id": "jezh2_0003",
+    "category": "jezyk",
+    "difficulty": 5,
+    "type": "mcq",
+    "prompt": "Co w logice formalnej oznacza łacińskie określenie błędu „argumentum ad ignorantiām”?",
+    "options": [
+      "Dowodzenie prawdziwości tezy tylko tym, że nikt jej nie obalił",
+      "Atakowanie osoby zamiast jej argumentów",
+      "Powoływanie się na fałszywy autorytet",
+      "Wnioskowanie z błędnego koła"
+    ],
+    "answer": 0,
+    "timeLimitSec": 20,
+    "explanation": "Brak dowodu przeciwko tezie nie jest dowodem jej prawdziwości."
+  },
+  {
+    "id": "jezh2_0004",
+    "category": "jezyk",
+    "difficulty": 4,
+    "type": "mcq",
+    "prompt": "Jak nazywa się wyraz lub zdanie, które brzmi tak samo czytane od lewej do prawej i od prawej do lewej?",
+    "options": [
+      "Palindrom",
+      "Anagram",
+      "Akronim",
+      "Homogram"
+    ],
+    "answer": 0,
+    "timeLimitSec": 20,
+    "explanation": "Polskim przykładem palindromu jest zdanie „Kobyła ma mały bok”."
+  },
+  {
+    "id": "jezh2_0005",
+    "category": "jezyk",
+    "difficulty": 4,
+    "type": "mcq",
+    "prompt": "Z jakiego języka pochodzi polskie słowo „wihajster” używane na określenie nieznanego przedmiotu?",
+    "options": [
+      "Z niemieckiego",
+      "Z francuskiego",
+      "Z jidysz",
+      "Z czeskiego"
+    ],
+    "answer": 0,
+    "timeLimitSec": 20,
+    "explanation": "Wywodzi się od niemieckiego pytania „wie heißt er?” (jak on się nazywa?)."
+  },
+  {
+    "id": "jezh2_0006",
+    "category": "jezyk",
+    "difficulty": 5,
+    "type": "mcq",
+    "prompt": "Jak nazywa się figura retoryczna polegająca na zastąpieniu nazwy właściwej opisowym zwrotem, np. „król zwierząt” zamiast „lew”?",
+    "options": [
+      "Peryfraza",
+      "Hiperbola",
+      "Apostrofa",
+      "Metonimia"
+    ],
+    "answer": 0,
+    "timeLimitSec": 20,
+    "explanation": "Peryfraza bywa też nazywana omówieniem."
+  },
+  {
+    "id": "jezh2_0007",
+    "category": "jezyk",
+    "difficulty": 5,
+    "type": "mcq",
+    "prompt": "Co oznacza rzadkie polskie słowo „imponderabilia”?",
+    "options": [
+      "Rzeczy nieuchwytne, lecz mające wielkie znaczenie moralne lub emocjonalne",
+      "Drobne przedmioty codziennego użytku",
+      "Nieprzewidziane wydatki budżetowe",
+      "Dawne miary objętości zboża"
+    ],
+    "answer": 0,
+    "timeLimitSec": 20,
+    "explanation": "Słowo pochodzi z łaciny (dosł. rzeczy niedające się zważyć)."
   }
 ]

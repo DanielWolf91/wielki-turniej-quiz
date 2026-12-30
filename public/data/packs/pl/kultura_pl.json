@@ -558,5 +558,101 @@
     "answer": 0,
     "timeLimitSec": 18,
     "explanation": "Emitowany w TVP1 od 1997 roku."
+  },
+  {
+    "id": "kulh2_0001",
+    "category": "kultura_pl",
+    "difficulty": 4,
+    "type": "mcq",
+    "prompt": "Kto był twórcą i wieloletnim kierownikiem krakowskiego kabaretu „Piwnica pod Baranami”?",
+    "options": [
+      "Piotr Skrzynecki",
+      "Jerzy Przybora",
+      "Wojciech Młynarski",
+      "Zenon Laskowik"
+    ],
+    "answer": 0,
+    "timeLimitSec": 20,
+    "explanation": "Piwnica pod Baranami rozpoczęła działalność w 1956 roku."
+  },
+  {
+    "id": "kulh2_0002",
+    "category": "kultura_pl",
+    "difficulty": 5,
+    "type": "mcq",
+    "prompt": "Który polski reżyser teatralny założył eksperymentalny Teatr Laboratorium we Wrocławiu i stworzył koncepcję „teatru ubogiego”?",
+    "options": [
+      "Jerzy Grotowski",
+      "Tadeusz Kantor",
+      "Konrad Swinarski",
+      "Erwin Axer"
+    ],
+    "answer": 0,
+    "timeLimitSec": 20,
+    "explanation": "Książka Grotowskiego „Ku teatrowi ubogiemu” wpłynęła na teatr na całym świecie."
+  },
+  {
+    "id": "kulh2_0003",
+    "category": "kultura_pl",
+    "difficulty": 4,
+    "type": "mcq",
+    "prompt": "Jak nazywał się krakowski teatr stworzony przez Tadeusza Kantora, słynny ze spektaklu „Umarła klasa”?",
+    "options": [
+      "Cricot 2",
+      "Teatr Rapsodyczny",
+      "Teatr Stu",
+      "Teatr Groteska"
+    ],
+    "answer": 0,
+    "timeLimitSec": 20,
+    "explanation": "Premiera „Umarłej klasy” w 1975 roku przeszła do historii światowego teatru."
+  },
+  {
+    "id": "kulh2_0004",
+    "category": "kultura_pl",
+    "difficulty": 4,
+    "type": "mcq",
+    "prompt": "Kto napisał teksty piosenek do kultowego „Kabaretu Starszych Panów”?",
+    "options": [
+      "Jeremi Przybora",
+      "Jerzy Wasowski",
+      "Agnieszka Osiecka",
+      "Jonasz Kofta"
+    ],
+    "answer": 0,
+    "timeLimitSec": 20,
+    "explanation": "Jeremi Przybora pisał teksty, a Jerzy Wasowski komponował muzykę."
+  },
+  {
+    "id": "kulh2_0005",
+    "category": "kultura_pl",
+    "difficulty": 5,
+    "type": "mcq",
+    "prompt": "Który polski kompozytor współczesny stworzył słynną „III Symfonię pieśni żałosnych”, która podbiła światowe listy przebojów?",
+    "options": [
+      "Henryk Mikołaj Górecki",
+      "Krzysztof Penderecki",
+      "Witold Lutosławski",
+      "Wojciech Kilar"
+    ],
+    "answer": 0,
+    "timeLimitSec": 20,
+    "explanation": "Nagranie z udziałem Dawn Upshaw z 1992 roku sprzedało się w ponad milionie egzemplarzy."
+  },
+  {
+    "id": "kulh2_0006",
+    "category": "kultura_pl",
+    "difficulty": 4,
+    "type": "mcq",
+    "prompt": "Które polskie miasto od 1963 roku gości Krajowy Festiwal Piosenki Polskiej w słynnym Amfiteatrze Tysiąclecia?",
+    "options": [
+      "Opole",
+      "Sopot",
+      "Kołobrzeg",
+      "Zielona Góra"
+    ],
+    "answer": 0,
+    "timeLimitSec": 20,
+    "explanation": "Opole nazywane jest od dekad stolicą polskiej piosenki."
   }
 ]

@@ -558,5 +558,101 @@
     "answer": 0,
     "timeLimitSec": 18,
     "explanation": "Badają jasność masywnych gwiazd."
+  },
+  {
+    "id": "kosh2_0001",
+    "category": "kosmos",
+    "difficulty": 5,
+    "type": "mcq",
+    "prompt": "Jak nazywa się granica odległości od masywnego ciała niebieskiego, wewnątrz której mniejszy satelita ulega rozerwaniu przez siły pływowe?",
+    "options": [
+      "Granica Roche'a",
+      "Granica Chandrasekhara",
+      "Horyzont zdarzeń",
+      "Sfera Hilla"
+    ],
+    "answer": 0,
+    "timeLimitSec": 20,
+    "explanation": "To z materii rozerwanej wewnątrz granicy Roche'a powstają m.in. pierścienie planetarne."
+  },
+  {
+    "id": "kosh2_0002",
+    "category": "kosmos",
+    "difficulty": 4,
+    "type": "mcq",
+    "prompt": "Która sonda kosmiczna jako pierwsza w historii weszła na orbitę wokół komety (67P/Czuriumow-Gierasimienko) i wypuściła lądownik Philae?",
+    "options": [
+      "Rosetta",
+      "Giotto",
+      "Stardust",
+      "Deep Impact"
+    ],
+    "answer": 0,
+    "timeLimitSec": 20,
+    "explanation": "Misja Europejskiej Agencji Kosmicznej (ESA) dotarła do komety w 2014 roku."
+  },
+  {
+    "id": "kosh2_0003",
+    "category": "kosmos",
+    "difficulty": 4,
+    "type": "mcq",
+    "prompt": "Który księżyc Jowisza jest najbardziej aktywnym wulkanicznie obiektem w całym Układzie Słonecznym?",
+    "options": [
+      "Io",
+      "Europa",
+      "Ganimedes",
+      "Kallisto"
+    ],
+    "answer": 0,
+    "timeLimitSec": 20,
+    "explanation": "Wulkanizm Io napędzany jest potężnym nagrzewaniem pływowym przez grawitację Jowisza."
+  },
+  {
+    "id": "kosh2_0004",
+    "category": "kosmos",
+    "difficulty": 4,
+    "type": "mcq",
+    "prompt": "Jak nazywa się najjaśniejsza gwiazda nocnego nieba obserwowana z Ziemi?",
+    "options": [
+      "Syriusz",
+      "Kanopus",
+      "Arktur",
+      "Wega"
+    ],
+    "answer": 0,
+    "timeLimitSec": 20,
+    "explanation": "Syriusz znajduje się w gwiazdozbiorze Wielkiego Psa w odległości ok. 8,6 roku świetlnego."
+  },
+  {
+    "id": "kosh2_0005",
+    "category": "kosmos",
+    "difficulty": 5,
+    "type": "mcq",
+    "prompt": "Jaką nazwę nosi punkt w układzie dwóch ciał (np. Słońca i Ziemi), w którym umieszczono Kosmiczny Teleskop Jamesa Webba?",
+    "options": [
+      "Punkt Lagrange'a L2",
+      "Punkt Lagrange'a L1",
+      "Punkt Lagrange'a L4",
+      "Orbita geostacjonarna"
+    ],
+    "answer": 0,
+    "timeLimitSec": 20,
+    "explanation": "Punkt L2 leży ok. 1,5 mln km od Ziemi po stronie przeciwnej do Słońca."
+  },
+  {
+    "id": "kosh2_0006",
+    "category": "kosmos",
+    "difficulty": 4,
+    "type": "mcq",
+    "prompt": "Kto był pierwszym człowiekiem, który wykonał spacer kosmiczny (wyjście w otwartą przestrzeń kosmiczną) w 1965 roku?",
+    "options": [
+      "Aleksiej Leonow",
+      "Jurij Gagarin",
+      "Ed White",
+      "Neil Armstrong"
+    ],
+    "answer": 0,
+    "timeLimitSec": 20,
+    "explanation": "Leonow wyszedł ze statku Woschod 2 na około 12 minut."
   }
 ]

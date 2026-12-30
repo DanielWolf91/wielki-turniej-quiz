@@ -3404,5 +3404,133 @@
     "answer": 0,
     "timeLimitSec": 20,
     "explanation": "Jeden z najważniejszych polskich poetów XX wieku."
+  },
+  {
+    "id": "hlh2_0001",
+    "category": "historia_lit",
+    "difficulty": 4,
+    "type": "mcq",
+    "prompt": "Który rzymski cesarz ustanowił w 293 roku n.e. ustrój tetrarchii, dzieląc władzę między czterech władców?",
+    "options": [
+      "Dioklecjan",
+      "Konstantyn Wielki",
+      "Aurelian",
+      "Teodozjusz I"
+    ],
+    "answer": 0,
+    "timeLimitSec": 20,
+    "explanation": "Tetrarchia miała ustabilizować imperium po kryzysie III wieku."
+  },
+  {
+    "id": "hlh2_0002",
+    "category": "historia_lit",
+    "difficulty": 5,
+    "type": "mcq",
+    "prompt": "Kto był autorem łacińskiego poematu epickiego „Farsalia” opisującego wojnę domową Cezara z Pompejuszem?",
+    "options": [
+      "Lukan",
+      "Wergiliusz",
+      "Owidiusz",
+      "Stacjusz"
+    ],
+    "answer": 0,
+    "timeLimitSec": 20,
+    "explanation": "Marek Anneusz Lukan był bratankiem filozofa Seneki Młodszego."
+  },
+  {
+    "id": "hlh2_0003",
+    "category": "historia_lit",
+    "difficulty": 4,
+    "type": "mcq",
+    "prompt": "W którym roku podpisano pokój westfalski kończący wojnę trzydziestoletnią?",
+    "options": [
+      "1648",
+      "1618",
+      "1635",
+      "1660"
+    ],
+    "answer": 0,
+    "timeLimitSec": 20,
+    "explanation": "Traktaty zawarto w Münster i Osnabrück w październiku 1648 roku."
+  },
+  {
+    "id": "hlh2_0004",
+    "category": "historia_lit",
+    "difficulty": 5,
+    "type": "mcq",
+    "prompt": "Jak nazywał się bizantyjski wódz, który za panowania Justyniana I odbił Italię z rąk Ostrogotów?",
+    "options": [
+      "Belizariusz",
+      "Narses",
+      "Herakliusz",
+      "Stilicho"
+    ],
+    "answer": 0,
+    "timeLimitSec": 20,
+    "explanation": "Belizariusz dowodził również kampanią przeciwko Wandalom w Afryce Północnej."
+  },
+  {
+    "id": "hlh2_0005",
+    "category": "historia_lit",
+    "difficulty": 4,
+    "type": "mcq",
+    "prompt": "Kto napisał powieść „Czarodziejska góra”, osadzoną w szwajcarskim sanatorium w Davos?",
+    "options": [
+      "Tomasz Mann",
+      "Hermann Hesse",
+      "Robert Musil",
+      "Stefan Zweig"
+    ],
+    "answer": 0,
+    "timeLimitSec": 20,
+    "explanation": "Książka ukazała się w 1924 roku i przyniosła autorowi światową sławę."
+  },
+  {
+    "id": "hlh2_0006",
+    "category": "historia_lit",
+    "difficulty": 4,
+    "type": "mcq",
+    "prompt": "Który polski poeta barokowy był autorem zbioru „Lutnia” oraz przekładu „Cyda” Corneille'a?",
+    "options": [
+      "Jan Andrzej Morsztyn",
+      "Wacław Potocki",
+      "Mikołaj Sęp Szarzyński",
+      "Daniel Naborowski"
+    ],
+    "answer": 0,
+    "timeLimitSec": 20,
+    "explanation": "Morsztyn był głównym przedstawicielem polskiego marinizmu."
+  },
+  {
+    "id": "hlh2_0007",
+    "category": "historia_lit",
+    "difficulty": 4,
+    "type": "mcq",
+    "prompt": "Jak nazywał się słynny edykt z 1598 roku nadający hugenotom wolność wyznania we Francji?",
+    "options": [
+      "Edykt nantejski",
+      "Edykt z Fontainebleau",
+      "Edykt mediolański",
+      "Edykt wormacki"
+    ],
+    "answer": 0,
+    "timeLimitSec": 20,
+    "explanation": "Edykt nantejski wydał król Henryk IV Burbon."
+  },
+  {
+    "id": "hlh2_0008",
+    "category": "historia_lit",
+    "difficulty": 5,
+    "type": "mcq",
+    "prompt": "Który pisarz stworzył postać detektywa C. Auguste'a Dupina, uznawanego za pierwowzór Sherlocka Holmesa?",
+    "options": [
+      "Edgar Allan Poe",
+      "Wilkie Collins",
+      "Émile Gaboriau",
+      "Arthur Conan Doyle"
+    ],
+    "answer": 0,
+    "timeLimitSec": 20,
+    "explanation": "Dupin pojawił się po raz pierwszy w opowiadaniu „Zabójstwo przy Rue Morgue” (1841)."
   }
 ]
