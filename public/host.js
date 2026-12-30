@@ -17,6 +17,7 @@ import {
   renderAvatarHtml,
   renderMediaHtml,
 } from './js/dataLoader.js';
+import { createPeerOptions, formatPeerError } from './js/peerConfig.js';
 
 const LETTERS = ['A', 'B', 'C', 'D', 'E', 'F'];
 const TYPE_LABELS = {
@@ -763,14 +764,27 @@ function createHostPeer() {
   renderRoom(makePublicSnapshot());
   renderQr(code);
 
-  peer = new window.Peer(`wt-turniej-${code}`, { debug: 0 });
+  peer = new window.Peer(`wt-turniej-${code}`, createPeerOptions());
 
   peer.on('open', () => {
-    els.connStatus.textContent = '✓ Pokój otwarty — czekamy na telefony';
+    els.connStatus.textContent = '✓ Pokój otwarty — czekamy na graczy';
+    els.connStatus.classList.remove('badge-coral');
+    els.connStatus.classList.add('badge-lime');
     els.btnStart.disabled = false;
   });
 
   peer.on('connection', handlePlayerConnection);
+
+  peer.on('disconnected', () => {
+    els.connStatus.textContent = '↻ Przywracanie połączenia…';
+    els.connStatus.classList.remove('badge-lime');
+    els.connStatus.classList.add('badge-coral');
+    setTimeout(() => {
+      if (peer && !peer.destroyed && peer.disconnected) {
+        try { peer.reconnect(); } catch { /* ignore */ }
+      }
+    }, 1500);
+  });
 
   peer.on('error', (err) => {
     if (err?.type === 'unavailable-id') {
@@ -779,7 +793,9 @@ function createHostPeer() {
       return;
     }
     els.connStatus.textContent = '⚠ Problem z połączeniem';
-    showError(`Błąd sieci P2P (${err?.type || 'nieznany'}). Odśwież stronę, aby utworzyć nowy pokój.`);
+    els.connStatus.classList.remove('badge-lime');
+    els.connStatus.classList.add('badge-coral');
+    showError(formatPeerError(err, 'host'));
   });
 }
 

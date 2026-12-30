@@ -1,4 +1,5 @@
 import { AVATARS, CHARACTER_AVATARS, renderAvatarHtml, renderMediaHtml } from './js/dataLoader.js';
+import { createPeerOptions, normalizeRoomCode, formatPeerError } from './js/peerConfig.js';
 
 const LETTERS = ['A', 'B', 'C', 'D', 'E', 'F'];
 
@@ -243,16 +244,66 @@ function renderState(state) {
   }
 }
 
-function connectToRoom(code, onOpenPayload) {
+let connectTimeoutId = null;
+
+function clearConnectTimeout() {
+  if (connectTimeoutId) {
+    clearTimeout(connectTimeoutId);
+    connectTimeoutId = null;
+  }
+}
+
+function resetJoinBtn(btn) {
+  btn.disabled = false;
+  btn.textContent = '🚀 Dołącz do turnieju';
+}
+
+function connectToRoom(code, onOpenPayload, { isAutoReconnect = false, attempt = 0 } = {}) {
   const btn = document.getElementById('btn-join-submit');
+  const cleanCode = normalizeRoomCode(code);
+  if (cleanCode.length < 3) {
+    resetJoinBtn(btn);
+    if (!isAutoReconnect) showError('Wpisz poprawny kod pokoju (np. K7M4P).');
+    return;
+  }
+
   btn.disabled = true;
-  btn.textContent = 'Łączenie…';
+  btn.textContent = attempt > 0 ? 'Ponawianie połączenia…' : 'Łączenie…';
+  clearConnectTimeout();
 
   if (peer) { try { peer.destroy(); } catch { /* ignore */ } }
-  peer = new window.Peer({ debug: 0 });
+  peer = new window.Peer(createPeerOptions());
+  let settled = false;
+
+  const fail = (err, canRetry = false) => {
+    if (settled) return;
+    settled = true;
+    clearConnectTimeout();
+
+    if (canRetry && attempt < 1 && !isAutoReconnect) {
+      try { peer.destroy(); } catch { /* ignore */ }
+      setTimeout(() => {
+        connectToRoom(cleanCode, onOpenPayload, { isAutoReconnect, attempt: attempt + 1 });
+      }, 900);
+      return;
+    }
+
+    resetJoinBtn(btn);
+    if (isAutoReconnect) {
+      // Stale saved room from an earlier session — clear quietly without alarming user
+      localStorage.removeItem('wt_player_code');
+      localStorage.removeItem('wt_player_token');
+      return;
+    }
+    showError(formatPeerError(err, 'player'));
+  };
+
+  connectTimeoutId = setTimeout(() => {
+    fail({ type: 'timeout' }, true);
+  }, 12000);
 
   peer.on('open', () => {
-    hostConn = peer.connect(`wt-turniej-${code}`, { reliable: true });
+    hostConn = peer.connect(`wt-turniej-${cleanCode}`, { reliable: true });
 
     hostConn.on('open', () => {
       hostConn.send(onOpenPayload);
@@ -261,16 +312,23 @@ function connectToRoom(code, onOpenPayload) {
     hostConn.on('data', (msg) => {
       if (!msg || typeof msg !== 'object') return;
       if (msg.type === 'join:ok') {
+        settled = true;
+        clearConnectTimeout();
         myPlayer = msg.player;
         myToken = msg.playerToken;
-        localStorage.setItem('wt_player_code', code);
+        localStorage.setItem('wt_player_code', cleanCode);
         localStorage.setItem('wt_player_token', myToken);
-        btn.disabled = false;
-        btn.textContent = '🚀 Dołącz do turnieju';
+        resetJoinBtn(btn);
         renderState(msg.state);
       } else if (msg.type === 'join:err') {
-        btn.disabled = false;
-        btn.textContent = '🚀 Dołącz do turnieju';
+        settled = true;
+        clearConnectTimeout();
+        resetJoinBtn(btn);
+        if (isAutoReconnect) {
+          localStorage.removeItem('wt_player_code');
+          localStorage.removeItem('wt_player_token');
+          return;
+        }
         showError(msg.error || 'Nie udało się dołączyć.');
       } else if (msg.type === 'room:state') {
         renderState(msg.state);
@@ -287,14 +345,27 @@ function connectToRoom(code, onOpenPayload) {
     });
 
     hostConn.on('close', () => {
-      if (myPlayer) showError('Połączenie z ekranem TV zostało przerwane.');
+      if (!settled) {
+        fail({ type: 'network' }, true);
+      } else if (myPlayer) {
+        showError('Połączenie z ekranem TV zostało przerwane. Odśwież stronę, aby wrócić do pokoju.');
+      }
+    });
+
+    hostConn.on('error', (err) => {
+      fail(err, true);
     });
   });
 
-  peer.on('error', () => {
-    btn.disabled = false;
-    btn.textContent = '🚀 Dołącz do turnieju';
-    showError('Nie znaleziono pokoju o tym kodzie. Sprawdź, czy ekran TV jest otwarty.');
+  peer.on('disconnected', () => {
+    if (peer && !peer.destroyed && myPlayer) {
+      try { peer.reconnect(); } catch { /* ignore */ }
+    }
+  });
+
+  peer.on('error', (err) => {
+    const retryable = err?.type === 'network' || err?.type === 'socket-error' || err?.type === 'server-error' || err?.type === 'peer-unavailable';
+    fail(err, retryable);
   });
 }
 
@@ -302,9 +373,25 @@ document.getElementById('join-form').addEventListener('submit', (e) => {
   e.preventDefault();
   window.WT_SFX.ensure();
   requestWakeLock();
-  const code = document.getElementById('in-code').value.trim().toUpperCase();
+  const code = normalizeRoomCode(document.getElementById('in-code').value);
+  document.getElementById('in-code').value = code;
   const name = document.getElementById('in-name').value.trim();
   connectToRoom(code, { type: 'room:join', name, avatar: selectedAvatar });
+});
+
+// PC keyboard shortcuts: 1-4 or A-D to pick answer quickly
+document.addEventListener('keydown', (e) => {
+  if (views.play.classList.contains('hidden')) return;
+  const tag = (document.activeElement?.tagName || '').toLowerCase();
+  if (tag === 'input' || tag === 'textarea') return;
+  const key = e.key.toLowerCase();
+  const map = { '1': 0, '2': 1, '3': 2, '4': 3, a: 0, b: 1, c: 2, d: 3 };
+  if (!(key in map)) return;
+  const idx = map[key];
+  const btns = document.querySelectorAll('#play-input-area .answer-btn');
+  if (btns[idx] && !btns[idx].disabled) {
+    btns[idx].click();
+  }
 });
 
 document.getElementById('btn-leave').addEventListener('click', () => {
@@ -312,6 +399,7 @@ document.getElementById('btn-leave').addEventListener('click', () => {
   localStorage.removeItem('wt_player_token');
   myPlayer = null;
   myToken = null;
+  clearConnectTimeout();
   if (peer) { try { peer.destroy(); } catch { /* ignore */ } }
   showView('join');
 });
@@ -327,8 +415,8 @@ document.querySelectorAll('[data-react]').forEach((btn) => {
   });
 });
 
-const savedCode = localStorage.getItem('wt_player_code');
+const savedCode = normalizeRoomCode(localStorage.getItem('wt_player_code'));
 const savedToken = localStorage.getItem('wt_player_token');
-if (savedCode && savedToken && (!urlCode || urlCode.toUpperCase() === savedCode)) {
-  connectToRoom(savedCode, { type: 'room:reconnect', playerToken: savedToken });
+if (savedCode && savedToken && (!urlCode || normalizeRoomCode(urlCode) === savedCode)) {
+  connectToRoom(savedCode, { type: 'room:reconnect', playerToken: savedToken }, { isAutoReconnect: true });
 }
