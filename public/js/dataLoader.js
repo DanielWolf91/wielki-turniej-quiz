@@ -40,13 +40,13 @@ export async function loadQuestionBank() {
 export const CHARACTER_AVATARS = [
   { id: 'char:janusz', name: 'Janusz', img: './assets/avatars/janusz.png', color: '#7ED321', frames: ['idle', 'blink', 'think', 'cheer', 'sad'] },
   { id: 'char:grazyna', name: 'Grażyna', img: './assets/avatars/grazyna.png', color: '#EC4899', frames: ['idle', 'blink', 'think', 'cheer', 'sad'] },
-  { id: 'char:sebek', name: 'Sebek', img: './assets/avatars/sebek.png', color: '#3B82F6' },
-  { id: 'char:bartosz', name: 'Bartosz', img: './assets/avatars/bartosz.png', color: '#22C55E' },
-  { id: 'char:jakub', name: 'Jakub', img: './assets/avatars/jakub.png', color: '#F59E0B' },
-  { id: 'char:czarek', name: 'Czarek', img: './assets/avatars/czarek.png', color: '#0EA5E9' },
-  { id: 'char:rafal', name: 'Rafał', img: './assets/avatars/rafal.png', color: '#84CC16' },
-  { id: 'char:agnieszka', name: 'Agnieszka', img: './assets/avatars/agnieszka.png', color: '#D946EF' },
-  { id: 'char:wojtek', name: 'Wojtek', img: './assets/avatars/wojtek.png', color: '#06B6D4' },
+  { id: 'char:sebek', name: 'Sebek', img: './assets/avatars/sebek.png', color: '#3B82F6', frames: ['idle', 'blink', 'think', 'cheer', 'sad'] },
+  { id: 'char:bartosz', name: 'Bartosz', img: './assets/avatars/bartosz.png', color: '#22C55E', frames: ['idle', 'blink', 'think', 'cheer', 'sad'] },
+  { id: 'char:jakub', name: 'Jakub', img: './assets/avatars/jakub.png', color: '#F59E0B', frames: ['idle', 'blink', 'think', 'cheer', 'sad'] },
+  { id: 'char:czarek', name: 'Czarek', img: './assets/avatars/czarek.png', color: '#0EA5E9', frames: ['idle', 'blink', 'think', 'cheer', 'sad'] },
+  { id: 'char:rafal', name: 'Rafał', img: './assets/avatars/rafal.png', color: '#84CC16', frames: ['idle', 'blink', 'think', 'cheer', 'sad'] },
+  { id: 'char:agnieszka', name: 'Agnieszka', img: './assets/avatars/agnieszka.png', color: '#D946EF', frames: ['idle', 'blink', 'think', 'cheer', 'sad'] },
+  { id: 'char:wojtek', name: 'Wojtek', img: './assets/avatars/wojtek.png', color: '#06B6D4', frames: ['idle', 'blink', 'think', 'cheer', 'sad'] },
 ];
 
 export const AVATARS = ['🐸', '🌭', '☕', '🎉', '🔥', '😎', '🦊', '🚀', '🎸', '🍕', '⭐', '🏆'];
