@@ -10,6 +10,7 @@ import {
 import {
   loadQuestionBank,
   AVATARS,
+  CHARACTER_AVATARS,
   GAME_MODES,
   findGameMode,
   isValidAvatar,
@@ -612,6 +613,7 @@ function renderRoom(state) {
     btnNext.textContent = state.roundIndex + 1 >= state.totalRounds ? '🏆 Zobacz podium' : '➡ Następna runda';
 
     renderPlayerPodiums('q-players', state.players, false, isReveal);
+    renderHostAnswerPad(state);
     updateTimerLoop(state);
   } else if (state.phase === 'LEADERBOARD') {
     showView('leaderboard');
@@ -802,6 +804,7 @@ function createHostPeer() {
     answers: new Map(),
   };
 
+  syncHostPlayerToRoom();
   renderRoom(makePublicSnapshot());
   renderQr(code);
 
@@ -984,4 +987,266 @@ document.getElementById('btn-play-again').addEventListener('click', () => {
   broadcastRoom();
 });
 
+// =========================================================================
+// Host + Player in-window mode (PC & mobile) + Screen Wake Lock
+// =========================================================================
+const HOST_PLAYER_ID = 'host_local_player';
+let hostPlayerState = {
+  active: false,
+  name: localStorage.getItem('wt_host_player_name') || '',
+  avatar: localStorage.getItem('wt_host_player_avatar') || CHARACTER_AVATARS[0].id,
+};
+let hostPadRoundKey = '';
+let hostOrderPicks = [];
+let hostWakeLock = null;
+
+async function requestHostWakeLock() {
+  try {
+    if ('wakeLock' in navigator && !hostWakeLock) {
+      hostWakeLock = await navigator.wakeLock.request('screen');
+      hostWakeLock.addEventListener('release', () => { hostWakeLock = null; });
+    }
+  } catch { /* ignore unsupported/denied wakeLock */ }
+}
+
+document.addEventListener('visibilitychange', () => {
+  if (document.visibilityState === 'visible' && room && room.phase !== 'FINAL_PODIUM') {
+    requestHostWakeLock();
+  }
+});
+
+function syncHostPlayerToRoom() {
+  if (!room) return;
+  if (!hostPlayerState.active) {
+    room.players.delete(HOST_PLAYER_ID);
+    room.answers.delete(HOST_PLAYER_ID);
+    return;
+  }
+  const existing = room.players.get(HOST_PLAYER_ID);
+  if (existing) {
+    existing.name = hostPlayerState.name;
+    existing.avatar = hostPlayerState.avatar;
+    existing.connected = true;
+    existing.color = getAvatarColor(hostPlayerState.avatar, 0);
+  } else {
+    room.players.set(HOST_PLAYER_ID, {
+      id: HOST_PLAYER_ID,
+      token: 'host_local_token',
+      name: hostPlayerState.name,
+      avatar: hostPlayerState.avatar,
+      color: getAvatarColor(hostPlayerState.avatar, 0),
+      score: 0,
+      streak: 0,
+      connected: true,
+      lastDelta: 0,
+      lastCorrect: null,
+      isHostPlayer: true,
+    });
+  }
+}
+
+function updateHostPlayerLobbyUi() {
+  const btn = document.getElementById('btn-hp-toggle');
+  const badge = document.getElementById('hp-status-badge');
+  const nameIn = document.getElementById('hp-name');
+  if (!btn || !badge || !nameIn) return;
+  if (hostPlayerState.active) {
+    btn.textContent = '✕ Opuść grę';
+    btn.className = 'btn btn-danger btn-sm';
+    badge.textContent = `✓ Grasz jako: ${hostPlayerState.name}`;
+    badge.className = 'badge badge-lime';
+  } else {
+    btn.textContent = '🎮 Dołącz jako gracz';
+    btn.className = 'btn btn-gold btn-sm';
+    badge.className = 'badge hidden';
+  }
+}
+
+function initHostPlayerControls() {
+  const strip = document.getElementById('hp-avatars');
+  const nameIn = document.getElementById('hp-name');
+  const toggleBtn = document.getElementById('btn-hp-toggle');
+  if (!strip || !nameIn || !toggleBtn) return;
+
+  nameIn.value = hostPlayerState.name;
+  strip.innerHTML = CHARACTER_AVATARS.map((ch) => `
+    <button type="button" class="hp-av-btn ${hostPlayerState.avatar === ch.id ? 'active' : ''}" data-hp-av="${ch.id}" style="--char-color:${ch.color}">
+      ${renderAvatarHtml(ch.id, 44)}
+      <span>${escapeHtml(ch.name)}</span>
+    </button>
+  `).join('');
+
+  strip.querySelectorAll('.hp-av-btn').forEach((btn) => {
+    btn.addEventListener('click', () => {
+      strip.querySelectorAll('.hp-av-btn').forEach((b) => b.classList.remove('active'));
+      btn.classList.add('active');
+      hostPlayerState.avatar = btn.dataset.hpAv;
+      localStorage.setItem('wt_host_player_avatar', hostPlayerState.avatar);
+      if (hostPlayerState.active) {
+        syncHostPlayerToRoom();
+        broadcastRoom();
+      }
+    });
+  });
+
+  toggleBtn.addEventListener('click', () => {
+    window.WT_SFX.ensure();
+    requestHostWakeLock();
+    if (hostPlayerState.active) {
+      hostPlayerState.active = false;
+      syncHostPlayerToRoom();
+      updateHostPlayerLobbyUi();
+      broadcastRoom();
+      return;
+    }
+    const cleanName = nameIn.value.trim().slice(0, 18) || 'Host';
+    nameIn.value = cleanName;
+    hostPlayerState.name = cleanName;
+    hostPlayerState.active = true;
+    localStorage.setItem('wt_host_player_name', cleanName);
+    syncHostPlayerToRoom();
+    updateHostPlayerLobbyUi();
+    broadcastRoom();
+  });
+
+  updateHostPlayerLobbyUi();
+}
+
+function submitHostAnswer(answer) {
+  if (!room || !hostPlayerState.active || !room.players.has(HOST_PLAYER_ID)) return;
+  if (room.phase !== 'QUESTION' || room.answers.has(HOST_PLAYER_ID)) return;
+  window.WT_SFX.ensure();
+  const currentQ = room.questions[room.roundIndex];
+  const elapsedMs = Date.now() - (room.questionStartedAt || Date.now());
+  const res = evaluateAnswer(currentQ, answer);
+  room.answers.set(HOST_PLAYER_ID, {
+    answer,
+    isCorrect: res.isCorrect,
+    accuracy: res.accuracy,
+    elapsedMs,
+  });
+  broadcastRoom();
+
+  const online = Array.from(room.players.values()).filter((p) => p.connected);
+  if (online.length > 0 && online.every((p) => room.answers.has(p.id))) {
+    setTimeout(() => lockAndRevealRoom(), 300);
+  }
+}
+
+function renderHostAnswerPad(state) {
+  const pad = document.getElementById('q-host-answer');
+  if (!pad) return;
+  const active = hostPlayerState.active && room?.players.has(HOST_PLAYER_ID);
+  if (!active || state.phase !== 'QUESTION' || !state.question) {
+    pad.classList.add('hidden');
+    pad.innerHTML = '';
+    hostPadRoundKey = '';
+    return;
+  }
+
+  pad.classList.remove('hidden');
+  const q = state.question;
+  const already = room.answers.has(HOST_PLAYER_ID);
+  const key = `${state.code}-${state.roundIndex}-${already ? 'done' : 'open'}`;
+  if (key === hostPadRoundKey) return;
+  hostPadRoundKey = key;
+
+  if (already) {
+    pad.innerHTML = `<div class="hp-locked">✓ Twoja odpowiedź zapisana (${escapeHtml(hostPlayerState.name)}) — czekamy na resztę graczy!</div>`;
+    return;
+  }
+
+  const head = `<div class="hp-pad-head"><span>🎮 Twoja odpowiedź: ${escapeHtml(hostPlayerState.name)}</span><span class="muted" style="font-size:0.78rem;">Wybór jest ukryty przed innymi • klawisze 1–4</span></div>`;
+
+  if (q.type === 'mcq' && Array.isArray(q.options)) {
+    pad.innerHTML = `${head}<div class="hp-btn-grid">${q.options.map((opt, idx) =>
+      `<button type="button" class="answer-btn ans-${idx}" data-hp-ans="${idx}" style="min-height:54px;padding:10px 14px;font-size:0.98rem;">
+        <span class="option-letter" style="width:28px;height:28px;font-size:0.86rem;">${LETTERS[idx]}</span>
+        <span>${escapeHtml(opt)}</span>
+      </button>`
+    ).join('')}</div>`;
+    pad.querySelectorAll('[data-hp-ans]').forEach((b) => {
+      b.addEventListener('click', () => submitHostAnswer(Number(b.dataset.hpAns)));
+    });
+  } else if (q.type === 'true_false') {
+    pad.innerHTML = `${head}<div class="hp-btn-grid">
+      <button type="button" class="answer-btn ans-0" data-hp-tf="true" style="min-height:56px;">✅ Prawda</button>
+      <button type="button" class="answer-btn ans-1" data-hp-tf="false" style="min-height:56px;">❌ Fałsz</button>
+    </div>`;
+    pad.querySelectorAll('[data-hp-tf]').forEach((b) => {
+      b.addEventListener('click', () => submitHostAnswer(b.dataset.hpTf === 'true'));
+    });
+  } else if (q.type === 'numeric') {
+    pad.innerHTML = `${head}
+      <form id="hp-num-form" style="display:flex;gap:10px;flex-wrap:wrap;">
+        <input id="hp-num-in" class="input" type="number" step="any" placeholder="Wpisz liczbę…" style="flex:1;min-width:150px;" required />
+        <button type="submit" class="btn btn-primary btn-sm" style="min-height:46px;padding:0 20px;">Wyślij</button>
+      </form>`;
+    document.getElementById('hp-num-form').addEventListener('submit', (e) => {
+      e.preventDefault();
+      submitHostAnswer(Number(document.getElementById('hp-num-in').value));
+    });
+  } else if (q.type === 'order' && Array.isArray(q.items)) {
+    hostOrderPicks = [];
+    pad.innerHTML = `${head}
+      <div class="order-list" id="hp-order-list" style="display:flex;flex-wrap:wrap;gap:8px;margin-bottom:10px;">
+        ${q.items.map((item) => `<button type="button" class="chip" data-hp-ord="${escapeHtml(item)}">${escapeHtml(item)}</button>`).join('')}
+      </div>
+      <div id="hp-order-preview" class="muted" style="font-size:0.86rem;margin-bottom:10px;">Klikaj elementy w odpowiedniej kolejności.</div>
+      <div style="display:flex;gap:8px;">
+        <button type="button" class="btn btn-secondary btn-sm" id="hp-ord-clear">Wyczyść</button>
+        <button type="button" class="btn btn-primary btn-sm" id="hp-ord-send" disabled>Wyślij kolejność</button>
+      </div>`;
+    const list = pad.querySelector('#hp-order-list');
+    const prev = pad.querySelector('#hp-order-preview');
+    const sendBtn = pad.querySelector('#hp-ord-send');
+    const refresh = () => {
+      prev.textContent = hostOrderPicks.length ? hostOrderPicks.map((v, i) => `${i + 1}. ${v}`).join(' → ') : 'Klikaj elementy w odpowiedniej kolejności.';
+      sendBtn.disabled = hostOrderPicks.length !== q.items.length;
+    };
+    list.querySelectorAll('[data-hp-ord]').forEach((b) => {
+      b.addEventListener('click', () => {
+        const val = b.dataset.hpOrd;
+        const pos = hostOrderPicks.indexOf(val);
+        if (pos >= 0) {
+          hostOrderPicks.splice(pos, 1);
+          b.classList.remove('active');
+        } else {
+          hostOrderPicks.push(val);
+          b.classList.add('active');
+        }
+        refresh();
+      });
+    });
+    pad.querySelector('#hp-ord-clear').addEventListener('click', () => {
+      hostOrderPicks = [];
+      list.querySelectorAll('[data-hp-ord]').forEach((b) => b.classList.remove('active'));
+      refresh();
+    });
+    sendBtn.addEventListener('click', () => submitHostAnswer([...hostOrderPicks]));
+  } else {
+    pad.innerHTML = `${head}
+      <form id="hp-txt-form" style="display:flex;gap:10px;flex-wrap:wrap;">
+        <input id="hp-txt-in" class="input" type="text" placeholder="Wpisz odpowiedź…" autocomplete="off" style="flex:1;min-width:160px;" required />
+        <button type="submit" class="btn btn-primary btn-sm" style="min-height:46px;padding:0 20px;">Wyślij</button>
+      </form>`;
+    document.getElementById('hp-txt-form').addEventListener('submit', (e) => {
+      e.preventDefault();
+      submitHostAnswer(document.getElementById('hp-txt-in').value.trim());
+    });
+  }
+}
+
+document.addEventListener('keydown', (e) => {
+  if (!room || room.phase !== 'QUESTION' || !hostPlayerState.active || room.answers.has(HOST_PLAYER_ID)) return;
+  const tag = (document.activeElement?.tagName || '').toLowerCase();
+  if (tag === 'input' || tag === 'textarea' || tag === 'select') return;
+  const key = e.key.toLowerCase();
+  const map = { '1': 0, '2': 1, '3': 2, '4': 3, a: 0, b: 1, c: 2, d: 3 };
+  if (!(key in map)) return;
+  const btns = document.querySelectorAll('#q-host-answer .answer-btn');
+  if (btns[map[key]]) btns[map[key]].click();
+});
+
+initHostPlayerControls();
 init();
