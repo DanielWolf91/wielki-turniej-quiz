@@ -1513,6 +1513,25 @@ button:focus-visible, a:focus-visible, input:focus-visible, select:focus-visible
   text-align: center;
 }
 
+.option-tile.hp-clickable {
+  cursor: pointer;
+  width: 100%;
+  text-align: left;
+  color: var(--text);
+  font-size: inherit;
+  font-weight: 800;
+  touch-action: manipulation;
+  transition: transform 0.12s ease, border-color 0.15s ease, box-shadow 0.15s ease, filter 0.12s ease;
+}
+.option-tile.hp-clickable:hover {
+  transform: translateY(-2px);
+  filter: brightness(1.08);
+  box-shadow: 0 10px 24px rgba(0, 0, 0, 0.36), 0 0 0 2px rgba(250, 204, 21, 0.55);
+}
+.option-tile.hp-clickable:active {
+  transform: scale(0.98);
+}
+
 .app-version-badge {
   position: fixed;
   right: max(12px, env(safe-area-inset-right));

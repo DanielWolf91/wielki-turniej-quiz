@@ -268,7 +268,7 @@ function connectToRoom(code, onOpenPayload, { isAutoReconnect = false, attempt =
   }
 
   btn.disabled = true;
-  btn.textContent = attempt > 0 ? 'Ponawianie połączenia…' : 'Łączenie…';
+  btn.textContent = attempt > 0 ? 'Ponawianie (2/2)…' : 'Łączenie…';
   clearConnectTimeout();
 
   if (peer) { try { peer.destroy(); } catch { /* ignore */ } }
@@ -284,7 +284,7 @@ function connectToRoom(code, onOpenPayload, { isAutoReconnect = false, attempt =
       try { peer.destroy(); } catch { /* ignore */ }
       setTimeout(() => {
         connectToRoom(cleanCode, onOpenPayload, { isAutoReconnect, attempt: attempt + 1 });
-      }, 900);
+      }, 600);
       return;
     }
 
@@ -300,7 +300,7 @@ function connectToRoom(code, onOpenPayload, { isAutoReconnect = false, attempt =
 
   connectTimeoutId = setTimeout(() => {
     fail({ type: 'timeout' }, true);
-  }, 12000);
+  }, 7000);
 
   peer.on('open', () => {
     hostConn = peer.connect(`wt-turniej-${cleanCode}`, { reliable: true });

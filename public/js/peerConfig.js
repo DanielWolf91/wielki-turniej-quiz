@@ -1,21 +1,9 @@
 // Shared WebRTC / PeerJS configuration & helpers for reliable PC + mobile connections
 export const ICE_SERVERS = [
   { urls: 'stun:stun.l.google.com:19302' },
-  { urls: 'stun:stun1.l.google.com:19302' },
-  { urls: 'stun:stun2.l.google.com:19302' },
   { urls: 'stun:stun.cloudflare.com:3478' },
   {
-    urls: 'turn:openrelay.metered.ca:80',
-    username: 'openrelayproject',
-    credential: 'openrelayproject',
-  },
-  {
-    urls: 'turn:openrelay.metered.ca:443',
-    username: 'openrelayproject',
-    credential: 'openrelayproject',
-  },
-  {
-    urls: 'turn:openrelay.metered.ca:443?transport=tcp',
+    urls: 'turn:openrelay.metered.ca:443?transport=udp',
     username: 'openrelayproject',
     credential: 'openrelayproject',
   },
@@ -32,7 +20,7 @@ export function createPeerOptions() {
     pingInterval: 5000,
     config: {
       iceServers: ICE_SERVERS,
-      iceCandidatePoolSize: 4,
+      iceCandidatePoolSize: 0,
     },
   };
 }

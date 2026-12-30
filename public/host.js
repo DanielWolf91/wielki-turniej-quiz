@@ -548,13 +548,15 @@ function renderRoom(state) {
     const hintEl = document.getElementById('q-special-hint');
     const explEl = document.getElementById('q-explanation');
     const isReveal = state.phase === 'REVEAL';
+    const hostCompeting = hostPlayerState.active && room?.players.has(HOST_PLAYER_ID);
+    const hostCanPick = hostCompeting && state.phase === 'QUESTION' && !room.answers.has(HOST_PLAYER_ID);
 
     if (q.type === 'mcq' && Array.isArray(q.options)) {
       hintEl.classList.add('hidden');
       optsEl.classList.remove('hidden');
       const totalAns = state.reveal?.totalAnswered || 0;
       optsEl.innerHTML = q.options.map((label, idx) => {
-        let cls = `option-tile opt-${idx}`;
+        let cls = `option-tile opt-${idx}${hostCanPick ? ' hp-clickable' : ''}`;
         let pctHtml = '';
         if (isReveal) {
           const isCorr = idx === state.reveal.correctAnswer;
@@ -563,13 +565,21 @@ function renderRoom(state) {
           const pct = totalAns ? Math.round((count / totalAns) * 100) : 0;
           pctHtml = `<span class="option-pct">${isCorr ? '✓ ' : ''}${pct}%</span>`;
         }
+        if (hostCanPick) {
+          return `<button type="button" class="${cls}" data-hp-opt="${idx}"><span class="option-letter">${LETTERS[idx]}</span><span>${escapeHtml(label)}</span></button>`;
+        }
         return `<div class="${cls}"><span class="option-letter">${LETTERS[idx]}</span><span>${escapeHtml(label)}</span>${pctHtml}</div>`;
       }).join('');
+      if (hostCanPick) {
+        optsEl.querySelectorAll('[data-hp-opt]').forEach((b) => {
+          b.addEventListener('click', () => submitHostAnswer(Number(b.dataset.hpOpt)));
+        });
+      }
     } else if (q.type === 'true_false') {
       hintEl.classList.add('hidden');
       optsEl.classList.remove('hidden');
       optsEl.innerHTML = [true, false].map((val, idx) => {
-        let cls = `option-tile opt-${idx}`;
+        let cls = `option-tile opt-${idx}${hostCanPick ? ' hp-clickable' : ''}`;
         let pctHtml = '';
         if (isReveal) {
           const isCorr = val === state.reveal.correctAnswer;
@@ -579,8 +589,16 @@ function renderRoom(state) {
           const pct = totalAns ? Math.round((count / totalAns) * 100) : 0;
           pctHtml = `<span class="option-pct">${isCorr ? '✓ ' : ''}${pct}%</span>`;
         }
+        if (hostCanPick) {
+          return `<button type="button" class="${cls}" data-hp-tf="${val}"><span class="option-letter">${val ? 'P' : 'F'}</span><span>${val ? 'Prawda' : 'Fałsz'}</span></button>`;
+        }
         return `<div class="${cls}"><span class="option-letter">${val ? 'P' : 'F'}</span><span>${val ? 'Prawda' : 'Fałsz'}</span>${pctHtml}</div>`;
       }).join('');
+      if (hostCanPick) {
+        optsEl.querySelectorAll('[data-hp-tf]').forEach((b) => {
+          b.addEventListener('click', () => submitHostAnswer(b.dataset.hpTf === 'true'));
+        });
+      }
     } else if (q.type === 'order') {
       optsEl.classList.add('hidden');
       hintEl.classList.remove('hidden');
@@ -609,7 +627,8 @@ function renderRoom(state) {
       explEl.classList.add('hidden');
     }
 
-    document.getElementById('btn-skip').classList.toggle('hidden', state.phase !== 'QUESTION');
+    const hideSkipForFairPlay = hostCompeting && Boolean(room.endsAt);
+    document.getElementById('btn-skip').classList.toggle('hidden', state.phase !== 'QUESTION' || hideSkipForFairPlay);
     document.getElementById('btn-leaderboard').classList.toggle('hidden', !isReveal || state.roundIndex + 1 >= state.totalRounds);
     const btnNext = document.getElementById('btn-next-round');
     btnNext.classList.toggle('hidden', !isReveal);
@@ -949,7 +968,10 @@ document.getElementById('btn-begin-round').addEventListener('click', () => {
   window.WT_SFX.ensure();
   if (room?.phase === 'WHEEL') startQuestionPhase();
 });
-document.getElementById('btn-skip').addEventListener('click', () => lockAndRevealRoom());
+document.getElementById('btn-skip').addEventListener('click', () => {
+  if (hostPlayerState.active && room?.players.has(HOST_PLAYER_ID) && room?.endsAt) return;
+  lockAndRevealRoom();
+});
 document.getElementById('btn-leaderboard').addEventListener('click', () => {
   room.phase = 'LEADERBOARD';
   room.endsAt = null;
@@ -1147,9 +1169,19 @@ function renderHostAnswerPad(state) {
     return;
   }
 
-  pad.classList.remove('hidden');
   const q = state.question;
   const already = room.answers.has(HOST_PLAYER_ID);
+  const usesMainTiles = (q.type === 'mcq' && Array.isArray(q.options)) || q.type === 'true_false';
+
+  // For A–D and Prawda/Fałsz, main #q-options tiles are directly clickable — no duplicate pad!
+  if (usesMainTiles && !already) {
+    pad.classList.add('hidden');
+    pad.innerHTML = '';
+    hostPadRoundKey = '';
+    return;
+  }
+
+  pad.classList.remove('hidden');
   const key = `${state.code}-${state.roundIndex}-${already ? 'done' : 'open'}`;
   if (key === hostPadRoundKey) return;
   hostPadRoundKey = key;
@@ -1159,27 +1191,9 @@ function renderHostAnswerPad(state) {
     return;
   }
 
-  const head = `<div class="hp-pad-head"><span>🎮 Twoja odpowiedź: ${escapeHtml(hostPlayerState.name)}</span><span class="muted" style="font-size:0.78rem;">Wybór jest ukryty przed innymi • klawisze 1–4</span></div>`;
+  const head = `<div class="hp-pad-head"><span>🎮 Twoja odpowiedź: ${escapeHtml(hostPlayerState.name)}</span><span class="muted" style="font-size:0.78rem;">Wybór jest ukryty przed innymi</span></div>`;
 
-  if (q.type === 'mcq' && Array.isArray(q.options)) {
-    pad.innerHTML = `${head}<div class="hp-btn-grid">${q.options.map((opt, idx) =>
-      `<button type="button" class="answer-btn ans-${idx}" data-hp-ans="${idx}" style="min-height:54px;padding:10px 14px;font-size:0.98rem;">
-        <span class="option-letter" style="width:28px;height:28px;font-size:0.86rem;">${LETTERS[idx]}</span>
-        <span>${escapeHtml(opt)}</span>
-      </button>`
-    ).join('')}</div>`;
-    pad.querySelectorAll('[data-hp-ans]').forEach((b) => {
-      b.addEventListener('click', () => submitHostAnswer(Number(b.dataset.hpAns)));
-    });
-  } else if (q.type === 'true_false') {
-    pad.innerHTML = `${head}<div class="hp-btn-grid">
-      <button type="button" class="answer-btn ans-0" data-hp-tf="true" style="min-height:56px;">✅ Prawda</button>
-      <button type="button" class="answer-btn ans-1" data-hp-tf="false" style="min-height:56px;">❌ Fałsz</button>
-    </div>`;
-    pad.querySelectorAll('[data-hp-tf]').forEach((b) => {
-      b.addEventListener('click', () => submitHostAnswer(b.dataset.hpTf === 'true'));
-    });
-  } else if (q.type === 'numeric') {
+  if (q.type === 'numeric') {
     pad.innerHTML = `${head}
       <form id="hp-num-form" style="display:flex;gap:10px;flex-wrap:wrap;">
         <input id="hp-num-in" class="input" type="number" step="any" placeholder="Wpisz liczbę…" style="flex:1;min-width:150px;" required />
@@ -1247,7 +1261,7 @@ document.addEventListener('keydown', (e) => {
   const key = e.key.toLowerCase();
   const map = { '1': 0, '2': 1, '3': 2, '4': 3, a: 0, b: 1, c: 2, d: 3 };
   if (!(key in map)) return;
-  const btns = document.querySelectorAll('#q-host-answer .answer-btn');
+  const btns = document.querySelectorAll('#q-options button.hp-clickable');
   if (btns[map[key]]) btns[map[key]].click();
 });
 
