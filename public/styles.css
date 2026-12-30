@@ -1513,6 +1513,25 @@ button:focus-visible, a:focus-visible, input:focus-visible, select:focus-visible
   text-align: center;
 }
 
+.app-version-badge {
+  position: fixed;
+  right: max(12px, env(safe-area-inset-right));
+  bottom: max(10px, env(safe-area-inset-bottom));
+  z-index: 40;
+  padding: 4px 10px;
+  border-radius: 999px;
+  background: rgba(6, 26, 15, 0.72);
+  border: 1px solid rgba(140, 230, 46, 0.28);
+  color: rgba(170, 208, 184, 0.9);
+  font-size: 0.74rem;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+  backdrop-filter: blur(6px);
+  pointer-events: none;
+  user-select: none;
+}
+
 @media (prefers-reduced-motion: reduce) {
   .podium-unit .tv-avatar-wrap,
   .tv-bubble,
