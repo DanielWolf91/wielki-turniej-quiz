@@ -783,7 +783,7 @@ function createHostPeer() {
   els.connStatus.textContent = 'Łączenie pokoju…';
   els.connStatus.classList.remove('badge-coral');
   els.connStatus.classList.add('badge-lime');
-  els.errBox.classList.add('hidden');
+  els.err.classList.add('hidden');
 
   const code = generateRoomCode(5);
   room = {
