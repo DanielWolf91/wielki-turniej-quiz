@@ -34,6 +34,7 @@
       <aside class="card" style="text-align:center;">
         <div class="muted" style="font-weight:800;font-size:0.9rem;text-transform:uppercase;">Zeskanuj telefonem lub wpisz kod</div>
         <div class="room-code-display" id="lobby-code" style="cursor:pointer;" title="Kliknij, aby skopiować kod pokoju">...</div>
+        <div id="lobby-code-toast" class="badge badge-lime hidden" style="margin:2px auto 8px;font-size:0.78rem;padding:4px 12px;">✓ Skopiowano kod!</div>
         <a id="lobby-qr-link" class="qr-box" href="#" target="_blank" rel="noopener" style="margin:10px auto 12px;cursor:pointer;" title="Kliknij, aby otworzyć pokój w nowym oknie">
           <img id="lobby-qr" alt="Kod QR do dołączenia" />
         </a>
@@ -51,6 +52,21 @@
       </aside>
 
       <div style="display:flex;flex-direction:column;gap:18px;">
+        <div class="card" id="host-player-card" style="border-color:rgba(250,204,21,0.48);box-shadow:0 18px 44px rgba(0,0,0,0.38),0 0 28px rgba(250,204,21,0.1);">
+          <div style="display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap;margin-bottom:8px;">
+            <h2 style="margin:0;font-size:1.22rem;">🎮 Graj też jako host (w tym oknie)</h2>
+            <span class="badge hidden" id="hp-status-badge">Dołączono</span>
+          </div>
+          <p class="muted" style="margin:0 0 12px;font-size:0.86rem;">
+            1. Wpisz swój nick &nbsp;•&nbsp; 2. Wybierz animowaną postać &nbsp;•&nbsp; 3. Kliknij <strong>Dołącz jako gracz</strong>. Po kliknięciu odpowiedzi ukryjemy wybór do końca pytania!
+          </p>
+          <div style="display:flex;gap:10px;flex-wrap:wrap;align-items:center;margin-bottom:12px;">
+            <input id="hp-name" class="input" maxlength="18" placeholder="Twój nick (np. Daniel)" style="flex:1;min-width:170px;" />
+            <button type="button" class="btn btn-gold btn-sm" id="btn-hp-toggle" style="min-height:46px;padding:0 18px;">🎮 Dołącz jako gracz</button>
+          </div>
+          <div id="hp-avatars" class="hp-avatar-strip" aria-label="Wybierz awatar hosta"></div>
+        </div>
+
         <div class="card">
           <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:12px;">
             <h2 style="margin:0;font-size:1.25rem;">Pulpity graczy (<span id="lobby-count">0</span>)</h2>

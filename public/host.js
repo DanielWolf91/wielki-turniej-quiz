@@ -144,12 +144,15 @@ document.getElementById('btn-copy-link')?.addEventListener('click', async (e) =>
 document.getElementById('lobby-code')?.addEventListener('click', async () => {
   if (!room?.code) return;
   const code = room.code;
-  const el = document.getElementById('lobby-code');
+  const toast = document.getElementById('lobby-code-toast');
   try {
     await navigator.clipboard.writeText(code);
-    el.textContent = 'SKOPIOWANO!';
-    clearTimeout(el._ct);
-    el._ct = setTimeout(() => { if (room?.code) el.textContent = room.code; }, 1200);
+    if (toast) {
+      toast.textContent = `✓ Skopiowano kod: ${code}`;
+      toast.classList.remove('hidden');
+      clearTimeout(toast._ct);
+      toast._ct = setTimeout(() => toast.classList.add('hidden'), 1600);
+    }
   } catch {
     prompt('Skopiuj kod pokoju:', code);
   }
