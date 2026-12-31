@@ -94,11 +94,24 @@ function updateScoreBadge(state) {
   }
 }
 
+let lastJoinPhase = null;
+let lastJoinTickSec = null;
+
+function updateJoinMuteBtn() {
+  const b = document.getElementById('btn-join-mute');
+  if (b && window.WT_SFX) b.textContent = window.WT_SFX.muted ? '🔇' : '🔊';
+}
+updateJoinMuteBtn();
+document.getElementById('btn-join-mute')?.addEventListener('click', () => {
+  window.WT_SFX?.toggleMute();
+  updateJoinMuteBtn();
+});
+
 function submitAnswer(answer) {
   if (!hostConn?.open || !currentState || submittedRound === currentState.roundIndex) return;
   submittedRound = currentState.roundIndex;
   vibrate(35);
-  window.WT_SFX.ensure();
+  window.WT_SFX.lock();
   hostConn.send({ type: 'player:answer', answer });
   showView('wait');
   document.getElementById('wait-avatar').textContent = '🔒';
@@ -108,6 +121,7 @@ function submitAnswer(answer) {
 
 function startTimerLoop() {
   if (timerInterval) clearInterval(timerInterval);
+  lastJoinTickSec = null;
   timerInterval = setInterval(() => {
     if (!currentState || currentState.phase !== 'QUESTION') return;
     const tEl = document.getElementById('play-timer');
@@ -119,15 +133,22 @@ function startTimerLoop() {
     }
     const totalMs = (currentState.wheel?.timeLimitOverride || currentState.question?.timeLimitSec || 20) * 1000;
     const remMs = Math.max(0, currentState.endsAt - Date.now());
-    tEl.textContent = `${Math.ceil(remMs / 1000)}s`;
+    const remSec = Math.ceil(remMs / 1000);
+    tEl.textContent = `${remSec}s`;
     barEl.style.width = `${Math.max(0, Math.min(100, (remMs / totalMs) * 100))}%`;
     barEl.classList.toggle('urgent', remMs <= 5000);
+    if (remSec <= 5 && remSec > 0 && remSec !== lastJoinTickSec) {
+      lastJoinTickSec = remSec;
+      window.WT_SFX.tick();
+    }
   }, 150);
 }
 
 function renderState(state) {
   currentState = state;
   if (!myPlayer) return;
+  const prevPhase = lastJoinPhase;
+  lastJoinPhase = state.phase;
   updateScoreBadge(state);
   const me = state.players.find((p) => p.id === myPlayer.id);
   document.getElementById('wait-room-badge').textContent = `Pokój: ${state.code}`;
@@ -151,6 +172,7 @@ function renderState(state) {
       document.getElementById('wait-subtitle').textContent = `${state.answeredCount} / ${state.totalPlayers} graczy odpowiedziało.`;
       return;
     }
+    if (prevPhase !== 'QUESTION') window.WT_SFX.questionStart();
     showView('play');
     const q = state.question;
     document.getElementById('play-mod').textContent = `🎡 ${state.wheel?.shortLabel || '×1'}`;
@@ -217,6 +239,7 @@ function renderState(state) {
     startTimerLoop();
   } else if (state.phase === 'LOCKED') {
     showView('wait');
+    if (prevPhase !== 'LOCKED') window.WT_SFX.timeUp();
     document.getElementById('wait-avatar').textContent = '⏳';
     document.getElementById('wait-title').textContent = 'Czas minął!';
     document.getElementById('wait-subtitle').textContent = 'Sprawdzamy odpowiedzi…';
@@ -229,7 +252,15 @@ function renderState(state) {
     deltaEl.textContent = `+${me?.lastDelta || 0} pkt${me?.streak >= 2 ? ` • 🔥 ${me.streak}` : ''}`;
     deltaEl.className = `badge ${correct ? 'badge-lime' : 'badge-coral'}`;
     document.getElementById('res-expl').textContent = state.reveal?.explanation || '';
-    vibrate(correct ? [40, 40, 60] : 120);
+    if (prevPhase !== 'REVEAL') {
+      if (correct) {
+        if (me?.streak >= 2) window.WT_SFX.streak(me.streak);
+        else window.WT_SFX.correct();
+      } else {
+        window.WT_SFX.wrong();
+      }
+      vibrate(correct ? [40, 40, 60] : 120);
+    }
   } else if (state.phase === 'LEADERBOARD') {
     showView('wait');
     const rank = state.players.findIndex((p) => p.id === myPlayer.id) + 1;
@@ -238,6 +269,7 @@ function renderState(state) {
     document.getElementById('wait-subtitle').textContent = `Masz ${me?.score ?? myPlayer.score} pkt. Czekamy na następną rundę.`;
   } else if (state.phase === 'FINAL_PODIUM') {
     showView('final');
+    if (prevPhase !== 'FINAL_PODIUM') window.WT_SFX.fanfare();
     const rank = state.players.findIndex((p) => p.id === myPlayer.id) + 1;
     document.getElementById('fin-rank').textContent = `Miejsce: #${rank} z ${state.players.length}`;
     document.getElementById('fin-score').textContent = `${me?.score ?? myPlayer.score} pkt`;
@@ -413,6 +445,7 @@ document.querySelectorAll('[data-react]').forEach((btn) => {
     if (!hostConn?.open || now - lastReactAt < 850) return;
     lastReactAt = now;
     vibrate(20);
+    window.WT_SFX.pop();
     hostConn.send({ type: 'player:react', emoji: btn.dataset.react });
   });
 });

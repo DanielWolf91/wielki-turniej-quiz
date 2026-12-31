@@ -93,6 +93,18 @@ function startSolo(daily = false) {
   document.getElementById('solo-score-hdr').classList.remove('hidden');
   document.getElementById('solo-score-hdr').textContent = '0 pkt';
   updateLivesBadge();
+
+  const muteBtn = document.getElementById('btn-solo-mute');
+  if (muteBtn && !muteBtn._bound) {
+    muteBtn._bound = true;
+    const syncMute = () => { muteBtn.textContent = window.WT_SFX.muted ? '🔇' : '🔊'; };
+    syncMute();
+    muteBtn.addEventListener('click', () => {
+      window.WT_SFX.toggleMute();
+      syncMute();
+    });
+  }
+
   show('solo-game');
   renderQuestion();
 }
@@ -108,7 +120,8 @@ function finishQuestion(isCorrect, q, timedOut = false) {
     const modeBonus = activeMode.id === 'blitz' ? 60 : activeMode.id === 'expert' ? 80 : 0;
     const pts = (q.difficulty * 50 + 50 + modeBonus) + Math.min(100, (streak - 1) * 25);
     score += pts;
-    window.WT_SFX.correct();
+    if (streak >= 2) window.WT_SFX.streak(streak);
+    else window.WT_SFX.correct();
     fb.innerHTML = `<strong>✅ Brawo! +${pts} pkt${streak >= 2 ? ` (🔥 seria ${streak})` : ''}</strong><div style="margin-top:6px;">${escapeHtml(q.explanation || '')}</div>`;
   } else {
     streak = 0;
@@ -116,7 +129,8 @@ function finishQuestion(isCorrect, q, timedOut = false) {
       lives -= 1;
       updateLivesBadge();
     }
-    window.WT_SFX.wrong();
+    if (timedOut) window.WT_SFX.timeUp();
+    else window.WT_SFX.wrong();
     let ansText = '';
     if (q.type === 'mcq') ansText = q.options[q.answer];
     else if (q.type === 'true_false') ansText = q.answer ? 'Prawda' : 'Fałsz';
@@ -153,6 +167,7 @@ function renderQuestion() {
     showFinal();
     return;
   }
+  window.WT_SFX.questionStart();
 
   document.getElementById('s-cat-badge').textContent = `${q.packIcon || '❓'} ${q.packName || q.category}`;
   document.getElementById('s-progress').textContent = `${idx + 1} / ${questions.length}`;
@@ -171,6 +186,7 @@ function renderQuestion() {
   const timerBar = document.getElementById('s-timer-bar');
   if (limitSec > 0) {
     const endsAt = Date.now() + limitSec * 1000;
+    let lastTickSec = null;
     timerBadge.classList.remove('hidden');
     timerTrack.classList.remove('hidden');
     timerBar.style.width = '100%';
@@ -181,6 +197,10 @@ function renderQuestion() {
       timerBadge.textContent = `${remSec}s`;
       timerBar.style.width = `${Math.max(0, Math.min(100, (remMs / (limitSec * 1000)) * 100))}%`;
       timerBar.classList.toggle('urgent', remSec <= 3);
+      if (remSec <= 3 && remSec > 0 && remSec !== lastTickSec) {
+        lastTickSec = remSec;
+        window.WT_SFX.tick();
+      }
       if (remMs <= 0 && !locked) {
         locked = true;
         area.querySelectorAll('button, input').forEach((el) => { el.disabled = true; });

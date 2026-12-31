@@ -368,7 +368,10 @@ function startQuestionPhase() {
   broadcastRoom();
 
   if (timeLimitSec > 0) {
-    room.timerId = setTimeout(() => lockAndRevealRoom(), timeLimitSec * 1000 + 350);
+    room.timerId = setTimeout(() => {
+      window.WT_SFX.timeUp();
+      lockAndRevealRoom();
+    }, timeLimitSec * 1000 + 350);
   }
 }
 
@@ -517,6 +520,7 @@ function renderPlayerPodiums(containerId, players, allowKick = false, revealMode
 
 function showReactionBubbleOnTv(playerId, emoji) {
   if (!ALLOWED_REACTIONS.has(emoji)) return;
+  window.WT_SFX.pop();
   reactionBubbles.set(playerId, { emoji, expiresAt: Date.now() + 1800 });
   document.querySelectorAll(`.podium-unit[data-pid="${CSS.escape(playerId)}"] .tv-bubble`).forEach((b) => {
     b.textContent = emoji;
@@ -687,7 +691,11 @@ function renderRoom(state) {
     if (isReveal) {
       explEl.classList.remove('hidden');
       explEl.innerHTML = `<strong>Ciekawostka:</strong> ${escapeHtml(state.reveal?.explanation || '')}`;
-      if (lastPhase !== 'REVEAL') window.WT_SFX.correct();
+      if (lastPhase !== 'REVEAL') {
+        const anyCorrect = (state.reveal?.correctCount || 0) > 0;
+        if (anyCorrect) window.WT_SFX.correct();
+        else window.WT_SFX.wrong();
+      }
     } else {
       explEl.classList.add('hidden');
     }
@@ -810,6 +818,7 @@ function handlePlayerConnection(conn) {
         playerToken,
         state: makePublicSnapshot(),
       });
+      window.WT_SFX.playerJoin();
       broadcastRoom();
     } else if (msg.type === 'room:reconnect') {
       const player = Array.from(room.players.values()).find((p) => p.token === msg.playerToken);
@@ -841,6 +850,7 @@ function handlePlayerConnection(conn) {
         elapsedMs,
       });
       conn.send({ type: 'answer:ack', ok: true });
+      window.WT_SFX.lock();
       broadcastRoom();
 
       const online = Array.from(room.players.values()).filter((p) => p.connected);
@@ -1339,7 +1349,7 @@ function initHostPlayerControls() {
 function submitHostAnswer(answer) {
   if (!room || !hostPlayerState.active || !room.players.has(HOST_PLAYER_ID)) return;
   if (room.phase !== 'QUESTION' || room.answers.has(HOST_PLAYER_ID)) return;
-  window.WT_SFX.ensure();
+  window.WT_SFX.lock();
   const currentQ = room.questions[room.roundIndex];
   const elapsedMs = Date.now() - (room.questionStartedAt || Date.now());
   const res = evaluateAnswer(currentQ, answer);
