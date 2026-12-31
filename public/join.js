@@ -1,9 +1,11 @@
 import { AVATARS, CHARACTER_AVATARS, renderAvatarHtml, renderMediaHtml } from './js/dataLoader.js';
 import { createPeerOptions, normalizeRoomCode, formatPeerError } from './js/peerConfig.js';
+import { connectPlayerRelay, WSS_BROKERS } from './js/roomTransport.js';
 
 const LETTERS = ['A', 'B', 'C', 'D', 'E', 'F'];
 
 let peer = null;
+let relayConn = null;
 let hostConn = null;
 let selectedAvatar = CHARACTER_AVATARS[0].id;
 let myPlayer = null;
@@ -81,6 +83,7 @@ picker.querySelectorAll('.avatar-btn').forEach((btn) => {
 
 const params = new URLSearchParams(location.search);
 const urlCode = params.get('code');
+const urlBroker = Math.max(0, Number(params.get('b')) || 0);
 if (urlCode) document.getElementById('in-code').value = urlCode.toUpperCase();
 
 function updateScoreBadge(state) {
@@ -290,7 +293,20 @@ function resetJoinBtn(btn) {
   btn.textContent = '🚀 Dołącz do turnieju';
 }
 
-function connectToRoom(code, onOpenPayload, { isAutoReconnect = false, attempt = 0 } = {}) {
+function closeActiveTransports() {
+  clearConnectTimeout();
+  if (relayConn) {
+    try { relayConn.close(); } catch { /* ignore */ }
+    relayConn = null;
+  }
+  if (peer) {
+    try { peer.destroy(); } catch { /* ignore */ }
+    peer = null;
+  }
+  hostConn = null;
+}
+
+function connectToRoom(code, onOpenPayload, { isAutoReconnect = false } = {}) {
   const btn = document.getElementById('btn-join-submit');
   const cleanCode = normalizeRoomCode(code);
   if (cleanCode.length < 3) {
@@ -299,108 +315,151 @@ function connectToRoom(code, onOpenPayload, { isAutoReconnect = false, attempt =
     return;
   }
 
-  btn.disabled = true;
-  btn.textContent = attempt > 0 ? 'Ponawianie (2/2)…' : 'Łączenie…';
-  clearConnectTimeout();
+  closeActiveTransports();
 
-  if (peer) { try { peer.destroy(); } catch { /* ignore */ } }
-  peer = new window.Peer(createPeerOptions());
-  let settled = false;
+  // Build transport chain: primary WSS broker -> backup WSS broker -> PeerJS WebRTC fallback
+  const steps = [];
+  for (let i = 0; i < WSS_BROKERS.length; i += 1) {
+    const idx = (urlBroker + i) % WSS_BROKERS.length;
+    steps.push({ kind: 'wss', brokerIndex: idx, label: WSS_BROKERS[idx].label, timeoutMs: 4500 });
+  }
+  if (typeof window.Peer === 'function') {
+    steps.push({ kind: 'peerjs', label: 'P2P', timeoutMs: 11000 });
+  }
 
-  const fail = (err, canRetry = false) => {
-    if (settled) return;
-    settled = true;
-    clearConnectTimeout();
+  let stepIdx = 0;
+  let joined = false;
 
-    if (canRetry && attempt < 1 && !isAutoReconnect) {
-      try { peer.destroy(); } catch { /* ignore */ }
-      setTimeout(() => {
-        connectToRoom(cleanCode, onOpenPayload, { isAutoReconnect, attempt: attempt + 1 });
-      }, 600);
-      return;
-    }
-
-    resetJoinBtn(btn);
-    if (isAutoReconnect) {
-      // Stale saved room from an earlier session — clear quietly without alarming user
-      localStorage.removeItem('wt_player_code');
-      localStorage.removeItem('wt_player_token');
-      return;
-    }
-    showError(formatPeerError(err, 'player'));
-  };
-
-  connectTimeoutId = setTimeout(() => {
-    fail({ type: 'timeout' }, true);
-  }, 7000);
-
-  peer.on('open', () => {
-    hostConn = peer.connect(`wt-turniej-${cleanCode}`, { reliable: true });
-
-    hostConn.on('open', () => {
-      hostConn.send(onOpenPayload);
-    });
-
-    hostConn.on('data', (msg) => {
-      if (!msg || typeof msg !== 'object') return;
-      if (msg.type === 'join:ok') {
-        settled = true;
-        clearConnectTimeout();
-        myPlayer = msg.player;
-        myToken = msg.playerToken;
-        localStorage.setItem('wt_player_code', cleanCode);
-        localStorage.setItem('wt_player_token', myToken);
-        resetJoinBtn(btn);
-        renderState(msg.state);
-      } else if (msg.type === 'join:err') {
-        settled = true;
-        clearConnectTimeout();
-        resetJoinBtn(btn);
-        if (isAutoReconnect) {
-          localStorage.removeItem('wt_player_code');
-          localStorage.removeItem('wt_player_token');
-          return;
-        }
-        showError(msg.error || 'Nie udało się dołączyć.');
-      } else if (msg.type === 'room:state') {
-        renderState(msg.state);
-      } else if (msg.type === 'answer:ack' && !msg.ok) {
-        submittedRound = -1;
-        showError(msg.error || 'Odpowiedź nie została przyjęta.');
-      } else if (msg.type === 'ping') {
-        try { hostConn.send({ type: 'pong', ts: msg.ts }); } catch { /* ignore */ }
-      } else if (msg.type === 'kicked') {
+  const handleServerMessage = (msg, activeConn) => {
+    if (!msg || typeof msg !== 'object') return;
+    if (msg.type === 'join:ok') {
+      joined = true;
+      clearConnectTimeout();
+      hostConn = activeConn;
+      myPlayer = msg.player;
+      myToken = msg.playerToken;
+      localStorage.setItem('wt_player_code', cleanCode);
+      localStorage.setItem('wt_player_token', myToken);
+      resetJoinBtn(btn);
+      renderState(msg.state);
+    } else if (msg.type === 'join:err') {
+      joined = true;
+      clearConnectTimeout();
+      resetJoinBtn(btn);
+      if (isAutoReconnect) {
         localStorage.removeItem('wt_player_code');
         localStorage.removeItem('wt_player_token');
-        myPlayer = null;
-        showView('join');
-        showError('Host usunął Cię z pokoju.');
+        closeActiveTransports();
+        return;
       }
-    });
-
-    hostConn.on('close', () => {
-      if (!settled) {
-        fail({ type: 'network' }, true);
-      } else if (myPlayer) {
-        showError('Połączenie z pokojem hosta zostało przerwane. Odśwież stronę, aby wrócić do pokoju.');
-      }
-    });
-
-    hostConn.on('error', (err) => {
-      fail(err, true);
-    });
-  });
-
-  peer.on('disconnected', () => {
-    if (peer && !peer.destroyed && myPlayer) {
-      try { peer.reconnect(); } catch { /* ignore */ }
+      showError(msg.error || 'Nie udało się dołączyć.');
+      closeActiveTransports();
+    } else if (msg.type === 'room:state') {
+      if (joined) renderState(msg.state);
+    } else if (msg.type === 'answer:ack' && !msg.ok) {
+      submittedRound = -1;
+      showError(msg.error || 'Odpowiedź nie została przyjęta.');
+    } else if (msg.type === 'ping') {
+      try { activeConn.send({ type: 'pong', ts: msg.ts }); } catch { /* ignore */ }
+    } else if (msg.type === 'kicked') {
+      localStorage.removeItem('wt_player_code');
+      localStorage.removeItem('wt_player_token');
+      myPlayer = null;
+      closeActiveTransports();
+      showView('join');
+      showError('Host usunął Cię z pokoju.');
     }
-  });
+  };
 
-  peer.on('error', (err) => {
-    const retryable = err?.type === 'network' || err?.type === 'socket-error' || err?.type === 'server-error' || err?.type === 'peer-unavailable';
-    fail(err, retryable);
-  });
+  function runNextStep(lastErr) {
+    if (joined) return;
+    clearConnectTimeout();
+    if (relayConn) { try { relayConn.close(); } catch { /* ignore */ } relayConn = null; }
+    if (peer) { try { peer.destroy(); } catch { /* ignore */ } peer = null; }
+
+    if (stepIdx >= steps.length) {
+      resetJoinBtn(btn);
+      if (isAutoReconnect) {
+        localStorage.removeItem('wt_player_code');
+        localStorage.removeItem('wt_player_token');
+        return;
+      }
+      showError(formatPeerError(lastErr || { type: 'peer-unavailable' }, 'player'));
+      return;
+    }
+
+    const step = steps[stepIdx++];
+    btn.disabled = true;
+    btn.textContent = stepIdx === 1 ? 'Łączenie…' : `Łączenie (${step.label})…`;
+
+    let stepSettled = false;
+    const failStep = (err) => {
+      if (stepSettled || joined) return;
+      stepSettled = true;
+      clearConnectTimeout();
+      runNextStep(err);
+    };
+
+    connectTimeoutId = setTimeout(() => failStep({ type: 'timeout' }), step.timeoutMs);
+
+    if (step.kind === 'wss') {
+      const conn = connectPlayerRelay(cleanCode, step.brokerIndex, {
+        singleBroker: true,
+        onOpen: (handle) => {
+          if (stepSettled || joined) return;
+          handle.send(onOpenPayload);
+        },
+        onData: (msg) => {
+          if (stepSettled && !joined) return;
+          handleServerMessage(msg, conn);
+        },
+        onClose: () => {
+          if (!joined) {
+            failStep({ type: 'network' });
+          } else if (myPlayer) {
+            showError('Połączenie z pokojem hosta zostało przerwane. Odśwież stronę, aby wrócić do pokoju.');
+          }
+        },
+        onError: (err) => failStep(err),
+      });
+      relayConn = conn;
+      return;
+    }
+
+    // Fallback: PeerJS WebRTC
+    const currentPeer = new window.Peer(createPeerOptions());
+    peer = currentPeer;
+
+    currentPeer.on('open', () => {
+      if (stepSettled || joined || peer !== currentPeer) return;
+      const conn = currentPeer.connect(`wt-turniej-${cleanCode}`, { reliable: true });
+      conn.on('open', () => {
+        if (!stepSettled && !joined) conn.send(onOpenPayload);
+      });
+      conn.on('data', (msg) => {
+        if (stepSettled && !joined) return;
+        handleServerMessage(msg, conn);
+      });
+      conn.on('close', () => {
+        if (!joined) {
+          failStep({ type: 'network' });
+        } else if (myPlayer) {
+          showError('Połączenie z pokojem hosta zostało przerwane. Odśwież stronę, aby wrócić do pokoju.');
+        }
+      });
+      conn.on('error', (err) => failStep(err));
+    });
+
+    currentPeer.on('disconnected', () => {
+      if (peer === currentPeer && !currentPeer.destroyed && myPlayer) {
+        try { currentPeer.reconnect(); } catch { /* ignore */ }
+      }
+    });
+
+    currentPeer.on('error', (err) => failStep(err));
+  }
+
+  runNextStep(null);
 }
 
 document.getElementById('join-form').addEventListener('submit', (e) => {
@@ -422,7 +481,7 @@ document.addEventListener('keydown', (e) => {
   const map = { '1': 0, '2': 1, '3': 2, '4': 3, a: 0, b: 1, c: 2, d: 3 };
   if (!(key in map)) return;
   const idx = map[key];
-  const btns = document.querySelectorAll('#play-input-area .answer-btn');
+  const btns = document.querySelectorAll('#play-input-area .option-tile, #play-input-area .answer-btn');
   if (btns[idx] && !btns[idx].disabled) {
     btns[idx].click();
   }
@@ -433,8 +492,7 @@ document.getElementById('btn-leave').addEventListener('click', () => {
   localStorage.removeItem('wt_player_token');
   myPlayer = null;
   myToken = null;
-  clearConnectTimeout();
-  if (peer) { try { peer.destroy(); } catch { /* ignore */ } }
+  closeActiveTransports();
   showView('join');
 });
 

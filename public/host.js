@@ -19,6 +19,7 @@ import {
   renderMediaHtml,
 } from './js/dataLoader.js';
 import { createPeerOptions, formatPeerError } from './js/peerConfig.js';
+import { createHostRelay } from './js/roomTransport.js';
 import {
   recordTournamentResults,
   renderHallOfFameHtml,
@@ -39,6 +40,7 @@ const TYPE_LABELS = {
 let questionBank = [];
 let packs = [];
 let peer = null;
+let hostRelay = null;
 let room = null;
 let wheelRotationDeg = 0;
 let timerInterval = null;
@@ -96,7 +98,8 @@ els.btnMute.addEventListener('click', () => {
 
 function getJoinUrl(code) {
   const base = location.href.replace(/host\.html.*$/i, '').replace(/\/$/, '');
-  return `${base}/join.html?code=${encodeURIComponent(code)}`;
+  const bParam = hostRelay && hostRelay.brokerIndex > 0 ? `&b=${hostRelay.brokerIndex}` : '';
+  return `${base}/join.html?code=${encodeURIComponent(code)}${bParam}`;
 }
 
 let currentQrDataUrl = null;
@@ -287,9 +290,13 @@ function makePublicSnapshot() {
 function broadcastRoom() {
   const snap = makePublicSnapshot();
   renderRoom(snap);
+  const payload = { type: 'room:state', state: snap };
+  if (hostRelay?.connected) {
+    hostRelay.broadcast(payload);
+  }
   for (const conn of playerConns.values()) {
-    if (conn.open) {
-      conn.send({ type: 'room:state', state: snap });
+    if (!conn._isRelay && conn.open) {
+      conn.send(payload);
     }
   }
 }
@@ -915,6 +922,10 @@ function createHostPeer() {
     try { conn.close(); } catch { /* ignore */ }
   }
   playerConns.clear();
+  if (hostRelay) {
+    try { hostRelay.destroy(); } catch { /* ignore */ }
+    hostRelay = null;
+  }
   if (peer) {
     try { peer.destroy(); } catch { /* ignore */ }
     peer = null;
@@ -947,46 +958,88 @@ function createHostPeer() {
   renderRoom(makePublicSnapshot());
   renderQr(code);
 
-  const currentPeer = new window.Peer(`wt-turniej-${code}`, createPeerOptions());
-  peer = currentPeer;
+  // 1. Primary transport: fast, NAT-proof MQTT-over-WSS relay (EMQX -> HiveMQ)
+  let relayReady = false;
+  let peerReady = false;
 
-  currentPeer.on('open', () => {
-    if (peer !== currentPeer) return;
-    els.connStatus.textContent = '✓ Pokój otwarty — czekamy na graczy';
+  const updateOpenStatus = (label) => {
+    els.connStatus.textContent = `✓ Pokój otwarty (${label}) — czekamy na graczy`;
     els.connStatus.classList.remove('badge-coral');
     els.connStatus.classList.add('badge-lime');
     els.btnStart.disabled = false;
-  });
+    els.err.classList.add('hidden');
+  };
 
-  currentPeer.on('connection', (conn) => {
-    if (peer !== currentPeer) return;
-    handlePlayerConnection(conn);
-  });
-
-  currentPeer.on('disconnected', () => {
-    if (peer !== currentPeer) return;
-    els.connStatus.textContent = '↻ Przywracanie połączenia…';
-    els.connStatus.classList.remove('badge-lime');
-    els.connStatus.classList.add('badge-coral');
-    setTimeout(() => {
-      if (peer === currentPeer && !currentPeer.destroyed && currentPeer.disconnected) {
-        try { currentPeer.reconnect(); } catch { /* ignore */ }
+  const currentRelay = createHostRelay(code, {
+    onOpen: (broker) => {
+      if (hostRelay !== currentRelay) return;
+      relayReady = true;
+      updateOpenStatus(broker.label);
+      if (currentRelay.brokerIndex > 0) renderQr(code);
+    },
+    onConnection: (conn) => {
+      if (hostRelay !== currentRelay) return;
+      handlePlayerConnection(conn);
+    },
+    onStatus: (status) => {
+      if (hostRelay !== currentRelay) return;
+      if (status === 'reconnecting' && !peerReady) {
+        els.connStatus.textContent = '↻ Przywracanie połączenia…';
+        els.connStatus.classList.remove('badge-lime');
+        els.connStatus.classList.add('badge-coral');
       }
-    }, 1500);
+    },
+    onError: () => {
+      if (hostRelay !== currentRelay) return;
+      relayReady = false;
+      if (!peerReady) {
+        els.connStatus.textContent = '⚠ Łączenie zapasowe (P2P)…';
+      }
+    },
   });
+  hostRelay = currentRelay;
 
-  currentPeer.on('error', (err) => {
-    if (peer !== currentPeer) return;
-    if (err?.type === 'unavailable-id') {
-      currentPeer.destroy();
-      createHostPeer();
-      return;
-    }
-    els.connStatus.textContent = '⚠ Problem z połączeniem';
-    els.connStatus.classList.remove('badge-lime');
-    els.connStatus.classList.add('badge-coral');
-    showError(formatPeerError(err, 'host'));
-  });
+  // 2. Secondary fallback transport: PeerJS WebRTC (for networks blocking ports 8084/8884)
+  if (typeof window.Peer === 'function') {
+    const currentPeer = new window.Peer(`wt-turniej-${code}`, createPeerOptions());
+    peer = currentPeer;
+
+    currentPeer.on('open', () => {
+      if (peer !== currentPeer) return;
+      peerReady = true;
+      if (!relayReady) updateOpenStatus('P2P');
+    });
+
+    currentPeer.on('connection', (conn) => {
+      if (peer !== currentPeer) return;
+      handlePlayerConnection(conn);
+    });
+
+    currentPeer.on('disconnected', () => {
+      if (peer !== currentPeer) return;
+      setTimeout(() => {
+        if (peer === currentPeer && !currentPeer.destroyed && currentPeer.disconnected) {
+          try { currentPeer.reconnect(); } catch { /* ignore */ }
+        }
+      }, 2000);
+    });
+
+    currentPeer.on('error', (err) => {
+      if (peer !== currentPeer) return;
+      if (err?.type === 'unavailable-id' && !relayReady) {
+        currentPeer.destroy();
+        createHostPeer();
+        return;
+      }
+      // Only show error if primary WSS relay also failed
+      if (!relayReady) {
+        els.connStatus.textContent = '⚠ Problem z połączeniem';
+        els.connStatus.classList.remove('badge-lime');
+        els.connStatus.classList.add('badge-coral');
+        showError(formatPeerError(err, 'host'));
+      }
+    });
+  }
 }
 
 async function init() {
