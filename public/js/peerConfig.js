@@ -32,7 +32,7 @@ export function normalizeRoomCode(raw) {
 export function formatPeerError(err, role = 'player') {
   const type = err?.type || '';
   if (type === 'peer-unavailable') {
-    return 'Nie znaleziono aktywnego pokoju o tym kodzie. Sprawdź kod i upewnij się, że ekran TV jest otwarty.';
+    return 'Nie znaleziono aktywnego pokoju o tym kodzie. Sprawdź kod i upewnij się, że pokój hosta jest otwarty.';
   }
   if (type === 'network' || type === 'socket-error' || type === 'socket-closed') {
     return 'Utracono połączenie z serwerem sygnalizacyjnym. Sprawdź internet, wyłącz VPN/adblocka dla PeerJS i spróbuj ponownie.';

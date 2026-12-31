@@ -142,7 +142,7 @@ function renderState(state) {
     showView('wait');
     document.getElementById('wait-avatar').textContent = '🎡';
     document.getElementById('wait-title').textContent = `Runda ${state.roundIndex + 1}`;
-    document.getElementById('wait-subtitle').textContent = 'Koło Fortuny losuje modyfikator — spójrz na ekran TV!';
+    document.getElementById('wait-subtitle').textContent = 'Koło Fortuny losuje modyfikator — spójrz na ekran hosta!';
   } else if (state.phase === 'QUESTION') {
     if (me?.answered || submittedRound === state.roundIndex) {
       showView('wait');
@@ -348,7 +348,7 @@ function connectToRoom(code, onOpenPayload, { isAutoReconnect = false, attempt =
       if (!settled) {
         fail({ type: 'network' }, true);
       } else if (myPlayer) {
-        showError('Połączenie z ekranem TV zostało przerwane. Odśwież stronę, aby wrócić do pokoju.');
+        showError('Połączenie z pokojem hosta zostało przerwane. Odśwież stronę, aby wrócić do pokoju.');
       }
     });
 

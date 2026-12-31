@@ -962,6 +962,107 @@ button:focus-visible, a:focus-visible, input:focus-visible, select:focus-visible
   }
 }
 
+@media (max-width: 640px) {
+  .page-shell {
+    padding: max(12px, env(safe-area-inset-top)) max(12px, env(safe-area-inset-right)) max(54px, env(safe-area-inset-bottom)) max(12px, env(safe-area-inset-left));
+  }
+  .topbar {
+    gap: 8px;
+    margin-bottom: 14px;
+  }
+  .brand-mark {
+    font-size: 1.12rem;
+    gap: 7px;
+  }
+  .card {
+    padding: 16px 14px;
+    border-radius: 18px;
+  }
+  .room-code-display {
+    font-size: clamp(2.1rem, 10vw, 2.75rem);
+    letter-spacing: 0.12em;
+  }
+  .qr-box {
+    padding: 10px;
+    border-radius: 14px;
+  }
+  .qr-box img {
+    width: 164px;
+    height: 164px;
+  }
+  #view-lobby aside .btn-sm {
+    flex: 1 1 44%;
+    min-height: 42px;
+    font-size: 0.84rem;
+    padding: 6px 10px;
+  }
+  .podium-grid,
+  .podium-grid.tv-stage {
+    grid-template-columns: repeat(auto-fill, minmax(128px, 1fr));
+    gap: 12px 10px;
+  }
+  .tv-desk {
+    padding: 16px 8px 10px;
+  }
+  .tv-led {
+    font-size: 1rem;
+    min-width: 58px;
+    padding: 3px 8px;
+  }
+  .mode-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 8px;
+  }
+  .mode-card {
+    padding: 10px 10px;
+  }
+  .mode-card .mode-desc {
+    font-size: 0.76rem;
+    line-height: 1.3;
+  }
+  .question-text {
+    font-size: clamp(1.18rem, 5vw, 1.5rem);
+    line-height: 1.3;
+    margin: 12px 0 14px;
+  }
+  .option-tile {
+    padding: 12px 14px;
+    font-size: 0.96rem;
+    min-height: 52px;
+  }
+  .wheel-wrapper {
+    width: min(260px, 78vw);
+    height: min(260px, 78vw);
+  }
+  .wheel-stage {
+    padding: 18px 12px;
+  }
+  .wheel-stage h2 {
+    font-size: 1.45rem !important;
+  }
+  #hp-name {
+    min-width: 100% !important;
+  }
+  #btn-hp-toggle {
+    width: 100%;
+  }
+  .chip-grid {
+    gap: 6px;
+  }
+  .chip {
+    font-size: 0.8rem;
+    padding: 6px 10px;
+  }
+  .badge {
+    font-size: 0.76rem;
+    padding: 5px 10px;
+  }
+  .leader-row {
+    padding: 10px 12px;
+    gap: 10px;
+  }
+}
+
 /* ========================================================================
    Animated TV Game-Show Podiums (Full Show mode)
    ======================================================================== */

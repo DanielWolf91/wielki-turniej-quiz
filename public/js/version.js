@@ -1,6 +1,6 @@
 // Single source of truth for ŻABQUIZ version displayed in the bottom-right corner
 (function () {
-  var VERSION = '1.1.2';
+  var VERSION = '1.1.3';
   window.ZABQUIZ_VERSION = VERSION;
 
   function mountVersionBadge() {
