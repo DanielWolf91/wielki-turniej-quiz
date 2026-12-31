@@ -289,7 +289,7 @@
     "type": "mcq",
     "prompt": "Z czego tradycyjnie robi się japońską zupę miso?",
     "options": [
-      "Pasty z fermentowanej soi",
+      "Pasty sojowej",
       "Śmietany",
       "Pomidorów",
       "Dyni"
@@ -483,8 +483,8 @@
     "options": [
       "Chłodnik litewski",
       "Barszcz biały",
-      "Krupnik",
-      "Rosół"
+      "Zupa ogórkowa",
+      "Krupnik polski"
     ],
     "answer": 0,
     "timeLimitSec": 16,
@@ -546,9 +546,9 @@
     "prompt": "Jakie warzywo po ukiszeniu daje tradycyjną polską kapustę kiszoną?",
     "options": [
       "Kapusta biała",
-      "Brokuł",
-      "Kalafior",
-      "Sałata"
+      "Brokuł zielony",
+      "Kalafior biały",
+      "Sałata masłowa"
     ],
     "answer": 0,
     "timeLimitSec": 16,
@@ -595,7 +595,7 @@
     "type": "mcq",
     "prompt": "Z jakiego kraju pochodzi deser bakława?",
     "options": [
-      "Turcja / Bliski Wschód",
+      "Turcja",
       "Włochy",
       "Hiszpania",
       "Japonia"
@@ -707,7 +707,7 @@
     "type": "mcq",
     "prompt": "Jak nazywa się słynny indyjski sos/danie z pieczonym kurczakiem w pomidorach i śmietance?",
     "options": [
-      "Butter Chicken / Tikka Masala",
+      "Butter Chicken",
       "Pad Thai",
       "Bibimbap",
       "Paella"
@@ -771,10 +771,10 @@
     "type": "mcq",
     "prompt": "Z czego wytwarza się tradycyjny napój yerba mate?",
     "options": [
-      "Z liści ostrokrzewu paragwajskiego",
-      "Z ziaren kawowca",
-      "Z korzenia imbiru",
-      "Z kwiatów hibiskusa"
+      "Ostrokrzewu paragwajskiego",
+      "Ziaren kawowca",
+      "Korzenia imbiru",
+      "Kwiatów hibiskusa"
     ],
     "answer": 0,
     "timeLimitSec": 18,
@@ -787,14 +787,14 @@
     "type": "mcq",
     "prompt": "Jak nazywa się polski placek ziemniaczany podawany z gulaszem mięsnym?",
     "options": [
-      "Placek po węgiersku (zbójnicki)",
-      "Kartacz",
-      "Kopytka",
-      "Pampuch"
+      "Placek po węgiersku",
+      "Kartacze podlaskie",
+      "Kopytka ziemniaczane",
+      "Kluski śląskie"
     ],
     "answer": 0,
     "timeLimitSec": 18,
-    "explanation": "Klasyk polskich karczm i restauracji."
+    "explanation": "Klasyk polskich karczm i restauracji. (Placek po węgiersku (zbójnicki))"
   },
   {
     "id": "ku2_0014",
@@ -804,7 +804,7 @@
     "prompt": "Z jakiego regionu Polski wywodzą się tradycyjnie pierogi biłgorajskie?",
     "options": [
       "Lubelszczyzna",
-      "Śląsk",
+      "Górny Śląsk",
       "Kaszuby",
       "Podhale"
     ],
@@ -819,14 +819,14 @@
     "type": "mcq",
     "prompt": "Z jakiego owocu wytwarza się tradycyjny ocet balsamiczny z Modeny?",
     "options": [
-      "Z winogron (moszczu winogronowego)",
+      "Z winogron",
       "Z jabłek",
       "Z wiśni",
       "Ze śliwek"
     ],
     "answer": 0,
     "timeLimitSec": 18,
-    "explanation": "Prawdziwy tradycyjny ocet dojrzewa latami w drewnianych beczkach."
+    "explanation": "Prawdziwy tradycyjny ocet dojrzewa latami w drewnianych beczkach. Pełna nazwa: Z winogron (moszczu winogronowego)."
   },
   {
     "id": "ku2_0016",
@@ -851,10 +851,10 @@
     "type": "mcq",
     "prompt": "Z jakiego kraju pochodzi deser Pavlova (beza z owocami)?",
     "options": [
-      "Australia / Nowa Zelandia",
-      "Rosja",
-      "Francja",
-      "Austria"
+      "Australia i Nowa Zelandia",
+      "Rosja i Białoruś",
+      "Francja i Belgia",
+      "Austria i Węgry"
     ],
     "answer": 0,
     "timeLimitSec": 18,
@@ -932,7 +932,7 @@
     "prompt": "Z jakiego kraju pochodzi potrawa kimchi?",
     "options": [
       "Korea Południowa",
-      "Chiny",
+      "Chiny Ludowe",
       "Tajlandia",
       "Japonia"
     ],
@@ -1043,10 +1043,10 @@
     "type": "mcq",
     "prompt": "Co oznacza francuski termin kulinarny „flambirowanie”?",
     "options": [
-      "Polanie potrawy alkoholem i podpalenie",
+      "Podpalenie potrawy z alkoholem",
       "Pieczenie w kąpieli wodnej",
-      "Duszenie w maśle",
-      "Krojenie w kostkę"
+      "Duszenie w maśle klarowanym",
+      "Smażenie w głębokim oleju"
     ],
     "answer": 0,
     "timeLimitSec": 20,
@@ -1107,10 +1107,10 @@
     "type": "mcq",
     "prompt": "Który składnik jest bazą japońskiego wywaru dashi?",
     "options": [
-      "Wodorosty kombu i płatki suszonego bonito",
-      "Mleko kokosowe",
-      "Pasta pomidorowa",
-      "Trawa cytrynowa"
+      "Glony kombu i płatki bonito",
+      "Mleko kokosowe i kolendra",
+      "Pasta pomidorowa i bazylia",
+      "Trawa cytrynowa i galangal"
     ],
     "answer": 0,
     "timeLimitSec": 20,
@@ -1139,14 +1139,14 @@
     "type": "mcq",
     "prompt": "Z jakiego regionu Francji pochodzi słynny gulasz z fasoli i mięsa — cassoulet?",
     "options": [
-      "Langwedocja (Oksytania)",
+      "Langwedocja",
       "Bretania",
       "Alzacja",
       "Normandia"
     ],
     "answer": 0,
     "timeLimitSec": 20,
-    "explanation": "Tradycyjnie przygotowywany z białą fasolą i kaczką lub kiełbasą."
+    "explanation": "Tradycyjnie przygotowywany z białą fasolą i kaczką lub kiełbasą. Pełna nazwa: Langwedocja (Oksytania)."
   },
   {
     "id": "kuh_0011",
@@ -1171,14 +1171,14 @@
     "type": "mcq",
     "prompt": "Jak nazywa się włoski deser ze spienionych żółtek, cukru i wina Marsala?",
     "options": [
-      "Zabaglione (Zabaione)",
+      "Zabaglione",
       "Panna cotta",
       "Cannoli",
       "Torta caprese"
     ],
     "answer": 0,
     "timeLimitSec": 20,
-    "explanation": "Podawany na ciepło lub na zimno."
+    "explanation": "Podawany na ciepło lub na zimno. Pełna nazwa: Zabaglione (Zabaione)."
   },
   {
     "id": "kuh_0013",
@@ -1203,14 +1203,14 @@
     "type": "mcq",
     "prompt": "Z jakiego kraju pochodzi pikantna pasta harissa?",
     "options": [
-      "Tunezja (Maghreb)",
+      "Tunezja",
       "Włochy",
       "Indie",
       "Meksyk"
     ],
     "answer": 0,
     "timeLimitSec": 20,
-    "explanation": "Powstaje z papryczek chili, czosnku, kminu i kolendry."
+    "explanation": "Powstaje z papryczek chili, czosnku, kminu i kolendry. Pełna nazwa: Tunezja (Maghreb)."
   },
   {
     "id": "kuh_0015",
@@ -1267,14 +1267,14 @@
     "type": "mcq",
     "prompt": "Jak nazywa się tradycyjna węgierska przyprawa uzyskana z suszonej i mielonej słodkiej papryki?",
     "options": [
-      "Papryka słodka (wędzona lub zwykła)",
-      "Szafran",
-      "Sumak",
-      "Za'atar"
+      "Papryka słodka",
+      "Szafran nitkowy",
+      "Sumak mielony",
+      "Kmin rzymski"
     ],
     "answer": 0,
     "timeLimitSec": 20,
-    "explanation": "Węgry słyną zwłaszcza z odmian z Szegedu i Kalocsy."
+    "explanation": "Węgry słyną zwłaszcza z odmian z Szegedu i Kalocsy. (Papryka słodka (wędzona lub zwykła))"
   },
   {
     "id": "kuh_0019",
@@ -1299,7 +1299,7 @@
     "type": "mcq",
     "prompt": "Jak nazywa się gruziński placek z serem w kształcie łódki z jajkiem na środku?",
     "options": [
-      "Chaczapuri adżarskie",
+      "Chaczapuri",
       "Chinkali",
       "Lobio",
       "Saciwi"
@@ -1331,10 +1331,10 @@
     "type": "mcq",
     "prompt": "Z jakiego owocu wytwarza się japońską śliwkową nalewkę umeshu?",
     "options": [
-      "Z japońskiej moreli/śliwki ume",
-      "Z wiśni sakura",
-      "Z grejpfruta yuzu",
-      "Z granatu"
+      "Z japońskiej śliwki ume",
+      "Z kwiatów wiśni sakura",
+      "Z cytrusa yuzu",
+      "Z owoców granatu"
     ],
     "answer": 0,
     "timeLimitSec": 20,

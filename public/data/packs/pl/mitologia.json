@@ -614,14 +614,14 @@
     "type": "mcq",
     "prompt": "Jak nazywa się aztecki bóg wiatru i mądrości przedstawiany jako Pierzasty Wąż?",
     "options": [
-      "Quetzalcoatl (Pierzasty Wąż)",
+      "Quetzalcoatl",
       "Tezcatlipoca",
       "Tlaloc",
       "Huitzilopochtli"
     ],
     "answer": 0,
     "timeLimitSec": 18,
-    "explanation": "Jeden z najważniejszych bogów Mezoameryki."
+    "explanation": "Jeden z najważniejszych bogów Mezoameryki. Pełna nazwa: Quetzalcoatl (Pierzasty Wąż)."
   },
   {
     "id": "mit2_0010",

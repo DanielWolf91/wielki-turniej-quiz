@@ -1029,9 +1029,9 @@
     "prompt": "W której grze główny bohater szuka swojej córki Ciri?",
     "options": [
       "Wiedźmin 3: Dziki Gon",
-      "Skyrim",
-      "Gothic",
-      "Elden Ring"
+      "The Elder Scrolls V: Skyrim",
+      "Gothic II: Noc Kruka",
+      "Elden Ring: Shadow"
     ],
     "answer": 0,
     "timeLimitSec": 18,
@@ -1636,10 +1636,10 @@
     "type": "mcq",
     "prompt": "Który polski zespół nagrał kultowy album „Korowód”?",
     "options": [
-      "Marek Grechuta & Anawa",
-      "SBB",
-      "Breakout",
-      "Skaldowie"
+      "Marek Grechuta",
+      "Czesław Niemen",
+      "Tadeusz Nalepa",
+      "Jacek Skubikowski"
     ],
     "answer": 0,
     "timeLimitSec": 20,
@@ -1684,14 +1684,14 @@
     "type": "mcq",
     "prompt": "Który serial HBO opowiada o rodzinie Royów walczącej o medialne imperium Waystar Royco?",
     "options": [
-      "Sukcesja (Succession)",
+      "Sukcesja",
       "Billions",
       "Mad Men",
       "House of Cards"
     ],
     "answer": 0,
     "timeLimitSec": 20,
-    "explanation": "Zdobył liczne nagrody Emmy."
+    "explanation": "Zdobył liczne nagrody Emmy. Pełna nazwa: Sukcesja (Succession)."
   },
   {
     "id": "poph_0032",

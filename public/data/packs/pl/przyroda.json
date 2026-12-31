@@ -56,8 +56,8 @@
     "options": [
       "Albatros wędrowny",
       "Kondor wielki",
-      "Pelikan",
-      "Łabędź"
+      "Pelikan różowy",
+      "Łabędź niemy"
     ],
     "answer": 0,
     "timeLimitSec": 18,
@@ -102,14 +102,14 @@
     "type": "mcq",
     "prompt": "Który ssak składa jaja zamiast rodzić żywe młode (stekowiec)?",
     "options": [
-      "Dziobak (i kolczatka)",
+      "Dziobak",
       "Koala",
       "Kangur",
       "Wombat"
     ],
     "answer": 0,
     "timeLimitSec": 18,
-    "explanation": "Występuje w Australii i na Tasmanii."
+    "explanation": "Występuje w Australii i na Tasmanii. Pełna nazwa: Dziobak (i kolczatka)."
   },
   {
     "id": "prz_0008",
@@ -118,14 +118,14 @@
     "type": "mcq",
     "prompt": "Ile komór serca ma żaba (płaz)?",
     "options": [
-      "3 (dwa przedsionki i jedna komora)",
+      "3",
       "2",
       "4",
       "1"
     ],
     "answer": 0,
     "timeLimitSec": 18,
-    "explanation": "Ssaki i ptaki mają serce czterojamowe."
+    "explanation": "Ssaki i ptaki mają serce czterojamowe. (3 (dwa przedsionki i jedna komora))"
   },
   {
     "id": "prz_0009",
@@ -183,9 +183,9 @@
     "prompt": "Które zwierzę ma najdłuższą ciążę wśród ssaków (ok. 22 miesiące)?",
     "options": [
       "Słoń afrykański",
-      "Żyrafa",
-      "Nosorożec",
-      "Kaszałot"
+      "Żyrafa sawannowa",
+      "Nosorożec biały",
+      "Kaszalot spermacetowy"
     ],
     "answer": 0,
     "timeLimitSec": 18,
@@ -199,9 +199,9 @@
     "prompt": "Jak nazywa się największy ptak żyjący na Ziemi (nielot)?",
     "options": [
       "Struś afrykański",
-      "Emu",
-      "Kazuar",
-      "Nandu"
+      "Emu australijskie",
+      "Kazuar hełmiasty",
+      "Nandu szare"
     ],
     "answer": 0,
     "timeLimitSec": 18,
@@ -231,9 +231,9 @@
     "prompt": "Które drzewo jest najwyższym gatunkiem drzewa na Ziemi?",
     "options": [
       "Sekwoja wieczniezielona",
-      "Baobab",
+      "Baobab afrykański",
       "Dąb szypułkowy",
-      "Modrzew"
+      "Modrzew europejski"
     ],
     "answer": 0,
     "timeLimitSec": 18,
@@ -295,9 +295,9 @@
     "prompt": "Jak nazywa się największy gryzoń Polski (i Europy), który buduje tamy i żeremia?",
     "options": [
       "Bóbr europejski",
-      "Piżmak",
-      "Wydra",
-      "Świstak"
+      "Piżmak amerykański",
+      "Wydra europejska",
+      "Świstak tatrzański"
     ],
     "answer": 0,
     "timeLimitSec": 18,
@@ -342,14 +342,14 @@
     "type": "mcq",
     "prompt": "Jak nazywa się jedyny ssak okryty rogowymi łuskami (często przemycany)?",
     "options": [
-      "Łuskowiec (pangolin)",
+      "Łuskowiec",
       "Pancernik",
       "Mrówkojad",
       "Tarsjusz"
     ],
     "answer": 0,
     "timeLimitSec": 18,
-    "explanation": "Łuski zbudowane są z keratyny."
+    "explanation": "Łuski zbudowane są z keratyny. Pełna nazwa: Łuskowiec (pangolin)."
   },
   {
     "id": "prz_0023",
@@ -358,14 +358,14 @@
     "type": "mcq",
     "prompt": "Jak nazywa się zjawisko zimowego snu niedźwiedzi lub jeży?",
     "options": [
-      "Hibernacja (lub sen zimowy)",
+      "Hibernacja",
       "Estywacja",
       "Migracja",
       "Mimikra"
     ],
     "answer": 0,
     "timeLimitSec": 18,
-    "explanation": "Estywacja to z kolei sen letni w czasie upałów i suszy."
+    "explanation": "Estywacja to z kolei sen letni w czasie upałów i suszy. Pełna nazwa: Hibernacja (lub sen zimowy)."
   },
   {
     "id": "prz_0024",
@@ -422,14 +422,14 @@
     "type": "mcq",
     "prompt": "Jak nazywa się największa rafa koralowa na świecie?",
     "options": [
-      "Wielka Rafa Koralowa (Australia)",
+      "Wielka Rafa Koralowa",
       "Rafa Morza Czerwonego",
       "Rafa Belize",
       "Rafa Malediwska"
     ],
     "answer": 0,
     "timeLimitSec": 18,
-    "explanation": "Widoczna nawet z orbity okołoziemskiej."
+    "explanation": "Widoczna nawet z orbity okołoziemskiej. Pełna nazwa: Wielka Rafa Koralowa (Australia)."
   },
   {
     "id": "prz_0028",
@@ -454,10 +454,10 @@
     "type": "mcq",
     "prompt": "Z jakiego zwierzęcia pozyskuje się tradycyjnie naturalny jedwab?",
     "options": [
-      "Z kokonów jedwabnika morwowego",
-      "Z pająków krzyżaków",
-      "Z pszczół",
-      "Z motyli monarchów"
+      "Z kokonów jedwabnika",
+      "Z sieci pająków krzyżaków",
+      "Z wosku pszczół miodnych",
+      "Z skrzydeł motyli monarchów"
     ],
     "answer": 0,
     "timeLimitSec": 18,
@@ -502,14 +502,14 @@
     "type": "mcq",
     "prompt": "Jak nazywa się gatunek grzyba jadalnego z białym trzonem i brązowym kapeluszem uważany za „króla lasu”?",
     "options": [
-      "Borowik szlachetny (prawdziwek)",
-      "Kurka",
-      "Maślak",
-      "Koźlarz"
+      "Borowik szlachetny",
+      "Pieprznik jadalny",
+      "Maślak zwyczajny",
+      "Koźlarz babka"
     ],
     "answer": 0,
     "timeLimitSec": 18,
-    "explanation": "Jeden z najbardziej cenionych grzybów w Polsce."
+    "explanation": "Jeden z najbardziej cenionych grzybów w Polsce. (Borowik szlachetny (prawdziwek))"
   },
   {
     "id": "prz_0033",
@@ -535,9 +535,9 @@
     "prompt": "Który las tropikalny wytwarza ogromną część wilgoci i tlenu na Ziemi i leży głównie w Brazylii?",
     "options": [
       "Puszcza Amazońska",
-      "Tajga",
+      "Tajga syberyjska",
       "Las Kongijski",
-      "Pampa"
+      "Pampa argentyńska"
     ],
     "answer": 0,
     "timeLimitSec": 18,

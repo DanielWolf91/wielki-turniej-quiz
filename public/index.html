@@ -61,15 +61,36 @@
         <p>Wybór A–D, Prawda/Fałsz, wpisywanie odpowiedzi z tolerancją literówek, szacowanie liczbowe i układanie kolejności.</p>
       </article>
     </section>
+
+    <section id="home-hof" class="card hof-panel hidden" style="margin-top:18px;"></section>
   </main>
 
   <script type="module">
-    import { loadQuestionBank } from './js/dataLoader.js';
+    import { loadQuestionBank, renderAvatarHtml } from './js/dataLoader.js';
+    import { loadHallOfFame, renderHallOfFameHtml, clearHallOfFame } from './js/hallOfFame.js';
+
     loadQuestionBank()
       .then((bank) => {
         document.getElementById('meta-count').textContent = `${bank.totalQuestions} pytań`;
       })
       .catch(() => {});
+
+    function drawHof() {
+      const box = document.getElementById('home-hof');
+      const recs = loadHallOfFame();
+      if (!box || !recs.length) {
+        if (box) box.classList.add('hidden');
+        return;
+      }
+      box.classList.remove('hidden');
+      box.innerHTML = renderHallOfFameHtml(recs, renderAvatarHtml, { limit: 5, showClear: true });
+      box.querySelector('#btn-hof-clear')?.addEventListener('click', () => {
+        if (!confirm('Wyczyścić lokalną Salę Chwały?')) return;
+        clearHallOfFame();
+        drawHof();
+      });
+    }
+    drawHof();
   </script>
   <script src="./js/version.js"></script>
 </body>

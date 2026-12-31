@@ -2033,9 +2033,9 @@
     "prompt": "Jaka jest stolica państwa: Sri Lanka?",
     "options": [
       "Sri Dźajawardanapura Kotte",
-      "Bratysława",
-      "Luksemburg",
-      "Jerozolima"
+      "Bandar Seri Begawan",
+      "Port Moresby",
+      "Nowe Delhi (Indie)"
     ],
     "answer": 0,
     "timeLimitSec": 15,
@@ -3536,14 +3536,14 @@
     "type": "mcq",
     "prompt": "Na jakiej wyspie leży państwo Haiti i Dominikana?",
     "options": [
-      "Haiti (Hispaniola)",
+      "Haiti",
       "Kuba",
       "Jamajka",
       "Portoryko"
     ],
     "answer": 0,
     "timeLimitSec": 18,
-    "explanation": "Wyspa na Morzu Karaibskim."
+    "explanation": "Wyspa na Morzu Karaibskim. Pełna nazwa: Haiti (Hispaniola)."
   },
   {
     "id": "geo2_0016",
@@ -3794,8 +3794,8 @@
     "options": [
       "Bandar Seri Begawan",
       "Kuala Lumpur",
-      "Singapur",
-      "Dżakarta"
+      "Phnom Penh",
+      "Ho Chi Minh"
     ],
     "answer": 0,
     "timeLimitSec": 20,
@@ -4400,7 +4400,7 @@
     "type": "mcq",
     "prompt": "Jaka waluta obowiązuje w Korei Południowej?",
     "options": [
-      "Won południowokoreański",
+      "Won",
       "Jen",
       "Juan",
       "Ringgit"

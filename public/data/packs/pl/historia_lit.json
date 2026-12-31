@@ -2692,14 +2692,14 @@
     "type": "mcq",
     "prompt": "Kto pokonał Napoleona Bonaparte w bitwie pod Waterloo w 1815 roku?",
     "options": [
-      "Książę Wellington (i Blücher)",
+      "Książę Wellington",
       "Admirał Nelson",
       "Generał Kutuzow",
       "Karol XII"
     ],
     "answer": 0,
     "timeLimitSec": 20,
-    "explanation": "Waterloo leży na terenie dzisiejszej Belgii."
+    "explanation": "Waterloo leży na terenie dzisiejszej Belgii. Pełna nazwa: Książę Wellington (i Blücher)."
   },
   {
     "id": "hlh_0012",
@@ -2724,7 +2724,7 @@
     "type": "mcq",
     "prompt": "Które wydarzenie z 1914 roku stało się bezpośrednią iskrą wybuchu I wojny światowej?",
     "options": [
-      "Zamach w Sarajewie na arcyksięcia Franciszka Ferdynanda",
+      "Zamach w Sarajewie",
       "Zatonięcie Lusitanii",
       "Kryzys marokański",
       "Upadek Port Artur"
@@ -2757,9 +2757,9 @@
     "prompt": "W którym roku odbyła się bitwa pod Stalingradem (przełomowy punkt na froncie wschodnim)?",
     "options": [
       "1942–1943",
-      "1941",
-      "1944",
-      "1945"
+      "1940–1941",
+      "1943–1944",
+      "1944–1945"
     ],
     "answer": 0,
     "timeLimitSec": 20,

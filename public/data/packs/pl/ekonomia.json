@@ -22,10 +22,10 @@
     "type": "mcq",
     "prompt": "Co oznacza zjawisko inflacji?",
     "options": [
-      "Wzrost ogólnego poziomu cen i spadek siły nabywczej pieniądza",
+      "Wzrost cen i spadek siły pieniądza",
       "Spadek cen w sklepach",
-      "Wzrost bezrobocia",
-      "Wzrost eksportu"
+      "Nagły wzrost bezrobocia",
+      "Gwałtowny wzrost eksportu"
     ],
     "answer": 0,
     "timeLimitSec": 18,
@@ -86,14 +86,14 @@
     "type": "mcq",
     "prompt": "Co oznacza skrót VAT w systemie podatkowym?",
     "options": [
-      "Value Added Tax (podatek od towarów i usług)",
+      "Value Added Tax",
       "Verified Annual Tax",
       "Value Asset Transfer",
       "Vehicle Area Tax"
     ],
     "answer": 0,
     "timeLimitSec": 18,
-    "explanation": "Podatek pośredni płacony na każdym etapie obrotu."
+    "explanation": "Podatek pośredni płacony na każdym etapie obrotu. Pełna nazwa: Value Added Tax (podatek od towarów i usług)."
   },
   {
     "id": "eko_0007",
@@ -102,14 +102,14 @@
     "type": "mcq",
     "prompt": "Która instytucja w Polsce odpowiada za politykę pieniężną i emisję złotego?",
     "options": [
-      "Narodowy Bank Polski (NBP)",
+      "Narodowy Bank Polski",
       "Ministerstwo Finansów",
-      "GPW",
-      "KNF"
+      "Giełda Papierów Wartościowych",
+      "Komisja Nadzoru Finansowego"
     ],
     "answer": 0,
     "timeLimitSec": 18,
-    "explanation": "Na czele NBP stoi prezes i Rada Polityki Pieniężnej."
+    "explanation": "Na czele NBP stoi prezes i Rada Polityki Pieniężnej. (Narodowy Bank Polski (NBP))"
   },
   {
     "id": "eko_0008",
@@ -134,14 +134,14 @@
     "type": "mcq",
     "prompt": "Jak nazywa się najstarsza i największa giełda papierów wartościowych w Nowym Jorku?",
     "options": [
-      "NYSE (New York Stock Exchange)",
+      "NYSE",
       "NASDAQ",
       "LSE",
       "Euronext"
     ],
     "answer": 0,
     "timeLimitSec": 18,
-    "explanation": "Mieszcząca się na Wall Street."
+    "explanation": "Mieszcząca się na Wall Street. Pełna nazwa: NYSE (New York Stock Exchange)."
   },
   {
     "id": "eko_0010",
@@ -166,14 +166,14 @@
     "type": "mcq",
     "prompt": "Jak nazywa się firma działająca na giełdzie i sprzedająca swoje akcje po raz pierwszy (debiut giełdowy)?",
     "options": [
-      "IPO (Initial Public Offering)",
+      "IPO",
       "B2B",
       "ROI",
       "CEO"
     ],
     "answer": 0,
     "timeLimitSec": 18,
-    "explanation": "Pierwsza oferta publiczna."
+    "explanation": "Pierwsza oferta publiczna. Pełna nazwa: IPO (Initial Public Offering)."
   },
   {
     "id": "eko_0012",
@@ -182,14 +182,14 @@
     "type": "mcq",
     "prompt": "Co oznacza skrót ROI w biznesie?",
     "options": [
-      "Return on Investment (zwrot z inwestycji)",
+      "Return on Investment",
       "Rate of Inflation",
       "Risk of Income",
       "Retail Order Index"
     ],
     "answer": 0,
     "timeLimitSec": 18,
-    "explanation": "Mierzy opłacalność wydanych środków."
+    "explanation": "Mierzy opłacalność wydanych środków. Pełna nazwa: Return on Investment (zwrot z inwestycji)."
   },
   {
     "id": "eko_0013",
@@ -198,8 +198,8 @@
     "type": "mcq",
     "prompt": "Co oznacza zasada „domniemania niewinności” w prawie karnym?",
     "options": [
-      "Każdego uważa się za niewinnego, dopóki wina nie zostanie udowodniona prawomocnym wyrokiem",
-      "Oskarżony musi udowodnić niewinność",
+      "Niewinny do prawomocnego wyroku",
+      "Oskarżony musi dowieść niewinności",
       "Kara dotyczy całej rodziny",
       "Sąd wydaje wyrok bez rozprawy"
     ],
@@ -327,8 +327,8 @@
     "prompt": "Z jakiego kraju pochodzi marka elektroniczna Samsung?",
     "options": [
       "Korea Południowa",
-      "Japonia",
-      "Chiny",
+      "Japonia (Tokio)",
+      "Chiny Ludowe",
       "Tajwan"
     ],
     "answer": 0,
@@ -358,14 +358,14 @@
     "type": "mcq",
     "prompt": "Który bank centralny emituje wspólną walutę euro?",
     "options": [
-      "Europejski Bank Centralny (EBC)",
+      "Europejski Bank Centralny",
       "Bank Światowy",
-      "MFW",
-      "Bank Anglii"
+      "Międzynarodowy Fundusz Walutowy",
+      "Bank Anglii (Londyn)"
     ],
     "answer": 0,
     "timeLimitSec": 18,
-    "explanation": "Siedziba EBC mieści się we Frankfurcie nad Menem."
+    "explanation": "Siedziba EBC mieści się we Frankfurcie nad Menem. (Europejski Bank Centralny (EBC))"
   },
   {
     "id": "eko_0024",
@@ -406,14 +406,14 @@
     "type": "mcq",
     "prompt": "Jak nazywa się model biznesowy, w którym firma sprzedaje usługi innym firmom?",
     "options": [
-      "B2B (Business-to-Business)",
+      "B2B",
       "B2C",
       "C2C",
       "D2C"
     ],
     "answer": 0,
     "timeLimitSec": 18,
-    "explanation": "B2C oznacza sprzedaż do konsumenta indywidualnego."
+    "explanation": "B2C oznacza sprzedaż do konsumenta indywidualnego. Pełna nazwa: B2B (Business-to-Business)."
   },
   {
     "id": "eko_0027",
@@ -454,10 +454,10 @@
     "type": "mcq",
     "prompt": "Co oznacza termin „monopol”?",
     "options": [
-      "Sytuacja, gdy na rynku działa tylko jeden dostawca danego towaru lub usługi",
-      "Podział rynku na dwie firmy",
+      "Jeden dostawca dominuje na rynku",
+      "Podział rynku między dwie firmy",
       "Zakaz handlu zagranicznego",
-      "Stała obniżka cen"
+      "Stała obniżka cen detalicznych"
     ],
     "answer": 0,
     "timeLimitSec": 18,
@@ -518,10 +518,10 @@
     "type": "mcq",
     "prompt": "Co oznacza zasada „zeroemisyjności netto” w biznesie i polityce klimatycznej?",
     "options": [
-      "Równoważenie emisji CO₂ jej pochłanianiem lub kompensacją",
-      "Zakaz używania prądu",
-      "Całkowite zamknięcie fabryk",
-      "Podwojenie podatków"
+      "Równoważenie emisji CO₂ kompensacją",
+      "Całkowity zakaz używania prądu",
+      "Zamknięcie wszystkich fabryk",
+      "Podwojenie podatków ekologicznych"
     ],
     "answer": 0,
     "timeLimitSec": 18,
@@ -550,10 +550,10 @@
     "type": "mcq",
     "prompt": "Czym jest „dywidenda” wypłacana przez spółkę giełdową?",
     "options": [
-      "Częścią zysku netto wypłacaną akcjonariuszom",
-      "Podatkiem od sprzedaży",
-      "Kosztem reklamy",
-      "Karą umowną"
+      "Częścią zysku dla akcjonariuszy",
+      "Podatkiem od sprzedaży netto",
+      "Kosztem kampanii reklamowej",
+      "Karą umowną za opóźnienie"
     ],
     "answer": 0,
     "timeLimitSec": 18,
@@ -615,9 +615,9 @@
     "prompt": "Które miasto jest siedzibą Europejskiego Banku Centralnego (EBC)?",
     "options": [
       "Frankfurt nad Menem",
-      "Bruksela",
+      "Bruksela (Belgia)",
       "Luksemburg",
-      "Zurych"
+      "Zurych (Szwajcaria)"
     ],
     "answer": 0,
     "timeLimitSec": 20,

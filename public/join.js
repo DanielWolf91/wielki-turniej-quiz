@@ -335,6 +335,8 @@ function connectToRoom(code, onOpenPayload, { isAutoReconnect = false, attempt =
       } else if (msg.type === 'answer:ack' && !msg.ok) {
         submittedRound = -1;
         showError(msg.error || 'Odpowiedź nie została przyjęta.');
+      } else if (msg.type === 'ping') {
+        try { hostConn.send({ type: 'pong', ts: msg.ts }); } catch { /* ignore */ }
       } else if (msg.type === 'kicked') {
         localStorage.removeItem('wt_player_code');
         localStorage.removeItem('wt_player_token');

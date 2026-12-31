@@ -22,7 +22,7 @@
     "type": "mcq",
     "prompt": "Co oznacza określenie „pyrrusowe zwycięstwo”?",
     "options": [
-      "Zwycięstwo okupione ogromnymi, nieopłacalnymi stratami",
+      "Triumf okupiony wielkimi stratami",
       "Szybki triumf bez walki",
       "Wygrana dzięki podstępowi",
       "Zwycięstwo przez walkower"
@@ -54,10 +54,10 @@
     "type": "mcq",
     "prompt": "Co oznacza zwrot „koń trojański”?",
     "options": [
-      "Podstępne zagrożenie ukryte pod pozorem prezentu",
-      "Niezawodny sojusznik",
+      "Zagrożenie ukryte pod prezentem",
+      "Niezawodny sojusznik w bitwie",
       "Bardzo szybki posłaniec",
-      "Twardy opór"
+      "Twardy opór w oblężeniu"
     ],
     "answer": 0,
     "timeLimitSec": 18,
@@ -86,8 +86,8 @@
     "type": "mcq",
     "prompt": "Co oznacza powiedzenie „przeciąć węzeł gordyjski”?",
     "options": [
-      "Rozwiązać skomplikowany problem w prosty, zdecydowany sposób",
-      "Zerwać przyjaźń",
+      "Rozwiązać problem jednym cięciem",
+      "Zerwać wieloletnią przyjaźń",
       "Odłożyć decyzję na później",
       "Zaplątać się w kłamstwach"
     ],
@@ -102,10 +102,10 @@
     "type": "mcq",
     "prompt": "Co oznacza określenie „białe kruki”?",
     "options": [
-      "Bardzo rzadkie, cenne książki lub przedmioty",
+      "Rzadkie, cenne książki lub rzeczy",
       "Ludzie o wyjątkowej uczciwości",
       "Zimowe ptaki wędrowne",
-      "Błędy w druku"
+      "Poważne błędy w druku"
     ],
     "answer": 0,
     "timeLimitSec": 18,
@@ -118,14 +118,14 @@
     "type": "mcq",
     "prompt": "Co oznacza wyraz obcy „oksymoron”?",
     "options": [
-      "Zestawienie dwóch sprzecznych ze sobą pojęć (np. żywy trup)",
+      "Zestawienie sprzecznych pojęć",
       "Powtórzenie tych samych słów",
-      "Przesadnia w opisie",
-      "Zdrobnienie nazwy"
+      "Przesadnia w opisie zdarzeń",
+      "Zdrobnienie nazwy własnej"
     ],
     "answer": 0,
     "timeLimitSec": 18,
-    "explanation": "Częsty środek stylistyczny w poezji."
+    "explanation": "Częsty środek stylistyczny w poezji. (Zestawienie dwóch sprzecznych ze sobą pojęć (np. żywy trup))"
   },
   {
     "id": "jez_0009",
@@ -134,9 +134,9 @@
     "type": "mcq",
     "prompt": "Co oznacza wyraz „palindrom”?",
     "options": [
-      "Wyraz lub zdanie brzmiące tak samo od przodu i od tyłu",
+      "Wyraz czytany tak samo wspak",
       "Wyraz o dwóch znaczeniach",
-      "Rym na końcu wersu",
+      "Rym na końcu każdego wersu",
       "Skrótowiec z pierwszych liter"
     ],
     "answer": 0,
@@ -150,10 +150,10 @@
     "type": "mcq",
     "prompt": "Co oznacza wyraz „anagram”?",
     "options": [
-      "Słowo powstałe przez przestawienie liter innego słowa",
+      "Wyraz z przestawionych liter",
       "Słowo o przeciwnym znaczeniu",
-      "Zapożyczenie z łaciny",
-      "Słowo dźwiękonaśladowcze"
+      "Zapożyczenie z języka łacińskiego",
+      "Wyraz dźwiękonaśladowczy"
     ],
     "answer": 0,
     "timeLimitSec": 18,
@@ -166,14 +166,14 @@
     "type": "mcq",
     "prompt": "Co oznacza słowo „pleonazm”?",
     "options": [
-      "Zbędne powtórzenie tej samej treści (np. masło maślane)",
-      "Zgrabne porównanie",
-      "Gra słów",
-      "Skrót myślowy"
+      "Zbędne powtórzenie treści",
+      "Zgrabne porównanie poetyckie",
+      "Dowcipna gra słów",
+      "Celowy skrót myślowy"
     ],
     "answer": 0,
     "timeLimitSec": 18,
-    "explanation": "W mowie potocznej często mówi się np. „cofać się do tyłu”."
+    "explanation": "W mowie potocznej często mówi się np. „cofać się do tyłu”. (Zbędne powtórzenie tej samej treści (np. masło maślane))"
   },
   {
     "id": "jez_0012",
@@ -182,14 +182,14 @@
     "type": "mcq",
     "prompt": "Co oznacza łacińska sentencja „Carpe diem”?",
     "options": [
-      "Chwytaj dzień (korzystaj z chwili obecnej)",
+      "Chwytaj dzień",
       "Pamiętaj o śmierci",
       "Kości zostały rzucone",
       "W zdrowym ciele zdrowy duch"
     ],
     "answer": 0,
     "timeLimitSec": 18,
-    "explanation": "Pochodzi z pieśni rzymskiego poety Horacego."
+    "explanation": "Pochodzi z pieśni rzymskiego poety Horacego. Pełna nazwa: Chwytaj dzień (korzystaj z chwili obecnej)."
   },
   {
     "id": "jez_0013",
@@ -214,14 +214,14 @@
     "type": "mcq",
     "prompt": "Co oznacza łacińskie wyrażenie „tabula rasa”?",
     "options": [
-      "Czysta tablica (niezapisany umysł)",
+      "Czysta tablica",
       "Błąd w sztuce",
       "Twarde prawo",
       "Na własne ryzyko"
     ],
     "answer": 0,
     "timeLimitSec": 18,
-    "explanation": "Używane w filozofii Johna Locke'a."
+    "explanation": "Używane w filozofii Johna Locke'a. Pełna nazwa: Czysta tablica (niezapisany umysł)."
   },
   {
     "id": "jez_0015",
@@ -246,10 +246,10 @@
     "type": "mcq",
     "prompt": "Co oznacza słowo „elokwentny”?",
     "options": [
-      "Mówiący płynnie, pięknie i przekonywająco",
-      "Bardzo skromny",
-      "Skryty i małomówny",
-      "Łatwowierny"
+      "Mówiący płynnie i przekonywająco",
+      "Niezwykle skromny i cichy",
+      "Skryty i małomówny w grupie",
+      "Bardzo łatwowierny i naiwny"
     ],
     "answer": 0,
     "timeLimitSec": 18,
@@ -262,10 +262,10 @@
     "type": "mcq",
     "prompt": "Co oznacza słowo „efemeryczny”?",
     "options": [
-      "Krótkotrwały, ulotny, przemijający",
+      "Krótkotrwały i ulotny",
       "Niezwykle trwały",
       "Tajemniczy i mroczny",
-      "Głośny"
+      "Głośny i natarczywy"
     ],
     "answer": 0,
     "timeLimitSec": 18,
@@ -278,9 +278,9 @@
     "type": "mcq",
     "prompt": "Co oznacza słowo „prokrastynacja”?",
     "options": [
-      "Chroniczne odkładanie obowiązków na później",
-      "Nadmierna dokładność",
-      "Wczesne wstawanie",
+      "Odkładanie obowiązków na później",
+      "Nadmierna dokładność w pracy",
+      "Wczesne wstawanie każdego dnia",
       "Szybkie podejmowanie decyzji"
     ],
     "answer": 0,
@@ -374,10 +374,10 @@
     "type": "mcq",
     "prompt": "Co oznacza słowo „dychotomia”?",
     "options": [
-      "Podział na dwie wzajemnie wykluczające się części",
-      "Chaos i nieporządek",
-      "Trójstopniowa hierarchia",
-      "Współpraca grupowa"
+      "Podział na dwie przeciwne części",
+      "Chaos i brak porządku",
+      "Trójstopniowa hierarchia władzy",
+      "Ścisła współpraca grupowa"
     ],
     "answer": 0,
     "timeLimitSec": 18,
@@ -406,9 +406,9 @@
     "type": "mcq",
     "prompt": "Na czym polega błąd logiczny „fałszywa przyczynowość” (post hoc)?",
     "options": [
-      "Uznanie, że jeśli A wydarzyło się przed B, to A wywołało B",
+      "Mylenie kolejności z przyczyną",
       "Powtarzanie tezy w dowodzie",
-      "Nadmierne uogólnienie",
+      "Nadmierne uogólnienie faktów",
       "Powołanie się na autorytet"
     ],
     "answer": 0,
@@ -422,14 +422,14 @@
     "type": "mcq",
     "prompt": "W pokoju są 3 lampy, a na zewnątrz 3 włączniki. Możesz wejść do pokoju tylko raz. Jak sprawdzić, który włącznik pasuje do której lampy?",
     "options": [
-      "Włączyć 1., po chwili wyłączyć i włączyć 2. (ciepło żarówki)",
+      "Włączyć 1., po chwili wyłączyć i włączyć 2.",
       "Nie da się tego zrobić",
       "Włączyć wszystkie trzy naraz",
       "Włączyć tylko 1. i 3."
     ],
     "answer": 0,
     "timeLimitSec": 18,
-    "explanation": "Klasyczna zagadka logiczna wykorzystująca temperaturę żarówki."
+    "explanation": "Klasyczna zagadka logiczna wykorzystująca temperaturę żarówki. Pełna nazwa: Włączyć 1., po chwili wyłączyć i włączyć 2. (ciepło żarówki)."
   },
   {
     "id": "jez_0028",
@@ -454,14 +454,14 @@
     "type": "mcq",
     "prompt": "Ile razy można odjąć liczbę 5 od liczby 25?",
     "options": [
-      "Tylko 1 raz (potem odejmujesz od 20)",
+      "Tylko 1 raz",
       "5 razy",
       "4 razy",
       "6 razy"
     ],
     "answer": 0,
     "timeLimitSec": 18,
-    "explanation": "Klasyczna pułapka językowa."
+    "explanation": "Klasyczna pułapka językowa. Pełna nazwa: Tylko 1 raz (potem odejmujesz od 20)."
   },
   {
     "id": "jez_0030",
@@ -550,14 +550,14 @@
     "type": "mcq",
     "prompt": "Co oznacza skrót „ibid.” w przypisach naukowych?",
     "options": [
-      "W tym samym miejscu (cytowanym poprzednio)",
+      "W tym samym miejscu",
       "Porównaj z innym źródłem",
       "I inni autorzy",
       "Bez roku wydania"
     ],
     "answer": 0,
     "timeLimitSec": 18,
-    "explanation": "Od łacińskiego ibidem."
+    "explanation": "Od łacińskiego ibidem. Pełna nazwa: W tym samym miejscu (cytowanym poprzednio)."
   },
   {
     "id": "jez_0036",
@@ -566,14 +566,14 @@
     "type": "mcq",
     "prompt": "Co oznacza skrót „et al.” w bibliografii?",
     "options": [
-      "I inni (pozostali autorzy)",
+      "I inni",
       "W tym samym dziele",
       "Zob. wyżej",
       "Rok nieznany"
     ],
     "answer": 0,
     "timeLimitSec": 18,
-    "explanation": "Od łacińskiego et alii."
+    "explanation": "Od łacińskiego et alii. Pełna nazwa: I inni (pozostali autorzy)."
   },
   {
     "id": "jezh2_0001",
@@ -678,7 +678,7 @@
     "type": "mcq",
     "prompt": "Co oznacza rzadkie polskie słowo „imponderabilia”?",
     "options": [
-      "Rzeczy nieuchwytne, lecz mające wielkie znaczenie moralne lub emocjonalne",
+      "Rzeczy nieuchwytne o dużej wadze",
       "Drobne przedmioty codziennego użytku",
       "Nieprzewidziane wydatki budżetowe",
       "Dawne miary objętości zboża"

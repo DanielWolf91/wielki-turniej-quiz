@@ -230,14 +230,14 @@
     "type": "mcq",
     "prompt": "Jak nazywa się największa polska charytatywna akcja muzyczna organizowana w styczniu od 1993 roku?",
     "options": [
-      "Wielka Orkiestra Świątecznej Pomocy (WOŚP)",
-      "Pol'and'Rock",
-      "Open'er",
-      "Caritas"
+      "Wielka Orkiestra Świątecznej Pomocy",
+      "Festiwal Pol'and'Rock",
+      "Festiwal Open'er Gdynia",
+      "Caritas Polska"
     ],
     "answer": 0,
     "timeLimitSec": 18,
-    "explanation": "Wspiera przede wszystkim sprzęt medyczny dla szpitali."
+    "explanation": "Wspiera przede wszystkim sprzęt medyczny dla szpitali. (Wielka Orkiestra Świątecznej Pomocy (WOŚP))"
   },
   {
     "id": "kpl_0016",

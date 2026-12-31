@@ -338,9 +338,9 @@
     "prompt": "Jakie miasto (lub miasta) jest stolicą województwa: kujawsko-pomorskie?",
     "options": [
       "Bydgoszcz i Toruń",
-      "Kraków",
-      "Olsztyn",
-      "Warszawa"
+      "Gdańsk i Gdynia",
+      "Kraków i Tarnów",
+      "Poznań i Kalisz"
     ],
     "answer": 0,
     "timeLimitSec": 16,
@@ -401,10 +401,10 @@
     "type": "mcq",
     "prompt": "Jakie miasto (lub miasta) jest stolicą województwa: lubuskie?",
     "options": [
-      "Gorzów Wielkopolski i Zielona Góra",
-      "Gdańsk",
-      "Warszawa",
-      "Szczecin"
+      "Gorzów Wlkp. i Zielona Góra",
+      "Szczecin i Koszalin",
+      "Bydgoszcz i Toruń",
+      "Wrocław i Legnica"
     ],
     "answer": 0,
     "timeLimitSec": 16,
@@ -1138,9 +1138,9 @@
     "prompt": "Co znajduje się w symbolu (logo) miejsca: Karkonoski Park Narodowy?",
     "options": [
       "dzwonek karkonoski",
-      "bielik",
-      "bocian",
-      "nietoperz"
+      "bielik zwyczajny",
+      "bocian czarny",
+      "nietoperz podkowiec"
     ],
     "answer": 0,
     "timeLimitSec": 18,
@@ -1186,9 +1186,9 @@
     "prompt": "Co znajduje się w symbolu (logo) miejsca: Pieniński Park Narodowy?",
     "options": [
       "Trzy Korony",
-      "foka",
-      "mewa",
-      "batalion"
+      "Morskie Oko",
+      "Śnieżne Kotły",
+      "Błędne Skały"
     ],
     "answer": 0,
     "timeLimitSec": 18,
@@ -1555,8 +1555,8 @@
     "prompt": "Który szczyt jest najwyższym wierzchołkiem Gór Stołowych?",
     "options": [
       "Szczeliniec Wielki",
-      "Skalniak",
-      "Narożnik",
+      "Śnieżka (Karkonosze)",
+      "Babia Góra",
       "Błędne Skały"
     ],
     "answer": 0,
@@ -1922,7 +1922,7 @@
     "type": "mcq",
     "prompt": "Jak nazywa się najdłuższy tunel drogowy w Polsce pod górą Luboń Mały (na trasie S7)?",
     "options": [
-      "Tunel im. Marii i Lecha Kaczyńskich",
+      "Tunel na Zakopiance",
       "Tunel pod Martwą Wisłą",
       "Tunel pod Świną",
       "Tunel na Ursynowie"
@@ -1987,9 +1987,9 @@
     "prompt": "W którym mieście stoi słynny renesansowy zamek nazywany „małym Wawelem”?",
     "options": [
       "Baranów Sandomierski",
-      "Krasiczyn",
-      "Łańcut",
-      "Niepołomice"
+      "Zamek w Krasiczynie",
+      "Zamek w Łańcucie",
+      "Zamek w Niepołomicach"
     ],
     "answer": 0,
     "timeLimitSec": 20,

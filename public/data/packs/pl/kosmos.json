@@ -118,14 +118,14 @@
     "type": "mcq",
     "prompt": "Jak nazywa się wspólna stacja orbitalna krążąca nad Ziemią od 1998 roku?",
     "options": [
-      "ISS (Międzynarodowa Stacja Kosmiczna)",
+      "ISS",
       "Mir",
       "Skylab",
       "Tiangong"
     ],
     "answer": 0,
     "timeLimitSec": 18,
-    "explanation": "Okrąża Ziemię co około 90 minut."
+    "explanation": "Okrąża Ziemię co około 90 minut. Pełna nazwa: ISS (Międzynarodowa Stacja Kosmiczna)."
   },
   {
     "id": "kos_0009",
@@ -359,7 +359,7 @@
     "prompt": "Jak nazywa się supermasywna czarna dziura w centrum naszej galaktyki?",
     "options": [
       "Sagittarius A*",
-      "M87*",
+      "Messier 87*",
       "Cygnus X-1",
       "TON 618"
     ],
@@ -390,14 +390,14 @@
     "type": "mcq",
     "prompt": "W jakim gwiazdozbiorze znajduje się Gwiazda Polarna?",
     "options": [
-      "Mała Niedźwiedzica (Mały Wóz)",
+      "Mała Niedźwiedzica",
       "Wielka Niedźwiedzica",
       "Smok",
       "Kasjopeja"
     ],
     "answer": 0,
     "timeLimitSec": 18,
-    "explanation": "Wyznacza kierunek północy na niebie północnym."
+    "explanation": "Wyznacza kierunek północy na niebie północnym. Pełna nazwa: Mała Niedźwiedzica (Mały Wóz)."
   },
   {
     "id": "kos_0026",
@@ -454,14 +454,14 @@
     "type": "mcq",
     "prompt": "Jak nazywa się teoria, że Ziemia może kiedyś krążyć w strefie wokół gwiazdy umożliwiającej istnienie ciekłej wody?",
     "options": [
-      "Ekosfera (strefa Złotowłosej)",
+      "Ekosfera",
       "Magnetosfera",
       "Heliosfera",
       "Joznosfera"
     ],
     "answer": 0,
     "timeLimitSec": 18,
-    "explanation": "Kluczowy parametr w poszukiwaniu życia pozaziemskiego."
+    "explanation": "Kluczowy parametr w poszukiwaniu życia pozaziemskiego. Pełna nazwa: Ekosfera (strefa Złotowłosej)."
   },
   {
     "id": "kos_0030",

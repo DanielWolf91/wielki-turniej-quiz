@@ -87,9 +87,9 @@
     "prompt": "Która firma stworzyła pierwszy komercyjny system operacyjny Windows?",
     "options": [
       "Microsoft",
-      "Apple",
-      "IBM",
-      "Google"
+      "Apple Inc.",
+      "IBM Corp.",
+      "Google LLC"
     ],
     "answer": 0,
     "timeLimitSec": 15,
@@ -898,14 +898,14 @@
     "type": "mcq",
     "prompt": "W której dyscyplinie rozgrywany jest Puchar Davisa?",
     "options": [
-      "Tenis ziemny (mężczyźni)",
+      "Tenis ziemny",
       "Golf",
       "Piłka ręczna",
       "Rugby"
     ],
     "answer": 0,
     "timeLimitSec": 18,
-    "explanation": "Odpowiednikiem dla kobiet jest Billie Jean King Cup."
+    "explanation": "Odpowiednikiem dla kobiet jest Billie Jean King Cup. Pełna nazwa: Tenis ziemny (mężczyźni)."
   },
   {
     "id": "sp2_0007",
@@ -946,14 +946,14 @@
     "type": "mcq",
     "prompt": "Ile kółek (setów) trwa najkrótszy mecz ping-ponga (tenisa stołowego) na turnieju do 3 wygranych setów?",
     "options": [
-      "3 sety (do 11 pkt)",
+      "3 sety",
       "2 sety",
       "4 sety",
       "5 setów"
     ],
     "answer": 0,
     "timeLimitSec": 18,
-    "explanation": "Każdy set gra się do 11 punktów z dwupunktową przewagą."
+    "explanation": "Każdy set gra się do 11 punktów z dwupunktową przewagą. Pełna nazwa: 3 sety (do 11 pkt)."
   },
   {
     "id": "sp2_0010",
@@ -1090,14 +1090,14 @@
     "type": "mcq",
     "prompt": "W jakiej dyscyplinie sportowej startuje się na skoczniach narciarskich w Planicy i Vikersund?",
     "options": [
-      "Loty narciarskie (mamucie)",
+      "Loty narciarskie",
       "Kombinacja norweska",
       "Biathlon",
       "Freestyle"
     ],
     "answer": 0,
     "timeLimitSec": 18,
-    "explanation": "Oddaje się tam skoki ponad 240–250 metrów."
+    "explanation": "Oddaje się tam skoki ponad 240–250 metrów. Pełna nazwa: Loty narciarskie (mamucie)."
   },
   {
     "id": "sp2_0019",

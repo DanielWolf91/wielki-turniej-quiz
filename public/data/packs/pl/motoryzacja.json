@@ -71,8 +71,8 @@
     "prompt": "Z którego kraju pochodzi marka Kia oraz Hyundai?",
     "options": [
       "Korea Południowa",
-      "Japonia",
-      "Chiny",
+      "Japonia (Tokio)",
+      "Chiny Ludowe",
       "Tajwan"
     ],
     "answer": 0,
@@ -119,8 +119,8 @@
     "prompt": "Z którego kraju pochodzi marka Rolls-Royce?",
     "options": [
       "Wielka Brytania",
-      "USA",
-      "Niemcy",
+      "Stany Zjednoczone",
+      "Niemcy Zachodnie",
       "Francja"
     ],
     "answer": 0,
@@ -135,9 +135,9 @@
     "prompt": "Która marka ma w logo trójramienną gwiazdę symbolizującą ląd, wodę i powietrze?",
     "options": [
       "Mercedes-Benz",
-      "BMW",
-      "Audi",
-      "Lexus"
+      "BMW (Bawaria)",
+      "Audi AG",
+      "Lexus (Toyota)"
     ],
     "answer": 0,
     "timeLimitSec": 18,
@@ -150,14 +150,14 @@
     "type": "mcq",
     "prompt": "Co oznaczają cztery splecione pierścienie w logo Audi?",
     "options": [
-      "Połączenie czterech firm w Auto Union (1932)",
+      "Połączenie czterech firm w Auto Union",
       "Cztery cylindry silnika",
       "Cztery koła napędowe",
       "Cztery etapy produkcji"
     ],
     "answer": 0,
     "timeLimitSec": 18,
-    "explanation": "Audi, DKW, Horch i Wanderer."
+    "explanation": "Audi, DKW, Horch i Wanderer. Pełna nazwa: Połączenie czterech firm w Auto Union (1932)."
   },
   {
     "id": "mot_0011",
@@ -182,14 +182,14 @@
     "type": "mcq",
     "prompt": "Jaki był pierwszy polski popularny samochód osobowy produkowany masowo na licencji Fiata w latach 70.?",
     "options": [
-      "Fiat 126p (Maluch)",
+      "Fiat 126p",
       "Polonez",
       "Syrena",
       "Warszawa"
     ],
     "answer": 0,
     "timeLimitSec": 18,
-    "explanation": "Zmotoryzował Polskę — wyprodukowano ponad 3,3 mln sztuk."
+    "explanation": "Zmotoryzował Polskę — wyprodukowano ponad 3,3 mln sztuk. Pełna nazwa: Fiat 126p (Maluch)."
   },
   {
     "id": "mot_0013",
@@ -198,14 +198,14 @@
     "type": "mcq",
     "prompt": "W jakim polskim mieście produkowano samochody Polonez i FSO 125p?",
     "options": [
-      "Warszawa (Żerań)",
+      "Warszawa",
       "Bielsko-Biała",
       "Tychy",
       "Poznań"
     ],
     "answer": 0,
     "timeLimitSec": 18,
-    "explanation": "Fabryka Samochodów Osobowych działała od 1951 roku."
+    "explanation": "Fabryka Samochodów Osobowych działała od 1951 roku. Pełna nazwa: Warszawa (Żerań)."
   },
   {
     "id": "mot_0014",
@@ -342,14 +342,14 @@
     "type": "mcq",
     "prompt": "Który system służy do ochrony przed obrażeniami przez wypełnienie poduszki gazem podczas zderzenia?",
     "options": [
-      "Airbag (poduszka powietrzna)",
+      "Airbag",
       "ABS",
       "ISOFIX",
       "TPMS"
     ],
     "answer": 0,
     "timeLimitSec": 18,
-    "explanation": "Aktywuje się w ułamku sekundy."
+    "explanation": "Aktywuje się w ułamku sekundy. Pełna nazwa: Airbag (poduszka powietrzna)."
   },
   {
     "id": "mot_0023",
@@ -551,9 +551,9 @@
     "prompt": "Jak nazywa się największy producent motocykli z USA znany z ciężkich chopperów?",
     "options": [
       "Harley-Davidson",
-      "Ducati",
-      "Kawasaki",
-      "Triumph"
+      "Ducati Motor",
+      "Kawasaki Heavy",
+      "Triumph Motors"
     ],
     "answer": 0,
     "timeLimitSec": 18,
@@ -583,8 +583,8 @@
     "prompt": "Która niemiecka marka wyprodukowała w 1954 roku słynny sportowy model 300 SL z drzwiami unoszonymi do góry (Gullwing)?",
     "options": [
       "Mercedes-Benz",
-      "Porsche",
-      "BMW",
+      "Porsche AG",
+      "BMW Group",
       "Auto Union"
     ],
     "answer": 0,
@@ -646,10 +646,10 @@
     "type": "mcq",
     "prompt": "Jak nazywa się najdłuższy tunel kolejowy na świecie (ok. 57 km), otwarty w 2016 roku w Szwajcarii?",
     "options": [
-      "Tunel bazowy Świętego Gotarda",
-      "Tunel Seikan",
-      "Eurotunel",
-      "Tunel Lötschberg"
+      "Tunel Świętego Gotarda",
+      "Tunel Seikan (Japonia)",
+      "Eurotunel (La Manche)",
+      "Tunel bazowy Lötschberg"
     ],
     "answer": 0,
     "timeLimitSec": 20,

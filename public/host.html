@@ -41,10 +41,11 @@
         <div class="muted" style="font-size:0.78rem;margin-bottom:6px;">Kliknij kod QR, aby od razu otworzyć pokój ↗</div>
         <div class="muted" id="lobby-url" style="font-size:0.82rem;word-break:break-all;margin-bottom:10px;"></div>
         <div style="display:flex;gap:8px;flex-wrap:wrap;justify-content:center;margin-bottom:12px;">
+          <button type="button" class="btn btn-gold btn-sm" id="btn-share-invite">📤 Udostępnij</button>
           <button type="button" class="btn btn-secondary btn-sm" id="btn-copy-qr">📋 Kopiuj QR</button>
           <button type="button" class="btn btn-secondary btn-sm" id="btn-copy-link">🔗 Kopiuj link</button>
           <button type="button" class="btn btn-secondary btn-sm" id="btn-new-code" title="Wygeneruj nowy kod pokoju bez odświeżania strony">🔄 Nowy kod</button>
-          <a class="btn btn-gold btn-sm" id="btn-open-room" href="#" target="_blank" rel="noopener">↗ Otwórz pokój</a>
+          <a class="btn btn-secondary btn-sm" id="btn-open-room" href="#" target="_blank" rel="noopener">↗ Otwórz pokój</a>
         </div>
         <div class="badge badge-lime" id="lobby-conn-status" style="margin-bottom:14px;">Łączenie pokoju…</div>
         <button class="btn btn-primary" style="width:100%;" id="btn-start" disabled>🎬 Start Turnieju</button>
@@ -115,6 +116,9 @@
             </label>
             <label class="badge" style="cursor:pointer;">
               <input type="checkbox" id="cfg-notimer" /> ⏸ Bez limitu czasu
+            </label>
+            <label class="badge" style="cursor:pointer;">
+              <input type="checkbox" id="cfg-auto-next" /> ⚡ Auto-przejście (5s)
             </label>
           </div>
         </div>
@@ -188,10 +192,16 @@
       <h2 style="margin:12px 0 4px;font-size:2.4rem;font-weight:900;">Wielkie Podium!</h2>
       <div id="podium-top3" class="podium-final"></div>
       <div id="podium-rest" class="leader-list" style="text-align:left;margin-bottom:24px;"></div>
-      <div style="display:flex;justify-content:center;gap:12px;flex-wrap:wrap;">
-        <button class="btn btn-primary" id="btn-play-again">🔄 Zagraj ponownie (nowe pytania)</button>
-        <a href="./index.html" class="btn btn-secondary">🏠 Strona główna</a>
+      <div style="display:flex;justify-content:center;gap:10px;flex-wrap:wrap;margin-bottom:14px;">
+        <button class="btn btn-primary" id="btn-quick-rematch">⚡ Nowy turniej (ci sami gracze)</button>
+        <button class="btn btn-secondary" id="btn-play-again">⚙️ Wróć do lobby</button>
       </div>
+      <div style="display:flex;justify-content:center;gap:8px;flex-wrap:wrap;margin-bottom:22px;">
+        <button class="btn btn-gold btn-sm" id="btn-export-png">🖼️ Pobierz kartę wyników (PNG)</button>
+        <button class="btn btn-secondary btn-sm" id="btn-export-text">📋 Kopiuj wyniki</button>
+        <a href="./index.html" class="btn btn-secondary btn-sm">🏠 Strona główna</a>
+      </div>
+      <div id="podium-hof" class="hof-panel hidden" style="text-align:left;"></div>
     </section>
   </main>
 

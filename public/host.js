@@ -19,6 +19,13 @@ import {
   renderMediaHtml,
 } from './js/dataLoader.js';
 import { createPeerOptions, formatPeerError } from './js/peerConfig.js';
+import {
+  recordTournamentResults,
+  renderHallOfFameHtml,
+  buildResultsText,
+  exportResultsPng,
+  clearHallOfFame,
+} from './js/hallOfFame.js';
 
 const LETTERS = ['A', 'B', 'C', 'D', 'E', 'F'];
 const TYPE_LABELS = {
@@ -190,6 +197,32 @@ document.getElementById('btn-copy-qr')?.addEventListener('click', async (e) => {
   }
 });
 
+document.getElementById('btn-share-invite')?.addEventListener('click', async (e) => {
+  const btn = e.currentTarget;
+  const orig = '📤 Udostępnij';
+  if (!room?.code || !currentJoinUrl) return;
+  const shareText = `🐸 Dołącz do mojej gry w ŻABQUIZ! Kod pokoju: ${room.code}`;
+  if (navigator.share) {
+    try {
+      await navigator.share({
+        title: `ŻABQUIZ — Pokój ${room.code}`,
+        text: shareText,
+        url: currentJoinUrl,
+      });
+      flashBtnLabel(btn, '✅ Wysłano!', orig);
+      return;
+    } catch (err) {
+      if (err?.name === 'AbortError') return;
+    }
+  }
+  try {
+    await navigator.clipboard.writeText(`${shareText}\n${currentJoinUrl}`);
+    flashBtnLabel(btn, '✅ Skopiowano zaproszenie!', orig);
+  } catch {
+    prompt('Skopiuj zaproszenie:', `${shareText} ${currentJoinUrl}`);
+  }
+});
+
 function makePublicSnapshot() {
   const players = Array.from(room.players.values())
     .map((p) => ({
@@ -199,8 +232,11 @@ function makePublicSnapshot() {
       color: p.color,
       score: p.score,
       streak: p.streak,
+      bestStreak: p.bestStreak ?? p.streak ?? 0,
       lives: typeof p.lives === 'number' ? p.lives : null,
       connected: p.connected,
+      pingMs: typeof p.pingMs === 'number' ? p.pingMs : null,
+      isHostPlayer: Boolean(p.isHostPlayer),
       answered: room.phase === 'QUESTION' ? room.answers.has(p.id) : false,
       lastDelta: p.lastDelta ?? 0,
       lastCorrect: p.lastCorrect ?? null,
@@ -281,6 +317,7 @@ function lockAndRevealRoom() {
     const sub = room.answers.get(player.id);
     if (sub && sub.isCorrect) {
       player.streak += 1;
+      player.bestStreak = Math.max(player.bestStreak || 0, player.streak);
       const scored = calculateScore({
         difficulty: currentQ.difficulty || 2,
         isCorrect: true,
@@ -406,27 +443,39 @@ function getPlayerAnimState(p, revealMode, isPanic) {
   return '';
 }
 
+function getConnIndicator(p) {
+  if (!p.connected) return { cls: 'bad', title: 'Rozłączony' };
+  if (p.isHostPlayer) return { cls: 'good', title: 'Host (lokalnie)' };
+  if (typeof p.pingMs !== 'number') return { cls: 'good', title: 'Połączony' };
+  if (p.pingMs <= 160) return { cls: 'good', title: `Połączenie dobre (${p.pingMs} ms)` };
+  if (p.pingMs <= 450) return { cls: 'warn', title: `Połączenie średnie (${p.pingMs} ms)` };
+  return { cls: 'bad', title: `Wysokie opóźnienie (${p.pingMs} ms)` };
+}
+
 function renderPlayerPodiums(containerId, players, allowKick = false, revealMode = false) {
   const el = document.getElementById(containerId);
   el.classList.add('tv-stage');
   const isPanic = room?.phase === 'QUESTION' && room?.endsAt && (room.endsAt - Date.now()) <= 5000;
   lastPanicState = Boolean(isPanic);
+  const inGame = room && room.phase !== 'LOBBY';
 
   el.innerHTML = players.map((p) => {
     const bubble = getPlayerBubble(p, revealMode, isPanic);
     const animState = getPlayerAnimState(p, revealMode, isPanic);
     const cls = ['podium-unit', animState, !p.connected ? 'offline' : ''].filter(Boolean).join(' ');
+    const conn = getConnIndicator(p);
+    const canKickThis = allowKick && !(inGame && p.isHostPlayer);
     const deltaHtml = revealMode
       ? `<div style="margin-top:5px;font-size:0.8rem;font-weight:900;color:${p.lastCorrect ? '#98f033' : '#fb7185'};">${p.lastCorrect === true ? `+${p.lastDelta} pkt` : '0 pkt'}</div>`
       : '';
     return `
       <div class="${cls}" data-pid="${escapeHtml(p.id)}" style="--podium-color:${escapeHtml(p.color)}">
-        ${allowKick ? `<button class="kick-btn" data-kick="${escapeHtml(p.id)}" title="Usuń gracza">×</button>` : ''}
+        ${canKickThis ? `<button class="kick-btn" data-kick="${escapeHtml(p.id)}" title="${inGame ? 'Usuń gracza z aktywnej rundy' : 'Usuń gracza'}">×</button>` : ''}
         <div class="${bubble.cls}">${escapeHtml(bubble.text)}</div>
         <div class="tv-avatar-wrap">${renderAvatarHtml(p.avatar, 74)}</div>
         <div class="tv-desk">
           <div class="tv-buzzer"></div>
-          <div class="player-name" style="margin-top:0;">${escapeHtml(p.name)}</div>
+          <div class="player-name" style="margin-top:0;"><span class="conn-dot ${conn.cls}" title="${escapeHtml(conn.title)}"></span>${escapeHtml(p.name)}</div>
           <div class="tv-led">${p.score}</div>
           ${typeof p.lives === 'number' && room?.settings?.modeId === 'survival' ? `<div class="lives-row">${p.lives > 0 ? '❤️'.repeat(p.lives) : '💔'}</div>` : ''}
           ${deltaHtml}
@@ -440,11 +489,27 @@ function renderPlayerPodiums(containerId, players, allowKick = false, revealMode
     el.querySelectorAll('[data-kick]').forEach((btn) => {
       btn.addEventListener('click', () => {
         const pid = btn.dataset.kick;
+        const target = room.players.get(pid);
+        if (!target) return;
+        if (room.phase !== 'LOBBY' && !confirm(`Usunąć gracza „${target.name}” z aktywnej gry?`)) {
+          return;
+        }
+        if (pid === HOST_PLAYER_ID) {
+          hostPlayerState.active = false;
+          updateHostPlayerLobbyUi();
+        }
         const conn = playerConns.get(pid);
         if (conn) { try { conn.send({ type: 'kicked' }); conn.close(); } catch { /* ignore */ } playerConns.delete(pid); }
         room.players.delete(pid);
         room.answers.delete(pid);
         broadcastRoom();
+
+        if (room.phase === 'QUESTION') {
+          const online = Array.from(room.players.values()).filter((pl) => pl.connected);
+          if (online.length > 0 && online.every((pl) => room.answers.has(pl.id))) {
+            setTimeout(() => lockAndRevealRoom(), 250);
+          }
+        }
       });
     });
   }
@@ -632,13 +697,25 @@ function renderRoom(state) {
     document.getElementById('btn-leaderboard').classList.toggle('hidden', !isReveal || state.roundIndex + 1 >= state.totalRounds);
     const btnNext = document.getElementById('btn-next-round');
     btnNext.classList.toggle('hidden', !isReveal);
-    btnNext.textContent = state.roundIndex + 1 >= state.totalRounds ? '🏆 Zobacz podium' : '➡ Następna runda';
+    const baseNextLabel = state.roundIndex + 1 >= state.totalRounds ? '🏆 Zobacz podium' : '➡ Następna runda';
+    btnNext.textContent = baseNextLabel;
 
-    renderPlayerPodiums('q-players', state.players, false, isReveal);
+    if (isReveal && lastPhase !== 'REVEAL' && room.settings?.autoNext) {
+      startAutoAdvance(btnNext, baseNextLabel, 5, goNextRound);
+    } else if (!isReveal) {
+      clearAutoAdvance();
+    }
+
+    renderPlayerPodiums('q-players', state.players, true, isReveal);
     renderHostAnswerPad(state);
     updateTimerLoop(state);
   } else if (state.phase === 'LEADERBOARD') {
     showView('leaderboard');
+    const lbNextBtn = document.getElementById('btn-lb-next');
+    lbNextBtn.textContent = '➡ Następna runda';
+    if (lastPhase !== 'LEADERBOARD' && room.settings?.autoNext) {
+      startAutoAdvance(lbNextBtn, '➡ Następna runda', 5, goNextRound);
+    }
     document.getElementById('lb-list').innerHTML = state.players.map((p, idx) => `
       <div class="leader-row rank-${idx + 1}">
         <div class="leader-rank">${idx + 1}</div>
@@ -651,9 +728,15 @@ function renderRoom(state) {
       </div>
     `).join('');
   } else if (state.phase === 'FINAL_PODIUM') {
+    clearAutoAdvance();
     showView('podium');
-    if (lastPhase !== 'FINAL_PODIUM') window.WT_SFX.fanfare();
     const top = state.players;
+    if (lastPhase !== 'FINAL_PODIUM') {
+      window.WT_SFX.fanfare();
+      const modeObj = findGameMode(room.settings?.modeId);
+      const records = recordTournamentResults(top, modeObj?.name || 'ŻABQUIZ', state.totalRounds || 10);
+      renderPodiumHof(records);
+    }
     const order = [
       top[1] ? { p: top[1], cls: 'second', medal: '🥈' } : null,
       top[0] ? { p: top[0], cls: 'first', medal: '🥇' } : null,
@@ -766,17 +849,40 @@ function handlePlayerConnection(conn) {
       }
     } else if (msg.type === 'player:react' && boundPlayerId) {
       showReactionBubbleOnTv(boundPlayerId, String(msg.emoji || ''));
+    } else if (msg.type === 'pong' && boundPlayerId && typeof msg.ts === 'number') {
+      const p = room?.players.get(boundPlayerId);
+      if (p) {
+        p.pingMs = Math.max(1, Math.min(9999, Date.now() - msg.ts));
+        const info = getConnIndicator(p);
+        document.querySelectorAll(`.podium-unit[data-pid="${CSS.escape(boundPlayerId)}"] .conn-dot`).forEach((dot) => {
+          dot.className = `conn-dot ${info.cls}`;
+          dot.title = info.title;
+        });
+      }
     }
   });
 
   conn.on('close', () => {
     if (boundPlayerId && room.players.has(boundPlayerId)) {
-      room.players.get(boundPlayerId).connected = false;
+      const pl = room.players.get(boundPlayerId);
+      pl.connected = false;
+      pl.pingMs = null;
       playerConns.delete(boundPlayerId);
       broadcastRoom();
     }
   });
 }
+
+// Lightweight 4s ping heartbeat to keep connection quality dots accurate
+setInterval(() => {
+  if (!room || playerConns.size === 0) return;
+  const ts = Date.now();
+  for (const conn of playerConns.values()) {
+    if (conn.open) {
+      try { conn.send({ type: 'ping', ts }); } catch { /* ignore */ }
+    }
+  }
+}, 4000);
 
 let selectedModeId = 'classic';
 
@@ -788,6 +894,7 @@ function readSettings() {
     categories: Array.from(document.querySelectorAll('#cfg-cats .chip.active')).map((b) => b.dataset.cat),
     useWheel: document.getElementById('cfg-wheel').checked,
     noTimer: document.getElementById('cfg-notimer').checked,
+    autoNext: Boolean(document.getElementById('cfg-auto-next')?.checked),
   };
 }
 
@@ -898,6 +1005,8 @@ async function init() {
           card.classList.add('active');
           selectedModeId = card.dataset.mode;
           document.getElementById('cfg-wheel').checked = Boolean(m.useWheelDefault);
+          const autoNextEl = document.getElementById('cfg-auto-next');
+          if (autoNextEl) autoNextEl.checked = selectedModeId === 'blitz';
           if (room) room.settings = readSettings();
         });
       });
@@ -914,8 +1023,8 @@ async function init() {
       });
     });
 
-    ['cfg-count', 'cfg-diff', 'cfg-wheel', 'cfg-notimer'].forEach((id) => {
-      document.getElementById(id).addEventListener('change', () => {
+    ['cfg-count', 'cfg-diff', 'cfg-wheel', 'cfg-notimer', 'cfg-auto-next'].forEach((id) => {
+      document.getElementById(id)?.addEventListener('change', () => {
         if (room) room.settings = readSettings();
       });
     });
@@ -926,8 +1035,52 @@ async function init() {
   }
 }
 
-document.getElementById('btn-start').addEventListener('click', () => {
+let autoAdvanceTimer = null;
+
+function clearAutoAdvance() {
+  if (autoAdvanceTimer) {
+    clearInterval(autoAdvanceTimer);
+    autoAdvanceTimer = null;
+  }
+}
+
+function startAutoAdvance(btnEl, baseLabel, seconds, onFinish) {
+  clearAutoAdvance();
+  let left = seconds;
+  if (btnEl) btnEl.textContent = `${baseLabel} (${left}s)`;
+  autoAdvanceTimer = setInterval(() => {
+    left -= 1;
+    if (left <= 0) {
+      clearAutoAdvance();
+      onFinish();
+    } else if (btnEl) {
+      btnEl.textContent = `${baseLabel} (${left}s)`;
+    }
+  }, 1000);
+}
+
+function renderPodiumHof(records) {
+  const el = document.getElementById('podium-hof');
+  if (!el) return;
+  if (!records || records.length === 0) {
+    el.classList.add('hidden');
+    el.innerHTML = '';
+    return;
+  }
+  el.classList.remove('hidden');
+  el.innerHTML = renderHallOfFameHtml(records, renderAvatarHtml, { limit: 5, showClear: true });
+  el.querySelector('#btn-hof-clear')?.addEventListener('click', () => {
+    if (!confirm('Wyczyścić lokalną Salę Chwały?')) return;
+    clearHallOfFame();
+    renderPodiumHof([]);
+  });
+}
+
+function startTournament() {
+  clearAutoAdvance();
+  clearRoomTimer();
   window.WT_SFX.ensure();
+  requestHostWakeLock();
   room.settings = readSettings();
   const mode = findGameMode(room.settings.modeId);
   const pool = mode.onlyMedia ? questionBank.filter((q) => Boolean(q.media)) : questionBank;
@@ -943,9 +1096,11 @@ document.getElementById('btn-start').addEventListener('click', () => {
   for (const q of picked.questions) room.seenMap[q.id] = now;
   room.questions = picked.questions;
   room.roundIndex = 0;
+  room.answers.clear();
   for (const p of room.players.values()) {
     p.score = 0;
     p.streak = 0;
+    p.bestStreak = 0;
     p.lives = mode.survivalLives > 0 ? mode.survivalLives : null;
     p.lastDelta = 0;
     p.lastCorrect = null;
@@ -962,6 +1117,47 @@ document.getElementById('btn-start').addEventListener('click', () => {
     room.currentWheel = WHEEL_SEGMENTS[0];
     startQuestionPhase();
   }
+}
+
+document.getElementById('btn-start').addEventListener('click', startTournament);
+document.getElementById('btn-quick-rematch')?.addEventListener('click', startTournament);
+
+document.getElementById('btn-export-text')?.addEventListener('click', async (e) => {
+  const btn = e.currentTarget;
+  const orig = '📋 Kopiuj wyniki';
+  if (!room) return;
+  const snap = makePublicSnapshot();
+  const modeObj = findGameMode(room.settings?.modeId);
+  const text = buildResultsText(snap.players, modeObj?.name || 'ŻABQUIZ', snap.totalRounds || 10);
+  try {
+    await navigator.clipboard.writeText(text);
+    flashBtnLabel(btn, '✅ Skopiowano wyniki!', orig);
+  } catch {
+    prompt('Skopiuj wyniki turnieju:', text);
+  }
+});
+
+document.getElementById('btn-export-png')?.addEventListener('click', async (e) => {
+  const btn = e.currentTarget;
+  const orig = '🖼️ Pobierz kartę wyników (PNG)';
+  if (!room) return;
+  try {
+    const snap = makePublicSnapshot();
+    const modeObj = findGameMode(room.settings?.modeId);
+    const blob = await exportResultsPng(snap.players, modeObj?.name || 'ŻABQUIZ', snap.totalRounds || 10);
+    if (!blob) throw new Error('Brak obrazu');
+    const url = URL.createObjectURL(blob);
+    const a = document.createElement('a');
+    a.href = url;
+    a.download = `zabquiz-wyniki-${room.code.toLowerCase()}.png`;
+    document.body.appendChild(a);
+    a.click();
+    a.remove();
+    setTimeout(() => URL.revokeObjectURL(url), 4000);
+    flashBtnLabel(btn, '✅ Pobrano PNG!', orig);
+  } catch {
+    flashBtnLabel(btn, '⚠ Błąd eksportu', orig);
+  }
 });
 
 document.getElementById('btn-begin-round').addEventListener('click', () => {
@@ -973,12 +1169,14 @@ document.getElementById('btn-skip').addEventListener('click', () => {
   lockAndRevealRoom();
 });
 document.getElementById('btn-leaderboard').addEventListener('click', () => {
+  clearAutoAdvance();
   room.phase = 'LEADERBOARD';
   room.endsAt = null;
   broadcastRoom();
 });
 
 function goNextRound() {
+  clearAutoAdvance();
   if (room.roundIndex + 1 >= room.questions.length) {
     room.phase = 'FINAL_PODIUM';
     room.endsAt = null;
@@ -1001,13 +1199,14 @@ function goNextRound() {
 document.getElementById('btn-next-round').addEventListener('click', goNextRound);
 document.getElementById('btn-lb-next').addEventListener('click', goNextRound);
 document.getElementById('btn-play-again').addEventListener('click', () => {
+  clearAutoAdvance();
   clearRoomTimer();
   room.phase = 'LOBBY';
   room.roundIndex = -1;
   room.answers.clear();
   room.endsAt = null;
   for (const p of room.players.values()) {
-    p.score = 0; p.streak = 0; p.lastDelta = 0; p.lastCorrect = null;
+    p.score = 0; p.streak = 0; p.bestStreak = 0; p.lastDelta = 0; p.lastCorrect = null;
   }
   broadcastRoom();
 });

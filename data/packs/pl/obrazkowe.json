@@ -761,9 +761,9 @@
     "prompt": "Czyja to flaga?",
     "options": [
       "Wybrzeże Kości Słoniowej",
-      "Tajlandia",
-      "Luksemburg",
-      "Wielka Brytania"
+      "Republika Południowej Afryki",
+      "Wielka Brytania",
+      "Stany Zjednoczone"
     ],
     "answer": 0,
     "timeLimitSec": 15,
@@ -1454,9 +1454,9 @@
     "prompt": "Zgadnij hasło na podstawie rebusu!",
     "options": [
       "Charlie i fabryka czekolady",
-      "Matylda",
-      "Koralina",
-      "Shrek"
+      "Alicja w Krainie Czarów",
+      "Podróże Guliwera",
+      "Akademia Pana Kleksa"
     ],
     "answer": 0,
     "timeLimitSec": 15,
@@ -1832,9 +1832,9 @@
     "prompt": "Zgadnij hasło na podstawie rebusu!",
     "options": [
       "Skoki narciarskie",
-      "Pływanie",
-      "Kajakarstwo",
-      "Boks"
+      "Łyżwiarstwo figurowe",
+      "Biegi narciarskie",
+      "Kajakarstwo górskie"
     ],
     "answer": 0,
     "timeLimitSec": 15,

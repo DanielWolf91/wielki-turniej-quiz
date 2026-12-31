@@ -1717,9 +1717,9 @@
     "prompt": "Który z tych gazów jest potrzebny roślinom do fotosyntezy?",
     "options": [
       "Dwutlenek węgla",
-      "Hel",
-      "Azot",
-      "Argon"
+      "Tlenek azotu",
+      "Gaz szlachetny argon",
+      "Wodór cząsteczkowy"
     ],
     "answer": 0,
     "timeLimitSec": 16,
@@ -1734,14 +1734,14 @@
     "type": "mcq",
     "prompt": "Który gaz odpowiada za efekt cieplarniany w największej skali na Wenus i Ziemi?",
     "options": [
-      "Dwutlenek węgla (CO₂)",
-      "Azot",
-      "Argon",
-      "Neon"
+      "Dwutlenek węgla",
+      "Azot atmosferyczny",
+      "Argon szlachetny",
+      "Tlen cząsteczkowy"
     ],
     "answer": 0,
     "timeLimitSec": 18,
-    "explanation": "Na Wenus stanowi ponad 96% atmosfery."
+    "explanation": "Na Wenus stanowi ponad 96% atmosfery. (Dwutlenek węgla (CO₂))"
   },
   {
     "id": "sci2_0002",
@@ -1863,9 +1863,9 @@
     "prompt": "Jak nazywa się najbliższa Ziemi gwiazda poza Słońcem?",
     "options": [
       "Proxima Centauri",
-      "Syriusz",
-      "Betelgeza",
-      "Wega"
+      "Alfa Centauri B",
+      "Syriusz Wielkiego Psa",
+      "Betelgeza Oriona"
     ],
     "answer": 0,
     "timeLimitSec": 18,
@@ -1958,14 +1958,14 @@
     "type": "mcq",
     "prompt": "Które krwinki odpowiadają głównie za odporność organizmu?",
     "options": [
-      "Leukocyty (białe krwinki)",
+      "Leukocyty",
       "Erytrocyty",
       "Trombocyty",
       "Płytki krwi"
     ],
     "answer": 0,
     "timeLimitSec": 18,
-    "explanation": "Trombocyty odpowiadają za krzepnięcie krwi."
+    "explanation": "Trombocyty odpowiadają za krzepnięcie krwi. Pełna nazwa: Leukocyty (białe krwinki)."
   },
   {
     "id": "sci2_0016",
@@ -2038,14 +2038,14 @@
     "type": "mcq",
     "prompt": "Który gaz rozweselający stosowany jest czasem w stomatologii?",
     "options": [
-      "Podtlenek azotu (N₂O)",
-      "Hel",
-      "Azot",
-      "Tlenek węgla"
+      "Podtlenek azotu",
+      "Dwutlenek węgla",
+      "Tlenek węgla",
+      "Siarkowodór"
     ],
     "answer": 0,
     "timeLimitSec": 18,
-    "explanation": "Działa przeciwbólowo i uspokajająco."
+    "explanation": "Działa przeciwbólowo i uspokajająco. (Podtlenek azotu (N₂O))"
   },
   {
     "id": "sci2_0021",
@@ -2182,14 +2182,14 @@
     "type": "mcq",
     "prompt": "Jak nazywa się zjawisko fizyczne powodujące pływanie statku na wodzie?",
     "options": [
-      "Siła wyporu (prawo Archimedesa)",
+      "Siła wyporu",
       "Siła tarcia",
       "Grawitacja",
       "Ciśnienie osmotyczne"
     ],
     "answer": 0,
     "timeLimitSec": 18,
-    "explanation": "Ciało traci na wadze tyle, ile waży wyparta ciecz."
+    "explanation": "Ciało traci na wadze tyle, ile waży wyparta ciecz. Pełna nazwa: Siła wyporu (prawo Archimedesa)."
   },
   {
     "id": "sci2_0030",
@@ -2375,9 +2375,9 @@
     "prompt": "Jak nazywa się zjawisko powstawania prądu elektrycznego w obwodzie pod wpływem zmiennego pola magnetycznego?",
     "options": [
       "Indukcja elektromagnetyczna",
+      "Zjawisko fotoelektryczne",
       "Efekt Dopplera",
-      "Zjawisko Halla",
-      "Dyfrakcja"
+      "Zjawisko Halla"
     ],
     "answer": 0,
     "timeLimitSec": 20,
@@ -2534,7 +2534,7 @@
     "type": "mcq",
     "prompt": "Jak nazywa się enzym w ślinie rozkładający skrobię?",
     "options": [
-      "Amylaza ślinowa",
+      "Amylaza",
       "Pepsyna",
       "Lipaza",
       "Trypsyna"
@@ -2566,14 +2566,14 @@
     "type": "mcq",
     "prompt": "Jak nazywa się białko przenoszące informacje genetyczne z DNA do rybosomów?",
     "options": [
-      "mRNA (informacyjne RNA)",
+      "mRNA",
       "tRNA",
       "rRNA",
       "ATP"
     ],
     "answer": 0,
     "timeLimitSec": 20,
-    "explanation": "Pełni rolę matrycy podczas syntezy białek."
+    "explanation": "Pełni rolę matrycy podczas syntezy białek. Pełna nazwa: mRNA (informacyjne RNA)."
   },
   {
     "id": "scih_0024",
@@ -2742,14 +2742,14 @@
     "type": "mcq",
     "prompt": "Która kość w ludzkim ciele jest najmniejsza?",
     "options": [
-      "Strzemiączko (w uchu środkowym)",
+      "Strzemiączko",
       "Młoteczek",
       "Kowadełko",
       "Gnykowa"
     ],
     "answer": 0,
     "timeLimitSec": 20,
-    "explanation": "Mierzy zaledwie około 2,8–3,3 mm."
+    "explanation": "Mierzy zaledwie około 2,8–3,3 mm. Pełna nazwa: Strzemiączko (w uchu środkowym)."
   },
   {
     "id": "scih_0035",
@@ -2806,14 +2806,14 @@
     "type": "mcq",
     "prompt": "Jak nazywa się granica oddzielająca skorupę ziemską od płaszcza Ziemi?",
     "options": [
-      "Nieciągłość Mohorovičicia (Moho)",
+      "Nieciągłość Mohorovičicia",
       "Nieciągłość Gutenberga",
       "Nieciągłość Lehmann",
       "Litosfera"
     ],
     "answer": 0,
     "timeLimitSec": 20,
-    "explanation": "Odkryta na podstawie analizy fal sejsmicznych."
+    "explanation": "Odkryta na podstawie analizy fal sejsmicznych. Pełna nazwa: Nieciągłość Mohorovičicia (Moho)."
   },
   {
     "id": "scih_0039",
@@ -2838,14 +2838,14 @@
     "type": "mcq",
     "prompt": "W wyniku przeobrażenia (metamorfizmu) jakiej skały powstaje marmur?",
     "options": [
-      "Wapienia (lub dolomitu)",
+      "Wapienia",
       "Granitu",
       "Piaskowca",
       "Bazaltu"
     ],
     "answer": 0,
     "timeLimitSec": 20,
-    "explanation": "Stosowany w rzeźbie i architekturze od starożytności."
+    "explanation": "Stosowany w rzeźbie i architekturze od starożytności. Pełna nazwa: Wapienia (lub dolomitu)."
   },
   {
     "id": "scih_0041",
@@ -2854,14 +2854,14 @@
     "type": "mcq",
     "prompt": "Która jednostka mierzy ciśnienie w układzie SI?",
     "options": [
-      "Paskal (Pa)",
+      "Paskal",
       "Bar",
       "Atmosfera",
       "Tor"
     ],
     "answer": 0,
     "timeLimitSec": 20,
-    "explanation": "1 paskal to 1 niuton na metr kwadratowy."
+    "explanation": "1 paskal to 1 niuton na metr kwadratowy. Pełna nazwa: Paskal (Pa)."
   },
   {
     "id": "scih_0042",

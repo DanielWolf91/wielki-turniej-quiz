@@ -38,14 +38,14 @@
     "type": "mcq",
     "prompt": "Jak nazywała się słynna brytyjska agencja wywiadu zagranicznego (znana m.in. z filmów o Jamesie Bondzie)?",
     "options": [
-      "MI6 (SIS)",
+      "MI6",
       "CIA",
       "FSB",
       "Mossad"
     ],
     "answer": 0,
     "timeLimitSec": 18,
-    "explanation": "MI5 zajmuje się kontrwywiadem wewnątrz kraju."
+    "explanation": "MI5 zajmuje się kontrwywiadem wewnątrz kraju. Pełna nazwa: MI6 (SIS)."
   },
   {
     "id": "mil_0004",
@@ -503,9 +503,9 @@
     "prompt": "Jak nazywa się najsłynniejsza średniowieczna twierdza krzyżowców na Bliskim Wschodzie (w Syrii)?",
     "options": [
       "Krak des Chevaliers",
-      "Malbork",
-      "Masada",
-      "Acre"
+      "Zamek w Malborku",
+      "Twierdza Masada",
+      "Twierdza w Akce"
     ],
     "answer": 0,
     "timeLimitSec": 18,
