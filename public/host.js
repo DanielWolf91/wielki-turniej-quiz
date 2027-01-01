@@ -576,6 +576,21 @@ function updateTimerLoop(state) {
   }, 120);
 }
 
+function updateStartButtonState() {
+  if (!els.btnStart || !room) return;
+  const count = room.players.size;
+  if (!room.ready) {
+    els.btnStart.disabled = true;
+    els.btnStart.textContent = '⏳ Łączenie pokoju…';
+  } else if (count === 0) {
+    els.btnStart.disabled = true;
+    els.btnStart.textContent = '⏳ Czekamy na graczy (0)';
+  } else {
+    els.btnStart.disabled = false;
+    els.btnStart.textContent = `🎬 Start Turnieju (${count} ${count === 1 ? 'gracz' : 'graczy'})`;
+  }
+}
+
 function renderRoom(state) {
   els.hdrRoom.classList.remove('hidden');
   els.hdrRoom.textContent = `Kod: ${state.code}`;
@@ -592,6 +607,7 @@ function renderRoom(state) {
     document.getElementById('lobby-count').textContent = String(state.players.length);
     document.getElementById('lobby-empty').classList.toggle('hidden', state.players.length > 0);
     renderPlayerPodiums('lobby-players', state.players, true, false);
+    updateStartButtonState();
   } else if (state.phase === 'WHEEL') {
     showView('wheel');
     document.getElementById('wheel-round-num').textContent = `${state.roundIndex + 1}/${state.totalRounds}`;
@@ -940,6 +956,7 @@ function createHostPeer() {
   const code = generateRoomCode(5);
   room = {
     code,
+    ready: false,
     phase: 'LOBBY',
     roundIndex: -1,
     questions: [],
@@ -963,10 +980,11 @@ function createHostPeer() {
   let peerReady = false;
 
   const updateOpenStatus = (label) => {
+    room.ready = true;
     els.connStatus.textContent = `✓ Pokój otwarty (${label}) — czekamy na graczy`;
     els.connStatus.classList.remove('badge-coral');
     els.connStatus.classList.add('badge-lime');
-    els.btnStart.disabled = false;
+    updateStartButtonState();
     els.err.classList.add('hidden');
   };
 
@@ -1140,6 +1158,11 @@ function renderPodiumHof(records) {
 }
 
 function startTournament() {
+  if (!room || room.players.size === 0) {
+    showError('Nie można rozpocząć gry bez graczy! Poczekaj, aż ktoś dołączy, albo kliknij „Dołącz jako gracz”.');
+    updateStartButtonState();
+    return;
+  }
   clearAutoAdvance();
   clearRoomTimer();
   window.WT_SFX.ensure();
