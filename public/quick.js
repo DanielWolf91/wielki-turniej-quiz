@@ -423,6 +423,7 @@ function startQuestion() {
   const mode = findGameMode(room.settings.modeId);
   const timeLimitSec = mode.timeLimitOverride || q.timeLimitSec || 20;
   room.answers.clear();
+  try { document.activeElement?.blur(); } catch { /* ignore */ }
   for (const p of room.players.values()) {
     p.lastCorrect = null;
     p.lastDelta = 0;

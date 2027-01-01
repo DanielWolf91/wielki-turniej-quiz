@@ -383,6 +383,7 @@ function startQuestionPhase() {
   const baseLimit = mode.timeLimitOverride || currentQ.timeLimitSec || 20;
   const timeLimitSec = room.settings.noTimer ? 0 : (wheel.timeLimitOverride || baseLimit);
   room.answers.clear();
+  try { document.activeElement?.blur(); } catch { /* ignore */ }
   for (const p of room.players.values()) {
     p.lastCorrect = null;
     p.lastDelta = 0;

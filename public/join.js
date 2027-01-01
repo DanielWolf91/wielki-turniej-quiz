@@ -187,6 +187,7 @@ function startNextTimerLoop(state, { mode = 'reveal' } = {}) {
 
 function submitAnswer(answer) {
   if (!hostConn?.open || !currentState || submittedRound === currentState.roundIndex) return;
+  try { document.activeElement?.blur(); } catch { /* ignore */ }
   submittedRound = currentState.roundIndex;
   vibrate(35);
   window.WT_SFX.lock();
