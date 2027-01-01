@@ -1,0 +1,161 @@
+<!doctype html>
+<html lang="pl">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <title>Szybka gra — ŻABQUIZ</title>
+  <link rel="icon" type="image/png" href="./assets/icons/favicon.png" />
+  <link rel="apple-touch-icon" sizes="180x180" href="./assets/icons/apple-touch-icon.png" />
+  <link rel="manifest" href="./manifest.webmanifest" />
+  <meta name="theme-color" content="#072213" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-title" content="ŻABQUIZ" />
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <main class="page-shell narrow quick-shell">
+    <header class="topbar">
+      <a href="./index.html" class="brand-mark">
+        <span>🐸</span>
+        <span>ŻABQUIZ</span>
+        <span class="brand-pill">Szybka gra</span>
+      </a>
+      <div class="badge-row">
+        <span class="badge badge-lime hidden" id="q-hdr-round">1/10</span>
+        <button type="button" class="btn btn-secondary btn-sm" id="q-btn-mute">🔊</button>
+      </div>
+    </header>
+
+    <div id="q-error" class="alert hidden" style="margin-bottom:14px;"></div>
+
+    <!-- STEP 1: QUICK SETUP -->
+    <section id="qk-setup" class="card">
+      <h1 style="margin:0 0 4px;font-size:1.6rem;">⚡ Szybka gra</h1>
+      <p class="muted" style="margin:0 0 16px;font-size:0.92rem;">Wybierz tryb i pokaż znajomym wielki kod QR — start w 30 sekund.</p>
+
+      <div class="field" style="margin-bottom:14px;">
+        <label>1. Tryb gry</label>
+        <div id="qk-modes" class="mode-grid quick-modes"></div>
+      </div>
+
+      <div class="field" style="margin-bottom:14px;">
+        <label>2. Liczba pytań</label>
+        <div id="qk-counts" class="quick-count-row">
+          <button type="button" class="chip" data-cnt="5">5</button>
+          <button type="button" class="chip active" data-cnt="10">10</button>
+          <button type="button" class="chip" data-cnt="15">15</button>
+          <button type="button" class="chip" data-cnt="20">20</button>
+        </div>
+      </div>
+
+      <div class="quick-me-box">
+        <label class="quick-me-toggle">
+          <input type="checkbox" id="qk-play-too" checked />
+          <span>🎮 Ja też gram z tego telefonu</span>
+        </label>
+        <div id="qk-me-fields">
+          <input id="qk-me-name" class="input" maxlength="18" placeholder="Twój nick (np. Daniel)" style="margin:10px 0 8px;" />
+          <div id="qk-me-avatars" class="hp-avatar-strip" aria-label="Wybierz swoją postać"></div>
+        </div>
+      </div>
+
+      <button type="button" class="btn btn-primary" id="qk-btn-create" style="width:100%;margin-top:16px;">
+        Dalej → Pokaż kod QR
+      </button>
+    </section>
+
+    <!-- STEP 2: FULL-SCREEN QR INVITE -->
+    <section id="qk-invite" class="card quick-invite-card hidden">
+      <div class="quick-invite-top">
+        <button type="button" class="btn btn-secondary btn-sm" id="qk-btn-back-setup">← Tryb</button>
+        <span class="badge badge-lime" id="qk-conn-status">Łączenie…</span>
+      </div>
+
+      <div class="muted" style="font-weight:800;font-size:0.84rem;text-transform:uppercase;margin-top:6px;">
+        Pokaż telefon znajomym — niech zeskanują QR
+      </div>
+
+      <a id="qk-qr-link" class="quick-qr-hero" href="#" target="_blank" rel="noopener" title="Kliknij, aby otworzyć link pokoju">
+        <img id="qk-qr-img" alt="Kod QR do dołączenia" />
+      </a>
+
+      <div class="room-code-display quick-code" id="qk-room-code" title="Kliknij, aby skopiować kod">.....</div>
+      <div id="qk-code-toast" class="badge badge-lime hidden" style="margin:0 auto 8px;font-size:0.78rem;padding:4px 12px;">✓ Skopiowano kod!</div>
+
+      <div class="quick-joined-box">
+        <div class="quick-joined-head">
+          <span>Dołączyli (<strong id="qk-player-count">0</strong>)</span>
+          <span class="muted" id="qk-mode-summary" style="font-size:0.8rem;"></span>
+        </div>
+        <div id="qk-player-list" class="quick-avatar-roster"></div>
+        <div id="qk-empty-hint" class="muted" style="font-size:0.84rem;padding:6px 0;">
+          Czekamy na pierwszych graczy…
+        </div>
+      </div>
+
+      <div class="quick-invite-actions">
+        <button type="button" class="btn btn-gold btn-sm" id="qk-btn-share">📤 Wyślij link</button>
+        <button type="button" class="btn btn-secondary btn-sm" id="qk-btn-copy-link">🔗 Kopiuj link</button>
+      </div>
+
+      <button type="button" class="btn btn-primary" id="qk-btn-start" style="width:100%;margin-top:12px;" disabled>
+        ⏳ Czekamy na graczy (0)
+      </button>
+    </section>
+
+    <!-- STEP 3: PHONE-FIRST PLAY -->
+    <section id="qk-play" class="hidden" style="display:flex;flex-direction:column;gap:14px;">
+      <div class="card">
+        <div style="display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap;margin-bottom:8px;">
+          <span class="badge badge-lime" id="qk-q-cat">Kategoria</span>
+          <div class="badge-row">
+            <span class="badge badge-coral" id="qk-q-timer">20s</span>
+            <span class="badge" id="qk-q-progress">0/0</span>
+          </div>
+        </div>
+        <div class="timer-track"><div class="timer-fill" id="qk-q-bar"></div></div>
+
+        <h2 class="question-text" id="qk-q-prompt" style="margin:12px 0;">Treść pytania</h2>
+        <div id="qk-q-media"></div>
+
+        <div id="qk-q-options" class="options-grid"></div>
+        <div id="qk-q-input" class="host-answer-pad hidden"></div>
+        <div id="qk-q-status" class="hp-locked hidden" style="margin-top:12px;"></div>
+        <div id="qk-q-expl" class="explanation-box hidden"></div>
+
+        <button type="button" class="btn btn-primary hidden" id="qk-btn-next" style="width:100%;margin-top:14px;">
+          ➡ Następne pytanie
+        </button>
+      </div>
+
+      <div class="card" style="padding:12px;">
+        <div id="qk-live-players" class="quick-avatar-roster"></div>
+      </div>
+    </section>
+
+    <!-- STEP 4: PODIUM & REMATCH -->
+    <section id="qk-podium" class="card hidden" style="text-align:center;">
+      <span class="badge badge-gold" style="font-size:0.95rem;">🎉 Koniec gry!</span>
+      <h2 style="margin:10px 0 4px;font-size:2rem;font-weight:900;">Wyniki</h2>
+      <div id="qk-podium-top3" class="podium-final"></div>
+      <div id="qk-podium-rest" class="leader-list" style="text-align:left;margin-bottom:18px;"></div>
+
+      <button type="button" class="btn btn-primary" id="qk-btn-rematch" style="width:100%;margin-bottom:10px;">
+        ⚡ Jeszcze raz (ci sami gracze)
+      </button>
+      <div style="display:flex;gap:8px;flex-wrap:wrap;justify-content:center;margin-bottom:14px;">
+        <button type="button" class="btn btn-gold btn-sm" id="qk-btn-png">🖼️ Pobierz PNG</button>
+        <button type="button" class="btn btn-secondary btn-sm" id="qk-btn-copy-res">📋 Kopiuj wyniki</button>
+        <button type="button" class="btn btn-secondary btn-sm" id="qk-btn-new">← Zmień tryb</button>
+      </div>
+      <div id="qk-hof" class="hof-panel hidden" style="text-align:left;"></div>
+    </section>
+  </main>
+
+  <script src="https://unpkg.com/peerjs@1.5.4/dist/peerjs.min.js"></script>
+  <script src="./js/qrcode-bundle.js"></script>
+  <script src="./sfx.js"></script>
+  <script type="module" src="./quick.js"></script>
+  <script src="./js/version.js"></script>
+</body>
+</html>
