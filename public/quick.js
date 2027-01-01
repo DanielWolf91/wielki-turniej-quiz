@@ -566,6 +566,24 @@ function renderState(snap) {
         : q.type === 'numeric' ? `${snap.reveal.correctAnswer} ${q.unit || ''}`
         : '';
       explEl.innerHTML = `${corrText ? `<strong>Poprawna:</strong> ${escapeHtml(corrText)}<br/>` : ''}<strong>Ciekawostka:</strong> ${escapeHtml(snap.reveal?.explanation || '')}`;
+      const rankEl = document.getElementById('qk-q-ranking');
+      if (rankEl && Array.isArray(snap.players) && snap.players.length > 0) {
+        rankEl.classList.remove('hidden');
+        const rows = snap.players.map((p, idx) => {
+          const medal = idx === 0 ? '🥇' : idx === 1 ? '🥈' : idx === 2 ? '🥉' : `${idx + 1}.`;
+          const deltaCls = p.lastCorrect === true ? 'ok' : 'bad';
+          const deltaText = p.lastCorrect === true ? `+${p.lastDelta || 0}` : '0';
+          return `
+            <div class="mini-rank-row ${idx === 0 ? 'rank-1' : ''} ${p.isHostPlayer ? 'is-me' : ''}">
+              <span class="mini-rank-num">${medal}</span>
+              ${renderAvatarHtml(p.avatar, 28)}
+              <span class="mini-rank-name">${escapeHtml(p.name)}${p.streak >= 2 ? ` 🔥${p.streak}` : ''}</span>
+              <span class="mini-rank-delta ${deltaCls}">${deltaText}</span>
+              <span class="mini-rank-score">${p.score} pkt</span>
+            </div>`;
+        }).join('');
+        rankEl.innerHTML = `<div class="mini-rank-title"><span>🏆 Aktualny ranking</span><span>Po pytaniu ${snap.roundIndex + 1}/${snap.totalRounds}</span></div><div class="mini-rank-list">${rows}</div>`;
+      }
       if (prevPhase !== 'REVEAL') {
         const myAns = room.answers.get(HOST_ID);
         if (hostCompeting && myAns?.isCorrect) window.WT_SFX.correct();
@@ -577,6 +595,7 @@ function renderState(snap) {
       if (prevPhase !== 'REVEAL') startAutoNext(nextBtn, lbl, 5, goNext);
     } else {
       explEl.classList.add('hidden');
+      document.getElementById('qk-q-ranking')?.classList.add('hidden');
       nextBtn.classList.add('hidden');
     }
 

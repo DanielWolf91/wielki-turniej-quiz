@@ -1902,6 +1902,99 @@ button:focus-visible, a:focus-visible, input:focus-visible, select:focus-visible
   user-select: none;
 }
 
+/* Compact post-question ranking shown after each answer reveal */
+.mini-ranking {
+  margin: 14px auto 16px;
+  padding: 12px 14px;
+  border-radius: 16px;
+  background: rgba(5, 22, 12, 0.62);
+  border: 1px solid rgba(140, 230, 46, 0.24);
+  text-align: left;
+}
+
+.mini-rank-title {
+  font-size: 0.78rem;
+  font-weight: 900;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--lime-bright);
+  margin-bottom: 8px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.mini-rank-list {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  max-height: 240px;
+  overflow-y: auto;
+}
+
+.mini-rank-row {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 6px 10px;
+  border-radius: 12px;
+  background: rgba(255, 255, 255, 0.05);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  font-size: 0.92rem;
+}
+
+.mini-rank-row.rank-1 {
+  background: rgba(250, 204, 21, 0.14);
+  border-color: rgba(250, 204, 21, 0.42);
+}
+
+.mini-rank-row.is-me {
+  outline: 2px solid var(--lime-bright);
+  outline-offset: -1px;
+  background: rgba(126, 211, 33, 0.14);
+}
+
+.mini-rank-num {
+  width: 24px;
+  text-align: center;
+  font-weight: 900;
+  flex-shrink: 0;
+}
+
+.mini-rank-name {
+  flex: 1;
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  font-weight: 800;
+}
+
+.mini-rank-delta {
+  font-size: 0.76rem;
+  font-weight: 900;
+  padding: 2px 7px;
+  border-radius: 999px;
+  flex-shrink: 0;
+}
+
+.mini-rank-delta.ok {
+  background: rgba(126, 211, 33, 0.22);
+  color: #bef264;
+}
+
+.mini-rank-delta.bad {
+  background: rgba(251, 113, 133, 0.18);
+  color: #fda4af;
+}
+
+.mini-rank-score {
+  font-weight: 900;
+  color: var(--lime-bright);
+  font-variant-numeric: tabular-nums;
+  flex-shrink: 0;
+}
+
 @media (prefers-reduced-motion: reduce) {
   .podium-unit .tv-avatar-wrap,
   .tv-bubble,

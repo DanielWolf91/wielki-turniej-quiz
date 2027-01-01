@@ -717,6 +717,24 @@ function renderRoom(state) {
     if (isReveal) {
       explEl.classList.remove('hidden');
       explEl.innerHTML = `<strong>Ciekawostka:</strong> ${escapeHtml(state.reveal?.explanation || '')}`;
+      const rankEl = document.getElementById('q-ranking');
+      if (rankEl && Array.isArray(state.players) && state.players.length > 0) {
+        rankEl.classList.remove('hidden');
+        const rows = state.players.map((p, idx) => {
+          const medal = idx === 0 ? '🥇' : idx === 1 ? '🥈' : idx === 2 ? '🥉' : `${idx + 1}.`;
+          const deltaCls = p.lastCorrect === true ? 'ok' : 'bad';
+          const deltaText = p.lastCorrect === true ? `+${p.lastDelta || 0}` : '0';
+          return `
+            <div class="mini-rank-row ${idx === 0 ? 'rank-1' : ''} ${p.isHostPlayer ? 'is-me' : ''}">
+              <span class="mini-rank-num">${medal}</span>
+              ${renderAvatarHtml(p.avatar, 28)}
+              <span class="mini-rank-name">${escapeHtml(p.name)}${p.streak >= 2 ? ` 🔥${p.streak}` : ''}</span>
+              <span class="mini-rank-delta ${deltaCls}">${deltaText}</span>
+              <span class="mini-rank-score">${p.score} pkt</span>
+            </div>`;
+        }).join('');
+        rankEl.innerHTML = `<div class="mini-rank-title"><span>🏆 Aktualny ranking</span><span>Po pytaniu ${state.roundIndex + 1}/${state.totalRounds}</span></div><div class="mini-rank-list">${rows}</div>`;
+      }
       if (lastPhase !== 'REVEAL') {
         const anyCorrect = (state.reveal?.correctCount || 0) > 0;
         if (anyCorrect) window.WT_SFX.correct();
@@ -724,6 +742,7 @@ function renderRoom(state) {
       }
     } else {
       explEl.classList.add('hidden');
+      document.getElementById('q-ranking')?.classList.add('hidden');
     }
 
     const hideSkipForFairPlay = hostCompeting && Boolean(room.endsAt);

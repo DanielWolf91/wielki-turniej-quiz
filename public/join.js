@@ -366,6 +366,28 @@ function renderState(state) {
     deltaEl.textContent = `+${me?.lastDelta || 0} pkt${me?.streak >= 2 ? ` • 🔥 ${me.streak}` : ''}`;
     deltaEl.className = `badge ${correct ? 'badge-lime' : 'badge-coral'}`;
     document.getElementById('res-expl').textContent = state.reveal?.explanation || '';
+    const rankEl = document.getElementById('res-ranking');
+    if (rankEl && Array.isArray(state.players) && state.players.length > 0) {
+      rankEl.classList.remove('hidden');
+      const myRank = state.players.findIndex((p) => p.id === myPlayer.id) + 1;
+      const rows = state.players.map((p, idx) => {
+        const medal = idx === 0 ? '🥇' : idx === 1 ? '🥈' : idx === 2 ? '🥉' : `${idx + 1}.`;
+        const isMe = p.id === myPlayer.id;
+        const deltaCls = p.lastCorrect === true ? 'ok' : 'bad';
+        const deltaText = p.lastCorrect === true ? `+${p.lastDelta || 0}` : '0';
+        return `
+          <div class="mini-rank-row ${idx === 0 ? 'rank-1' : ''} ${isMe ? 'is-me' : ''}">
+            <span class="mini-rank-num">${medal}</span>
+            ${renderAvatarHtml(p.avatar, 28)}
+            <span class="mini-rank-name">${escapeHtml(p.name)}${isMe ? ' (Ty)' : ''}${p.streak >= 2 ? ` 🔥${p.streak}` : ''}</span>
+            <span class="mini-rank-delta ${deltaCls}">${deltaText}</span>
+            <span class="mini-rank-score">${p.score} pkt</span>
+          </div>`;
+      }).join('');
+      rankEl.innerHTML = `<div class="mini-rank-title"><span>🏆 Aktualny ranking</span><span>Twoje: #${myRank}/${state.players.length}</span></div><div class="mini-rank-list">${rows}</div>`;
+    } else if (rankEl) {
+      rankEl.classList.add('hidden');
+    }
     startNextTimerLoop(state, { mode: 'reveal' });
     if (prevPhase !== 'REVEAL') {
       if (correct) {
