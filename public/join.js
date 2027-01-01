@@ -249,6 +249,8 @@ function startTimerLoop() {
   timerInterval = setInterval(tick, 150);
 }
 
+let renderedPlayKey = '';
+
 function renderState(state) {
   currentState = state;
   if (!myPlayer) return;
@@ -260,6 +262,7 @@ function renderState(state) {
 
   if (state.phase === 'LOBBY') {
     submittedRound = -1;
+    renderedPlayKey = '';
     stopNextTimer();
     hideWaitTimer();
     showView('wait');
@@ -267,6 +270,7 @@ function renderState(state) {
     document.getElementById('wait-title').textContent = `Hej, ${myPlayer.name}!`;
     document.getElementById('wait-subtitle').textContent = `W pokoju jest ${state.players.length} graczy. Czekamy na start.`;
   } else if (state.phase === 'WHEEL') {
+    renderedPlayKey = '';
     stopNextTimer();
     hideWaitTimer();
     showView('wait');
@@ -276,6 +280,7 @@ function renderState(state) {
   } else if (state.phase === 'QUESTION') {
     stopNextTimer();
     if (me?.answered || submittedRound === state.roundIndex) {
+      renderedPlayKey = '';
       showView('wait');
       document.getElementById('wait-avatar').textContent = '🔒';
       document.getElementById('wait-title').textContent = 'Odpowiedź zapisana!';
@@ -286,6 +291,12 @@ function renderState(state) {
     hideWaitTimer();
     if (prevPhase !== 'QUESTION') window.WT_SFX.questionStart();
     showView('play');
+    const playKey = `${state.code}-${state.roundIndex}`;
+    if (renderedPlayKey === playKey) {
+      startTimerLoop();
+      return;
+    }
+    renderedPlayKey = playKey;
     const q = state.question;
     document.getElementById('play-mod').textContent = `🎡 ${state.wheel?.shortLabel || '×1'}`;
     document.getElementById('play-prompt').textContent = q.prompt;
@@ -350,6 +361,7 @@ function renderState(state) {
     }
     startTimerLoop();
   } else if (state.phase === 'LOCKED') {
+    renderedPlayKey = '';
     stopNextTimer();
     hideWaitTimer();
     showView('wait');
@@ -358,6 +370,7 @@ function renderState(state) {
     document.getElementById('wait-title').textContent = 'Czas minął!';
     document.getElementById('wait-subtitle').textContent = 'Sprawdzamy odpowiedzi…';
   } else if (state.phase === 'REVEAL') {
+    renderedPlayKey = '';
     showView('result');
     const correct = me?.lastCorrect === true;
     document.getElementById('res-icon').textContent = correct ? '🎉' : (me?.lastCorrect === false ? '😅' : '⏰');
@@ -370,16 +383,20 @@ function renderState(state) {
     if (rankEl && Array.isArray(state.players) && state.players.length > 0) {
       rankEl.classList.remove('hidden');
       const myRank = state.players.findIndex((p) => p.id === myPlayer.id) + 1;
+      const ansMap = state.reveal?.answersByPlayer || {};
       const rows = state.players.map((p, idx) => {
         const medal = idx === 0 ? '🥇' : idx === 1 ? '🥈' : idx === 2 ? '🥉' : `${idx + 1}.`;
         const isMe = p.id === myPlayer.id;
         const deltaCls = p.lastCorrect === true ? 'ok' : 'bad';
         const deltaText = p.lastCorrect === true ? `+${p.lastDelta || 0}` : '0';
+        const chosen = ansMap[p.id];
+        const chosenHtml = chosen ? `<span class="mini-rank-ans" title="Wybrana odpowiedź: ${escapeHtml(chosen)}">${escapeHtml(chosen)}</span>` : '';
         return `
           <div class="mini-rank-row ${idx === 0 ? 'rank-1' : ''} ${isMe ? 'is-me' : ''}">
             <span class="mini-rank-num">${medal}</span>
             ${renderAvatarHtml(p.avatar, 28)}
             <span class="mini-rank-name">${escapeHtml(p.name)}${isMe ? ' (Ty)' : ''}${p.streak >= 2 ? ` 🔥${p.streak}` : ''}</span>
+            ${chosenHtml}
             <span class="mini-rank-delta ${deltaCls}">${deltaText}</span>
             <span class="mini-rank-score">${p.score} pkt</span>
           </div>`;

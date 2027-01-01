@@ -255,14 +255,25 @@ function makePublicSnapshot() {
   let revealStats = null;
   if (room.phase === 'REVEAL' && currentQ) {
     const distribution = {};
-    for (const entry of room.answers.values()) {
+    const answersByPlayer = {};
+    for (const [pid, entry] of room.answers.entries()) {
       const key = Array.isArray(entry.answer) ? entry.answer.join(' → ') : String(entry.answer);
       distribution[key] = (distribution[key] || 0) + 1;
+      if (currentQ.type === 'mcq' && typeof entry.answer === 'number') {
+        answersByPlayer[pid] = LETTERS[entry.answer] || '?';
+      } else if (currentQ.type === 'true_false') {
+        answersByPlayer[pid] = entry.answer === true ? 'Prawda' : 'Fałsz';
+      } else if (currentQ.type === 'order' && Array.isArray(entry.answer)) {
+        answersByPlayer[pid] = entry.answer.join(' → ').slice(0, 28);
+      } else {
+        answersByPlayer[pid] = String(entry.answer ?? '').slice(0, 24) || '—';
+      }
     }
     revealStats = {
       correctCount: Array.from(room.answers.values()).filter((a) => a.isCorrect).length,
       totalAnswered: room.answers.size,
       distribution,
+      answersByPlayer,
       correctAnswer: currentQ.type === 'order' ? currentQ.correctOrder : currentQ.answer,
       acceptedAnswers: currentQ.acceptedAnswers || null,
       explanation: currentQ.explanation || '',
@@ -372,6 +383,10 @@ function startQuestionPhase() {
   const baseLimit = mode.timeLimitOverride || currentQ.timeLimitSec || 20;
   const timeLimitSec = room.settings.noTimer ? 0 : (wheel.timeLimitOverride || baseLimit);
   room.answers.clear();
+  for (const p of room.players.values()) {
+    p.lastCorrect = null;
+    p.lastDelta = 0;
+  }
   room.phase = 'QUESTION';
   room.questionStartedAt = Date.now();
   room.endsAt = timeLimitSec > 0 ? room.questionStartedAt + timeLimitSec * 1000 : null;
@@ -720,15 +735,19 @@ function renderRoom(state) {
       const rankEl = document.getElementById('q-ranking');
       if (rankEl && Array.isArray(state.players) && state.players.length > 0) {
         rankEl.classList.remove('hidden');
+        const ansMap = state.reveal?.answersByPlayer || {};
         const rows = state.players.map((p, idx) => {
           const medal = idx === 0 ? '🥇' : idx === 1 ? '🥈' : idx === 2 ? '🥉' : `${idx + 1}.`;
           const deltaCls = p.lastCorrect === true ? 'ok' : 'bad';
           const deltaText = p.lastCorrect === true ? `+${p.lastDelta || 0}` : '0';
+          const chosen = ansMap[p.id];
+          const chosenHtml = chosen ? `<span class="mini-rank-ans" title="Wybrana odpowiedź: ${escapeHtml(chosen)}">${escapeHtml(chosen)}</span>` : '';
           return `
             <div class="mini-rank-row ${idx === 0 ? 'rank-1' : ''} ${p.isHostPlayer ? 'is-me' : ''}">
               <span class="mini-rank-num">${medal}</span>
               ${renderAvatarHtml(p.avatar, 28)}
               <span class="mini-rank-name">${escapeHtml(p.name)}${p.streak >= 2 ? ` 🔥${p.streak}` : ''}</span>
+              ${chosenHtml}
               <span class="mini-rank-delta ${deltaCls}">${deltaText}</span>
               <span class="mini-rank-score">${p.score} pkt</span>
             </div>`;
