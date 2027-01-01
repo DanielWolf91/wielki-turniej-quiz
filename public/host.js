@@ -278,6 +278,7 @@ function makePublicSnapshot() {
     wheel: room.currentWheel,
     wheelIndex: room.currentWheelIndex,
     endsAt: room.endsAt,
+    nextAt: room.nextAt || null,
     players,
     totalPlayers: players.length,
     answeredCount: room.phase === 'QUESTION' ? room.answers.size : 0,
@@ -351,12 +352,14 @@ function lockAndRevealRoom() {
   setTimeout(() => {
     if (!room || room.phase !== 'LOCKED') return;
     room.phase = 'REVEAL';
+    room.nextAt = room.settings?.autoNext ? Date.now() + 5000 : null;
     broadcastRoom();
   }, 550);
 }
 
 function startQuestionPhase() {
   clearRoomTimer();
+  room.nextAt = null;
   const currentQ = room.questions[room.roundIndex];
   if (!currentQ) {
     room.phase = 'FINAL_PODIUM';
@@ -965,6 +968,7 @@ function createHostPeer() {
     currentWheel: WHEEL_SEGMENTS[0],
     currentWheelIndex: 0,
     endsAt: null,
+    nextAt: null,
     questionStartedAt: null,
     timerId: null,
     players: new Map(),
@@ -1123,10 +1127,12 @@ function clearAutoAdvance() {
     clearInterval(autoAdvanceTimer);
     autoAdvanceTimer = null;
   }
+  if (room) room.nextAt = null;
 }
 
 function startAutoAdvance(btnEl, baseLabel, seconds, onFinish) {
   clearAutoAdvance();
+  if (room) room.nextAt = Date.now() + seconds * 1000;
   let left = seconds;
   if (btnEl) btnEl.textContent = `${baseLabel} (${left}s)`;
   autoAdvanceTimer = setInterval(() => {
@@ -1258,6 +1264,7 @@ document.getElementById('btn-leaderboard').addEventListener('click', () => {
   clearAutoAdvance();
   room.phase = 'LEADERBOARD';
   room.endsAt = null;
+  room.nextAt = room.settings?.autoNext ? Date.now() + 5000 : null;
   broadcastRoom();
 });
 

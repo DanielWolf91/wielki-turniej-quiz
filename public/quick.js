@@ -256,6 +256,7 @@ function makeSnapshot() {
     wheel: WHEEL_SEGMENTS[0],
     wheelIndex: 0,
     endsAt: room.endsAt,
+    nextAt: room.nextAt || null,
     players,
     totalPlayers: players.length,
     answeredCount: room.phase === 'QUESTION' ? room.answers.size : 0,
@@ -392,6 +393,7 @@ function lockAndReveal() {
   setTimeout(() => {
     if (!room || room.phase !== 'LOCKED') return;
     room.phase = 'REVEAL';
+    room.nextAt = Date.now() + 5000;
     broadcast();
   }, 450);
 }
@@ -399,6 +401,7 @@ function lockAndReveal() {
 function startQuestion() {
   if (autoNextInterval) { clearInterval(autoNextInterval); autoNextInterval = null; }
   if (room.timerId) { clearTimeout(room.timerId); room.timerId = null; }
+  room.nextAt = null;
   const q = room.questions[room.roundIndex];
   if (!q) {
     room.phase = 'FINAL_PODIUM';
@@ -626,6 +629,7 @@ function renderHof(recs) {
 
 function goNext() {
   if (autoNextInterval) { clearInterval(autoNextInterval); autoNextInterval = null; }
+  room.nextAt = null;
   if (room.roundIndex + 1 >= room.questions.length) {
     room.phase = 'FINAL_PODIUM';
     room.endsAt = null;

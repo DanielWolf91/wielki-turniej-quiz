@@ -56,7 +56,11 @@
     <section id="view-wait" class="card hidden" style="text-align:center;padding:34px 22px;">
       <div id="wait-avatar" style="font-size:3.5rem;">🐸</div>
       <h2 id="wait-title" style="margin:10px 0 6px;">Jesteś w grze!</h2>
-      <p id="wait-subtitle" class="muted" style="margin:0 0 18px;">Patrz na ekran główny — czekamy na start rundy.</p>
+      <p id="wait-subtitle" class="muted" style="margin:0 0 14px;">Patrz na ekran główny — czekamy na start rundy.</p>
+      <div id="wait-timer-wrap" class="hidden" style="max-width:260px;margin:0 auto 14px;">
+        <div id="wait-timer" class="badge badge-gold" style="margin-bottom:6px;">Pozostało: —</div>
+        <div class="timer-track" id="wait-timer-track"><div class="timer-fill" id="wait-timer-bar" style="width:100%;"></div></div>
+      </div>
       <div class="badge badge-lime" id="wait-room-badge">Pokój: —</div>
       <div class="react-bar" aria-label="Szybkie reakcje dla graczy">
         <button type="button" class="react-btn" data-react="🤔">🤔</button>
@@ -90,7 +94,11 @@
       <div id="res-icon" style="font-size:3.6rem;">🎉</div>
       <h2 id="res-title" style="margin:8px 0 6px;font-size:1.8rem;">Świetnie!</h2>
       <div id="res-delta" class="badge badge-lime" style="font-size:1.15rem;padding:8px 18px;margin:8px 0 14px;">+0 pkt</div>
-      <p id="res-expl" class="muted" style="margin:0;line-height:1.45;"></p>
+      <p id="res-expl" class="muted" style="margin:0 0 16px;line-height:1.45;"></p>
+      <div id="res-next-wrap" style="max-width:280px;margin:0 auto;">
+        <div id="res-next-text" class="badge badge-gold" style="margin-bottom:8px;">Czekamy na hosta…</div>
+        <div class="timer-track hidden" id="res-next-track"><div class="timer-fill" id="res-next-bar" style="width:100%;"></div></div>
+      </div>
     </section>
 
     <!-- FINAL -->

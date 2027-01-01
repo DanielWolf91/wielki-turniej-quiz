@@ -110,6 +110,81 @@ document.getElementById('btn-join-mute')?.addEventListener('click', () => {
   updateJoinMuteBtn();
 });
 
+let nextTimerInterval = null;
+
+function stopNextTimer() {
+  if (nextTimerInterval) {
+    clearInterval(nextTimerInterval);
+    nextTimerInterval = null;
+  }
+}
+
+function hideWaitTimer() {
+  document.getElementById('wait-timer-wrap')?.classList.add('hidden');
+}
+
+function startNextTimerLoop(state, { mode = 'reveal' } = {}) {
+  stopNextTimer();
+  const isLast = state.roundIndex + 1 >= state.totalRounds;
+  const labelPrefix = mode === 'leaderboard'
+    ? '➡ Następna runda'
+    : (isLast ? '🏆 Wyniki' : '➡ Następne pytanie');
+
+  const textEl = mode === 'leaderboard'
+    ? document.getElementById('wait-timer')
+    : document.getElementById('res-next-text');
+  const trackEl = mode === 'leaderboard'
+    ? document.getElementById('wait-timer-track')
+    : document.getElementById('res-next-track');
+  const barEl = mode === 'leaderboard'
+    ? document.getElementById('wait-timer-bar')
+    : document.getElementById('res-next-bar');
+  const wrapEl = mode === 'leaderboard'
+    ? document.getElementById('wait-timer-wrap')
+    : document.getElementById('res-next-wrap');
+
+  if (!textEl || !wrapEl) return;
+  wrapEl.classList.remove('hidden');
+
+  if (!state.nextAt) {
+    if (mode === 'leaderboard') {
+      wrapEl.classList.add('hidden');
+    } else {
+      textEl.textContent = 'Czekamy na hosta…';
+      textEl.className = 'badge badge-gold';
+      trackEl?.classList.add('hidden');
+    }
+    return;
+  }
+
+  const totalMs = Math.max(1000, state.nextAt - (state.updatedAt || Date.now()));
+  trackEl?.classList.remove('hidden');
+
+  const tick = () => {
+    const remMs = Math.max(0, state.nextAt - Date.now());
+    const remSec = Math.ceil(remMs / 1000);
+    if (remMs <= 0) {
+      textEl.textContent = isLast && mode !== 'leaderboard' ? '🏆 Ładowanie wyników…' : '➡ Za chwilę start…';
+      if (barEl) {
+        barEl.style.width = '0%';
+        barEl.classList.remove('urgent');
+      }
+      stopNextTimer();
+      return;
+    }
+    textEl.textContent = `${labelPrefix} za ${remSec}s`;
+    textEl.className = 'badge badge-gold';
+    if (barEl) {
+      const pct = Math.max(0, Math.min(100, (remMs / totalMs) * 100));
+      barEl.style.width = `${pct}%`;
+      barEl.classList.toggle('urgent', remMs <= 2000);
+    }
+  };
+
+  tick();
+  nextTimerInterval = setInterval(tick, 120);
+}
+
 function submitAnswer(answer) {
   if (!hostConn?.open || !currentState || submittedRound === currentState.roundIndex) return;
   submittedRound = currentState.roundIndex;
@@ -120,31 +195,58 @@ function submitAnswer(answer) {
   document.getElementById('wait-avatar').textContent = '🔒';
   document.getElementById('wait-title').textContent = 'Odpowiedź zapisana!';
   document.getElementById('wait-subtitle').textContent = 'Czekamy na pozostałych graczy…';
+  startTimerLoop();
 }
 
 function startTimerLoop() {
   if (timerInterval) clearInterval(timerInterval);
   lastJoinTickSec = null;
-  timerInterval = setInterval(() => {
+  const tick = () => {
     if (!currentState || currentState.phase !== 'QUESTION') return;
     const tEl = document.getElementById('play-timer');
     const barEl = document.getElementById('play-timer-bar');
+    const waitWrap = document.getElementById('wait-timer-wrap');
+    const waitEl = document.getElementById('wait-timer');
+    const waitTrack = document.getElementById('wait-timer-track');
+    const waitBar = document.getElementById('wait-timer-bar');
+    const alreadyAnswered = submittedRound === currentState.roundIndex ||
+      Boolean(currentState.players?.find((p) => p.id === myPlayer?.id)?.answered);
+
     if (!currentState.endsAt) {
-      tEl.textContent = '∞';
-      barEl.style.width = '100%';
+      if (tEl) tEl.textContent = '∞';
+      if (barEl) barEl.style.width = '100%';
+      waitWrap?.classList.add('hidden');
       return;
     }
     const totalMs = (currentState.wheel?.timeLimitOverride || currentState.question?.timeLimitSec || 20) * 1000;
     const remMs = Math.max(0, currentState.endsAt - Date.now());
     const remSec = Math.ceil(remMs / 1000);
-    tEl.textContent = `${remSec}s`;
-    barEl.style.width = `${Math.max(0, Math.min(100, (remMs / totalMs) * 100))}%`;
-    barEl.classList.toggle('urgent', remMs <= 5000);
-    if (remSec <= 5 && remSec > 0 && remSec !== lastJoinTickSec) {
+    const pct = Math.max(0, Math.min(100, (remMs / totalMs) * 100));
+
+    if (tEl) tEl.textContent = `${remSec}s`;
+    if (barEl) {
+      barEl.style.width = `${pct}%`;
+      barEl.classList.toggle('urgent', remMs <= 5000);
+    }
+
+    if (alreadyAnswered && waitWrap && waitEl) {
+      waitWrap.classList.remove('hidden');
+      waitTrack?.classList.remove('hidden');
+      waitEl.textContent = remSec > 0 ? `⏱ Koniec pytania za ${remSec}s` : '⏳ Sprawdzamy odpowiedzi…';
+      waitEl.className = remMs <= 5000 ? 'badge badge-coral' : 'badge badge-gold';
+      if (waitBar) {
+        waitBar.style.width = `${pct}%`;
+        waitBar.classList.toggle('urgent', remMs <= 5000);
+      }
+    }
+
+    if (!alreadyAnswered && remSec <= 5 && remSec > 0 && remSec !== lastJoinTickSec) {
       lastJoinTickSec = remSec;
       window.WT_SFX.tick();
     }
-  }, 150);
+  };
+  tick();
+  timerInterval = setInterval(tick, 150);
 }
 
 function renderState(state) {
@@ -158,23 +260,30 @@ function renderState(state) {
 
   if (state.phase === 'LOBBY') {
     submittedRound = -1;
+    stopNextTimer();
+    hideWaitTimer();
     showView('wait');
     document.getElementById('wait-avatar').innerHTML = renderAvatarHtml(myPlayer.avatar, 86);
     document.getElementById('wait-title').textContent = `Hej, ${myPlayer.name}!`;
     document.getElementById('wait-subtitle').textContent = `W pokoju jest ${state.players.length} graczy. Czekamy na start.`;
   } else if (state.phase === 'WHEEL') {
+    stopNextTimer();
+    hideWaitTimer();
     showView('wait');
     document.getElementById('wait-avatar').textContent = '🎡';
     document.getElementById('wait-title').textContent = `Runda ${state.roundIndex + 1}`;
     document.getElementById('wait-subtitle').textContent = 'Koło Fortuny losuje modyfikator — spójrz na ekran hosta!';
   } else if (state.phase === 'QUESTION') {
+    stopNextTimer();
     if (me?.answered || submittedRound === state.roundIndex) {
       showView('wait');
       document.getElementById('wait-avatar').textContent = '🔒';
       document.getElementById('wait-title').textContent = 'Odpowiedź zapisana!';
       document.getElementById('wait-subtitle').textContent = `${state.answeredCount} / ${state.totalPlayers} graczy odpowiedziało.`;
+      startTimerLoop();
       return;
     }
+    hideWaitTimer();
     if (prevPhase !== 'QUESTION') window.WT_SFX.questionStart();
     showView('play');
     const q = state.question;
@@ -241,6 +350,8 @@ function renderState(state) {
     }
     startTimerLoop();
   } else if (state.phase === 'LOCKED') {
+    stopNextTimer();
+    hideWaitTimer();
     showView('wait');
     if (prevPhase !== 'LOCKED') window.WT_SFX.timeUp();
     document.getElementById('wait-avatar').textContent = '⏳';
@@ -255,6 +366,7 @@ function renderState(state) {
     deltaEl.textContent = `+${me?.lastDelta || 0} pkt${me?.streak >= 2 ? ` • 🔥 ${me.streak}` : ''}`;
     deltaEl.className = `badge ${correct ? 'badge-lime' : 'badge-coral'}`;
     document.getElementById('res-expl').textContent = state.reveal?.explanation || '';
+    startNextTimerLoop(state, { mode: 'reveal' });
     if (prevPhase !== 'REVEAL') {
       if (correct) {
         if (me?.streak >= 2) window.WT_SFX.streak(me.streak);
@@ -270,7 +382,10 @@ function renderState(state) {
     document.getElementById('wait-avatar').textContent = '📊';
     document.getElementById('wait-title').textContent = `Twoje miejsce: #${rank}`;
     document.getElementById('wait-subtitle').textContent = `Masz ${me?.score ?? myPlayer.score} pkt. Czekamy na następną rundę.`;
+    startNextTimerLoop(state, { mode: 'leaderboard' });
   } else if (state.phase === 'FINAL_PODIUM') {
+    stopNextTimer();
+    hideWaitTimer();
     showView('final');
     if (prevPhase !== 'FINAL_PODIUM') window.WT_SFX.fanfare();
     const rank = state.players.findIndex((p) => p.id === myPlayer.id) + 1;
