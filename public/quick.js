@@ -606,9 +606,25 @@ function renderState(snap) {
       }
       if (prevPhase !== 'REVEAL') {
         const myAns = room.answers.get(HOST_ID);
-        if (hostCompeting && myAns?.isCorrect) window.WT_SFX.correct();
-        else if ((snap.reveal?.correctCount || 0) > 0 && !hostCompeting) window.WT_SFX.correct();
-        else window.WT_SFX.wrong();
+        const meObj = room.players.get(HOST_ID);
+        if (hostCompeting && myAns?.isCorrect) {
+          if ((meObj?.streak || 0) >= 2) {
+            window.WT_SFX.streak(meObj.streak);
+            window.WT_VFX?.streakBurst(meObj.streak);
+          } else {
+            window.WT_SFX.correct();
+            window.WT_VFX?.confetti({ count: 55 });
+          }
+          window.WT_VFX?.flash('correct');
+        } else if ((snap.reveal?.correctCount || 0) > 0 && !hostCompeting) {
+          window.WT_SFX.correct();
+          window.WT_VFX?.confetti({ count: 55 });
+          window.WT_VFX?.flash('correct');
+        } else {
+          window.WT_SFX.wrong();
+          window.WT_VFX?.flash('wrong');
+          window.WT_VFX?.shake(document.getElementById('qk-play'));
+        }
       }
       nextBtn.classList.remove('hidden');
       const lbl = snap.roundIndex + 1 >= snap.totalRounds ? '🏆 Zobacz wyniki' : '➡ Następne pytanie';
@@ -626,6 +642,7 @@ function renderState(snap) {
     const top = snap.players;
     if (prevPhase !== 'FINAL_PODIUM') {
       window.WT_SFX.fanfare();
+      window.WT_VFX?.victoryRain();
       const modeObj = findGameMode(room.settings.modeId);
       const recs = recordTournamentResults(top, modeObj.name, snap.totalRounds);
       renderHof(recs);

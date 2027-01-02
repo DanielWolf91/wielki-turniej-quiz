@@ -757,8 +757,15 @@ function renderRoom(state) {
       }
       if (lastPhase !== 'REVEAL') {
         const anyCorrect = (state.reveal?.correctCount || 0) > 0;
-        if (anyCorrect) window.WT_SFX.correct();
-        else window.WT_SFX.wrong();
+        if (anyCorrect) {
+          window.WT_SFX.correct();
+          window.WT_VFX?.confetti({ count: 65 });
+          window.WT_VFX?.flash('correct');
+        } else {
+          window.WT_SFX.wrong();
+          window.WT_VFX?.flash('wrong');
+          window.WT_VFX?.shake(document.getElementById('view-question'));
+        }
       }
     } else {
       explEl.classList.add('hidden');
@@ -806,6 +813,7 @@ function renderRoom(state) {
     const top = state.players;
     if (lastPhase !== 'FINAL_PODIUM') {
       window.WT_SFX.fanfare();
+      window.WT_VFX?.victoryRain();
       const modeObj = findGameMode(room.settings?.modeId);
       const records = recordTournamentResults(top, modeObj?.name || 'ŻABQUIZ', state.totalRounds || 10);
       renderPodiumHof(records);

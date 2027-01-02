@@ -409,10 +409,18 @@ function renderState(state) {
     startNextTimerLoop(state, { mode: 'reveal' });
     if (prevPhase !== 'REVEAL') {
       if (correct) {
-        if (me?.streak >= 2) window.WT_SFX.streak(me.streak);
-        else window.WT_SFX.correct();
+        if (me?.streak >= 2) {
+          window.WT_SFX.streak(me.streak);
+          window.WT_VFX?.streakBurst(me.streak);
+        } else {
+          window.WT_SFX.correct();
+          window.WT_VFX?.confetti({ count: 55 });
+        }
+        window.WT_VFX?.flash('correct');
       } else {
         window.WT_SFX.wrong();
+        window.WT_VFX?.flash('wrong');
+        window.WT_VFX?.shake(document.getElementById('view-result'));
       }
       vibrate(correct ? [40, 40, 60] : 120);
     }
@@ -427,7 +435,10 @@ function renderState(state) {
     stopNextTimer();
     hideWaitTimer();
     showView('final');
-    if (prevPhase !== 'FINAL_PODIUM') window.WT_SFX.fanfare();
+    if (prevPhase !== 'FINAL_PODIUM') {
+      window.WT_SFX.fanfare();
+      window.WT_VFX?.victoryRain();
+    }
     const rank = state.players.findIndex((p) => p.id === myPlayer.id) + 1;
     document.getElementById('fin-rank').textContent = `Miejsce: #${rank} z ${state.players.length}`;
     document.getElementById('fin-score').textContent = `${me?.score ?? myPlayer.score} pkt`;
