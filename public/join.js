@@ -283,7 +283,7 @@ function renderState(state) {
     if (me?.answered || submittedRound === state.roundIndex) {
       renderedPlayKey = '';
       showView('wait');
-      document.getElementById('wait-avatar').textContent = '🔒';
+      document.getElementById('wait-avatar').innerHTML = `<span class="res-avatar-stage state-thinking">${renderAvatarHtml(myPlayer.avatar, 86)}</span>`;
       document.getElementById('wait-title').textContent = 'Odpowiedź zapisana!';
       document.getElementById('wait-subtitle').textContent = `${state.answeredCount} / ${state.totalPlayers} graczy odpowiedziało.`;
       startTimerLoop();
@@ -299,7 +299,14 @@ function renderState(state) {
     }
     renderedPlayKey = playKey;
     const q = state.question;
-    document.getElementById('play-mod').textContent = `🎡 ${state.wheel?.shortLabel || '×1'}`;
+    const playModEl = document.getElementById('play-mod');
+    if (state.isFinalRound) {
+      playModEl.textContent = '🔥 FINAŁ ×2!';
+      playModEl.className = 'badge final-x2-pill';
+    } else {
+      playModEl.textContent = `🎡 ${state.wheel?.shortLabel || '×1'}`;
+      playModEl.className = 'badge badge-gold';
+    }
     document.getElementById('play-prompt').textContent = q.prompt;
     document.getElementById('play-media').innerHTML = renderMediaHtml(q.media);
     const area = document.getElementById('play-input-area');
@@ -374,7 +381,8 @@ function renderState(state) {
     renderedPlayKey = '';
     showView('result');
     const correct = me?.lastCorrect === true;
-    document.getElementById('res-icon').textContent = correct ? '🎉' : (me?.lastCorrect === false ? '😅' : '⏰');
+    const exprClass = correct ? 'state-correct' : 'state-wrong';
+    document.getElementById('res-icon').innerHTML = `<span class="res-avatar-stage ${exprClass}">${renderAvatarHtml(myPlayer.avatar, 92)}</span>`;
     document.getElementById('res-title').textContent = correct ? 'Brawo! Poprawna!' : (me?.lastCorrect === false ? 'Tym razem pudło' : 'Brak odpowiedzi');
     const deltaEl = document.getElementById('res-delta');
     deltaEl.textContent = `+${me?.lastDelta || 0} pkt${me?.streak >= 2 ? ` • 🔥 ${me.streak}` : ''}`;
@@ -392,11 +400,15 @@ function renderState(state) {
         const deltaText = p.lastCorrect === true ? `+${p.lastDelta || 0}` : '0';
         const chosen = ansMap[p.id];
         const chosenHtml = chosen ? `<span class="mini-rank-ans" title="Wybrana odpowiedź: ${escapeHtml(chosen)}">${escapeHtml(chosen)}</span>` : '';
+        const moveHtml = p.rankDelta > 0
+          ? `<span class="rank-move up">▲${p.rankDelta}</span>`
+          : (p.rankDelta < 0 ? `<span class="rank-move down">▼${Math.abs(p.rankDelta)}</span>` : '');
         return `
           <div class="mini-rank-row ${idx === 0 ? 'rank-1' : ''} ${isMe ? 'is-me' : ''}">
             <span class="mini-rank-num">${medal}</span>
             ${renderAvatarHtml(p.avatar, 28)}
             <span class="mini-rank-name">${escapeHtml(p.name)}${isMe ? ' (Ty)' : ''}${p.streak >= 2 ? ` 🔥${p.streak}` : ''}</span>
+            ${moveHtml}
             ${chosenHtml}
             <span class="mini-rank-delta ${deltaCls}">${deltaText}</span>
             <span class="mini-rank-score">${p.score} pkt</span>

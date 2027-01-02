@@ -193,3 +193,41 @@ export function renderAvatarHtml(avatar, size = 56, extraClass = '') {
   const safe = String(avatar ?? '🐸').replace(/[&<>"']/g, '');
   return `<span class="avatar-emoji ${extraClass}" style="font-size:${Math.round(size * 0.62)}px;line-height:1;">${safe}</span>`;
 }
+
+export function renderAwardsHtml(players, totalRounds = 1) {
+  if (!Array.isArray(players) || players.length === 0) return '';
+  const esc = (s) => String(s ?? '').replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+  const awards = [];
+
+  const withSpeed = players.filter((p) => (p.correctCount || 0) >= 1 && typeof p.avgCorrectMs === 'number' && p.avgCorrectMs > 0);
+  if (withSpeed.length > 0) {
+    const fastest = [...withSpeed].sort((a, b) => a.avgCorrectMs - b.avgCorrectMs)[0];
+    awards.push({ icon: '⚡', title: 'Najszybszy palec', name: fastest.name, meta: `śr. ${(fastest.avgCorrectMs / 1000).toFixed(1)}s` });
+  }
+
+  const withStreak = players.filter((p) => (p.bestStreak || 0) >= 2);
+  if (withStreak.length > 0) {
+    const streaker = [...withStreak].sort((a, b) => (b.bestStreak || 0) - (a.bestStreak || 0))[0];
+    awards.push({ icon: '🔥', title: 'Najdłuższa seria', name: streaker.name, meta: `${streaker.bestStreak} z rzędu` });
+  }
+
+  const denom = Math.max(1, totalRounds || 1);
+  const withHits = players.filter((p) => (p.correctCount || 0) >= 1);
+  if (withHits.length > 0) {
+    const sniper = [...withHits].sort((a, b) => (b.correctCount || 0) - (a.correctCount || 0) || (a.avgCorrectMs || 9e9) - (b.avgCorrectMs || 9e9))[0];
+    const pct = Math.min(100, Math.round(((sniper.correctCount || 0) / denom) * 100));
+    awards.push({ icon: '🎯', title: 'Snajper', name: sniper.name, meta: `${sniper.correctCount}/${denom} (${pct}%)` });
+  }
+
+  if (awards.length === 0) return '';
+  return awards.map((a) => `
+    <div class="award-pill">
+      <span class="award-icon">${a.icon}</span>
+      <div>
+        <div class="award-title">${a.title}</div>
+        <div class="award-name">${esc(a.name)} <span class="award-meta">• ${a.meta}</span></div>
+      </div>
+    </div>
+  `).join('');
+}
+

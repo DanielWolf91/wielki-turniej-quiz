@@ -17,6 +17,7 @@ import {
   getAvatarColor,
   renderAvatarHtml,
   renderMediaHtml,
+  renderAwardsHtml,
 } from './js/dataLoader.js';
 import { createPeerOptions, formatPeerError } from './js/peerConfig.js';
 import { createHostRelay } from './js/roomTransport.js';
@@ -236,6 +237,10 @@ function makePublicSnapshot() {
       score: p.score,
       streak: p.streak,
       bestStreak: p.bestStreak ?? p.streak ?? 0,
+      rankDelta: p.rankDelta || 0,
+      correctCount: p.correctCount || 0,
+      answeredCount: p.answeredCount || 0,
+      avgCorrectMs: (p.correctCount || 0) > 0 ? Math.round((p.totalCorrectMs || 0) / p.correctCount) : null,
       lives: typeof p.lives === 'number' ? p.lives : null,
       connected: p.connected,
       pingMs: typeof p.pingMs === 'number' ? p.pingMs : null,
@@ -280,11 +285,14 @@ function makePublicSnapshot() {
     };
   }
 
+  const isFinalRound = room.questions.length >= 2 && room.roundIndex === room.questions.length - 1;
+
   return {
     code: room.code,
     phase: room.phase,
     roundIndex: room.roundIndex,
     totalRounds: room.questions.length,
+    isFinalRound,
     settings: room.settings,
     wheel: room.currentWheel,
     wheelIndex: room.currentWheelIndex,
@@ -332,18 +340,27 @@ function lockAndRevealRoom() {
   const mode = findGameMode(room.settings.modeId);
   const timeLimitSec = wheel.timeLimitOverride || mode.timeLimitOverride || currentQ.timeLimitSec || 20;
 
+  const preOrder = Array.from(room.players.values())
+    .sort((a, b) => b.score - a.score || a.name.localeCompare(b.name, 'pl'));
+  const prevRankMap = new Map(preOrder.map((p, i) => [p.id, i + 1]));
+  const isFinalRound = room.questions.length >= 2 && room.roundIndex === room.questions.length - 1;
+  const roundMult = (wheel.multiplier || 1) * (isFinalRound ? 2 : 1);
+
   for (const player of room.players.values()) {
     const sub = room.answers.get(player.id);
+    if (sub) player.answeredCount = (player.answeredCount || 0) + 1;
     if (sub && sub.isCorrect) {
       player.streak += 1;
       player.bestStreak = Math.max(player.bestStreak || 0, player.streak);
+      player.correctCount = (player.correctCount || 0) + 1;
+      player.totalCorrectMs = (player.totalCorrectMs || 0) + Math.max(0, sub.elapsedMs || 0);
       const scored = calculateScore({
         difficulty: currentQ.difficulty || 2,
         isCorrect: true,
         elapsedMs: sub.elapsedMs,
         timeLimitSec,
         streak: player.streak - 1,
-        multiplier: wheel.multiplier || 1,
+        multiplier: roundMult,
         bonusFlat: wheel.bonusFlat || 0,
         accuracy: sub.accuracy ?? 1,
       });
@@ -359,6 +376,13 @@ function lockAndRevealRoom() {
       }
     }
   }
+
+  const postOrder = Array.from(room.players.values())
+    .sort((a, b) => b.score - a.score || a.name.localeCompare(b.name, 'pl'));
+  postOrder.forEach((p, idx) => {
+    const prevRank = prevRankMap.get(p.id) || (idx + 1);
+    p.rankDelta = prevRank - (idx + 1);
+  });
 
   setTimeout(() => {
     if (!room || room.phase !== 'LOCKED') return;
@@ -649,7 +673,14 @@ function renderRoom(state) {
       window.WT_SFX.questionStart();
     }
     document.getElementById('q-category').textContent = `${q.packIcon || '❓'} ${q.packName || q.category}`;
-    document.getElementById('q-modifier').textContent = `🎡 ${state.wheel?.label || 'Klasyk'} (${state.wheel?.shortLabel || '×1'})`;
+    const qModEl = document.getElementById('q-modifier');
+    if (state.isFinalRound) {
+      qModEl.textContent = '🔥 FINAŁ ×2!';
+      qModEl.className = 'badge final-x2-pill';
+    } else {
+      qModEl.textContent = `🎡 ${state.wheel?.label || 'Klasyk'} (${state.wheel?.shortLabel || '×1'})`;
+      qModEl.className = 'badge badge-gold';
+    }
     document.getElementById('q-type-badge').textContent = TYPE_LABELS[q.type] || q.type;
     document.getElementById('q-progress').textContent = `${state.answeredCount} / ${state.totalPlayers} odpowiedziało`;
     document.getElementById('q-prompt').textContent = q.prompt;
@@ -743,11 +774,15 @@ function renderRoom(state) {
           const deltaText = p.lastCorrect === true ? `+${p.lastDelta || 0}` : '0';
           const chosen = ansMap[p.id];
           const chosenHtml = chosen ? `<span class="mini-rank-ans" title="Wybrana odpowiedź: ${escapeHtml(chosen)}">${escapeHtml(chosen)}</span>` : '';
+          const moveHtml = p.rankDelta > 0
+            ? `<span class="rank-move up">▲${p.rankDelta}</span>`
+            : (p.rankDelta < 0 ? `<span class="rank-move down">▼${Math.abs(p.rankDelta)}</span>` : '');
           return `
             <div class="mini-rank-row ${idx === 0 ? 'rank-1' : ''} ${p.isHostPlayer ? 'is-me' : ''}">
               <span class="mini-rank-num">${medal}</span>
               ${renderAvatarHtml(p.avatar, 28)}
               <span class="mini-rank-name">${escapeHtml(p.name)}${p.streak >= 2 ? ` 🔥${p.streak}` : ''}</span>
+              ${moveHtml}
               ${chosenHtml}
               <span class="mini-rank-delta ${deltaCls}">${deltaText}</span>
               <span class="mini-rank-score">${p.score} pkt</span>
@@ -817,6 +852,12 @@ function renderRoom(state) {
       const modeObj = findGameMode(room.settings?.modeId);
       const records = recordTournamentResults(top, modeObj?.name || 'ŻABQUIZ', state.totalRounds || 10);
       renderPodiumHof(records);
+    }
+    const awardsEl = document.getElementById('podium-awards');
+    if (awardsEl) {
+      const awardsHtml = renderAwardsHtml(top, state.totalRounds || 1);
+      awardsEl.innerHTML = awardsHtml;
+      awardsEl.classList.toggle('hidden', !awardsHtml);
     }
     const order = [
       top[1] ? { p: top[1], cls: 'second', medal: '🥈' } : null,
@@ -1240,6 +1281,10 @@ function startTournament() {
     p.score = 0;
     p.streak = 0;
     p.bestStreak = 0;
+    p.rankDelta = 0;
+    p.correctCount = 0;
+    p.answeredCount = 0;
+    p.totalCorrectMs = 0;
     p.lives = mode.survivalLives > 0 ? mode.survivalLives : null;
     p.lastDelta = 0;
     p.lastCorrect = null;
@@ -1346,7 +1391,7 @@ document.getElementById('btn-play-again').addEventListener('click', () => {
   room.answers.clear();
   room.endsAt = null;
   for (const p of room.players.values()) {
-    p.score = 0; p.streak = 0; p.bestStreak = 0; p.lastDelta = 0; p.lastCorrect = null;
+    p.score = 0; p.streak = 0; p.bestStreak = 0; p.rankDelta = 0; p.correctCount = 0; p.answeredCount = 0; p.totalCorrectMs = 0; p.lastDelta = 0; p.lastCorrect = null;
   }
   broadcastRoom();
 });

@@ -16,6 +16,7 @@ import {
   getAvatarColor,
   renderAvatarHtml,
   renderMediaHtml,
+  renderAwardsHtml,
 } from './js/dataLoader.js';
 import { createPeerOptions } from './js/peerConfig.js';
 import { createHostRelay } from './js/roomTransport.js';
@@ -215,6 +216,10 @@ function makeSnapshot() {
       score: p.score,
       streak: p.streak,
       bestStreak: p.bestStreak ?? p.streak ?? 0,
+      rankDelta: p.rankDelta || 0,
+      correctCount: p.correctCount || 0,
+      answeredCount: p.answeredCount || 0,
+      avgCorrectMs: (p.correctCount || 0) > 0 ? Math.round((p.totalCorrectMs || 0) / p.correctCount) : null,
       lives: typeof p.lives === 'number' ? p.lives : null,
       connected: p.connected,
       isHostPlayer: Boolean(p.isHostPlayer),
@@ -258,11 +263,14 @@ function makeSnapshot() {
     };
   }
 
+  const isFinalRound = room.questions.length >= 2 && room.roundIndex === room.questions.length - 1;
+
   return {
     code: room.code,
     phase: room.phase,
     roundIndex: room.roundIndex,
     totalRounds: room.questions.length,
+    isFinalRound,
     settings: room.settings,
     wheel: WHEEL_SEGMENTS[0],
     wheelIndex: 0,
@@ -373,18 +381,26 @@ function lockAndReveal() {
   const mode = findGameMode(room.settings.modeId);
   const timeLimitSec = mode.timeLimitOverride || q.timeLimitSec || 20;
 
+  const preOrder = Array.from(room.players.values())
+    .sort((a, b) => b.score - a.score || a.name.localeCompare(b.name, 'pl'));
+  const prevRankMap = new Map(preOrder.map((p, i) => [p.id, i + 1]));
+  const isFinalRound = room.questions.length >= 2 && room.roundIndex === room.questions.length - 1;
+
   for (const p of room.players.values()) {
     const sub = room.answers.get(p.id);
+    if (sub) p.answeredCount = (p.answeredCount || 0) + 1;
     if (sub && sub.isCorrect) {
       p.streak += 1;
       p.bestStreak = Math.max(p.bestStreak || 0, p.streak);
+      p.correctCount = (p.correctCount || 0) + 1;
+      p.totalCorrectMs = (p.totalCorrectMs || 0) + Math.max(0, sub.elapsedMs || 0);
       const scored = calculateScore({
         difficulty: q.difficulty || 2,
         isCorrect: true,
         elapsedMs: sub.elapsedMs,
         timeLimitSec,
         streak: p.streak - 1,
-        multiplier: 1,
+        multiplier: isFinalRound ? 2 : 1,
         bonusFlat: 0,
         accuracy: sub.accuracy ?? 1,
       });
@@ -400,6 +416,13 @@ function lockAndReveal() {
       }
     }
   }
+
+  const postOrder = Array.from(room.players.values())
+    .sort((a, b) => b.score - a.score || a.name.localeCompare(b.name, 'pl'));
+  postOrder.forEach((p, idx) => {
+    const prevRank = prevRankMap.get(p.id) || (idx + 1);
+    p.rankDelta = prevRank - (idx + 1);
+  });
 
   setTimeout(() => {
     if (!room || room.phase !== 'LOCKED') return;
@@ -488,7 +511,14 @@ function renderState(snap) {
     const hostAnswered = room.answers.has(HOST_ID);
     const hostCanPick = hostCompeting && snap.phase === 'QUESTION' && !hostAnswered;
 
-    document.getElementById('qk-q-cat').textContent = `${q.packIcon || '❓'} ${q.packName || q.category}`;
+    const qCatEl = document.getElementById('qk-q-cat');
+    if (snap.isFinalRound) {
+      qCatEl.textContent = `🔥 FINAŁ ×2 • ${q.packName || q.category}`;
+      qCatEl.className = 'badge final-x2-pill';
+    } else {
+      qCatEl.textContent = `${q.packIcon || '❓'} ${q.packName || q.category}`;
+      qCatEl.className = 'badge badge-lime';
+    }
     document.getElementById('qk-q-progress').textContent = `${snap.answeredCount}/${snap.totalPlayers}`;
     document.getElementById('qk-q-prompt').textContent = q.prompt;
     document.getElementById('qk-q-media').innerHTML = renderMediaHtml(q.media);
@@ -592,11 +622,15 @@ function renderState(snap) {
           const deltaText = p.lastCorrect === true ? `+${p.lastDelta || 0}` : '0';
           const chosen = ansMap[p.id];
           const chosenHtml = chosen ? `<span class="mini-rank-ans" title="Wybrana odpowiedź: ${escapeHtml(chosen)}">${escapeHtml(chosen)}</span>` : '';
+          const moveHtml = p.rankDelta > 0
+            ? `<span class="rank-move up">▲${p.rankDelta}</span>`
+            : (p.rankDelta < 0 ? `<span class="rank-move down">▼${Math.abs(p.rankDelta)}</span>` : '');
           return `
             <div class="mini-rank-row ${idx === 0 ? 'rank-1' : ''} ${p.isHostPlayer ? 'is-me' : ''}">
               <span class="mini-rank-num">${medal}</span>
               ${renderAvatarHtml(p.avatar, 28)}
               <span class="mini-rank-name">${escapeHtml(p.name)}${p.streak >= 2 ? ` 🔥${p.streak}` : ''}</span>
+              ${moveHtml}
               ${chosenHtml}
               <span class="mini-rank-delta ${deltaCls}">${deltaText}</span>
               <span class="mini-rank-score">${p.score} pkt</span>
@@ -646,6 +680,12 @@ function renderState(snap) {
       const modeObj = findGameMode(room.settings.modeId);
       const recs = recordTournamentResults(top, modeObj.name, snap.totalRounds);
       renderHof(recs);
+    }
+    const awardsEl = document.getElementById('qk-podium-awards');
+    if (awardsEl) {
+      const awardsHtml = renderAwardsHtml(top, snap.totalRounds || 1);
+      awardsEl.innerHTML = awardsHtml;
+      awardsEl.classList.toggle('hidden', !awardsHtml);
     }
     const order = [
       top[1] ? { p: top[1], cls: 'second', medal: '🥈' } : null,
@@ -750,7 +790,13 @@ function handleIncomingConn(conn) {
       broadcast();
       checkAllAnswered();
     } else if (msg.type === 'player:react' && boundId) {
-      window.WT_SFX.pop();
+      const emoji = String(msg.emoji || '');
+      const allowed = new Set(['🤔', '🔥', '😅', '😎']);
+      if (allowed.has(emoji)) {
+        const sender = room.players.get(boundId);
+        window.WT_SFX.pop();
+        window.WT_VFX?.popText(`${sender ? sender.name : 'Gracz'}: ${emoji}`);
+      }
     }
   });
   conn.on('close', () => {
@@ -869,7 +915,7 @@ function startQuickGame() {
   room.questions = picked.questions;
   room.roundIndex = 0;
   for (const p of room.players.values()) {
-    p.score = 0; p.streak = 0; p.bestStreak = 0;
+    p.score = 0; p.streak = 0; p.bestStreak = 0; p.rankDelta = 0; p.correctCount = 0; p.answeredCount = 0; p.totalCorrectMs = 0;
     p.lives = mode.survivalLives > 0 ? mode.survivalLives : null;
     p.lastDelta = 0; p.lastCorrect = null;
   }
