@@ -44,6 +44,7 @@
           <a href="./join.html" class="btn btn-gold">🎮 Dołącz do gry (Kod / QR)</a>
           <a href="./host.html" class="btn btn-secondary">🏆 Prowadź grę (Pełny tryb / Ustawienia)</a>
           <a href="./solo.html" class="btn btn-secondary">🎯 Graj solo (Trening / Wyzwanie dnia)</a>
+          <a href="./achievements.html" class="btn btn-secondary" id="home-ach-btn">🏅 Album osiągnięć (0/100)</a>
         </div>
       </div>
     </section>
@@ -69,6 +70,13 @@
   <script type="module">
     import { loadQuestionBank, renderAvatarHtml } from './js/dataLoader.js';
     import { loadHallOfFame, renderHallOfFameHtml, clearHallOfFame } from './js/hallOfFame.js';
+    import { getAchievementSummary } from './js/achievements.js';
+
+    const achBtn = document.getElementById('home-ach-btn');
+    if (achBtn) {
+      const sum = getAchievementSummary();
+      achBtn.textContent = `🏅 Album osiągnięć (${sum.unlocked}/${sum.total})`;
+    }
 
     loadQuestionBank()
       .then((bank) => {

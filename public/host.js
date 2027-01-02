@@ -21,6 +21,7 @@ import {
 } from './js/dataLoader.js';
 import { createPeerOptions, formatPeerError } from './js/peerConfig.js';
 import { createHostRelay } from './js/roomTransport.js';
+import { trackAchievementEvent } from './js/achievements.js';
 import {
   recordTournamentResults,
   renderHallOfFameHtml,
@@ -791,6 +792,19 @@ function renderRoom(state) {
         rankEl.innerHTML = `<div class="mini-rank-title"><span>🏆 Aktualny ranking</span><span>Po pytaniu ${state.roundIndex + 1}/${state.totalRounds}</span></div><div class="mini-rank-list">${rows}</div>`;
       }
       if (lastPhase !== 'REVEAL') {
+        if (hostCompeting) {
+          const meHost = room.players.get(HOST_PLAYER_ID);
+          const mySub = room.answers.get(HOST_PLAYER_ID);
+          if (meHost) {
+            trackAchievementEvent('answer_result', {
+              correct: meHost.lastCorrect === true,
+              streak: meHost.streak || 0,
+              delta: meHost.lastDelta || 0,
+              isFinalRound: Boolean(state.isFinalRound),
+              elapsedMs: mySub?.elapsedMs || 0,
+            });
+          }
+        }
         const anyCorrect = (state.reveal?.correctCount || 0) > 0;
         if (anyCorrect) {
           window.WT_SFX.correct();
@@ -852,6 +866,20 @@ function renderRoom(state) {
       const modeObj = findGameMode(room.settings?.modeId);
       const records = recordTournamentResults(top, modeObj?.name || 'ŻABQUIZ', state.totalRounds || 10);
       renderPodiumHof(records);
+      trackAchievementEvent('game_start', { mode: 'host', lobbySize: top.length });
+      if (hostPlayerState.active) {
+        const myRank = top.findIndex((p) => p.isHostPlayer) + 1;
+        const meObj = top.find((p) => p.isHostPlayer);
+        if (meObj) {
+          trackAchievementEvent('avatar_pick', { avatar: meObj.avatar });
+          trackAchievementEvent('game_finish', {
+            rank: myRank || 99,
+            score: meObj.score || 0,
+            lobbySize: top.length,
+            perfect: (state.totalRounds >= 3) && ((meObj.correctCount || 0) === state.totalRounds),
+          });
+        }
+      }
     }
     const awardsEl = document.getElementById('podium-awards');
     if (awardsEl) {

@@ -20,6 +20,7 @@ import {
 } from './js/dataLoader.js';
 import { createPeerOptions } from './js/peerConfig.js';
 import { createHostRelay } from './js/roomTransport.js';
+import { trackAchievementEvent } from './js/achievements.js';
 import {
   recordTournamentResults,
   renderHallOfFameHtml,
@@ -641,6 +642,15 @@ function renderState(snap) {
       if (prevPhase !== 'REVEAL') {
         const myAns = room.answers.get(HOST_ID);
         const meObj = room.players.get(HOST_ID);
+        if (hostCompeting && meObj) {
+          trackAchievementEvent('answer_result', {
+            correct: meObj.lastCorrect === true,
+            streak: meObj.streak || 0,
+            delta: meObj.lastDelta || 0,
+            isFinalRound: Boolean(snap.isFinalRound),
+            elapsedMs: myAns?.elapsedMs || 0,
+          });
+        }
         if (hostCompeting && myAns?.isCorrect) {
           if ((meObj?.streak || 0) >= 2) {
             window.WT_SFX.streak(meObj.streak);
@@ -680,6 +690,20 @@ function renderState(snap) {
       const modeObj = findGameMode(room.settings.modeId);
       const recs = recordTournamentResults(top, modeObj.name, snap.totalRounds);
       renderHof(recs);
+      trackAchievementEvent('game_start', { mode: 'quick', lobbySize: top.length });
+      if (hostCompeting) {
+        const myRank = top.findIndex((p) => p.isHostPlayer) + 1;
+        const meObj = top.find((p) => p.isHostPlayer);
+        if (meObj) {
+          trackAchievementEvent('avatar_pick', { avatar: meObj.avatar });
+          trackAchievementEvent('game_finish', {
+            rank: myRank || 99,
+            score: meObj.score || 0,
+            lobbySize: top.length,
+            perfect: (snap.totalRounds >= 3) && ((meObj.correctCount || 0) === snap.totalRounds),
+          });
+        }
+      }
     }
     const awardsEl = document.getElementById('qk-podium-awards');
     if (awardsEl) {
@@ -914,6 +938,7 @@ function startQuickGame() {
   for (const q of picked.questions) room.seenMap[q.id] = now;
   room.questions = picked.questions;
   room.roundIndex = 0;
+  trackAchievementEvent('rematch');
   for (const p of room.players.values()) {
     p.score = 0; p.streak = 0; p.bestStreak = 0; p.rankDelta = 0; p.correctCount = 0; p.answeredCount = 0; p.totalCorrectMs = 0;
     p.lives = mode.survivalLives > 0 ? mode.survivalLives : null;

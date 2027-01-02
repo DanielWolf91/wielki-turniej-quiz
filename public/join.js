@@ -1,6 +1,7 @@
 import { AVATARS, CHARACTER_AVATARS, renderAvatarHtml, renderMediaHtml } from './js/dataLoader.js';
 import { createPeerOptions, normalizeRoomCode, formatPeerError } from './js/peerConfig.js';
 import { connectPlayerRelay, WSS_BROKERS } from './js/roomTransport.js';
+import { trackAchievementEvent } from './js/achievements.js';
 
 const LETTERS = ['A', 'B', 'C', 'D', 'E', 'F'];
 
@@ -420,6 +421,13 @@ function renderState(state) {
     }
     startNextTimerLoop(state, { mode: 'reveal' });
     if (prevPhase !== 'REVEAL') {
+      trackAchievementEvent('answer_result', {
+        correct,
+        streak: me?.streak || 0,
+        delta: me?.lastDelta || 0,
+        isFinalRound: Boolean(state.isFinalRound),
+        elapsedMs: 0,
+      });
       if (correct) {
         if (me?.streak >= 2) {
           window.WT_SFX.streak(me.streak);
@@ -447,11 +455,18 @@ function renderState(state) {
     stopNextTimer();
     hideWaitTimer();
     showView('final');
+    const rank = state.players.findIndex((p) => p.id === myPlayer.id) + 1;
     if (prevPhase !== 'FINAL_PODIUM') {
       window.WT_SFX.fanfare();
       window.WT_VFX?.victoryRain();
+      trackAchievementEvent('avatar_pick', { avatar: myPlayer.avatar });
+      trackAchievementEvent('game_finish', {
+        rank,
+        score: me?.score ?? myPlayer.score ?? 0,
+        lobbySize: state.players.length,
+        perfect: (state.totalRounds >= 3) && ((me?.correctCount || 0) === state.totalRounds),
+      });
     }
-    const rank = state.players.findIndex((p) => p.id === myPlayer.id) + 1;
     document.getElementById('fin-rank').textContent = `Miejsce: #${rank} z ${state.players.length}`;
     document.getElementById('fin-score').textContent = `${me?.score ?? myPlayer.score} pkt`;
   }
@@ -683,6 +698,7 @@ document.querySelectorAll('[data-react]').forEach((btn) => {
     vibrate(20);
     window.WT_SFX.pop();
     hostConn.send({ type: 'player:react', emoji: btn.dataset.react });
+    trackAchievementEvent('react');
   });
 });
 

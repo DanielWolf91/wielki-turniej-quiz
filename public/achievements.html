@@ -1,0 +1,186 @@
+<!doctype html>
+<html lang="pl">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <title>Album Osiągnięć — ŻABQUIZ</title>
+  <link rel="icon" type="image/png" href="./assets/icons/favicon.png" />
+  <link rel="apple-touch-icon" sizes="180x180" href="./assets/icons/apple-touch-icon.png" />
+  <link rel="manifest" href="./manifest.webmanifest" />
+  <meta name="theme-color" content="#072213" />
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <main class="page-shell">
+    <header class="topbar">
+      <a href="./index.html" class="brand-mark">
+        <span>🐸</span>
+        <span>ŻABQUIZ</span>
+        <span class="brand-pill">Album osiągnięć</span>
+      </a>
+      <div class="badge-row">
+        <span class="badge badge-gold" id="ach-counter">0 / 100</span>
+        <a href="./index.html" class="btn btn-secondary btn-sm">← Menu</a>
+      </div>
+    </header>
+
+    <section class="card ach-hero">
+      <div style="display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;">
+        <div>
+          <h1 style="margin:0 0 4px;font-size:clamp(1.6rem,4vw,2.2rem);font-weight:900;">🏅 Album 100 Osiągnięć</h1>
+          <p class="muted" style="margin:0;">Zbieraj naklejki za serie, refleks, wygrane turnieje i grę postaciami ŻABQUIZ.</p>
+        </div>
+        <button type="button" class="btn btn-secondary btn-sm" id="btn-ach-reset">↺ Reset postępu</button>
+      </div>
+
+      <div class="ach-overall-wrap">
+        <div class="timer-track" style="height:14px;"><div class="timer-fill" id="ach-overall-bar" style="width:0%;"></div></div>
+        <div class="ach-rarity-row" id="ach-rarity-summary"></div>
+      </div>
+
+      <div class="ach-controls">
+        <input id="ach-search" class="input" placeholder="🔍 Szukaj osiągnięcia…" autocomplete="off" />
+        <div class="badge-row" id="ach-status-filters">
+          <button type="button" class="chip active" data-st="all">Wszystkie</button>
+          <button type="button" class="chip" data-st="unlocked">Odblokowane</button>
+          <button type="button" class="chip" data-st="locked">Do zdobycia</button>
+        </div>
+      </div>
+
+      <div class="ach-cat-bar" id="ach-cat-filters"></div>
+    </section>
+
+    <section id="ach-grid" class="ach-grid"></section>
+  </main>
+
+  <script src="./sfx.js"></script>
+  <script type="module">
+    import {
+      ACHIEVEMENTS,
+      ACHIEVEMENT_CATEGORIES,
+      RARITY_META,
+      loadAchievementState,
+      trackAchievementEvent,
+      resetAchievements,
+    } from './js/achievements.js';
+
+    let activeCat = 'all';
+    let activeStatus = 'all';
+    let searchQuery = '';
+
+    trackAchievementEvent('album_visit');
+
+    function esc(s) {
+      return String(s ?? '').replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+    }
+
+    function renderFilters(state) {
+      const catEl = document.getElementById('ach-cat-filters');
+      const countByCat = {};
+      for (const a of ACHIEVEMENTS) {
+        if (!countByCat[a.cat]) countByCat[a.cat] = { total: 0, done: 0 };
+        countByCat[a.cat].total += 1;
+        if (state.unlocked[a.id]) countByCat[a.cat].done += 1;
+      }
+      catEl.innerHTML = `<button type="button" class="chip ${activeCat === 'all' ? 'active' : ''}" data-cat="all">✨ Wszystkie (100)</button>` +
+        ACHIEVEMENT_CATEGORIES.map((c) => {
+          const info = countByCat[c.id] || { done: 0, total: 0 };
+          return `<button type="button" class="chip ${activeCat === c.id ? 'active' : ''}" data-cat="${c.id}">${c.icon} ${esc(c.name)} (${info.done}/${info.total})</button>`;
+        }).join('');
+      catEl.querySelectorAll('[data-cat]').forEach((btn) => {
+        btn.addEventListener('click', () => {
+          activeCat = btn.dataset.cat;
+          render();
+        });
+      });
+    }
+
+    function render() {
+      const state = loadAchievementState();
+      const total = ACHIEVEMENTS.length;
+      const done = Object.keys(state.unlocked).length;
+      const pct = total ? Math.round((done / total) * 100) : 0;
+
+      document.getElementById('ach-counter').textContent = `${done} / ${total} (${pct}%)`;
+      document.getElementById('ach-overall-bar').style.width = `${pct}%`;
+
+      const rarCounts = { common: [0, 0], rare: [0, 0], epic: [0, 0], legendary: [0, 0] };
+      for (const a of ACHIEVEMENTS) {
+        rarCounts[a.rarity][1] += 1;
+        if (state.unlocked[a.id]) rarCounts[a.rarity][0] += 1;
+      }
+      document.getElementById('ach-rarity-summary').innerHTML = Object.entries(RARITY_META).map(([k, meta]) =>
+        `<span class="ach-rar-pill" style="--rar-color:${meta.color};">${meta.label}: <strong>${rarCounts[k][0]}/${rarCounts[k][1]}</strong></span>`
+      ).join('');
+
+      renderFilters(state);
+
+      const q = searchQuery.trim().toLowerCase();
+      const filtered = ACHIEVEMENTS.filter((a) => {
+        const isDone = Boolean(state.unlocked[a.id]);
+        if (activeCat !== 'all' && a.cat !== activeCat) return false;
+        if (activeStatus === 'unlocked' && !isDone) return false;
+        if (activeStatus === 'locked' && isDone) return false;
+        if (q && !(`${a.title} ${a.desc}`.toLowerCase().includes(q))) return false;
+        return true;
+      });
+
+      const grid = document.getElementById('ach-grid');
+      if (filtered.length === 0) {
+        grid.innerHTML = `<div class="card" style="grid-column:1/-1;text-align:center;padding:36px;">Brak osiągnięć pasujących do filtra.</div>`;
+        return;
+      }
+
+      grid.innerHTML = filtered.map((a) => {
+        const ts = state.unlocked[a.id];
+        const isDone = Boolean(ts);
+        const cur = Math.min(a.target, Number(state.stats[a.stat]) || 0);
+        const pPct = Math.round((cur / a.target) * 100);
+        const rar = RARITY_META[a.rarity];
+        const dateStr = isDone ? new Date(ts).toLocaleDateString('pl-PL') : '';
+        return `
+          <article class="ach-card rarity-${a.rarity} ${isDone ? 'unlocked' : 'locked'}">
+            <div class="ach-card-top">
+              <div class="ach-card-icon">${isDone ? a.icon : '🔒'}</div>
+              <span class="ach-card-rar" style="color:${rar.color};">${rar.label}</span>
+            </div>
+            <h3 class="ach-card-title">${esc(a.title)}</h3>
+            <p class="ach-card-desc">${esc(a.desc)}</p>
+            <div class="ach-card-foot">
+              <div class="timer-track" style="height:6px;margin-bottom:5px;">
+                <div class="timer-fill" style="width:${isDone ? 100 : pPct}%;"></div>
+              </div>
+              <div class="ach-card-meta">
+                <span>${isDone ? '✓ Zdobyte' : `${cur} / ${a.target}`}</span>
+                <span>${isDone ? dateStr : `${pPct}%`}</span>
+              </div>
+            </div>
+          </article>
+        `;
+      }).join('');
+    }
+
+    document.getElementById('ach-status-filters').querySelectorAll('[data-st]').forEach((btn) => {
+      btn.addEventListener('click', () => {
+        activeStatus = btn.dataset.st;
+        document.getElementById('ach-status-filters').querySelectorAll('.chip').forEach((b) => b.classList.toggle('active', b === btn));
+        render();
+      });
+    });
+
+    document.getElementById('ach-search').addEventListener('input', (e) => {
+      searchQuery = e.target.value;
+      render();
+    });
+
+    document.getElementById('btn-ach-reset').addEventListener('click', () => {
+      if (!confirm('Na pewno wyczyścić cały postęp w Albumie Osiągnięć?')) return;
+      resetAchievements();
+      render();
+    });
+
+    render();
+  </script>
+  <script src="./js/version.js"></script>
+</body>
+</html>
